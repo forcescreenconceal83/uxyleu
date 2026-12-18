@@ -1,0 +1,95 @@
+{
+ "name": "xom-fy2016",
+ "judge": "scaleway/gpt-oss-120b",
+ "promptVersion": "judge.v1",
+ "records": {
+  "0000034088-17-000017:745:impairment:3300": {
+   "itemId": "0000034088-17-000017:745:impairment:3300",
+   "label": "asset impairment charge",
+   "at": "2026-11-22T18:30:38.944Z",
+   "model": "scaleway/gpt-oss-120b",
+   "verdict": {
+    "genuineUnusual": "yes",
+    "classificationCorrect": "no",
+    "expectedTreatment": "add back to operating income",
+    "rationale": "The $3.3 billion impairment is a non‑recurring, non‑cash charge recognized in the “Depreciation and depletion” line of operating income. Analysts typically add back such impairments when converting reported earnings to economic earnings.",
+    "supportingQuote": "As a result, the Corporation’s fourth quarter 2016 results include a before-tax charge of $3.3 billion to reduce the carrying value of those assets to fair value.",
+    "blockId": "b745 · p.79"
+   },
+   "quoteVerified": true,
+   "usage": {
+    "inputTokens": 2018,
+    "outputTokens": 892,
+    "totalTokens": 2910
+   },
+   "seconds": 8,
+   "error": null
+  },
+  "0000034088-17-000017:771:operating_leases:3811": {
+   "itemId": "0000034088-17-000017:771:operating_leases:3811",
+   "label": "minimum undiscounted lease commitments",
+   "at": "2026-11-22T18:30:46.491Z",
+   "model": "scaleway/gpt-oss-120b",
+   "verdict": {
+    "genuineUnusual": "yes",
+    "classificationCorrect": "yes",
+    "expectedTreatment": "capitalise as asset and debt (pre-ASC 842)",
+    "rationale": "Operating lease commitments are a classic adjustment when moving from GAAP earnings to economic earnings, as they represent off‑balance‑sheet obligations that affect invested capital. The proposal to treat the $3,811 million minimum undiscounted lease commitments as a capitalised asset and liability (pre‑ASC 842) matches the nature of the item.",
+    "supportingQuote": "At December 31, 2016, the Corporation and its consolidated subsidiaries held noncancelable operating charters and leases covering drilling equipment, tankers, service stations and other properties with minimum undiscounted lease commitments totaling $3,811 million as indicated in the table.",
+    "blockId": "b771 · p.83"
+   },
+   "quoteVerified": true,
+   "usage": {
+    "inputTokens": 1277,
+    "outputTokens": 1025,
+    "totalTokens": 2302
+   },
+   "seconds": 8,
+   "error": null
+  },
+  "0000034088-17-000017:637:gain_loss_sale:1682": {
+   "itemId": "0000034088-17-000017:637:gain_loss_sale:1682",
+   "label": "Net (gain) on asset sales",
+   "at": "2026-11-22T18:30:54.711Z",
+   "model": "scaleway/gpt-oss-120b",
+   "verdict": {
+    "genuineUnusual": "no",
+    "classificationCorrect": "no",
+    "expectedTreatment": "reclassify (e.g. tax, not operating)",
+    "rationale": "The quoted line is the \"Effect of equity method of accounting\" shown in the tax reconciliation table, not a net gain on asset sales. The amount (1,682) appears as a tax‑related adjustment, not as a gain from selling assets, so the item is mis‑labelled and not a genuine unusual operating item to adjust. Moreover, because this line is part of the tax reconciliation it is already outside operating income, so the proposed treatment of \"remove from operating income\" is unnecessary; the correct approach is to treat it as a tax‑related non‑operating item (i.e., reclassify).",
+    "supportingQuote": "[b896 · p.100 · table] Effect of equity method of accounting | (1,682) | (2,675) | (4,663)",
+    "blockId": "b896 · p.100 · table"
+   },
+   "quoteVerified": false,
+   "usage": {
+    "inputTokens": 5457,
+    "outputTokens": 1162,
+    "totalTokens": 6619
+   },
+   "seconds": 9,
+   "error": null
+  },
+  "0000034088-17-000017:897:tax_item:321": {
+   "itemId": "0000034088-17-000017:897:tax_item:321",
+   "label": "adjustment to deferred taxes and tax position",
+   "at": "2026-11-22T18:31:03.516Z",
+   "model": "scaleway/gpt-oss-120b",
+   "verdict": {
+    "genuineUnusual": "yes",
+    "classificationCorrect": "yes",
+    "expectedTreatment": "reclassify (e.g. tax, not operating)",
+    "rationale": "The $227 million expense from an adjustment to deferred taxes and the $548 million benefit from a tax‑position adjustment are tax items that are not part of core operating performance and are typically treated as non‑operating, non‑recurring adjustments when converting reported earnings to economic earnings.",
+    "supportingQuote": "(1) 2016 includes a $227 million expense from an adjustment to deferred taxes and a $548 million benefit from an adjustment to a tax position in prior years.",
+    "blockId": "b897 · p.100"
+   },
+   "quoteVerified": true,
+   "usage": {
+    "inputTokens": 4204,
+    "outputTokens": 816,
+    "totalTokens": 5020
+   },
+   "seconds": 7,
+   "error": null
+  }
+ }
+}

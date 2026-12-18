@@ -1,0 +1,461 @@
+{
+ "name": "apd-fy2018",
+ "set": "test",
+ "attempts": 1,
+ "completed": true,
+ "failedStage": null,
+ "error": null,
+ "startedAt": "2026-11-22T16:52:15.323Z",
+ "seconds": 180,
+ "stepSeconds": {
+  "1": 0,
+  "2": 86,
+  "3": 67.6,
+  "6": 23.6,
+  "4-5-7": 3
+ },
+ "meter": {
+  "models": {
+   "scaleway/qwen3.6-35b-a3b": {
+    "calls": 8,
+    "rateLimited": 0,
+    "failed": 0,
+    "inputTokens": 149102,
+    "outputTokens": 31685
+   }
+  },
+  "sec": 78,
+  "fred": 1
+ },
+ "promptVersions": {
+  "extract": "extract.v5",
+  "classify": "classify.v2",
+  "mapline": "mapline.v2"
+ },
+ "chunks": [
+  {
+   "id": "k60-79fde29e",
+   "status": "done",
+   "producedBy": "scaleway/qwen3.6-35b-a3b"
+  },
+  {
+   "id": "k60-8c701de5",
+   "status": "done",
+   "producedBy": "scaleway/qwen3.6-35b-a3b"
+  }
+ ],
+ "chunkRetries": [],
+ "classifyErrors": [],
+ "maplineErrors": [],
+ "lineProposalsAi": 0,
+ "items": [
+  {
+   "id": "0000002969-18-000044:444:operating_leases:334",
+   "label": "Operating lease commitments",
+   "category": "operating_leases",
+   "amountM": 334,
+   "located": true,
+   "verbatim": true,
+   "amountMatch": true,
+   "flags": [],
+   "model": "scaleway/qwen3.6-35b-a3b",
+   "status": "ai",
+   "reasons": [],
+   "disagreement": false,
+   "ruleId": "lease-asc840",
+   "ruleOverrode": false,
+   "recurrence": false,
+   "aiTreatment": "capitalise as asset and debt (pre-ASC 842)",
+   "treatment": "capitalise as asset and debt (pre-ASC 842)",
+   "confidence": 0.9,
+   "classifyModel": "scaleway/qwen3.6-35b-a3b"
+  },
+  {
+   "id": "0000002969-18-000044:962:other:43.7",
+   "label": "Pension settlement loss",
+   "category": "other",
+   "amountM": 43.7,
+   "located": true,
+   "verbatim": true,
+   "amountMatch": true,
+   "flags": [],
+   "model": "scaleway/qwen3.6-35b-a3b",
+   "status": "to_decide",
+   "reasons": [
+    "disagreement",
+    "ambiguous_category"
+   ],
+   "disagreement": true,
+   "ruleId": null,
+   "ruleOverrode": false,
+   "recurrence": false,
+   "aiTreatment": "reclassify (e.g. tax, not operating)",
+   "treatment": "reclassify (e.g. tax, not operating)",
+   "confidence": 0.95,
+   "classifyModel": "scaleway/qwen3.6-35b-a3b"
+  },
+  {
+   "id": "0000002969-18-000044:305:tax_item:180.6",
+   "label": "Tax reform impacts",
+   "category": "tax_item",
+   "amountM": 180.6,
+   "located": true,
+   "verbatim": true,
+   "amountMatch": true,
+   "flags": [],
+   "model": "scaleway/qwen3.6-35b-a3b",
+   "status": "ai",
+   "reasons": [],
+   "disagreement": false,
+   "ruleId": "tax-item",
+   "ruleOverrode": false,
+   "recurrence": false,
+   "aiTreatment": "reclassify (e.g. tax, not operating)",
+   "treatment": "reclassify (e.g. tax, not operating)",
+   "confidence": 0.95,
+   "classifyModel": "scaleway/qwen3.6-35b-a3b"
+  },
+  {
+   "id": "0000002969-18-000044:1137:tax_item:35.7",
+   "label": "Restructuring tax benefit",
+   "category": "tax_item",
+   "amountM": 35.7,
+   "located": true,
+   "verbatim": true,
+   "amountMatch": true,
+   "flags": [],
+   "model": "scaleway/qwen3.6-35b-a3b",
+   "status": "ai",
+   "reasons": [],
+   "disagreement": false,
+   "ruleId": "tax-item",
+   "ruleOverrode": false,
+   "recurrence": false,
+   "aiTreatment": "reclassify (e.g. tax, not operating)",
+   "treatment": "reclassify (e.g. tax, not operating)",
+   "confidence": 0.95,
+   "classifyModel": "scaleway/qwen3.6-35b-a3b"
+  },
+  {
+   "id": "0000002969-18-000044:1159:tax_item:9.1",
+   "label": "Tax settlement benefit",
+   "category": "tax_item",
+   "amountM": 9.1,
+   "located": true,
+   "verbatim": true,
+   "amountMatch": true,
+   "flags": [],
+   "model": "scaleway/qwen3.6-35b-a3b",
+   "status": "ai",
+   "reasons": [],
+   "disagreement": false,
+   "ruleId": "tax-item",
+   "ruleOverrode": false,
+   "recurrence": false,
+   "aiTreatment": "reclassify (e.g. tax, not operating)",
+   "treatment": "reclassify (e.g. tax, not operating)",
+   "confidence": 0.95,
+   "classifyModel": "scaleway/qwen3.6-35b-a3b"
+  },
+  {
+   "id": "0000002969-18-000044:1168:gain_loss_sale:6.9",
+   "label": "Gain on sale of assets and investments",
+   "category": "gain_loss_sale",
+   "amountM": 6.9,
+   "located": true,
+   "verbatim": true,
+   "amountMatch": true,
+   "flags": [],
+   "model": "scaleway/qwen3.6-35b-a3b",
+   "status": "ai",
+   "reasons": [],
+   "disagreement": false,
+   "ruleId": null,
+   "ruleOverrode": false,
+   "recurrence": false,
+   "aiTreatment": "remove from operating income",
+   "treatment": "remove from operating income",
+   "confidence": 0.9,
+   "classifyModel": "scaleway/qwen3.6-35b-a3b"
+  }
+ ],
+ "leaseRegime": "asc840",
+ "scenarios": [
+  {
+   "scenario": "reported",
+   "itemsApplied": 0,
+   "itemsNotApplied": [],
+   "nopatM": 1454.1538064516128,
+   "noaM": 9823.504,
+   "netDebtM": -261.99599999999987,
+   "equityM": 11176.3,
+   "roic": 0.14802801591485204,
+   "roicNm": null,
+   "reportedRoic": 0.1645682271763112,
+   "wacc": null,
+   "economicEarningsM": null,
+   "tieOutDifferenceM": -1090.7999999999993,
+   "tieOutOk": false,
+   "nopatCheckM": -2.2737367544323206e-13,
+   "blocking": [
+    "Contracts in progress, less progress billings (77.5 M$, us-gaap:CostsInExcessOfBillingsOnUncompletedContractsOrProgramsExpectedToBeCollectedWithinOneYear): operating or financing?",
+    "Noncurrent capital lease receivables (1,013.3 M$, us-gaap:CapitalLeasesLessorBalanceSheetNetInvestmentInDirectFinancingAndSalesTypeLeasesNoncurrent): operating or financing?",
+    "NOA and net debt + equity differ by −1,090.8 M$"
+   ],
+   "checks": {
+    "pass": 16,
+    "warn": 2,
+    "fail": 2,
+    "total": 20,
+    "failed": [
+     {
+      "id": "bs.tieout",
+      "title": "NOA = net debt + equity",
+      "status": "fail",
+      "explanation": "Net operating assets (9,823.5 M$) and total capital (10,914.3 M$) differ by −1,090.8 M$, more than 0.5 M$. Lines not yet classified: Contracts in progress, less progress billings (77.5 M$); Noncurrent capital lease receivables (1,013.3 M$)."
+     },
+     {
+      "id": "yoy.jumps",
+      "title": "Large moves (over 50%)",
+      "status": "warn",
+      "explanation": "1 line moved more than 50% from 2017 to 2018: Short-term investments 404.0 → 184.7 M$ (−54.3%). Not an error by itself: check it is a real change, not a different tag or scale."
+     },
+     {
+      "id": "return.identity",
+      "title": "ROE = ROIC + spread × leverage − one-off / equity",
+      "status": "warn",
+      "explanation": "The DuPont ROE (15.2%) differs from net income / equity (13.7%) by 1.4%: NOA and net debt + equity differ by −1,090.8 M$."
+     },
+     {
+      "id": "return.wacc",
+      "title": "Every cost-of-capital input is set",
+      "status": "fail",
+      "explanation": "Open in step 5: Needs choice: industry. WACC and economic earnings are not computed."
+     }
+    ]
+   },
+   "roicOpen": [
+    "Needs choice: industry"
+   ],
+   "pendingLineProposals": 0,
+   "assumptions": {
+    "taxRate": 0.2601985111662531,
+    "leaseRate": 0.0507,
+    "operatingCashShare": 0.02
+   }
+  },
+  {
+   "scenario": "aiOnly",
+   "itemsApplied": 5,
+   "itemsNotApplied": [
+    {
+     "label": "Gain on sale of assets and investments",
+     "reason": "location unclear"
+    }
+   ],
+   "nopatM": 1667.3880219358223,
+   "noaM": 9866.320380837955,
+   "netDebtM": -219.1796191620458,
+   "equityM": 11176.3,
+   "roic": 0.16899796049337387,
+   "roicNm": null,
+   "reportedRoic": 0.1645682271763112,
+   "wacc": null,
+   "economicEarningsM": null,
+   "tieOutDifferenceM": -1090.7999999999993,
+   "tieOutOk": false,
+   "nopatCheckM": 0,
+   "blocking": [
+    "Contracts in progress, less progress billings (77.5 M$, us-gaap:CostsInExcessOfBillingsOnUncompletedContractsOrProgramsExpectedToBeCollectedWithinOneYear): operating or financing?",
+    "Noncurrent capital lease receivables (1,013.3 M$, us-gaap:CapitalLeasesLessorBalanceSheetNetInvestmentInDirectFinancingAndSalesTypeLeasesNoncurrent): operating or financing?",
+    "To decide: is “Gain on sale of assets and investments” reported inside or below operating income?",
+    "NOA and net debt + equity differ by −1,090.8 M$"
+   ],
+   "checks": {
+    "pass": 16,
+    "warn": 2,
+    "fail": 2,
+    "total": 20,
+    "failed": [
+     {
+      "id": "bs.tieout",
+      "title": "NOA = net debt + equity",
+      "status": "fail",
+      "explanation": "Net operating assets (9,866.3 M$) and total capital (10,957.1 M$) differ by −1,090.8 M$, more than 0.5 M$. Lines not yet classified: Contracts in progress, less progress billings (77.5 M$); Noncurrent capital lease receivables (1,013.3 M$)."
+     },
+     {
+      "id": "yoy.jumps",
+      "title": "Large moves (over 50%)",
+      "status": "warn",
+      "explanation": "1 line moved more than 50% from 2017 to 2018: Short-term investments 404.0 → 184.7 M$ (−54.3%). Not an error by itself: check it is a real change, not a different tag or scale."
+     },
+     {
+      "id": "return.identity",
+      "title": "ROE = ROIC + spread × leverage − one-off / equity",
+      "status": "warn",
+      "explanation": "The DuPont ROE (15.4%) differs from net income / equity (13.7%) by 1.6%: NOA and net debt + equity differ by −1,090.8 M$."
+     },
+     {
+      "id": "return.wacc",
+      "title": "Every cost-of-capital input is set",
+      "status": "fail",
+      "explanation": "Open in step 5: Needs choice: industry. WACC and economic earnings are not computed."
+     }
+    ]
+   },
+   "roicOpen": [
+    "Needs choice: industry"
+   ],
+   "pendingLineProposals": 0,
+   "assumptions": {
+    "taxRate": 0.19280397022332507,
+    "leaseRate": 1.3161875945537065,
+    "operatingCashShare": 0.02
+   }
+  },
+  {
+   "scenario": "rulesAll",
+   "itemsApplied": 5,
+   "itemsNotApplied": [
+    {
+     "label": "Gain on sale of assets and investments",
+     "reason": "location unclear"
+    }
+   ],
+   "nopatM": 1667.3880219358223,
+   "noaM": 9866.320380837955,
+   "netDebtM": -219.1796191620458,
+   "equityM": 11176.3,
+   "roic": 0.16899796049337387,
+   "roicNm": null,
+   "reportedRoic": 0.1645682271763112,
+   "wacc": null,
+   "economicEarningsM": null,
+   "tieOutDifferenceM": -1090.7999999999993,
+   "tieOutOk": false,
+   "nopatCheckM": 0,
+   "blocking": [
+    "Contracts in progress, less progress billings (77.5 M$, us-gaap:CostsInExcessOfBillingsOnUncompletedContractsOrProgramsExpectedToBeCollectedWithinOneYear): operating or financing?",
+    "Noncurrent capital lease receivables (1,013.3 M$, us-gaap:CapitalLeasesLessorBalanceSheetNetInvestmentInDirectFinancingAndSalesTypeLeasesNoncurrent): operating or financing?",
+    "To decide: is “Gain on sale of assets and investments” reported inside or below operating income?",
+    "NOA and net debt + equity differ by −1,090.8 M$"
+   ],
+   "checks": {
+    "pass": 16,
+    "warn": 2,
+    "fail": 2,
+    "total": 20,
+    "failed": [
+     {
+      "id": "bs.tieout",
+      "title": "NOA = net debt + equity",
+      "status": "fail",
+      "explanation": "Net operating assets (9,866.3 M$) and total capital (10,957.1 M$) differ by −1,090.8 M$, more than 0.5 M$. Lines not yet classified: Contracts in progress, less progress billings (77.5 M$); Noncurrent capital lease receivables (1,013.3 M$)."
+     },
+     {
+      "id": "yoy.jumps",
+      "title": "Large moves (over 50%)",
+      "status": "warn",
+      "explanation": "1 line moved more than 50% from 2017 to 2018: Short-term investments 404.0 → 184.7 M$ (−54.3%). Not an error by itself: check it is a real change, not a different tag or scale."
+     },
+     {
+      "id": "return.identity",
+      "title": "ROE = ROIC + spread × leverage − one-off / equity",
+      "status": "warn",
+      "explanation": "The DuPont ROE (15.4%) differs from net income / equity (13.7%) by 1.6%: NOA and net debt + equity differ by −1,090.8 M$."
+     },
+     {
+      "id": "return.wacc",
+      "title": "Every cost-of-capital input is set",
+      "status": "fail",
+      "explanation": "Open in step 5: Needs choice: industry. WACC and economic earnings are not computed."
+     }
+    ]
+   },
+   "roicOpen": [
+    "Needs choice: industry"
+   ],
+   "pendingLineProposals": 0,
+   "assumptions": {
+    "taxRate": 0.19280397022332507,
+    "leaseRate": 1.3161875945537065,
+    "operatingCashShare": 0.02
+   }
+  },
+  {
+   "scenario": "rulesQueueOut",
+   "itemsApplied": 4,
+   "itemsNotApplied": [
+    {
+     "label": "Gain on sale of assets and investments",
+     "reason": "location unclear"
+    }
+   ],
+   "nopatM": 1632.1135554345815,
+   "noaM": 9866.320380837955,
+   "netDebtM": -219.1796191620458,
+   "equityM": 11176.3,
+   "roic": 0.16542272016672185,
+   "roicNm": null,
+   "reportedRoic": 0.1645682271763112,
+   "wacc": null,
+   "economicEarningsM": null,
+   "tieOutDifferenceM": -1090.7999999999993,
+   "tieOutOk": false,
+   "nopatCheckM": -2.2737367544323206e-13,
+   "blocking": [
+    "Contracts in progress, less progress billings (77.5 M$, us-gaap:CostsInExcessOfBillingsOnUncompletedContractsOrProgramsExpectedToBeCollectedWithinOneYear): operating or financing?",
+    "Noncurrent capital lease receivables (1,013.3 M$, us-gaap:CapitalLeasesLessorBalanceSheetNetInvestmentInDirectFinancingAndSalesTypeLeasesNoncurrent): operating or financing?",
+    "To decide: is “Gain on sale of assets and investments” reported inside or below operating income?",
+    "NOA and net debt + equity differ by −1,090.8 M$"
+   ],
+   "checks": {
+    "pass": 16,
+    "warn": 2,
+    "fail": 2,
+    "total": 20,
+    "failed": [
+     {
+      "id": "bs.tieout",
+      "title": "NOA = net debt + equity",
+      "status": "fail",
+      "explanation": "Net operating assets (9,866.3 M$) and total capital (10,957.1 M$) differ by −1,090.8 M$, more than 0.5 M$. Lines not yet classified: Contracts in progress, less progress billings (77.5 M$); Noncurrent capital lease receivables (1,013.3 M$)."
+     },
+     {
+      "id": "yoy.jumps",
+      "title": "Large moves (over 50%)",
+      "status": "warn",
+      "explanation": "1 line moved more than 50% from 2017 to 2018: Short-term investments 404.0 → 184.7 M$ (−54.3%). Not an error by itself: check it is a real change, not a different tag or scale."
+     },
+     {
+      "id": "return.identity",
+      "title": "ROE = ROIC + spread × leverage − one-off / equity",
+      "status": "warn",
+      "explanation": "The DuPont ROE (15.3%) differs from net income / equity (13.7%) by 1.6%: NOA and net debt + equity differ by −1,090.8 M$."
+     },
+     {
+      "id": "return.wacc",
+      "title": "Every cost-of-capital input is set",
+      "status": "fail",
+      "explanation": "Open in step 5: Needs choice: industry. WACC and economic earnings are not computed."
+     }
+    ]
+   },
+   "roicOpen": [
+    "Needs choice: industry"
+   ],
+   "pendingLineProposals": 0,
+   "assumptions": {
+    "taxRate": 0.19280397022332507,
+    "leaseRate": 1.3161875945537065,
+    "operatingCashShare": 0.02
+   }
+  }
+ ],
+ "peers": {
+  "status": "ok",
+  "proposed": 5,
+  "figures": 5,
+  "medianRoic": 0.15971399479893644
+ }
+}

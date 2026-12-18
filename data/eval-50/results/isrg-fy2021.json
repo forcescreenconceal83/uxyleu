@@ -1,0 +1,443 @@
+{
+ "name": "isrg-fy2021",
+ "set": "test",
+ "attempts": 1,
+ "completed": true,
+ "failedStage": null,
+ "error": null,
+ "startedAt": "2026-11-22T16:27:31.756Z",
+ "seconds": 213,
+ "stepSeconds": {
+  "1": 0,
+  "2": 85.1,
+  "3": 107.6,
+  "6": 18,
+  "4-5-7": 2.2
+ },
+ "meter": {
+  "models": {
+   "scaleway/qwen3.6-35b-a3b": {
+    "calls": 10,
+    "rateLimited": 0,
+    "failed": 0,
+    "inputTokens": 97940,
+    "outputTokens": 37873
+   }
+  },
+  "sec": 95,
+  "fred": 0
+ },
+ "promptVersions": {
+  "extract": "extract.v5",
+  "classify": "classify.v2",
+  "mapline": "mapline.v2"
+ },
+ "chunks": [
+  {
+   "id": "k60-29162250",
+   "status": "done",
+   "producedBy": "scaleway/qwen3.6-35b-a3b"
+  },
+  {
+   "id": "k60-513e1224",
+   "status": "done",
+   "producedBy": "scaleway/qwen3.6-35b-a3b"
+  }
+ ],
+ "chunkRetries": [],
+ "classifyErrors": [],
+ "maplineErrors": [],
+ "lineProposalsAi": 0,
+ "items": [
+  {
+   "id": "0001035267-22-000014:803:gain_loss_sale:17",
+   "label": "Loss on investment in Broncus Holding Corporation",
+   "category": "gain_loss_sale",
+   "amountM": 17,
+   "located": true,
+   "verbatim": true,
+   "amountMatch": true,
+   "flags": [],
+   "model": "scaleway/qwen3.6-35b-a3b",
+   "status": "to_decide",
+   "reasons": [
+    "disagreement"
+   ],
+   "disagreement": true,
+   "ruleId": null,
+   "ruleOverrode": false,
+   "recurrence": false,
+   "aiTreatment": "reclassify (e.g. tax, not operating)",
+   "treatment": "reclassify (e.g. tax, not operating)",
+   "confidence": 0.9,
+   "classifyModel": "scaleway/qwen3.6-35b-a3b"
+  },
+  {
+   "id": "0001035267-22-000014:804:gain_loss_sale:10",
+   "label": "Gain on sale of investment in Bolder Surgical Holdings, Inc.",
+   "category": "gain_loss_sale",
+   "amountM": 10,
+   "located": true,
+   "verbatim": true,
+   "amountMatch": true,
+   "flags": [],
+   "model": "scaleway/qwen3.6-35b-a3b",
+   "status": "ai",
+   "reasons": [],
+   "disagreement": false,
+   "ruleId": null,
+   "ruleOverrode": false,
+   "recurrence": false,
+   "aiTreatment": "remove from operating income",
+   "treatment": "remove from operating income",
+   "confidence": 0.95,
+   "classifyModel": "scaleway/qwen3.6-35b-a3b"
+  },
+  {
+   "id": "0001035267-22-000014:805:gain_loss_sale:11",
+   "label": "Gain on sale of investment in Teladoc Health, Inc.",
+   "category": "gain_loss_sale",
+   "amountM": 11,
+   "located": true,
+   "verbatim": true,
+   "amountMatch": true,
+   "flags": [],
+   "model": "scaleway/qwen3.6-35b-a3b",
+   "status": "ai",
+   "reasons": [],
+   "disagreement": false,
+   "ruleId": null,
+   "ruleOverrode": false,
+   "recurrence": false,
+   "aiTreatment": "remove from operating income",
+   "treatment": "remove from operating income",
+   "confidence": 0.95,
+   "classifyModel": "scaleway/qwen3.6-35b-a3b"
+  },
+  {
+   "id": "0001035267-22-000014:805:gain_loss_sale:7.5",
+   "label": "Loss on settlement of derivative collar contract",
+   "category": "gain_loss_sale",
+   "amountM": 7.5,
+   "located": true,
+   "verbatim": true,
+   "amountMatch": true,
+   "flags": [],
+   "model": "scaleway/qwen3.6-35b-a3b",
+   "status": "to_decide",
+   "reasons": [
+    "disagreement"
+   ],
+   "disagreement": true,
+   "ruleId": null,
+   "ruleOverrode": false,
+   "recurrence": false,
+   "aiTreatment": "reclassify (e.g. tax, not operating)",
+   "treatment": "reclassify (e.g. tax, not operating)",
+   "confidence": 0.95,
+   "classifyModel": "scaleway/qwen3.6-35b-a3b"
+  },
+  {
+   "id": "0001035267-22-000014:1133:operating_leases:862.6",
+   "label": "Future minimum lease payments under non-cancelable operating leases",
+   "category": "operating_leases",
+   "amountM": 862.6,
+   "located": true,
+   "verbatim": true,
+   "amountMatch": true,
+   "flags": [],
+   "model": "scaleway/qwen3.6-35b-a3b",
+   "status": "to_decide",
+   "reasons": [
+    "disagreement",
+    "rule_override"
+   ],
+   "disagreement": true,
+   "ruleId": "lease-asc842",
+   "ruleOverrode": true,
+   "recurrence": false,
+   "aiTreatment": "no adjustment",
+   "treatment": "already on balance sheet – no adjustment",
+   "confidence": 0.95,
+   "classifyModel": "scaleway/qwen3.6-35b-a3b"
+  },
+  {
+   "id": "0001035267-22-000014:809:tax_item:13.6",
+   "label": "One-time tax charge related to Ninth Circuit Court of Appeals opinion on share-based compensation",
+   "category": "tax_item",
+   "amountM": 13.6,
+   "located": true,
+   "verbatim": true,
+   "amountMatch": true,
+   "flags": [],
+   "model": "scaleway/qwen3.6-35b-a3b",
+   "status": "to_decide",
+   "reasons": [
+    "rule_override"
+   ],
+   "disagreement": false,
+   "ruleId": "tax-item",
+   "ruleOverrode": true,
+   "recurrence": false,
+   "aiTreatment": "no adjustment",
+   "treatment": "reclassify (e.g. tax, not operating)",
+   "confidence": 0.95,
+   "classifyModel": "scaleway/qwen3.6-35b-a3b"
+  },
+  {
+   "id": "0001035267-22-000014:803:gain_loss_sale:8",
+   "label": "Gain on conversion of preferred shares to common stock in Broncus Holding Corporation",
+   "category": "gain_loss_sale",
+   "amountM": 8,
+   "located": true,
+   "verbatim": true,
+   "amountMatch": true,
+   "flags": [],
+   "model": "scaleway/qwen3.6-35b-a3b",
+   "status": "to_decide",
+   "reasons": [
+    "several_years"
+   ],
+   "disagreement": false,
+   "ruleId": null,
+   "ruleOverrode": false,
+   "recurrence": true,
+   "aiTreatment": "remove from operating income",
+   "treatment": "remove from operating income",
+   "confidence": 0.85,
+   "classifyModel": "scaleway/qwen3.6-35b-a3b"
+  },
+  {
+   "id": "0001035267-22-000014:809:tax_item:66.4",
+   "label": "One-time tax benefit from re-measurement of Swiss deferred tax assets",
+   "category": "tax_item",
+   "amountM": 66.4,
+   "located": true,
+   "verbatim": true,
+   "amountMatch": true,
+   "flags": [],
+   "model": "scaleway/qwen3.6-35b-a3b",
+   "status": "ai",
+   "reasons": [],
+   "disagreement": false,
+   "ruleId": "tax-item",
+   "ruleOverrode": false,
+   "recurrence": false,
+   "aiTreatment": "reclassify (e.g. tax, not operating)",
+   "treatment": "reclassify (e.g. tax, not operating)",
+   "confidence": 1,
+   "classifyModel": "scaleway/qwen3.6-35b-a3b"
+  }
+ ],
+ "leaseRegime": "asc842",
+ "scenarios": [
+  {
+   "scenario": "reported",
+   "itemsApplied": 0,
+   "itemsNotApplied": [],
+   "nopatM": 1665.2297692826535,
+   "noaM": 3920.3020000000006,
+   "netDebtM": -8031.198,
+   "equityM": 11951.5,
+   "roic": 0.4247707878838552,
+   "roicNm": null,
+   "reportedRoic": 0.4540343133391135,
+   "wacc": 0.05559718799304108,
+   "economicEarningsM": 1447.2720019991586,
+   "tieOutDifferenceM": 9.094947017729282e-13,
+   "tieOutOk": true,
+   "nopatCheckM": 0,
+   "blocking": [],
+   "checks": {
+    "pass": 19,
+    "warn": 1,
+    "fail": 0,
+    "total": 20,
+    "failed": [
+     {
+      "id": "yoy.jumps",
+      "title": "Large moves (over 50%)",
+      "status": "warn",
+      "explanation": "3 lines moved more than 50% from 2020 to 2021: Operating income 1,049.8 → 1,821.0 M$ (+73.5%); Net income 1,066.8 → 1,728.1 M$ (+62.0%); Long-term investments 1,757.7 → 4,415.5 M$ (+151.2%). Not an error by itself: check it is a real change, not a different tag or scale."
+     }
+    ]
+   },
+   "roicOpen": [],
+   "pendingLineProposals": 0,
+   "assumptions": {
+    "taxRate": 0.08580648574300376,
+    "leaseRate": 0.025,
+    "operatingCashShare": 0.02
+   }
+  },
+  {
+   "scenario": "aiOnly",
+   "itemsApplied": 5,
+   "itemsNotApplied": [
+    {
+     "label": "Gain on sale of investment in Bolder Surgical Holdings, Inc.",
+     "reason": "location unclear"
+    },
+    {
+     "label": "Gain on sale of investment in Teladoc Health, Inc.",
+     "reason": "location unclear"
+    },
+    {
+     "label": "Gain on conversion of preferred shares to common stock in Broncus Holding Corporation",
+     "reason": "location unclear"
+    }
+   ],
+   "nopatM": 1622.7826132756704,
+   "noaM": 3920.3020000000006,
+   "netDebtM": -8031.198,
+   "equityM": 11951.5,
+   "roic": 0.41394326592075564,
+   "roicNm": null,
+   "reportedRoic": 0.4540343133391135,
+   "wacc": 0.05559718799304108,
+   "economicEarningsM": 1404.8248459921754,
+   "tieOutDifferenceM": 9.094947017729282e-13,
+   "tieOutOk": true,
+   "nopatCheckM": 0,
+   "blocking": [
+    "To decide: is “Gain on sale of investment in Bolder Surgical Holdings, Inc.” reported inside or below operating income?",
+    "To decide: is “Gain on sale of investment in Teladoc Health, Inc.” reported inside or below operating income?",
+    "To decide: is “Gain on conversion of preferred shares to common stock in Broncus Holding Corporation” reported inside or below operating income?"
+   ],
+   "checks": {
+    "pass": 19,
+    "warn": 1,
+    "fail": 0,
+    "total": 20,
+    "failed": [
+     {
+      "id": "yoy.jumps",
+      "title": "Large moves (over 50%)",
+      "status": "warn",
+      "explanation": "3 lines moved more than 50% from 2020 to 2021: Operating income 1,049.8 → 1,821.0 M$ (+73.5%); Net income 1,066.8 → 1,728.1 M$ (+62.0%); Long-term investments 1,757.7 → 4,415.5 M$ (+151.2%). Not an error by itself: check it is a real change, not a different tag or scale."
+     }
+    ]
+   },
+   "roicOpen": [],
+   "pendingLineProposals": 0,
+   "assumptions": {
+    "taxRate": 0.12093318520869703,
+    "leaseRate": 0.025,
+    "operatingCashShare": 0.02
+   }
+  },
+  {
+   "scenario": "rulesAll",
+   "itemsApplied": 5,
+   "itemsNotApplied": [
+    {
+     "label": "Gain on sale of investment in Bolder Surgical Holdings, Inc.",
+     "reason": "location unclear"
+    },
+    {
+     "label": "Gain on sale of investment in Teladoc Health, Inc.",
+     "reason": "location unclear"
+    },
+    {
+     "label": "Gain on conversion of preferred shares to common stock in Broncus Holding Corporation",
+     "reason": "location unclear"
+    }
+   ],
+   "nopatM": 1636.0640982251493,
+   "noaM": 3920.3020000000006,
+   "netDebtM": -8031.198,
+   "equityM": 11951.5,
+   "roic": 0.41733113883194434,
+   "roicNm": null,
+   "reportedRoic": 0.4540343133391135,
+   "wacc": 0.05559718799304108,
+   "economicEarningsM": 1418.1063309416543,
+   "tieOutDifferenceM": 9.094947017729282e-13,
+   "tieOutOk": true,
+   "nopatCheckM": 0,
+   "blocking": [
+    "To decide: is “Gain on sale of investment in Bolder Surgical Holdings, Inc.” reported inside or below operating income?",
+    "To decide: is “Gain on sale of investment in Teladoc Health, Inc.” reported inside or below operating income?",
+    "To decide: is “Gain on conversion of preferred shares to common stock in Broncus Holding Corporation” reported inside or below operating income?"
+   ],
+   "checks": {
+    "pass": 19,
+    "warn": 1,
+    "fail": 0,
+    "total": 20,
+    "failed": [
+     {
+      "id": "yoy.jumps",
+      "title": "Large moves (over 50%)",
+      "status": "warn",
+      "explanation": "3 lines moved more than 50% from 2020 to 2021: Operating income 1,049.8 → 1,821.0 M$ (+73.5%); Net income 1,066.8 → 1,728.1 M$ (+62.0%); Long-term investments 1,757.7 → 4,415.5 M$ (+151.2%). Not an error by itself: check it is a real change, not a different tag or scale."
+     }
+    ]
+   },
+   "roicOpen": [],
+   "pendingLineProposals": 0,
+   "assumptions": {
+    "taxRate": 0.11373856001692853,
+    "leaseRate": 0.025,
+    "operatingCashShare": 0.02
+   }
+  },
+  {
+   "scenario": "rulesQueueOut",
+   "itemsApplied": 1,
+   "itemsNotApplied": [
+    {
+     "label": "Gain on sale of investment in Bolder Surgical Holdings, Inc.",
+     "reason": "location unclear"
+    },
+    {
+     "label": "Gain on sale of investment in Teladoc Health, Inc.",
+     "reason": "location unclear"
+    }
+   ],
+   "nopatM": 1601.2454763132835,
+   "noaM": 3920.3020000000006,
+   "netDebtM": -8031.198,
+   "equityM": 11951.5,
+   "roic": 0.4084495215708594,
+   "roicNm": null,
+   "reportedRoic": 0.4540343133391135,
+   "wacc": 0.05559718799304108,
+   "economicEarningsM": 1383.2877090297884,
+   "tieOutDifferenceM": 9.094947017729282e-13,
+   "tieOutOk": true,
+   "nopatCheckM": 0,
+   "blocking": [
+    "To decide: is “Gain on sale of investment in Bolder Surgical Holdings, Inc.” reported inside or below operating income?",
+    "To decide: is “Gain on sale of investment in Teladoc Health, Inc.” reported inside or below operating income?"
+   ],
+   "checks": {
+    "pass": 19,
+    "warn": 1,
+    "fail": 0,
+    "total": 20,
+    "failed": [
+     {
+      "id": "yoy.jumps",
+      "title": "Large moves (over 50%)",
+      "status": "warn",
+      "explanation": "3 lines moved more than 50% from 2020 to 2021: Operating income 1,049.8 → 1,821.0 M$ (+73.5%); Net income 1,066.8 → 1,728.1 M$ (+62.0%); Long-term investments 1,757.7 → 4,415.5 M$ (+151.2%). Not an error by itself: check it is a real change, not a different tag or scale."
+     }
+    ]
+   },
+   "roicOpen": [],
+   "pendingLineProposals": 0,
+   "assumptions": {
+    "taxRate": 0.12093318520869703,
+    "leaseRate": 0.025,
+    "operatingCashShare": 0.02
+   }
+  }
+ ],
+ "peers": {
+  "status": "ok",
+  "proposed": 6,
+  "figures": 6,
+  "medianRoic": 0.03833466864403012
+ }
+}

@@ -1,0 +1,306 @@
+{
+ "name": "cost-fy2018",
+ "set": "test",
+ "attempts": 1,
+ "completed": true,
+ "failedStage": null,
+ "error": null,
+ "startedAt": "2026-11-22T15:25:59.091Z",
+ "seconds": 72,
+ "stepSeconds": {
+  "1": 0,
+  "2": 27.8,
+  "3": 27.4,
+  "6": 15.4,
+  "4-5-7": 1.6
+ },
+ "meter": {
+  "models": {
+   "scaleway/qwen3.6-35b-a3b": {
+    "calls": 3,
+    "rateLimited": 0,
+    "failed": 0,
+    "inputTokens": 32842,
+    "outputTokens": 10735
+   }
+  },
+  "sec": 86,
+  "fred": 4
+ },
+ "promptVersions": {
+  "extract": "extract.v5",
+  "classify": "classify.v2",
+  "mapline": "mapline.v2"
+ },
+ "chunks": [
+  {
+   "id": "k60-8566af6f",
+   "status": "done",
+   "producedBy": "scaleway/qwen3.6-35b-a3b"
+  }
+ ],
+ "chunkRetries": [],
+ "classifyErrors": [],
+ "maplineErrors": [],
+ "lineProposalsAi": 0,
+ "items": [
+  {
+   "id": "0000909832-18-000013:508:operating_leases:3207",
+   "label": "future minimum payments under non-cancelable operating leases",
+   "category": "operating_leases",
+   "amountM": 3207,
+   "located": true,
+   "verbatim": true,
+   "amountMatch": true,
+   "flags": [],
+   "model": "scaleway/qwen3.6-35b-a3b",
+   "status": "ai",
+   "reasons": [],
+   "disagreement": false,
+   "ruleId": "lease-asc840",
+   "ruleOverrode": false,
+   "recurrence": false,
+   "aiTreatment": "capitalise as asset and debt (pre-ASC 842)",
+   "treatment": "capitalise as asset and debt (pre-ASC 842)",
+   "confidence": 0.95,
+   "classifyModel": "scaleway/qwen3.6-35b-a3b"
+  },
+  {
+   "id": "0000909832-18-000013:542:tax_item:19",
+   "label": "2017 Tax Act",
+   "category": "tax_item",
+   "amountM": 19,
+   "located": true,
+   "verbatim": true,
+   "amountMatch": true,
+   "flags": [],
+   "model": "scaleway/qwen3.6-35b-a3b",
+   "status": "ai",
+   "reasons": [],
+   "disagreement": false,
+   "ruleId": "tax-item",
+   "ruleOverrode": false,
+   "recurrence": false,
+   "aiTreatment": "reclassify (e.g. tax, not operating)",
+   "treatment": "reclassify (e.g. tax, not operating)",
+   "confidence": 1,
+   "classifyModel": "scaleway/qwen3.6-35b-a3b"
+  }
+ ],
+ "leaseRegime": "asc840",
+ "scenarios": [
+  {
+   "scenario": "reported",
+   "itemsApplied": 0,
+   "itemsNotApplied": [],
+   "nopatM": 3206.1954074741107,
+   "noaM": 15559.52,
+   "netDebtM": 2449.5200000000004,
+   "equityM": 13103,
+   "roic": 0.2060600460344606,
+   "roicNm": null,
+   "reportedRoic": 0.25190095910387417,
+   "wacc": 0.06663086308536743,
+   "economicEarningsM": 2169.4511606800743,
+   "tieOutDifferenceM": 7,
+   "tieOutOk": false,
+   "nopatCheckM": 0,
+   "blocking": [
+    "Capital lease obligations (current) (7.0 M$) is not a line of its own: which line holds it?",
+    "NOA and net debt + equity differ by 7.0 M$"
+   ],
+   "checks": {
+    "pass": 18,
+    "warn": 0,
+    "fail": 2,
+    "total": 20,
+    "failed": [
+     {
+      "id": "bs.tieout",
+      "title": "NOA = net debt + equity",
+      "status": "fail",
+      "explanation": "Net operating assets (15,559.5 M$) and total capital (15,552.5 M$) differ by 7.0 M$, more than 0.5 M$. Lines not yet classified: Capital lease obligations (current) (7.0 M$)."
+     },
+     {
+      "id": "src.proposals",
+      "title": "Every AI line proposal confirmed",
+      "status": "fail",
+      "explanation": "1 line proposal (0 by the AI) is still to confirm: cl → operating."
+     }
+    ]
+   },
+   "roicOpen": [],
+   "pendingLineProposals": 1,
+   "assumptions": {
+    "taxRate": 0.2843313822602431,
+    "leaseRate": 0.0507,
+    "operatingCashShare": 0.02
+   }
+  },
+  {
+   "scenario": "aiOnly",
+   "itemsApplied": 1,
+   "itemsNotApplied": [
+    {
+     "label": "2017 Tax Act",
+     "reason": "direction unclear"
+    }
+   ],
+   "nopatM": 3249.3636068232627,
+   "noaM": 18181.486556349526,
+   "netDebtM": 5071.486556349526,
+   "equityM": 13103,
+   "roic": 0.17871825808921474,
+   "roicNm": null,
+   "reportedRoic": 0.25190095910387417,
+   "wacc": 0.06606911686906049,
+   "economicEarningsM": 2048.1288466785536,
+   "tieOutDifferenceM": 7,
+   "tieOutOk": false,
+   "nopatCheckM": 0,
+   "blocking": [
+    "Capital lease obligations (current) (7.0 M$) is not a line of its own: which line holds it?",
+    "NOA and net debt + equity differ by 7.0 M$"
+   ],
+   "checks": {
+    "pass": 18,
+    "warn": 0,
+    "fail": 2,
+    "total": 20,
+    "failed": [
+     {
+      "id": "bs.tieout",
+      "title": "NOA = net debt + equity",
+      "status": "fail",
+      "explanation": "Net operating assets (18,181.5 M$) and total capital (18,174.5 M$) differ by 7.0 M$, more than 0.5 M$. Lines not yet classified: Capital lease obligations (current) (7.0 M$)."
+     },
+     {
+      "id": "src.proposals",
+      "title": "Every AI line proposal confirmed",
+      "status": "fail",
+      "explanation": "1 line proposal (0 by the AI) is still to confirm: cl → operating."
+     }
+    ]
+   },
+   "roicOpen": [],
+   "pendingLineProposals": 1,
+   "assumptions": {
+    "taxRate": 0.2843313822602431,
+    "leaseRate": 0.02300513636692469,
+    "operatingCashShare": 0.02
+   }
+  },
+  {
+   "scenario": "rulesAll",
+   "itemsApplied": 1,
+   "itemsNotApplied": [
+    {
+     "label": "2017 Tax Act",
+     "reason": "direction unclear"
+    }
+   ],
+   "nopatM": 3249.3636068232627,
+   "noaM": 18181.486556349526,
+   "netDebtM": 5071.486556349526,
+   "equityM": 13103,
+   "roic": 0.17871825808921474,
+   "roicNm": null,
+   "reportedRoic": 0.25190095910387417,
+   "wacc": 0.06606911686906049,
+   "economicEarningsM": 2048.1288466785536,
+   "tieOutDifferenceM": 7,
+   "tieOutOk": false,
+   "nopatCheckM": 0,
+   "blocking": [
+    "Capital lease obligations (current) (7.0 M$) is not a line of its own: which line holds it?",
+    "NOA and net debt + equity differ by 7.0 M$"
+   ],
+   "checks": {
+    "pass": 18,
+    "warn": 0,
+    "fail": 2,
+    "total": 20,
+    "failed": [
+     {
+      "id": "bs.tieout",
+      "title": "NOA = net debt + equity",
+      "status": "fail",
+      "explanation": "Net operating assets (18,181.5 M$) and total capital (18,174.5 M$) differ by 7.0 M$, more than 0.5 M$. Lines not yet classified: Capital lease obligations (current) (7.0 M$)."
+     },
+     {
+      "id": "src.proposals",
+      "title": "Every AI line proposal confirmed",
+      "status": "fail",
+      "explanation": "1 line proposal (0 by the AI) is still to confirm: cl → operating."
+     }
+    ]
+   },
+   "roicOpen": [],
+   "pendingLineProposals": 1,
+   "assumptions": {
+    "taxRate": 0.2843313822602431,
+    "leaseRate": 0.02300513636692469,
+    "operatingCashShare": 0.02
+   }
+  },
+  {
+   "scenario": "rulesQueueOut",
+   "itemsApplied": 1,
+   "itemsNotApplied": [
+    {
+     "label": "2017 Tax Act",
+     "reason": "direction unclear"
+    }
+   ],
+   "nopatM": 3249.3636068232627,
+   "noaM": 18181.486556349526,
+   "netDebtM": 5071.486556349526,
+   "equityM": 13103,
+   "roic": 0.17871825808921474,
+   "roicNm": null,
+   "reportedRoic": 0.25190095910387417,
+   "wacc": 0.06606911686906049,
+   "economicEarningsM": 2048.1288466785536,
+   "tieOutDifferenceM": 7,
+   "tieOutOk": false,
+   "nopatCheckM": 0,
+   "blocking": [
+    "Capital lease obligations (current) (7.0 M$) is not a line of its own: which line holds it?",
+    "NOA and net debt + equity differ by 7.0 M$"
+   ],
+   "checks": {
+    "pass": 18,
+    "warn": 0,
+    "fail": 2,
+    "total": 20,
+    "failed": [
+     {
+      "id": "bs.tieout",
+      "title": "NOA = net debt + equity",
+      "status": "fail",
+      "explanation": "Net operating assets (18,181.5 M$) and total capital (18,174.5 M$) differ by 7.0 M$, more than 0.5 M$. Lines not yet classified: Capital lease obligations (current) (7.0 M$)."
+     },
+     {
+      "id": "src.proposals",
+      "title": "Every AI line proposal confirmed",
+      "status": "fail",
+      "explanation": "1 line proposal (0 by the AI) is still to confirm: cl → operating."
+     }
+    ]
+   },
+   "roicOpen": [],
+   "pendingLineProposals": 1,
+   "assumptions": {
+    "taxRate": 0.2843313822602431,
+    "leaseRate": 0.02300513636692469,
+    "operatingCashShare": 0.02
+   }
+  }
+ ],
+ "peers": {
+  "status": "ok",
+  "proposed": 5,
+  "figures": 5,
+  "medianRoic": 0.17057157048628455
+ }
+}

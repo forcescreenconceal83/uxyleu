@@ -1,0 +1,393 @@
+{
+ "name": "el-fy2023",
+ "set": "test",
+ "attempts": 1,
+ "completed": true,
+ "failedStage": null,
+ "error": null,
+ "startedAt": "2026-11-22T15:29:49.267Z",
+ "seconds": 180,
+ "stepSeconds": {
+  "1": 0,
+  "2": 84.7,
+  "3": 71.5,
+  "6": 22.3,
+  "4-5-7": 2
+ },
+ "meter": {
+  "models": {
+   "scaleway/qwen3.6-35b-a3b": {
+    "calls": 6,
+    "rateLimited": 0,
+    "failed": 0,
+    "inputTokens": 121697,
+    "outputTokens": 25194
+   }
+  },
+  "sec": 121,
+  "fred": 1
+ },
+ "promptVersions": {
+  "extract": "extract.v5",
+  "classify": "classify.v2",
+  "mapline": "mapline.v2"
+ },
+ "chunks": [
+  {
+   "id": "k60-f3b33619",
+   "status": "done",
+   "producedBy": "scaleway/qwen3.6-35b-a3b"
+  },
+  {
+   "id": "k60-252f601c",
+   "status": "done",
+   "producedBy": "scaleway/qwen3.6-35b-a3b"
+  }
+ ],
+ "chunkRetries": [],
+ "classifyErrors": [],
+ "maplineErrors": [],
+ "lineProposalsAi": 0,
+ "items": [
+  {
+   "id": "0001001250-23-000112:616:gain_loss_sale:13",
+   "label": "Net loss on disposal of property, plant and equipment",
+   "category": "gain_loss_sale",
+   "amountM": 13,
+   "located": true,
+   "verbatim": true,
+   "amountMatch": true,
+   "flags": [],
+   "model": "scaleway/qwen3.6-35b-a3b",
+   "status": "ai",
+   "reasons": [],
+   "disagreement": false,
+   "ruleId": null,
+   "ruleOverrode": false,
+   "recurrence": false,
+   "aiTreatment": "add back to operating income",
+   "treatment": "add back to operating income",
+   "confidence": 0.9,
+   "classifyModel": "scaleway/qwen3.6-35b-a3b"
+  },
+  {
+   "id": "0001001250-23-000112:1023:impairment:207",
+   "label": "Impairment charges",
+   "category": "impairment",
+   "amountM": 207,
+   "located": true,
+   "verbatim": true,
+   "amountMatch": true,
+   "flags": [],
+   "model": "scaleway/qwen3.6-35b-a3b",
+   "status": "ai",
+   "reasons": [],
+   "disagreement": false,
+   "ruleId": null,
+   "ruleOverrode": false,
+   "recurrence": false,
+   "aiTreatment": "add back to operating income",
+   "treatment": "add back to operating income",
+   "confidence": 0.9,
+   "classifyModel": "scaleway/qwen3.6-35b-a3b"
+  },
+  {
+   "id": "0001001250-23-000112:404:other:22",
+   "label": "Change in fair value of acquisition-related stock options",
+   "category": "other",
+   "amountM": 22,
+   "located": true,
+   "verbatim": true,
+   "amountMatch": true,
+   "flags": [],
+   "model": "scaleway/qwen3.6-35b-a3b",
+   "status": "to_decide",
+   "reasons": [
+    "disagreement",
+    "ambiguous_category"
+   ],
+   "disagreement": true,
+   "ruleId": null,
+   "ruleOverrode": false,
+   "recurrence": false,
+   "aiTreatment": "add back to operating income",
+   "treatment": "add back to operating income",
+   "confidence": 0.9,
+   "classifyModel": "scaleway/qwen3.6-35b-a3b"
+  },
+  {
+   "id": "0001001250-23-000112:226:restructuring:85",
+   "label": "Charges associated with restructuring and other activities",
+   "category": "restructuring",
+   "amountM": 85,
+   "located": true,
+   "verbatim": true,
+   "amountMatch": true,
+   "flags": [],
+   "model": "scaleway/qwen3.6-35b-a3b",
+   "status": "ai",
+   "reasons": [],
+   "disagreement": false,
+   "ruleId": null,
+   "ruleOverrode": false,
+   "recurrence": false,
+   "aiTreatment": "add back to operating income",
+   "treatment": "add back to operating income",
+   "confidence": 0.95,
+   "classifyModel": "scaleway/qwen3.6-35b-a3b"
+  }
+ ],
+ "leaseRegime": "asc842",
+ "scenarios": [
+  {
+   "scenario": "reported",
+   "itemsApplied": 0,
+   "itemsNotApplied": [],
+   "nopatM": 1129.7251252684323,
+   "noaM": 1820.1999999999998,
+   "netDebtM": 6500.2,
+   "equityM": 5585,
+   "roic": 0.6206598864237075,
+   "roicNm": null,
+   "reportedRoic": 0.7321233344802968,
+   "wacc": 0.0794309697145397,
+   "economicEarningsM": 985.1448741940272,
+   "tieOutDifferenceM": -10265,
+   "tieOutOk": false,
+   "nopatCheckM": 0,
+   "blocking": [
+    "Total other assets (11,097.0 M$, the company's own element el:TotalOtherAssets): operating or financing?",
+    "NOA and net debt + equity differ by −10,265.0 M$"
+   ],
+   "checks": {
+    "pass": 17,
+    "warn": 2,
+    "fail": 1,
+    "total": 20,
+    "failed": [
+     {
+      "id": "bs.tieout",
+      "title": "NOA = net debt + equity",
+      "status": "fail",
+      "explanation": "Net operating assets (1,820.2 M$) and total capital (12,085.2 M$) differ by −10,265.0 M$, more than 0.5 M$. Lines not yet classified: Total other assets (11,097.0 M$)."
+     },
+     {
+      "id": "yoy.jumps",
+      "title": "Large moves (over 50%)",
+      "status": "warn",
+      "explanation": "3 lines moved more than 50% from 2022 to 2023: Operating income 3,170.0 → 1,509.0 M$ (−52.4%); Net income 2,408.0 → 1,010.0 M$ (−58.1%); Current debt 268.0 → 997.0 M$ (+272.0%). Not an error by itself: check it is a real change, not a different tag or scale."
+     },
+     {
+      "id": "return.identity",
+      "title": "ROE = ROIC + spread × leverage − one-off / equity",
+      "status": "warn",
+      "explanation": "The DuPont ROE (132.2%) differs from net income / equity (18.1%) by 114.1%: NOA and net debt + equity differ by −10,265.0 M$."
+     }
+    ]
+   },
+   "roicOpen": [],
+   "pendingLineProposals": 0,
+   "assumptions": {
+    "taxRate": 0.2770221904080172,
+    "leaseRate": 0.025,
+    "operatingCashShare": 0.02
+   }
+  },
+  {
+   "scenario": "aiOnly",
+   "itemsApplied": 2,
+   "itemsNotApplied": [
+    {
+     "label": "Net loss on disposal of property, plant and equipment",
+     "reason": "location unclear"
+    },
+    {
+     "label": "Change in fair value of acquisition-related stock options",
+     "reason": "location unclear"
+    }
+   ],
+   "nopatM": 1340.8346456692911,
+   "noaM": 1820.1999999999998,
+   "netDebtM": 6500.2,
+   "equityM": 5585,
+   "roic": 0.7366413831827773,
+   "roicNm": null,
+   "reportedRoic": 0.7321233344802968,
+   "wacc": 0.0794309697145397,
+   "economicEarningsM": 1196.254394594886,
+   "tieOutDifferenceM": -10265,
+   "tieOutOk": false,
+   "nopatCheckM": -2.2737367544323206e-13,
+   "blocking": [
+    "Total other assets (11,097.0 M$, the company's own element el:TotalOtherAssets): operating or financing?",
+    "To decide: is “Net loss on disposal of property, plant and equipment” reported inside or below operating income?",
+    "To decide: is “Change in fair value of acquisition-related stock options” reported inside or below operating income?",
+    "NOA and net debt + equity differ by −10,265.0 M$"
+   ],
+   "checks": {
+    "pass": 17,
+    "warn": 2,
+    "fail": 1,
+    "total": 20,
+    "failed": [
+     {
+      "id": "bs.tieout",
+      "title": "NOA = net debt + equity",
+      "status": "fail",
+      "explanation": "Net operating assets (1,820.2 M$) and total capital (12,085.2 M$) differ by −10,265.0 M$, more than 0.5 M$. Lines not yet classified: Total other assets (11,097.0 M$)."
+     },
+     {
+      "id": "yoy.jumps",
+      "title": "Large moves (over 50%)",
+      "status": "warn",
+      "explanation": "3 lines moved more than 50% from 2022 to 2023: Operating income 3,170.0 → 1,509.0 M$ (−52.4%); Net income 2,408.0 → 1,010.0 M$ (−58.1%); Current debt 268.0 → 997.0 M$ (+272.0%). Not an error by itself: check it is a real change, not a different tag or scale."
+     },
+     {
+      "id": "return.identity",
+      "title": "ROE = ROIC + spread × leverage − one-off / equity",
+      "status": "warn",
+      "explanation": "The DuPont ROE (153.5%) differs from net income / equity (18.1%) by 135.4%: NOA and net debt + equity differ by −10,265.0 M$."
+     }
+    ]
+   },
+   "roicOpen": [],
+   "pendingLineProposals": 0,
+   "assumptions": {
+    "taxRate": 0.2770221904080172,
+    "leaseRate": 0.025,
+    "operatingCashShare": 0.02
+   }
+  },
+  {
+   "scenario": "rulesAll",
+   "itemsApplied": 2,
+   "itemsNotApplied": [
+    {
+     "label": "Net loss on disposal of property, plant and equipment",
+     "reason": "location unclear"
+    },
+    {
+     "label": "Change in fair value of acquisition-related stock options",
+     "reason": "location unclear"
+    }
+   ],
+   "nopatM": 1340.8346456692911,
+   "noaM": 1820.1999999999998,
+   "netDebtM": 6500.2,
+   "equityM": 5585,
+   "roic": 0.7366413831827773,
+   "roicNm": null,
+   "reportedRoic": 0.7321233344802968,
+   "wacc": 0.0794309697145397,
+   "economicEarningsM": 1196.254394594886,
+   "tieOutDifferenceM": -10265,
+   "tieOutOk": false,
+   "nopatCheckM": -2.2737367544323206e-13,
+   "blocking": [
+    "Total other assets (11,097.0 M$, the company's own element el:TotalOtherAssets): operating or financing?",
+    "To decide: is “Net loss on disposal of property, plant and equipment” reported inside or below operating income?",
+    "To decide: is “Change in fair value of acquisition-related stock options” reported inside or below operating income?",
+    "NOA and net debt + equity differ by −10,265.0 M$"
+   ],
+   "checks": {
+    "pass": 17,
+    "warn": 2,
+    "fail": 1,
+    "total": 20,
+    "failed": [
+     {
+      "id": "bs.tieout",
+      "title": "NOA = net debt + equity",
+      "status": "fail",
+      "explanation": "Net operating assets (1,820.2 M$) and total capital (12,085.2 M$) differ by −10,265.0 M$, more than 0.5 M$. Lines not yet classified: Total other assets (11,097.0 M$)."
+     },
+     {
+      "id": "yoy.jumps",
+      "title": "Large moves (over 50%)",
+      "status": "warn",
+      "explanation": "3 lines moved more than 50% from 2022 to 2023: Operating income 3,170.0 → 1,509.0 M$ (−52.4%); Net income 2,408.0 → 1,010.0 M$ (−58.1%); Current debt 268.0 → 997.0 M$ (+272.0%). Not an error by itself: check it is a real change, not a different tag or scale."
+     },
+     {
+      "id": "return.identity",
+      "title": "ROE = ROIC + spread × leverage − one-off / equity",
+      "status": "warn",
+      "explanation": "The DuPont ROE (153.5%) differs from net income / equity (18.1%) by 135.4%: NOA and net debt + equity differ by −10,265.0 M$."
+     }
+    ]
+   },
+   "roicOpen": [],
+   "pendingLineProposals": 0,
+   "assumptions": {
+    "taxRate": 0.2770221904080172,
+    "leaseRate": 0.025,
+    "operatingCashShare": 0.02
+   }
+  },
+  {
+   "scenario": "rulesQueueOut",
+   "itemsApplied": 2,
+   "itemsNotApplied": [
+    {
+     "label": "Net loss on disposal of property, plant and equipment",
+     "reason": "location unclear"
+    }
+   ],
+   "nopatM": 1340.8346456692911,
+   "noaM": 1820.1999999999998,
+   "netDebtM": 6500.2,
+   "equityM": 5585,
+   "roic": 0.7366413831827773,
+   "roicNm": null,
+   "reportedRoic": 0.7321233344802968,
+   "wacc": 0.0794309697145397,
+   "economicEarningsM": 1196.254394594886,
+   "tieOutDifferenceM": -10265,
+   "tieOutOk": false,
+   "nopatCheckM": -2.2737367544323206e-13,
+   "blocking": [
+    "Total other assets (11,097.0 M$, the company's own element el:TotalOtherAssets): operating or financing?",
+    "To decide: is “Net loss on disposal of property, plant and equipment” reported inside or below operating income?",
+    "NOA and net debt + equity differ by −10,265.0 M$"
+   ],
+   "checks": {
+    "pass": 17,
+    "warn": 2,
+    "fail": 1,
+    "total": 20,
+    "failed": [
+     {
+      "id": "bs.tieout",
+      "title": "NOA = net debt + equity",
+      "status": "fail",
+      "explanation": "Net operating assets (1,820.2 M$) and total capital (12,085.2 M$) differ by −10,265.0 M$, more than 0.5 M$. Lines not yet classified: Total other assets (11,097.0 M$)."
+     },
+     {
+      "id": "yoy.jumps",
+      "title": "Large moves (over 50%)",
+      "status": "warn",
+      "explanation": "3 lines moved more than 50% from 2022 to 2023: Operating income 3,170.0 → 1,509.0 M$ (−52.4%); Net income 2,408.0 → 1,010.0 M$ (−58.1%); Current debt 268.0 → 997.0 M$ (+272.0%). Not an error by itself: check it is a real change, not a different tag or scale."
+     },
+     {
+      "id": "return.identity",
+      "title": "ROE = ROIC + spread × leverage − one-off / equity",
+      "status": "warn",
+      "explanation": "The DuPont ROE (153.5%) differs from net income / equity (18.1%) by 135.4%: NOA and net debt + equity differ by −10,265.0 M$."
+     }
+    ]
+   },
+   "roicOpen": [],
+   "pendingLineProposals": 0,
+   "assumptions": {
+    "taxRate": 0.2770221904080172,
+    "leaseRate": 0.025,
+    "operatingCashShare": 0.02
+   }
+  }
+ ],
+ "peers": {
+  "status": "ok",
+  "proposed": 6,
+  "figures": 6,
+  "medianRoic": 0.08093183725428481
+ }
+}

@@ -1,0 +1,205 @@
+{
+ "name": "jnj-fy2017",
+ "judge": "scaleway/gpt-oss-120b",
+ "promptVersion": "judge.v1",
+ "records": {
+  "0000200406-18-000005:276:impairment:400": {
+   "itemId": "0000200406-18-000005:276:impairment:400",
+   "label": "In-process research and development (IPR&D) charge",
+   "at": "2026-11-22T18:24:05.719Z",
+   "model": "scaleway/gpt-oss-120b",
+   "verdict": {
+    "genuineUnusual": "yes",
+    "classificationCorrect": "yes",
+    "expectedTreatment": "add back to operating income",
+    "rationale": "The IPR&D charge is a non‑recurring impairment‑type expense that reduces operating income but does not reflect ongoing operating performance, so it should be added back when computing NOPAT.",
+    "supportingQuote": "In 2017, the Company recorded an IPR&D charge of $0.4 billion primarily for the discontinuation of certain development projects related to Novira which was acquired in 2015. The product development was canceled due to safety concerns.",
+    "blockId": "b276 · p.23"
+   },
+   "quoteVerified": true,
+   "usage": {
+    "inputTokens": 3217,
+    "outputTokens": 831,
+    "totalTokens": 4048
+   },
+   "seconds": 8,
+   "error": null
+  },
+  "0000200406-18-000005:277:acquisition_costs:300": {
+   "itemId": "0000200406-18-000005:277:acquisition_costs:300",
+   "label": "This",
+   "at": "2026-11-22T18:24:13.399Z",
+   "model": "scaleway/gpt-oss-120b",
+   "verdict": {
+    "genuineUnusual": "yes",
+    "classificationCorrect": "yes",
+    "expectedTreatment": "no adjustment",
+    "rationale": "The $0.3 b acquisition costs are listed within the \"Other (Income) Expense, Net\" line, which is a non‑operating item. They are one‑off acquisition‑related expenses and therefore unusual and should be reviewed, but because they are already recorded outside operating income, no adjustment to operating income is required.",
+    "supportingQuote": "[b277 · p.23] Other (Income) Expense, Net: Other (income) expense, net is the account where the Company records gains and losses related to the sale and write-down of certain investments in equity securities held by Johnson & Johnson Innovation - JJDC, Inc. (JJDC), gains and losses on divestitures, transactional currency gains and losses, acquisition-related costs, litigation accruals and settlements, as well as royalty income. The change in other (income) expense, net for the fiscal year 2017 was a favorable change of $0.3 billion due to higher gains of $0.7 billion on the sale of assets/businesses, primarily the Codman Neurosurgery and COMPEED® divestitures, a gain of $0.2 billion related to monetization of future royalty receivables and a higher gain of $0.3 billion related to the sale of certain investments in equity securities as compared to the prior year. This was partially offset by higher litigation expense of $0.4 billion, $0.3 billion of acquisition costs related to Actelion and AMO, an asset impairment charge of $0.2 billion primarily related to the insulin pump business and a higher restructuring related charge of $0.2 billion as compared to the fiscal year 2016.",
+    "blockId": "b277 · p.23"
+   },
+   "quoteVerified": false,
+   "usage": {
+    "inputTokens": 3239,
+    "outputTokens": 1367,
+    "totalTokens": 4606
+   },
+   "seconds": 11,
+   "error": null
+  },
+  "0000200406-18-000005:277:impairment:200": {
+   "itemId": "0000200406-18-000005:277:impairment:200",
+   "label": "Asset impairment charge",
+   "at": "2026-11-22T18:24:23.946Z",
+   "model": "scaleway/gpt-oss-120b",
+   "verdict": {
+    "genuineUnusual": "yes",
+    "classificationCorrect": "no",
+    "expectedTreatment": "add back to operating income",
+    "rationale": "The asset impairment charge is a non‑recurring expense that is included in operating results but does not reflect core operating performance, so it should be added back when normalizing earnings.",
+    "supportingQuote": "[b277 · p.23] Other (Income) Expense, Net: ... this was partially offset by higher litigation expense of $0.4 billion, $0.3 billion of acquisition costs related to Actelion and AMO, an asset impairment charge of $0.2 billion primarily related to the insulin pump business and a higher restructuring related charge of $0.2 billion as compared to the fiscal year 2016.",
+    "blockId": "b277 · p.23"
+   },
+   "quoteVerified": false,
+   "usage": {
+    "inputTokens": 3248,
+    "outputTokens": 876,
+    "totalTokens": 4124
+   },
+   "seconds": 7,
+   "error": null
+  },
+  "0000200406-18-000005:277:litigation:400": {
+   "itemId": "0000200406-18-000005:277:litigation:400",
+   "label": "Litigation expense",
+   "at": "2026-11-22T18:24:30.812Z",
+   "model": "scaleway/gpt-oss-120b",
+   "verdict": {
+    "genuineUnusual": "yes",
+    "classificationCorrect": "yes",
+    "expectedTreatment": "reclassify (e.g. tax, not operating)",
+    "rationale": "Litigation expense is listed among typical non‑recurring items (e.g., litigation charges) that analysts adjust when moving from reported to economic earnings. The MD&A places the $0.4 billion litigation expense in the “Other (Income) Expense, Net” line, which is a non‑operating category, so treating it as a non‑operating, non‑recurring item to be excluded from operating income is appropriate.",
+    "supportingQuote": "[b277 · p.23] Other (Income) Expense, Net: Other (income) expense, net is the account where the Company records gains and losses related to the sale and write-down of certain investments in equity securities held by Johnson & Johnson Innovation - JJDC, Inc. (JJDC), gains and losses on divestitures, transactional currency gains and losses, acquisition-related costs, litigation accruals and settlements, as well as royalty income. The change in other (income) expense, net for the fiscal year 2017 was a favorable change of $0.3 billion due to higher gains of $0.7 billion on the sale of assets/businesses, primarily the Codman Neurosurgery and COMPEED® divestitures, a gain of $0.2 billion related to monetization of future royalty receivables and a higher gain of $0.3 billion related to the sale of certain investments in equity securities as compared to the prior year. This was partially offset by higher litigation expense of $0.4 billion, $0.3 billion of acquisition costs related to Actelion and AMO, an asset impairment charge of $0.2 billion primarily related to the insulin pump business and a higher restructuring related charge of $0.2 billion as compared to the fiscal year 2016.",
+    "blockId": "block-1"
+   },
+   "quoteVerified": false,
+   "usage": {
+    "inputTokens": 3247,
+    "outputTokens": 1685,
+    "totalTokens": 4932
+   },
+   "seconds": 14,
+   "error": null
+  },
+  "0000200406-18-000005:574:tax_item:13000": {
+   "itemId": "0000200406-18-000005:574:tax_item:13000",
+   "label": "Provisional tax cost (TCJA)",
+   "at": "2026-11-22T18:24:44.976Z",
+   "model": "scaleway/gpt-oss-120b",
+   "verdict": {
+    "genuineUnusual": "yes",
+    "classificationCorrect": "yes",
+    "expectedTreatment": "reclassify (e.g. tax, not operating)",
+    "rationale": "The $13.0 billion provisional tax charge is a one‑time tax expense related to the TCJA, not part of recurring operating profit. Analysts should adjust for it when converting reported earnings to economic earnings, and it should be removed from operating income (i.e., re‑classified as a non‑operating tax item).",
+    "supportingQuote": "As a result of the enactment of the TCJA, the Company recorded a provisional tax cost of $13.0 billion in the fourth quarter of 2017.",
+    "blockId": "b574"
+   },
+   "quoteVerified": true,
+   "usage": {
+    "inputTokens": 3847,
+    "outputTokens": 887,
+    "totalTokens": 4734
+   },
+   "seconds": 6,
+   "error": null
+  },
+  "0000200406-18-000005:295:restructuring:760": {
+   "itemId": "0000200406-18-000005:295:restructuring:760",
+   "label": "Restructuring charge",
+   "at": "2026-11-22T18:24:51.466Z",
+   "model": "scaleway/gpt-oss-120b",
+   "verdict": {
+    "genuineUnusual": "yes",
+    "classificationCorrect": "yes",
+    "expectedTreatment": "add back to operating income",
+    "rationale": "A restructuring charge is a classic non‑recurring operating expense that analysts usually adjust out when converting GAAP earnings to economic earnings.",
+    "supportingQuote": "(3) | The Pharmaceutical segment includes $797 million for Actelion acquisition related costs, an in-process research and development expense of $396 million and net litigation expense of $117 million. The Medical Devices segment includes net litigation expense of $1,139 million, a restructuring related charge of $760 million, an asset impairment of $215 million primarily related to the insulin pump business and $140 million for AMO acquisition related costs. The Medical Devices segment includes a gain of $0.7 billion from the divestiture of Codman Neurosurgery. The Consumer segment includes a gain of $0.5 billion from the divestiture of COMPEED®.",
+    "blockId": "b728 · p.69 · table"
+   },
+   "quoteVerified": true,
+   "usage": {
+    "inputTokens": 2889,
+    "outputTokens": 671,
+    "totalTokens": 3560
+   },
+   "seconds": 5,
+   "error": null
+  },
+  "0000200406-18-000005:319:operating_leases:839": {
+   "itemId": "0000200406-18-000005:319:operating_leases:839",
+   "label": "Future minimum operating lease payments",
+   "at": "2026-11-22T18:24:56.750Z",
+   "model": "scaleway/gpt-oss-120b",
+   "verdict": {
+    "genuineUnusual": "no",
+    "classificationCorrect": "no",
+    "expectedTreatment": "no adjustment",
+    "rationale": "The extracted label refers to future operating‑lease payments, but the quoted text actually describes $839 million of in‑process research and development (IPR&D) intangible assets from acquisitions. This amount is not an operating‑lease commitment and therefore is not the type of unusual lease item the analyst should adjust for NOPAT. Consequently, the proposed classification as a pre‑ASC 842 lease capitalisation is incorrect; the item is already recorded as an intangible asset on the balance sheet and does not affect operating income, so the appropriate treatment is no adjustment.",
+    "supportingQuote": "Of this amount, approximately $839 million has been identified as the value of IPR&D primarily associated with the acquisitions of XO1 Limited and Novira Therapeutics, Inc.",
+    "blockId": "b770 · p.73"
+   },
+   "quoteVerified": true,
+   "usage": {
+    "inputTokens": 4578,
+    "outputTokens": 1018,
+    "totalTokens": 5596
+   },
+   "seconds": 8,
+   "error": null
+  },
+  "0000200406-18-000005:776:gain_loss_sale:1300": {
+   "itemId": "0000200406-18-000005:776:gain_loss_sale:1300",
+   "label": "Gains on divestitures",
+   "at": "2026-11-22T18:25:04.842Z",
+   "model": "scaleway/gpt-oss-120b",
+   "verdict": {
+    "genuineUnusual": "yes",
+    "classificationCorrect": "yes",
+    "expectedTreatment": "remove from operating income",
+    "rationale": "Gains on divestitures are a classic non‑recurring, non‑operating item that should be excluded from operating income when converting reported earnings to economic earnings.",
+    "supportingQuote": "During 2017, the Company divestitures primarily included: the Codman Neurosurgery business, to Integra LifeSciences Holdings Corporation and the divestiture of COMPEED® to HRA Pharma. In 2017, the pre-tax gains on the divestitures were approximately $1.3 billion.",
+    "blockId": "b776 · p.74"
+   },
+   "quoteVerified": true,
+   "usage": {
+    "inputTokens": 4563,
+    "outputTokens": 657,
+    "totalTokens": 5220
+   },
+   "seconds": 5,
+   "error": null
+  },
+  "0000200406-18-000005:900:restructuring:850": {
+   "itemId": "0000200406-18-000005:900:restructuring:850",
+   "label": "Restructuring charges",
+   "at": "2026-11-22T18:25:09.478Z",
+   "model": "scaleway/gpt-oss-120b",
+   "verdict": {
+    "genuineUnusual": "yes",
+    "classificationCorrect": "yes",
+    "expectedTreatment": "add back to operating income",
+    "rationale": "Restructuring charges are a non‑recurring, pre‑tax expense that the company reports outside of core operating results. Analysts typically add such charges back when converting reported earnings to economic earnings.",
+    "supportingQuote": "[b900 · p.87 · table] Charges | 194 | 656 | 850",
+    "blockId": "b900"
+   },
+   "quoteVerified": false,
+   "usage": {
+    "inputTokens": 4282,
+    "outputTokens": 542,
+    "totalTokens": 4824
+   },
+   "seconds": 5,
+   "error": null
+  }
+ }
+}

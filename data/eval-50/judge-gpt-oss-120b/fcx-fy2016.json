@@ -1,0 +1,271 @@
+{
+ "name": "fcx-fy2016",
+ "judge": "scaleway/gpt-oss-120b",
+ "promptVersion": "judge.v1",
+ "records": {
+  "0000831259-17-000012:1164:restructuring:134": {
+   "itemId": "0000831259-17-000012:1164:restructuring:134",
+   "label": "Other asset impairments, oil and gas inventory adjustments, and restructuring",
+   "at": "2026-11-22T18:35:19.322Z",
+   "model": "scaleway/gpt-oss-120b",
+   "verdict": {
+    "genuineUnusual": "yes",
+    "classificationCorrect": "yes",
+    "expectedTreatment": "add back to operating income",
+    "rationale": "The line aggregates asset impairments, inventory adjustments and restructuring charges—typical non‑recurring, non‑cash items that are included in operating income but should be removed when estimating economic earnings.",
+    "supportingQuote": "[b1164 · p.111 · table] Other asset impairments, oil and gas inventory adjustments, and restructuring | 134 | 256 | 18",
+    "blockId": "b1164 · p.111 · table"
+   },
+   "quoteVerified": false,
+   "usage": {
+    "inputTokens": 2427,
+    "outputTokens": 801,
+    "totalTokens": 3228
+   },
+   "seconds": 6,
+   "error": null
+  },
+  "0000831259-17-000012:1234:gain_loss_sale:161": {
+   "itemId": "0000831259-17-000012:1234:gain_loss_sale:161",
+   "label": "Gain on redemption and preferred dividends attributable to redeemable noncontrolling interest",
+   "at": "2026-11-22T18:35:25.459Z",
+   "model": "scaleway/gpt-oss-120b",
+   "verdict": {
+    "genuineUnusual": "yes",
+    "classificationCorrect": "yes",
+    "expectedTreatment": "remove from operating income",
+    "rationale": "The gain is reported in the reconciliation of net loss attributable to noncontrolling interests and is a one‑time gain from redeeming preferred stock and related dividends. It is not part of core operating performance and should be excluded from operating income.",
+    "supportingQuote": "Gain on redemption and preferred dividends attributable to redeemable noncontrolling interest | 161 | (41) | (40)",
+    "blockId": "b1234 · p.122 · table"
+   },
+   "quoteVerified": true,
+   "usage": {
+    "inputTokens": 10895,
+    "outputTokens": 729,
+    "totalTokens": 11624
+   },
+   "seconds": 7,
+   "error": null
+  },
+  "0000831259-17-000012:1164:gain_loss_sale:198": {
+   "itemId": "0000831259-17-000012:1164:gain_loss_sale:198",
+   "label": "Loss on disposal of discontinued operations",
+   "at": "2026-11-22T18:35:32.392Z",
+   "model": "scaleway/gpt-oss-120b",
+   "verdict": {
+    "genuineUnusual": "yes",
+    "classificationCorrect": "yes",
+    "expectedTreatment": "remove from operating income",
+    "rationale": "The loss on disposal of discontinued operations is a one‑time loss associated with the sale of a discontinued segment, which is non‑recurring and non‑operating. It should be removed from operating income (added back) when computing economic earnings.",
+    "supportingQuote": "[b1252 · p.125 · table] Loss on disposal | (198) | d | — | —",
+    "blockId": "b1252"
+   },
+   "quoteVerified": false,
+   "usage": {
+    "inputTokens": 5960,
+    "outputTokens": 828,
+    "totalTokens": 6788
+   },
+   "seconds": 5,
+   "error": null
+  },
+  "0000831259-17-000012:1164:gain_loss_sale:26": {
+   "itemId": "0000831259-17-000012:1164:gain_loss_sale:26",
+   "label": "Net gain on exchanges and early extinguishment of debt",
+   "at": "2026-11-22T18:35:37.124Z",
+   "model": "scaleway/gpt-oss-120b",
+   "verdict": {
+    "genuineUnusual": "yes",
+    "classificationCorrect": "yes",
+    "expectedTreatment": "remove from operating income",
+    "rationale": "The line ‘Net gain on exchanges and early extinguishment of debt’ is a non‑operating, non‑recurring gain that should be excluded from operating earnings when converting reported earnings to economic earnings.",
+    "supportingQuote": "[b1164 · p.111 · table] Net gain on exchanges and early extinguishment of debt | (26) | — | (73)",
+    "blockId": "1"
+   },
+   "quoteVerified": false,
+   "usage": {
+    "inputTokens": 2954,
+    "outputTokens": 736,
+    "totalTokens": 3690
+   },
+   "seconds": 6,
+   "error": null
+  },
+  "0000831259-17-000012:1164:inventory_writedown:36": {
+   "itemId": "0000831259-17-000012:1164:inventory_writedown:36",
+   "label": "Metals inventory adjustments",
+   "at": "2026-11-22T18:35:43.533Z",
+   "model": "scaleway/gpt-oss-120b",
+   "verdict": {
+    "genuineUnusual": "yes",
+    "classificationCorrect": "no",
+    "expectedTreatment": "add back to operating income",
+    "rationale": "Metals inventory adjustments are non‑cash write‑downs of inventory values, a classic example of an inventory write‑down that analysts typically adjust out of operating earnings because they are not part of core recurring operations.",
+    "supportingQuote": "FCX recorded charges for adjustments to metals inventory carrying values of $36 million for 2016, primarily for molybdenum because of lower molybdenum prices, $338 million ($215 million for copper inventories and $123 million for molybdenum inventories) for 2015 and $6 million for 2014 (refer to Note 16 for metals inventory adjustments by business segment).",
+    "blockId": "b1289 · p.128"
+   },
+   "quoteVerified": true,
+   "usage": {
+    "inputTokens": 2977,
+    "outputTokens": 1043,
+    "totalTokens": 4020
+   },
+   "seconds": 8,
+   "error": null
+  },
+  "0000831259-17-000012:1448:tax_item:1680": {
+   "itemId": "0000831259-17-000012:1448:tax_item:1680",
+   "label": "Valuation allowance, net",
+   "at": "2026-11-22T18:35:51.366Z",
+   "model": "scaleway/gpt-oss-120b",
+   "verdict": {
+    "genuineUnusual": "yes",
+    "classificationCorrect": "yes",
+    "expectedTreatment": "reclassify (e.g. tax, not operating)",
+    "rationale": "The valuation allowance is a tax‑related charge arising from impairments of deferred tax assets. It is disclosed in the income‑tax reconciliation and is not part of recurring operating profit, making it a genuine non‑operating tax item that analysts typically review and re‑classify out of operating income.",
+    "supportingQuote": "Valuation allowance, net | (1,680) | a | 48 | (2,955) | a | 21 | — | —",
+    "blockId": "b1448 · p.147 · table"
+   },
+   "quoteVerified": true,
+   "usage": {
+    "inputTokens": 5368,
+    "outputTokens": 890,
+    "totalTokens": 6258
+   },
+   "seconds": 7,
+   "error": null
+  },
+  "0000831259-17-000012:1539:operating_leases:251": {
+   "itemId": "0000831259-17-000012:1539:operating_leases:251",
+   "label": "Future minimum rentals under non-cancelable operating leases",
+   "at": "2026-11-22T18:35:58.861Z",
+   "model": "scaleway/gpt-oss-120b",
+   "verdict": {
+    "genuineUnusual": "yes",
+    "classificationCorrect": "yes",
+    "expectedTreatment": "capitalise as asset and debt (pre-ASC 842)",
+    "rationale": "The quote lists future minimum rental commitments for operating leases, which are recurring operating lease expenses that are not on the balance sheet under pre‑ASC 842 accounting. Analysts typically adjust for such commitments by capitalising the lease asset and liability when converting reported earnings to economic earnings.",
+    "supportingQuote": "Future minimum rentals under non-cancelable leases at December 31, 2016, total $45 million in 2017, $36 million in 2018, $22 million in 2019, $20 million in 2020, $19 million in 2021 and $109 million thereafter.",
+    "blockId": "b1539"
+   },
+   "quoteVerified": true,
+   "usage": {
+    "inputTokens": 4084,
+    "outputTokens": 981,
+    "totalTokens": 5065
+   },
+   "seconds": 8,
+   "error": null
+  },
+  "0000831259-17-000012:1164:impairment:4317": {
+   "itemId": "0000831259-17-000012:1164:impairment:4317",
+   "label": "Impairment of oil and gas properties and goodwill",
+   "at": "2026-11-22T18:36:07.092Z",
+   "model": "scaleway/gpt-oss-120b",
+   "verdict": {
+    "genuineUnusual": "yes",
+    "classificationCorrect": "yes",
+    "expectedTreatment": "add back to operating income",
+    "rationale": "Impairment of oil and gas properties and goodwill is a non‑recurring, non‑cash charge that reduces reported operating income. Analysts typically add it back when computing economic earnings (NOPAT).",
+    "supportingQuote": "[b1164 · p.111 · table] Impairment of oil and gas properties and goodwill | 4,317 | 13,144 | 5,454",
+    "blockId": "b1164"
+   },
+   "quoteVerified": false,
+   "usage": {
+    "inputTokens": 9545,
+    "outputTokens": 655,
+    "totalTokens": 10200
+   },
+   "seconds": 4,
+   "error": null
+  },
+  "0000831259-17-000012:1164:gain_loss_sale:649": {
+   "itemId": "0000831259-17-000012:1164:gain_loss_sale:649",
+   "label": "Net gain on sales of assets",
+   "at": "2026-11-22T18:36:11.202Z",
+   "model": "scaleway/gpt-oss-120b",
+   "verdict": {
+    "genuineUnusual": "yes",
+    "classificationCorrect": "no",
+    "expectedTreatment": "add back to operating income",
+    "rationale": "Net (gain) loss on sales of assets is a non‑recurring gain/loss on disposals, a classic unusual item that should be excluded from operating earnings. Because the line reports a loss, the correct adjustment is to add it back (remove the loss) rather than to remove a gain.",
+    "supportingQuote": "[b1645 · p.171 · table] Net (gain) loss on sales of assets | (576) | — | (576) | — | — | — | — | — | — | — | — | (67) | (643) | 1 | (7) | (649)",
+    "blockId": "analysis"
+   },
+   "quoteVerified": false,
+   "usage": {
+    "inputTokens": 9547,
+    "outputTokens": 795,
+    "totalTokens": 10342
+   },
+   "seconds": 5,
+   "error": null
+  },
+  "0000831259-17-000012:1652:restructuring:85": {
+   "itemId": "0000831259-17-000012:1652:restructuring:85",
+   "label": "Restructuring charges",
+   "at": "2026-11-22T18:36:16.664Z",
+   "model": "scaleway/gpt-oss-120b",
+   "verdict": {
+    "genuineUnusual": "yes",
+    "classificationCorrect": "yes",
+    "expectedTreatment": "add back to operating income",
+    "rationale": "Restructuring charges are a classic non‑recurring expense that analysts typically add back when converting reported earnings to economic earnings. The footnote explicitly states the amount and nature of the charge, indicating it is included in operating results and should be removed.",
+    "supportingQuote": "[b1652 · p.171 · table] g. | Includes $85 million for net restructuring charges at oil and gas operations.",
+    "blockId": "FREEPORT-MCMORAN INC FY2016"
+   },
+   "quoteVerified": false,
+   "usage": {
+    "inputTokens": 7877,
+    "outputTokens": 1322,
+    "totalTokens": 9199
+   },
+   "seconds": 10,
+   "error": null
+  },
+  "0000831259-17-000012:1164:other:689": {
+   "itemId": "0000831259-17-000012:1164:other:689",
+   "label": "Non-cash oil and gas drillship settlements",
+   "at": "2026-11-22T18:36:26.358Z",
+   "model": "scaleway/gpt-oss-120b",
+   "verdict": {
+    "genuineUnusual": "yes",
+    "classificationCorrect": "yes",
+    "expectedTreatment": "add back to operating income",
+    "rationale": "The item is a non‑cash settlement related to oil‑and‑gas drillships, shown as a separate adjustment in the operating‑activities reconciliation. It is a non‑recurring, non‑cash charge that reduced net loss and therefore should be added back to operating income when computing NOPAT.",
+    "supportingQuote": "[b1686 · p.177 · table] Non-cash oil and gas drillship settlements | — | 689 | — | — | 689",
+    "blockId": "b1686·p.177·table"
+   },
+   "quoteVerified": false,
+   "usage": {
+    "inputTokens": 10580,
+    "outputTokens": 732,
+    "totalTokens": 11312
+   },
+   "seconds": 6,
+   "error": null
+  },
+  "0000831259-17-000012:1707:litigation:92": {
+   "itemId": "0000831259-17-000012:1707:litigation:92",
+   "label": "Gain from litigation settlement proceeds",
+   "at": "2026-11-22T18:36:32.049Z",
+   "model": "scaleway/gpt-oss-120b",
+   "verdict": {
+    "genuineUnusual": "yes",
+    "classificationCorrect": "yes",
+    "expectedTreatment": "remove from operating income",
+    "rationale": "The gain of $92 million from a shareholder derivative litigation settlement is a non‑operating, non‑recurring item that should be excluded from operating income when calculating economic earnings.",
+    "supportingQuote": "[b1707 · p.181 · table] j. | Includes a gain of $92 million ($0.09 per share) in the second quarter and for the year associated with the net proceeds received from insurance carriers and other third parties related to the shareholder derivative litigation settlement.",
+    "blockId": "freeport_mcmoran_2016_litigation_gain"
+   },
+   "quoteVerified": false,
+   "usage": {
+    "inputTokens": 3856,
+    "outputTokens": 626,
+    "totalTokens": 4482
+   },
+   "seconds": 4,
+   "error": null
+  }
+ }
+}

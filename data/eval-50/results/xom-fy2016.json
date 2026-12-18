@@ -1,0 +1,425 @@
+{
+ "name": "xom-fy2016",
+ "set": "test",
+ "attempts": 1,
+ "completed": true,
+ "failedStage": null,
+ "error": null,
+ "startedAt": "2026-11-22T16:34:54.044Z",
+ "seconds": 223,
+ "stepSeconds": {
+  "1": 0,
+  "2": 149.4,
+  "3": 54,
+  "6": 17.7,
+  "4-5-7": 2.1
+ },
+ "meter": {
+  "models": {
+   "scaleway/qwen3.6-35b-a3b": {
+    "calls": 7,
+    "rateLimited": 0,
+    "failed": 0,
+    "inputTokens": 143024,
+    "outputTokens": 35672
+   }
+  },
+  "sec": 93,
+  "fred": 0
+ },
+ "promptVersions": {
+  "extract": "extract.v5",
+  "classify": "classify.v2",
+  "mapline": "mapline.v2"
+ },
+ "chunks": [
+  {
+   "id": "k60-943287ec",
+   "status": "done",
+   "producedBy": "scaleway/qwen3.6-35b-a3b"
+  },
+  {
+   "id": "k60-bb9826e1",
+   "status": "done",
+   "producedBy": "scaleway/qwen3.6-35b-a3b"
+  }
+ ],
+ "chunkRetries": [],
+ "classifyErrors": [],
+ "maplineErrors": [],
+ "lineProposalsAi": 0,
+ "items": [
+  {
+   "id": "0000034088-17-000017:745:impairment:3300",
+   "label": "asset impairment charge",
+   "category": "impairment",
+   "amountM": 3300,
+   "located": true,
+   "verbatim": true,
+   "amountMatch": true,
+   "flags": [],
+   "model": "scaleway/qwen3.6-35b-a3b",
+   "status": "to_decide",
+   "reasons": [
+    "disagreement",
+    "rule_override"
+   ],
+   "disagreement": true,
+   "ruleId": "tax-item",
+   "ruleOverrode": true,
+   "recurrence": false,
+   "aiTreatment": "add back to operating income",
+   "treatment": "reclassify (e.g. tax, not operating)",
+   "confidence": 0.9,
+   "classifyModel": "scaleway/qwen3.6-35b-a3b"
+  },
+  {
+   "id": "0000034088-17-000017:771:operating_leases:3811",
+   "label": "minimum undiscounted lease commitments",
+   "category": "operating_leases",
+   "amountM": 3811,
+   "located": true,
+   "verbatim": true,
+   "amountMatch": true,
+   "flags": [],
+   "model": "scaleway/qwen3.6-35b-a3b",
+   "status": "ai",
+   "reasons": [],
+   "disagreement": false,
+   "ruleId": "lease-asc840",
+   "ruleOverrode": false,
+   "recurrence": false,
+   "aiTreatment": "capitalise as asset and debt (pre-ASC 842)",
+   "treatment": "capitalise as asset and debt (pre-ASC 842)",
+   "confidence": 0.95,
+   "classifyModel": "scaleway/qwen3.6-35b-a3b"
+  },
+  {
+   "id": "0000034088-17-000017:637:gain_loss_sale:1682",
+   "label": "Net (gain) on asset sales",
+   "category": "gain_loss_sale",
+   "amountM": 1682,
+   "located": true,
+   "verbatim": true,
+   "amountMatch": true,
+   "flags": [],
+   "model": "scaleway/qwen3.6-35b-a3b",
+   "status": "ai",
+   "reasons": [],
+   "disagreement": false,
+   "ruleId": null,
+   "ruleOverrode": false,
+   "recurrence": false,
+   "aiTreatment": "remove from operating income",
+   "treatment": "remove from operating income",
+   "confidence": 0.9,
+   "classifyModel": "scaleway/qwen3.6-35b-a3b"
+  },
+  {
+   "id": "0000034088-17-000017:897:tax_item:321",
+   "label": "adjustment to deferred taxes and tax position",
+   "category": "tax_item",
+   "amountM": 321,
+   "located": true,
+   "verbatim": true,
+   "amountMatch": false,
+   "flags": [
+    "amount_not_in_quote"
+   ],
+   "model": "scaleway/qwen3.6-35b-a3b",
+   "status": "to_decide",
+   "reasons": [
+    "extraction_check"
+   ],
+   "disagreement": false,
+   "ruleId": "tax-item",
+   "ruleOverrode": false,
+   "recurrence": false,
+   "aiTreatment": "reclassify (e.g. tax, not operating)",
+   "treatment": "reclassify (e.g. tax, not operating)",
+   "confidence": 0.95,
+   "classifyModel": "scaleway/qwen3.6-35b-a3b"
+  }
+ ],
+ "leaseRegime": "asc840",
+ "scenarios": [
+  {
+   "scenario": "reported",
+   "itemsApplied": 0,
+   "itemsNotApplied": [],
+   "nopatM": 5454.8,
+   "noaM": 186614,
+   "netDebtM": 47886,
+   "equityM": 173830,
+   "roic": 0.029230390002893673,
+   "roicNm": null,
+   "reportedRoic": 0.0472785955169794,
+   "wacc": 0.10353761394590741,
+   "economicEarningsM": -13866.768288901563,
+   "tieOutDifferenceM": -35102,
+   "tieOutOk": false,
+   "nopatCheckM": 0,
+   "blocking": [
+    "Operating income: no tag found (OperatingIncomeLoss)",
+    "Investments, advances and long-term receivables (35,102.0 M$, us-gaap:LongTermInvestmentsAndReceivablesNet): operating or financing?",
+    "NOA and net debt + equity differ by −35,102.0 M$",
+    "Needs review: unusual tax rate"
+   ],
+   "checks": {
+    "pass": 15,
+    "warn": 3,
+    "fail": 2,
+    "total": 20,
+    "failed": [
+     {
+      "id": "bs.tieout",
+      "title": "NOA = net debt + equity",
+      "status": "fail",
+      "explanation": "Net operating assets (186,614.0 M$) and total capital (221,716.0 M$) differ by −35,102.0 M$, more than 0.5 M$. Lines not yet classified: Investments, advances and long-term receivables (35,102.0 M$)."
+     },
+     {
+      "id": "yoy.jumps",
+      "title": "Large moves (over 50%)",
+      "status": "warn",
+      "explanation": "1 line moved more than 50% from 2015 to 2016: Operating income 22,231.0 → 8,392.0 M$ (−62.3%). Not an error by itself: check it is a real change, not a different tag or scale."
+     },
+     {
+      "id": "tax.sanity",
+      "title": "Effective tax rate is plausible (0–50%)",
+      "status": "warn",
+      "explanation": "The effective rate is −5.1% because of a one-off tax item in the 10-K. Operating income is taxed at the statutory rate (35.0%) until the one-off item is taken out of tax."
+     },
+     {
+      "id": "tax.provisional",
+      "title": "Provisional tax line",
+      "status": "fail",
+      "explanation": "A provisional line of −3,195.1 M$ (−406.0 − 35% × 7,969.0 = −3,195.1) is in use but not accepted: identify the one-off tax item or accept the line."
+     },
+     {
+      "id": "return.identity",
+      "title": "ROE = ROIC + spread × leverage − one-off / equity",
+      "status": "warn",
+      "explanation": "The DuPont ROE (5.4%) differs from net income / equity (4.8%) by 0.6%: NOA and net debt + equity differ by −35,102.0 M$."
+     }
+    ]
+   },
+   "roicOpen": [],
+   "pendingLineProposals": 0,
+   "assumptions": {
+    "taxRate": 0.35,
+    "leaseRate": 0.0507,
+    "operatingCashShare": 0.02
+   }
+  },
+  {
+   "scenario": "aiOnly",
+   "itemsApplied": 4,
+   "itemsNotApplied": [],
+   "nopatM": 6568.766842639456,
+   "noaM": 190060.0875111312,
+   "netDebtM": 51332.0875111312,
+   "equityM": 173830,
+   "roic": 0.03456152698159073,
+   "roicNm": null,
+   "reportedRoic": 0.0472785955169794,
+   "wacc": 0.103205322059709,
+   "economicEarningsM": -13046.445699643315,
+   "tieOutDifferenceM": -35102,
+   "tieOutOk": false,
+   "nopatCheckM": -1.8189894035458565e-12,
+   "blocking": [
+    "Operating income: no tag found (OperatingIncomeLoss)",
+    "Investments, advances and long-term receivables (35,102.0 M$, us-gaap:LongTermInvestmentsAndReceivablesNet): operating or financing?",
+    "NOA and net debt + equity differ by −35,102.0 M$",
+    "Needs review: unusual tax rate"
+   ],
+   "checks": {
+    "pass": 15,
+    "warn": 3,
+    "fail": 2,
+    "total": 20,
+    "failed": [
+     {
+      "id": "bs.tieout",
+      "title": "NOA = net debt + equity",
+      "status": "fail",
+      "explanation": "Net operating assets (190,060.1 M$) and total capital (225,162.1 M$) differ by −35,102.0 M$, more than 0.5 M$. Lines not yet classified: Investments, advances and long-term receivables (35,102.0 M$)."
+     },
+     {
+      "id": "yoy.jumps",
+      "title": "Large moves (over 50%)",
+      "status": "warn",
+      "explanation": "1 line moved more than 50% from 2015 to 2016: Operating income 22,231.0 → 8,392.0 M$ (−62.3%). Not an error by itself: check it is a real change, not a different tag or scale."
+     },
+     {
+      "id": "tax.sanity",
+      "title": "Effective tax rate is plausible (0–50%)",
+      "status": "warn",
+      "explanation": "The effective rate is −1.1% because of a one-off tax item in the 10-K. Operating income is taxed at the statutory rate (35.0%) until the one-off item is taken out of tax."
+     },
+     {
+      "id": "tax.provisional",
+      "title": "Provisional tax line",
+      "status": "fail",
+      "explanation": "A provisional line of −2,874.1 M$ ((−406.0 − −321.0) − 35% × 7,969.0 = −2,874.1) is in use but not accepted: identify the one-off tax item or accept the line."
+     },
+     {
+      "id": "return.identity",
+      "title": "ROE = ROIC + spread × leverage − one-off / equity",
+      "status": "warn",
+      "explanation": "The DuPont ROE (5.5%) differs from net income / equity (4.8%) by 0.7%: NOA and net debt + equity differ by −35,102.0 M$."
+     }
+    ]
+   },
+   "roicOpen": [],
+   "pendingLineProposals": 0,
+   "assumptions": {
+    "taxRate": 0.35,
+    "leaseRate": 0.02779823269513991,
+    "operatingCashShare": 0.02
+   }
+  },
+  {
+   "scenario": "rulesAll",
+   "itemsApplied": 4,
+   "itemsNotApplied": [],
+   "nopatM": 4423.7668426394575,
+   "noaM": 190060.0875111312,
+   "netDebtM": 51332.0875111312,
+   "equityM": 173830,
+   "roic": 0.02327562246534466,
+   "roicNm": null,
+   "reportedRoic": 0.0472785955169794,
+   "wacc": 0.103205322059709,
+   "economicEarningsM": -15191.445699643315,
+   "tieOutDifferenceM": -35102,
+   "tieOutOk": false,
+   "nopatCheckM": 9.094947017729282e-13,
+   "blocking": [
+    "Operating income: no tag found (OperatingIncomeLoss)",
+    "Investments, advances and long-term receivables (35,102.0 M$, us-gaap:LongTermInvestmentsAndReceivablesNet): operating or financing?",
+    "NOA and net debt + equity differ by −35,102.0 M$",
+    "Needs review: unusual tax rate"
+   ],
+   "checks": {
+    "pass": 15,
+    "warn": 3,
+    "fail": 2,
+    "total": 20,
+    "failed": [
+     {
+      "id": "bs.tieout",
+      "title": "NOA = net debt + equity",
+      "status": "fail",
+      "explanation": "Net operating assets (190,060.1 M$) and total capital (225,162.1 M$) differ by −35,102.0 M$, more than 0.5 M$. Lines not yet classified: Investments, advances and long-term receivables (35,102.0 M$)."
+     },
+     {
+      "id": "yoy.jumps",
+      "title": "Large moves (over 50%)",
+      "status": "warn",
+      "explanation": "1 line moved more than 50% from 2015 to 2016: Operating income 22,231.0 → 8,392.0 M$ (−62.3%). Not an error by itself: check it is a real change, not a different tag or scale."
+     },
+     {
+      "id": "tax.sanity",
+      "title": "Effective tax rate is plausible (0–50%)",
+      "status": "warn",
+      "explanation": "The effective rate is −42.5% because of a one-off tax item in the 10-K. Operating income is taxed at the statutory rate (35.0%) until the one-off item is taken out of tax."
+     },
+     {
+      "id": "tax.provisional",
+      "title": "Provisional tax line",
+      "status": "fail",
+      "explanation": "A provisional line of −6,174.2 M$ ((−406.0 − 2,979.0) − 35% × 7,969.0 = −6,174.2) is in use but not accepted: identify the one-off tax item or accept the line."
+     },
+     {
+      "id": "return.identity",
+      "title": "ROE = ROIC + spread × leverage − one-off / equity",
+      "status": "warn",
+      "explanation": "The DuPont ROE (5.3%) differs from net income / equity (4.8%) by 0.5%: NOA and net debt + equity differ by −35,102.0 M$."
+     }
+    ]
+   },
+   "roicOpen": [],
+   "pendingLineProposals": 0,
+   "assumptions": {
+    "taxRate": 0.35,
+    "leaseRate": 0.02779823269513991,
+    "operatingCashShare": 0.02
+   }
+  },
+  {
+   "scenario": "rulesQueueOut",
+   "itemsApplied": 2,
+   "itemsNotApplied": [],
+   "nopatM": 4423.7668426394575,
+   "noaM": 190060.0875111312,
+   "netDebtM": 51332.0875111312,
+   "equityM": 173830,
+   "roic": 0.02327562246534466,
+   "roicNm": null,
+   "reportedRoic": 0.0472785955169794,
+   "wacc": 0.103205322059709,
+   "economicEarningsM": -15191.445699643315,
+   "tieOutDifferenceM": -35102,
+   "tieOutOk": false,
+   "nopatCheckM": 9.094947017729282e-13,
+   "blocking": [
+    "Operating income: no tag found (OperatingIncomeLoss)",
+    "Investments, advances and long-term receivables (35,102.0 M$, us-gaap:LongTermInvestmentsAndReceivablesNet): operating or financing?",
+    "NOA and net debt + equity differ by −35,102.0 M$",
+    "Needs review: unusual tax rate"
+   ],
+   "checks": {
+    "pass": 15,
+    "warn": 3,
+    "fail": 2,
+    "total": 20,
+    "failed": [
+     {
+      "id": "bs.tieout",
+      "title": "NOA = net debt + equity",
+      "status": "fail",
+      "explanation": "Net operating assets (190,060.1 M$) and total capital (225,162.1 M$) differ by −35,102.0 M$, more than 0.5 M$. Lines not yet classified: Investments, advances and long-term receivables (35,102.0 M$)."
+     },
+     {
+      "id": "yoy.jumps",
+      "title": "Large moves (over 50%)",
+      "status": "warn",
+      "explanation": "1 line moved more than 50% from 2015 to 2016: Operating income 22,231.0 → 8,392.0 M$ (−62.3%). Not an error by itself: check it is a real change, not a different tag or scale."
+     },
+     {
+      "id": "tax.sanity",
+      "title": "Effective tax rate is plausible (0–50%)",
+      "status": "warn",
+      "explanation": "The effective rate is −5.1% because of a one-off tax item in the 10-K. Operating income is taxed at the statutory rate (35.0%) until the one-off item is taken out of tax."
+     },
+     {
+      "id": "tax.provisional",
+      "title": "Provisional tax line",
+      "status": "fail",
+      "explanation": "A provisional line of −3,195.1 M$ (−406.0 − 35% × 7,969.0 = −3,195.1) is in use but not accepted: identify the one-off tax item or accept the line."
+     },
+     {
+      "id": "return.identity",
+      "title": "ROE = ROIC + spread × leverage − one-off / equity",
+      "status": "warn",
+      "explanation": "The DuPont ROE (5.3%) differs from net income / equity (4.8%) by 0.5%: NOA and net debt + equity differ by −35,102.0 M$."
+     }
+    ]
+   },
+   "roicOpen": [],
+   "pendingLineProposals": 0,
+   "assumptions": {
+    "taxRate": 0.35,
+    "leaseRate": 0.02779823269513991,
+    "operatingCashShare": 0.02
+   }
+  }
+ ],
+ "peers": {
+  "status": "ok",
+  "proposed": 5,
+  "figures": 5,
+  "medianRoic": 0.11286818149503496
+ }
+}

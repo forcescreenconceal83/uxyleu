@@ -1,0 +1,117 @@
+{
+ "name": "nvda-fy2015",
+ "judge": "scaleway/gpt-oss-120b",
+ "promptVersion": "judge.v1",
+ "records": {
+  "0001045810-15-000036:359:inventory_writedown:59.4": {
+   "itemId": "0001045810-15-000036:359:inventory_writedown:59.4",
+   "label": "Charges to cost of sales for inventory provisions",
+   "at": "2026-11-22T18:05:19.537Z",
+   "model": "scaleway/gpt-oss-120b",
+   "verdict": {
+    "genuineUnusual": "yes",
+    "classificationCorrect": "no",
+    "expectedTreatment": "add back to operating income",
+    "rationale": "Inventory provisions are write‑downs of inventory to lower of cost or market, a non‑recurring charge that reduces reported operating income and should be added back when calculating economic earnings.",
+    "supportingQuote": "Charges to cost of sales for inventory provisions totaled $59.4 million, $50.1 million and $89.9 million for fiscal years 2015, 2014 and 2013, unfavorably impacting our gross margin by 1.3%, 1.2% and 2.1%, respectively.",
+    "blockId": "b359 · p.29"
+   },
+   "quoteVerified": true,
+   "usage": {
+    "inputTokens": 5304,
+    "outputTokens": 1480,
+    "totalTokens": 6784
+   },
+   "seconds": 7,
+   "error": null
+  },
+  "0001045810-15-000036:359:inventory_recovery:32.4": {
+   "itemId": "0001045810-15-000036:359:inventory_recovery:32.4",
+   "label": "Sales of inventory that was previously written-off or written-down",
+   "at": "2026-11-22T18:05:26.906Z",
+   "model": "scaleway/gpt-oss-120b",
+   "verdict": {
+    "genuineUnusual": "yes",
+    "classificationCorrect": "no",
+    "expectedTreatment": "remove from operating income",
+    "rationale": "The item is a recovery of previously written‑off inventory, which is a non‑recurring gain that favorably impacts gross margin. Analysts typically treat such gains as non‑operating and remove them from operating income when normalizing earnings.",
+    "supportingQuote": "Sales of inventory that was previously written-off or written-down totaled $32.4 million, $43.4 million and $53.7 million for fiscal years 2015, 2014 and 2013, favorably impacting our gross margin by 0.7%, 1.1% and 1.3%, respectively.",
+    "blockId": "b359 · p.29"
+   },
+   "quoteVerified": true,
+   "usage": {
+    "inputTokens": 5307,
+    "outputTokens": 810,
+    "totalTokens": 6117
+   },
+   "seconds": 4,
+   "error": null
+  },
+  "0001045810-15-000036:556:gain_loss_sale:16.549": {
+   "itemId": "0001045810-15-000036:556:gain_loss_sale:16.549",
+   "label": "Net gain on sale and disposal of long-lived assets and investments",
+   "at": "2026-11-22T18:05:30.799Z",
+   "model": "scaleway/gpt-oss-120b",
+   "verdict": {
+    "genuineUnusual": "yes",
+    "classificationCorrect": "yes",
+    "expectedTreatment": "remove from operating income",
+    "rationale": "The line shows a net gain on the sale and disposal of long‑lived assets and investments, a classic non‑operating, non‑recurring item that should be subtracted from operating income when converting reported earnings to economic earnings.",
+    "supportingQuote": "Net gain on sale and disposal of long-lived assets and investments | (16,549) | (8,140) | —",
+    "blockId": "b556 · p.51 · table"
+   },
+   "quoteVerified": true,
+   "usage": {
+    "inputTokens": 2322,
+    "outputTokens": 559,
+    "totalTokens": 2881
+   },
+   "seconds": 5,
+   "error": null
+  },
+  "0001045810-15-000036:460:operating_leases:241.311": {
+   "itemId": "0001045810-15-000036:460:operating_leases:241.311",
+   "label": "Operating leases",
+   "at": "2026-11-22T18:05:35.593Z",
+   "model": "scaleway/gpt-oss-120b",
+   "verdict": {
+    "genuineUnusual": "yes",
+    "classificationCorrect": "yes",
+    "expectedTreatment": "capitalise as asset and debt (pre-ASC 842)",
+    "rationale": "Operating lease commitments are off‑balance‑sheet items under pre‑ASC 842 accounting. Analysts typically adjust for them when converting reported earnings to economic earnings and when computing invested capital.",
+    "supportingQuote": "[b849 · p.76 · table] Total | $241,311",
+    "blockId": "b849 · p.76 · table"
+   },
+   "quoteVerified": false,
+   "usage": {
+    "inputTokens": 3366,
+    "outputTokens": 655,
+    "totalTokens": 4021
+   },
+   "seconds": 5,
+   "error": null
+  },
+  "0001045810-15-000036:935:acquisition_costs:37.355": {
+   "itemId": "0001045810-15-000036:935:acquisition_costs:37.355",
+   "label": "Acquisition-related costs, net",
+   "at": "2026-11-22T18:05:40.149Z",
+   "model": "scaleway/gpt-oss-120b",
+   "verdict": {
+    "genuineUnusual": "yes",
+    "classificationCorrect": "no",
+    "expectedTreatment": "add back to operating income",
+    "rationale": "Acquisition‑related costs are non‑recurring expenses associated with acquisitions and are disclosed separately in the “All Other” segment reconciliation. They are not part of the core recurring operating earnings and should be added back when converting reported operating income to economic earnings.",
+    "supportingQuote": "[b935 · p.84 · table] Acquisition-related costs, net | (37,355) | (31,652) | (36,138)",
+    "blockId": "b935"
+   },
+   "quoteVerified": false,
+   "usage": {
+    "inputTokens": 2972,
+    "outputTokens": 671,
+    "totalTokens": 3643
+   },
+   "seconds": 3,
+   "error": null
+  }
+ }
+}

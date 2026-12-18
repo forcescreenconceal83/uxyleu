@@ -1,0 +1,341 @@
+{
+ "name": "acn-fy2022",
+ "set": "test",
+ "attempts": 1,
+ "completed": true,
+ "failedStage": null,
+ "error": null,
+ "startedAt": "2026-11-22T15:19:32.029Z",
+ "seconds": 84,
+ "stepSeconds": {
+  "1": 0,
+  "2": 42.6,
+  "3": 26,
+  "6": 13.9,
+  "4-5-7": 1.9
+ },
+ "meter": {
+  "models": {
+   "scaleway/qwen3.6-35b-a3b": {
+    "calls": 3,
+    "rateLimited": 0,
+    "failed": 0,
+    "inputTokens": 49276,
+    "outputTokens": 11827
+   }
+  },
+  "sec": 87,
+  "fred": 2
+ },
+ "promptVersions": {
+  "extract": "extract.v5",
+  "classify": "classify.v2",
+  "mapline": "mapline.v2"
+ },
+ "chunks": [
+  {
+   "id": "k60-f5a05111",
+   "status": "done",
+   "producedBy": "scaleway/qwen3.6-35b-a3b"
+  }
+ ],
+ "chunkRetries": [],
+ "classifyErrors": [],
+ "maplineErrors": [],
+ "lineProposalsAi": 0,
+ "items": [
+  {
+   "id": "0001467373-22-000295:674:gain_loss_sale:96.294",
+   "label": "Loss on disposal of Russia business",
+   "category": "gain_loss_sale",
+   "amountM": 96.294,
+   "located": true,
+   "verbatim": true,
+   "amountMatch": true,
+   "flags": [],
+   "model": "scaleway/qwen3.6-35b-a3b",
+   "status": "to_decide",
+   "reasons": [
+    "disagreement"
+   ],
+   "disagreement": true,
+   "ruleId": null,
+   "ruleOverrode": false,
+   "recurrence": false,
+   "aiTreatment": "reclassify (e.g. tax, not operating)",
+   "treatment": "reclassify (e.g. tax, not operating)",
+   "confidence": 1,
+   "classifyModel": "scaleway/qwen3.6-35b-a3b"
+  },
+  {
+   "id": "0001467373-22-000295:696:operating_leases:3717.817",
+   "label": "Total lease payments (receipts)",
+   "category": "operating_leases",
+   "amountM": 3717.817,
+   "located": true,
+   "verbatim": true,
+   "amountMatch": true,
+   "flags": [],
+   "model": "scaleway/qwen3.6-35b-a3b",
+   "status": "ai",
+   "reasons": [],
+   "disagreement": false,
+   "ruleId": "lease-asc842",
+   "ruleOverrode": false,
+   "recurrence": false,
+   "aiTreatment": "already on balance sheet – no adjustment",
+   "treatment": "already on balance sheet – no adjustment",
+   "confidence": 0.95,
+   "classifyModel": "scaleway/qwen3.6-35b-a3b"
+  }
+ ],
+ "leaseRegime": "asc842",
+ "scenarios": [
+  {
+   "scenario": "reported",
+   "itemsApplied": 0,
+   "itemsNotApplied": [],
+   "nopatM": 7213.294038218253,
+   "noaM": 20785.104100000004,
+   "netDebtM": -3654.1358999999993,
+   "equityM": 22747.088,
+   "roic": 0.34704151605467554,
+   "roicNm": null,
+   "reportedRoic": 0.3575177287859386,
+   "wacc": 0.07517327721184597,
+   "economicEarningsM": 5650.809645831877,
+   "tieOutDifferenceM": 1692.1520000000019,
+   "tieOutOk": false,
+   "nopatCheckM": 9.094947017729282e-13,
+   "blocking": [
+    "Retirement obligation (1,692.2 M$, us-gaap:PensionAndOtherPostretirementDefinedBenefitPlansLiabilitiesNoncurrent): operating or financing?",
+    "NOA and net debt + equity differ by 1,692.2 M$"
+   ],
+   "checks": {
+    "pass": 16,
+    "warn": 2,
+    "fail": 2,
+    "total": 20,
+    "failed": [
+     {
+      "id": "bs.tieout",
+      "title": "NOA = net debt + equity",
+      "status": "fail",
+      "explanation": "Net operating assets (20,785.1 M$) and total capital (19,093.0 M$) differ by 1,692.2 M$, more than 0.5 M$. Lines not yet classified: Retirement obligation (1,692.2 M$)."
+     },
+     {
+      "id": "is.chain",
+      "title": "Operating income → pre-tax → net income",
+      "status": "fail",
+      "explanation": "pre-tax 9,196.2 − tax 2,207.2 does not give net income 6,877.2 (−111.8 M$)."
+     },
+     {
+      "id": "yoy.jumps",
+      "title": "Large moves (over 50%)",
+      "status": "warn",
+      "explanation": "1 line moved more than 50% from 2021 to 2022: Income taxes payable 423.4 → 646.5 M$ (+52.7%). Not an error by itself: check it is a real change, not a different tag or scale."
+     },
+     {
+      "id": "return.identity",
+      "title": "ROE = ROIC + spread × leverage − one-off / equity",
+      "status": "warn",
+      "explanation": "The DuPont ROE (27.7%) differs from net income / equity (30.2%) by −2.6%: NOA and net debt + equity differ by 1,692.2 M$."
+     }
+    ]
+   },
+   "roicOpen": [],
+   "pendingLineProposals": 0,
+   "assumptions": {
+    "taxRate": 0.24001380140225814,
+    "leaseRate": 0.037,
+    "operatingCashShare": 0.02
+   }
+  },
+  {
+   "scenario": "aiOnly",
+   "itemsApplied": 2,
+   "itemsNotApplied": [],
+   "nopatM": 7286.476149226024,
+   "noaM": 20785.104100000004,
+   "netDebtM": -3654.1358999999993,
+   "equityM": 22747.088,
+   "roic": 0.35056240825977014,
+   "roicNm": null,
+   "reportedRoic": 0.3575177287859386,
+   "wacc": 0.07517327721184597,
+   "economicEarningsM": 5723.991756839647,
+   "tieOutDifferenceM": 1692.1520000000019,
+   "tieOutOk": false,
+   "nopatCheckM": 9.094947017729282e-13,
+   "blocking": [
+    "Retirement obligation (1,692.2 M$, us-gaap:PensionAndOtherPostretirementDefinedBenefitPlansLiabilitiesNoncurrent): operating or financing?",
+    "NOA and net debt + equity differ by 1,692.2 M$"
+   ],
+   "checks": {
+    "pass": 16,
+    "warn": 2,
+    "fail": 2,
+    "total": 20,
+    "failed": [
+     {
+      "id": "bs.tieout",
+      "title": "NOA = net debt + equity",
+      "status": "fail",
+      "explanation": "Net operating assets (20,785.1 M$) and total capital (19,093.0 M$) differ by 1,692.2 M$, more than 0.5 M$. Lines not yet classified: Retirement obligation (1,692.2 M$)."
+     },
+     {
+      "id": "is.chain",
+      "title": "Operating income → pre-tax → net income",
+      "status": "fail",
+      "explanation": "pre-tax 9,196.2 − tax 2,207.2 does not give net income 6,877.2 (−111.8 M$)."
+     },
+     {
+      "id": "yoy.jumps",
+      "title": "Large moves (over 50%)",
+      "status": "warn",
+      "explanation": "1 line moved more than 50% from 2021 to 2022: Income taxes payable 423.4 → 646.5 M$ (+52.7%). Not an error by itself: check it is a real change, not a different tag or scale."
+     },
+     {
+      "id": "return.identity",
+      "title": "ROE = ROIC + spread × leverage − one-off / equity",
+      "status": "warn",
+      "explanation": "The DuPont ROE (27.6%) differs from net income / equity (30.2%) by −2.6%: NOA and net debt + equity differ by 1,692.2 M$."
+     }
+    ]
+   },
+   "roicOpen": [],
+   "pendingLineProposals": 0,
+   "assumptions": {
+    "taxRate": 0.24001380140225814,
+    "leaseRate": 0.037,
+    "operatingCashShare": 0.02
+   }
+  },
+  {
+   "scenario": "rulesAll",
+   "itemsApplied": 2,
+   "itemsNotApplied": [],
+   "nopatM": 7286.476149226024,
+   "noaM": 20785.104100000004,
+   "netDebtM": -3654.1358999999993,
+   "equityM": 22747.088,
+   "roic": 0.35056240825977014,
+   "roicNm": null,
+   "reportedRoic": 0.3575177287859386,
+   "wacc": 0.07517327721184597,
+   "economicEarningsM": 5723.991756839647,
+   "tieOutDifferenceM": 1692.1520000000019,
+   "tieOutOk": false,
+   "nopatCheckM": 9.094947017729282e-13,
+   "blocking": [
+    "Retirement obligation (1,692.2 M$, us-gaap:PensionAndOtherPostretirementDefinedBenefitPlansLiabilitiesNoncurrent): operating or financing?",
+    "NOA and net debt + equity differ by 1,692.2 M$"
+   ],
+   "checks": {
+    "pass": 16,
+    "warn": 2,
+    "fail": 2,
+    "total": 20,
+    "failed": [
+     {
+      "id": "bs.tieout",
+      "title": "NOA = net debt + equity",
+      "status": "fail",
+      "explanation": "Net operating assets (20,785.1 M$) and total capital (19,093.0 M$) differ by 1,692.2 M$, more than 0.5 M$. Lines not yet classified: Retirement obligation (1,692.2 M$)."
+     },
+     {
+      "id": "is.chain",
+      "title": "Operating income → pre-tax → net income",
+      "status": "fail",
+      "explanation": "pre-tax 9,196.2 − tax 2,207.2 does not give net income 6,877.2 (−111.8 M$)."
+     },
+     {
+      "id": "yoy.jumps",
+      "title": "Large moves (over 50%)",
+      "status": "warn",
+      "explanation": "1 line moved more than 50% from 2021 to 2022: Income taxes payable 423.4 → 646.5 M$ (+52.7%). Not an error by itself: check it is a real change, not a different tag or scale."
+     },
+     {
+      "id": "return.identity",
+      "title": "ROE = ROIC + spread × leverage − one-off / equity",
+      "status": "warn",
+      "explanation": "The DuPont ROE (27.6%) differs from net income / equity (30.2%) by −2.6%: NOA and net debt + equity differ by 1,692.2 M$."
+     }
+    ]
+   },
+   "roicOpen": [],
+   "pendingLineProposals": 0,
+   "assumptions": {
+    "taxRate": 0.24001380140225814,
+    "leaseRate": 0.037,
+    "operatingCashShare": 0.02
+   }
+  },
+  {
+   "scenario": "rulesQueueOut",
+   "itemsApplied": 1,
+   "itemsNotApplied": [],
+   "nopatM": 7213.294038218253,
+   "noaM": 20785.104100000004,
+   "netDebtM": -3654.1358999999993,
+   "equityM": 22747.088,
+   "roic": 0.34704151605467554,
+   "roicNm": null,
+   "reportedRoic": 0.3575177287859386,
+   "wacc": 0.07517327721184597,
+   "economicEarningsM": 5650.809645831877,
+   "tieOutDifferenceM": 1692.1520000000019,
+   "tieOutOk": false,
+   "nopatCheckM": 9.094947017729282e-13,
+   "blocking": [
+    "Retirement obligation (1,692.2 M$, us-gaap:PensionAndOtherPostretirementDefinedBenefitPlansLiabilitiesNoncurrent): operating or financing?",
+    "NOA and net debt + equity differ by 1,692.2 M$"
+   ],
+   "checks": {
+    "pass": 16,
+    "warn": 2,
+    "fail": 2,
+    "total": 20,
+    "failed": [
+     {
+      "id": "bs.tieout",
+      "title": "NOA = net debt + equity",
+      "status": "fail",
+      "explanation": "Net operating assets (20,785.1 M$) and total capital (19,093.0 M$) differ by 1,692.2 M$, more than 0.5 M$. Lines not yet classified: Retirement obligation (1,692.2 M$)."
+     },
+     {
+      "id": "is.chain",
+      "title": "Operating income → pre-tax → net income",
+      "status": "fail",
+      "explanation": "pre-tax 9,196.2 − tax 2,207.2 does not give net income 6,877.2 (−111.8 M$)."
+     },
+     {
+      "id": "yoy.jumps",
+      "title": "Large moves (over 50%)",
+      "status": "warn",
+      "explanation": "1 line moved more than 50% from 2021 to 2022: Income taxes payable 423.4 → 646.5 M$ (+52.7%). Not an error by itself: check it is a real change, not a different tag or scale."
+     },
+     {
+      "id": "return.identity",
+      "title": "ROE = ROIC + spread × leverage − one-off / equity",
+      "status": "warn",
+      "explanation": "The DuPont ROE (27.7%) differs from net income / equity (30.2%) by −2.6%: NOA and net debt + equity differ by 1,692.2 M$."
+     }
+    ]
+   },
+   "roicOpen": [],
+   "pendingLineProposals": 0,
+   "assumptions": {
+    "taxRate": 0.24001380140225814,
+    "leaseRate": 0.037,
+    "operatingCashShare": 0.02
+   }
+  }
+ ],
+ "peers": {
+  "status": "ok",
+  "proposed": 5,
+  "figures": 5,
+  "medianRoic": 0.17252884358078086
+ }
+}

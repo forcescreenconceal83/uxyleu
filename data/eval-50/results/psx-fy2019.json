@@ -1,0 +1,510 @@
+{
+ "name": "psx-fy2019",
+ "set": "test",
+ "attempts": 1,
+ "completed": true,
+ "failedStage": null,
+ "error": null,
+ "startedAt": "2026-11-22T16:48:49.324Z",
+ "seconds": 206,
+ "stepSeconds": {
+  "1": 0,
+  "2": 79.2,
+  "3": 98.2,
+  "6": 25.2,
+  "4-5-7": 3.5
+ },
+ "meter": {
+  "models": {
+   "scaleway/qwen3.6-35b-a3b": {
+    "calls": 10,
+    "rateLimited": 0,
+    "failed": 0,
+    "inputTokens": 143070,
+    "outputTokens": 33137
+   }
+  },
+  "sec": 81,
+  "fred": 0
+ },
+ "promptVersions": {
+  "extract": "extract.v5",
+  "classify": "classify.v2",
+  "mapline": "mapline.v2"
+ },
+ "chunks": [
+  {
+   "id": "k60-6fde2590",
+   "status": "done",
+   "producedBy": "scaleway/qwen3.6-35b-a3b"
+  },
+  {
+   "id": "k60-9bcb7a4d",
+   "status": "done",
+   "producedBy": "scaleway/qwen3.6-35b-a3b"
+  }
+ ],
+ "chunkRetries": [],
+ "classifyErrors": [],
+ "maplineErrors": [],
+ "lineProposalsAi": 0,
+ "items": [
+  {
+   "id": "0001534701-20-000070:828:tax_item:89",
+   "label": "Income tax benefit from reclassification of stranded tax effects",
+   "category": "tax_item",
+   "amountM": 89,
+   "located": true,
+   "verbatim": true,
+   "amountMatch": true,
+   "flags": [],
+   "model": "scaleway/qwen3.6-35b-a3b",
+   "status": "ai",
+   "reasons": [],
+   "disagreement": false,
+   "ruleId": "tax-item",
+   "ruleOverrode": false,
+   "recurrence": false,
+   "aiTreatment": "reclassify (e.g. tax, not operating)",
+   "treatment": "reclassify (e.g. tax, not operating)",
+   "confidence": 1,
+   "classifyModel": "scaleway/qwen3.6-35b-a3b"
+  },
+  {
+   "id": "0001534701-20-000070:407:impairment:853",
+   "label": "Accordingly",
+   "category": "impairment",
+   "amountM": 853,
+   "located": true,
+   "verbatim": true,
+   "amountMatch": true,
+   "flags": [
+    "label_missing"
+   ],
+   "model": "scaleway/qwen3.6-35b-a3b",
+   "status": "ai",
+   "reasons": [],
+   "disagreement": false,
+   "ruleId": null,
+   "ruleOverrode": false,
+   "recurrence": false,
+   "aiTreatment": "add back to operating income",
+   "treatment": "add back to operating income",
+   "confidence": 0.9,
+   "classifyModel": "scaleway/qwen3.6-35b-a3b"
+  },
+  {
+   "id": "0001534701-20-000070:420:inventory_writedown:65",
+   "label": "Inventory write-downs at CPChem",
+   "category": "inventory_writedown",
+   "amountM": 65,
+   "located": true,
+   "verbatim": true,
+   "amountMatch": true,
+   "flags": [],
+   "model": "scaleway/qwen3.6-35b-a3b",
+   "status": "to_decide",
+   "reasons": [
+    "disagreement",
+    "ambiguous_category"
+   ],
+   "disagreement": true,
+   "ruleId": null,
+   "ruleOverrode": false,
+   "recurrence": false,
+   "aiTreatment": "no adjustment",
+   "treatment": "no adjustment",
+   "confidence": 0.9,
+   "classifyModel": "scaleway/qwen3.6-35b-a3b"
+  },
+  {
+   "id": "0001534701-20-000070:534:operating_leases:1409",
+   "label": "Operating lease obligations",
+   "category": "operating_leases",
+   "amountM": 1409,
+   "located": true,
+   "verbatim": true,
+   "amountMatch": true,
+   "flags": [],
+   "model": "scaleway/qwen3.6-35b-a3b",
+   "status": "ai",
+   "reasons": [],
+   "disagreement": false,
+   "ruleId": "lease-asc842",
+   "ruleOverrode": false,
+   "recurrence": false,
+   "aiTreatment": "already on balance sheet – no adjustment",
+   "treatment": "already on balance sheet – no adjustment",
+   "confidence": 0.95,
+   "classifyModel": "scaleway/qwen3.6-35b-a3b"
+  },
+  {
+   "id": "0001534701-20-000070:1157:tax_item:42",
+   "label": "Adjustment to the one-time deemed repatriation tax",
+   "category": "tax_item",
+   "amountM": 42,
+   "located": true,
+   "verbatim": true,
+   "amountMatch": true,
+   "flags": [],
+   "model": "scaleway/qwen3.6-35b-a3b",
+   "status": "ai",
+   "reasons": [],
+   "disagreement": false,
+   "ruleId": "tax-item",
+   "ruleOverrode": false,
+   "recurrence": false,
+   "aiTreatment": "reclassify (e.g. tax, not operating)",
+   "treatment": "reclassify (e.g. tax, not operating)",
+   "confidence": 0.95,
+   "classifyModel": "scaleway/qwen3.6-35b-a3b"
+  },
+  {
+   "id": "0001534701-20-000070:1223:other:7",
+   "label": "transaction costs",
+   "category": "other",
+   "amountM": 7,
+   "located": true,
+   "verbatim": true,
+   "amountMatch": true,
+   "flags": [],
+   "model": "scaleway/qwen3.6-35b-a3b",
+   "status": "to_decide",
+   "reasons": [
+    "disagreement",
+    "rule_override",
+    "ambiguous_category"
+   ],
+   "disagreement": true,
+   "ruleId": "tax-item",
+   "ruleOverrode": true,
+   "recurrence": false,
+   "aiTreatment": "add back to operating income",
+   "treatment": "reclassify (e.g. tax, not operating)",
+   "confidence": 0.9,
+   "classifyModel": "scaleway/qwen3.6-35b-a3b"
+  },
+  {
+   "id": "0001534701-20-000070:1239:impairment:861",
+   "label": "Impairments",
+   "category": "impairment",
+   "amountM": 861,
+   "located": true,
+   "verbatim": true,
+   "amountMatch": true,
+   "flags": [],
+   "model": "scaleway/qwen3.6-35b-a3b",
+   "status": "to_decide",
+   "reasons": [
+    "disagreement"
+   ],
+   "disagreement": true,
+   "ruleId": null,
+   "ruleOverrode": false,
+   "recurrence": false,
+   "aiTreatment": "no adjustment",
+   "treatment": "no adjustment",
+   "confidence": 0.9,
+   "classifyModel": "scaleway/qwen3.6-35b-a3b"
+  },
+  {
+   "id": "0001534701-20-000070:1239:gain_loss_sale:20",
+   "label": "Net gain on dispositions",
+   "category": "gain_loss_sale",
+   "amountM": 20,
+   "located": true,
+   "verbatim": true,
+   "amountMatch": true,
+   "flags": [],
+   "model": "scaleway/qwen3.6-35b-a3b",
+   "status": "ai",
+   "reasons": [],
+   "disagreement": false,
+   "ruleId": null,
+   "ruleOverrode": false,
+   "recurrence": false,
+   "aiTreatment": "remove from operating income",
+   "treatment": "remove from operating income",
+   "confidence": 0.95,
+   "classifyModel": "scaleway/qwen3.6-35b-a3b"
+  }
+ ],
+ "leaseRegime": "asc842",
+ "scenarios": [
+  {
+   "scenario": "reported",
+   "itemsApplied": 0,
+   "itemsNotApplied": [],
+   "nopatM": 3664.982606510292,
+   "noaM": 29107,
+   "netDebtM": 12236,
+   "equityM": 27169,
+   "roic": 0.12591413084516756,
+   "roicNm": null,
+   "reportedRoic": 0.13503207405054773,
+   "wacc": 0.037772516082599905,
+   "economicEarningsM": 2565.5379808940565,
+   "tieOutDifferenceM": -10298,
+   "tieOutOk": false,
+   "nopatCheckM": 0,
+   "blocking": [
+    "Operating income: no tag found (OperatingIncomeLoss)",
+    "Employee benefit obligations (710.0 M$, the company's own element psx:EmployeeBenefitObligationsCurrent): operating or financing?",
+    "Investments and long-term receivables (14,571.0 M$, us-gaap:LongTermInvestmentsAndReceivablesNet): operating or financing?",
+    "Employee benefit obligations (1,044.0 M$, us-gaap:PensionAndOtherPostretirementDefinedBenefitPlansLiabilitiesNoncurrent): operating or financing?",
+    "Other liabilities and deferred credits (1,454.0 M$, us-gaap:DeferredCreditsAndOtherLiabilitiesNoncurrent): operating or financing?",
+    "Finance lease liabilities (259.0 M$) is not a line of its own: which line holds it?",
+    "Operating lease liabilities (ASC 842) (806.0 M$) is not a line of its own: which line holds it?",
+    "NOA and net debt + equity differ by −10,298.0 M$"
+   ],
+   "checks": {
+    "pass": 16,
+    "warn": 2,
+    "fail": 2,
+    "total": 20,
+    "failed": [
+     {
+      "id": "bs.tieout",
+      "title": "NOA = net debt + equity",
+      "status": "fail",
+      "explanation": "Net operating assets (29,107.0 M$) and total capital (39,405.0 M$) differ by −10,298.0 M$, more than 0.5 M$. Lines not yet classified: Employee benefit obligations (710.0 M$); Investments and long-term receivables (14,571.0 M$); Employee benefit obligations (1,044.0 M$) and 3 more."
+     },
+     {
+      "id": "src.proposals",
+      "title": "Every AI line proposal confirmed",
+      "status": "fail",
+      "explanation": "1 line proposal (0 by the AI) is still to confirm: ncl → operating."
+     },
+     {
+      "id": "yoy.jumps",
+      "title": "Large moves (over 50%)",
+      "status": "warn",
+      "explanation": "2 lines moved more than 50% from 2018 to 2019: Other non-current assets 515.0 → 1,829.0 M$ (+255.1%); Other liabilities and deferred credits 355.0 → 1,454.0 M$ (+309.6%). Not an error by itself: check it is a real change, not a different tag or scale."
+     },
+     {
+      "id": "return.identity",
+      "title": "ROE = ROIC + spread × leverage − one-off / equity",
+      "status": "warn",
+      "explanation": "The DuPont ROE (17.2%) differs from net income / equity (12.4%) by 4.8%: NOA and net debt + equity differ by −10,298.0 M$."
+     }
+    ]
+   },
+   "roicOpen": [],
+   "pendingLineProposals": 1,
+   "assumptions": {
+    "taxRate": 0.19171852561033986,
+    "leaseRate": 0.038,
+    "operatingCashShare": 0.02
+   }
+  },
+  {
+   "scenario": "aiOnly",
+   "itemsApplied": 8,
+   "itemsNotApplied": [],
+   "nopatM": 4512.448377213977,
+   "noaM": 29107,
+   "netDebtM": 12236,
+   "equityM": 27169,
+   "roic": 0.1550296621848345,
+   "roicNm": null,
+   "reportedRoic": 0.13503207405054773,
+   "wacc": 0.037772516082599905,
+   "economicEarningsM": 3413.003751597742,
+   "tieOutDifferenceM": -10298,
+   "tieOutOk": false,
+   "nopatCheckM": -9.094947017729282e-13,
+   "blocking": [
+    "Operating income: no tag found (OperatingIncomeLoss)",
+    "Employee benefit obligations (710.0 M$, the company's own element psx:EmployeeBenefitObligationsCurrent): operating or financing?",
+    "Investments and long-term receivables (14,571.0 M$, us-gaap:LongTermInvestmentsAndReceivablesNet): operating or financing?",
+    "Employee benefit obligations (1,044.0 M$, us-gaap:PensionAndOtherPostretirementDefinedBenefitPlansLiabilitiesNoncurrent): operating or financing?",
+    "Other liabilities and deferred credits (1,454.0 M$, us-gaap:DeferredCreditsAndOtherLiabilitiesNoncurrent): operating or financing?",
+    "Finance lease liabilities (259.0 M$) is not a line of its own: which line holds it?",
+    "Operating lease liabilities (ASC 842) (806.0 M$) is not a line of its own: which line holds it?",
+    "NOA and net debt + equity differ by −10,298.0 M$"
+   ],
+   "checks": {
+    "pass": 16,
+    "warn": 2,
+    "fail": 2,
+    "total": 20,
+    "failed": [
+     {
+      "id": "bs.tieout",
+      "title": "NOA = net debt + equity",
+      "status": "fail",
+      "explanation": "Net operating assets (29,107.0 M$) and total capital (39,405.0 M$) differ by −10,298.0 M$, more than 0.5 M$. Lines not yet classified: Employee benefit obligations (710.0 M$); Investments and long-term receivables (14,571.0 M$); Employee benefit obligations (1,044.0 M$) and 3 more."
+     },
+     {
+      "id": "src.proposals",
+      "title": "Every AI line proposal confirmed",
+      "status": "fail",
+      "explanation": "1 line proposal (0 by the AI) is still to confirm: ncl → operating."
+     },
+     {
+      "id": "yoy.jumps",
+      "title": "Large moves (over 50%)",
+      "status": "warn",
+      "explanation": "2 lines moved more than 50% from 2018 to 2019: Other non-current assets 515.0 → 1,829.0 M$ (+255.1%); Other liabilities and deferred credits 355.0 → 1,454.0 M$ (+309.6%). Not an error by itself: check it is a real change, not a different tag or scale."
+     },
+     {
+      "id": "return.identity",
+      "title": "ROE = ROIC + spread × leverage − one-off / equity",
+      "status": "warn",
+      "explanation": "The DuPont ROE (18.3%) differs from net income / equity (12.4%) by 5.9%: NOA and net debt + equity differ by −10,298.0 M$."
+     }
+    ]
+   },
+   "roicOpen": [],
+   "pendingLineProposals": 1,
+   "assumptions": {
+    "taxRate": 0.16036381043561512,
+    "leaseRate": 0.038,
+    "operatingCashShare": 0.02
+   }
+  },
+  {
+   "scenario": "rulesAll",
+   "itemsApplied": 7,
+   "itemsNotApplied": [
+    {
+     "label": "transaction costs",
+     "reason": "direction unclear"
+    }
+   ],
+   "nopatM": 4506.570923887028,
+   "noaM": 29107,
+   "netDebtM": 12236,
+   "equityM": 27169,
+   "roic": 0.15482773641691097,
+   "roicNm": null,
+   "reportedRoic": 0.13503207405054773,
+   "wacc": 0.037772516082599905,
+   "economicEarningsM": 3407.126298270792,
+   "tieOutDifferenceM": -10298,
+   "tieOutOk": false,
+   "nopatCheckM": 0,
+   "blocking": [
+    "Operating income: no tag found (OperatingIncomeLoss)",
+    "Employee benefit obligations (710.0 M$, the company's own element psx:EmployeeBenefitObligationsCurrent): operating or financing?",
+    "Investments and long-term receivables (14,571.0 M$, us-gaap:LongTermInvestmentsAndReceivablesNet): operating or financing?",
+    "Employee benefit obligations (1,044.0 M$, us-gaap:PensionAndOtherPostretirementDefinedBenefitPlansLiabilitiesNoncurrent): operating or financing?",
+    "Other liabilities and deferred credits (1,454.0 M$, us-gaap:DeferredCreditsAndOtherLiabilitiesNoncurrent): operating or financing?",
+    "Finance lease liabilities (259.0 M$) is not a line of its own: which line holds it?",
+    "Operating lease liabilities (ASC 842) (806.0 M$) is not a line of its own: which line holds it?",
+    "NOA and net debt + equity differ by −10,298.0 M$"
+   ],
+   "checks": {
+    "pass": 16,
+    "warn": 2,
+    "fail": 2,
+    "total": 20,
+    "failed": [
+     {
+      "id": "bs.tieout",
+      "title": "NOA = net debt + equity",
+      "status": "fail",
+      "explanation": "Net operating assets (29,107.0 M$) and total capital (39,405.0 M$) differ by −10,298.0 M$, more than 0.5 M$. Lines not yet classified: Employee benefit obligations (710.0 M$); Investments and long-term receivables (14,571.0 M$); Employee benefit obligations (1,044.0 M$) and 3 more."
+     },
+     {
+      "id": "src.proposals",
+      "title": "Every AI line proposal confirmed",
+      "status": "fail",
+      "explanation": "1 line proposal (0 by the AI) is still to confirm: ncl → operating."
+     },
+     {
+      "id": "yoy.jumps",
+      "title": "Large moves (over 50%)",
+      "status": "warn",
+      "explanation": "2 lines moved more than 50% from 2018 to 2019: Other non-current assets 515.0 → 1,829.0 M$ (+255.1%); Other liabilities and deferred credits 355.0 → 1,454.0 M$ (+309.6%). Not an error by itself: check it is a real change, not a different tag or scale."
+     },
+     {
+      "id": "return.identity",
+      "title": "ROE = ROIC + spread × leverage − one-off / equity",
+      "status": "warn",
+      "explanation": "The DuPont ROE (18.3%) differs from net income / equity (12.4%) by 5.9%: NOA and net debt + equity differ by −10,298.0 M$."
+     }
+    ]
+   },
+   "roicOpen": [],
+   "pendingLineProposals": 1,
+   "assumptions": {
+    "taxRate": 0.16036381043561512,
+    "leaseRate": 0.038,
+    "operatingCashShare": 0.02
+   }
+  },
+  {
+   "scenario": "rulesQueueOut",
+   "itemsApplied": 5,
+   "itemsNotApplied": [],
+   "nopatM": 4506.570923887028,
+   "noaM": 29107,
+   "netDebtM": 12236,
+   "equityM": 27169,
+   "roic": 0.15482773641691097,
+   "roicNm": null,
+   "reportedRoic": 0.13503207405054773,
+   "wacc": 0.037772516082599905,
+   "economicEarningsM": 3407.126298270792,
+   "tieOutDifferenceM": -10298,
+   "tieOutOk": false,
+   "nopatCheckM": 0,
+   "blocking": [
+    "Operating income: no tag found (OperatingIncomeLoss)",
+    "Employee benefit obligations (710.0 M$, the company's own element psx:EmployeeBenefitObligationsCurrent): operating or financing?",
+    "Investments and long-term receivables (14,571.0 M$, us-gaap:LongTermInvestmentsAndReceivablesNet): operating or financing?",
+    "Employee benefit obligations (1,044.0 M$, us-gaap:PensionAndOtherPostretirementDefinedBenefitPlansLiabilitiesNoncurrent): operating or financing?",
+    "Other liabilities and deferred credits (1,454.0 M$, us-gaap:DeferredCreditsAndOtherLiabilitiesNoncurrent): operating or financing?",
+    "Finance lease liabilities (259.0 M$) is not a line of its own: which line holds it?",
+    "Operating lease liabilities (ASC 842) (806.0 M$) is not a line of its own: which line holds it?",
+    "NOA and net debt + equity differ by −10,298.0 M$"
+   ],
+   "checks": {
+    "pass": 16,
+    "warn": 2,
+    "fail": 2,
+    "total": 20,
+    "failed": [
+     {
+      "id": "bs.tieout",
+      "title": "NOA = net debt + equity",
+      "status": "fail",
+      "explanation": "Net operating assets (29,107.0 M$) and total capital (39,405.0 M$) differ by −10,298.0 M$, more than 0.5 M$. Lines not yet classified: Employee benefit obligations (710.0 M$); Investments and long-term receivables (14,571.0 M$); Employee benefit obligations (1,044.0 M$) and 3 more."
+     },
+     {
+      "id": "src.proposals",
+      "title": "Every AI line proposal confirmed",
+      "status": "fail",
+      "explanation": "1 line proposal (0 by the AI) is still to confirm: ncl → operating."
+     },
+     {
+      "id": "yoy.jumps",
+      "title": "Large moves (over 50%)",
+      "status": "warn",
+      "explanation": "2 lines moved more than 50% from 2018 to 2019: Other non-current assets 515.0 → 1,829.0 M$ (+255.1%); Other liabilities and deferred credits 355.0 → 1,454.0 M$ (+309.6%). Not an error by itself: check it is a real change, not a different tag or scale."
+     },
+     {
+      "id": "return.identity",
+      "title": "ROE = ROIC + spread × leverage − one-off / equity",
+      "status": "warn",
+      "explanation": "The DuPont ROE (18.3%) differs from net income / equity (12.4%) by 5.9%: NOA and net debt + equity differ by −10,298.0 M$."
+     }
+    ]
+   },
+   "roicOpen": [],
+   "pendingLineProposals": 1,
+   "assumptions": {
+    "taxRate": 0.16036381043561512,
+    "leaseRate": 0.038,
+    "operatingCashShare": 0.02
+   }
+  }
+ ],
+ "peers": {
+  "status": "ok",
+  "proposed": 7,
+  "figures": 7,
+  "medianRoic": 0.08524947329696062
+ }
+}

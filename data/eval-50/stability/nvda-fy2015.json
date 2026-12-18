@@ -1,0 +1,472 @@
+{
+ "name": "nvda-fy2015",
+ "set": "development",
+ "seconds": 96,
+ "meter": {
+  "models": {
+   "scaleway/qwen3.6-35b-a3b": {
+    "calls": 6,
+    "rateLimited": 0,
+    "failed": 0,
+    "inputTokens": 77005,
+    "outputTokens": 20344
+   }
+  },
+  "sec": 0,
+  "fred": 0
+ },
+ "strict": {
+  "first": 5,
+  "second": 7,
+  "both": 5,
+  "union": 7,
+  "share": 0.7142857142857143
+ },
+ "loose": {
+  "first": 5,
+  "second": 7,
+  "both": 5,
+  "union": 7,
+  "share": 0.7142857142857143
+ },
+ "classification": {
+  "compared": 5,
+  "same": 4,
+  "sameAi": 4,
+  "sameTreatment": 4,
+  "changes": [
+   {
+    "label": "Acquisition-related costs, net",
+    "first": "operating / recurring / no adjustment",
+    "second": "non-operating / non-recurring / add back to operating income",
+    "firstAi": "operating / recurring / no adjustment",
+    "secondAi": "non-operating / non-recurring / add back to operating income"
+   }
+  ]
+ },
+ "classifyErrors": [],
+ "chunks": [
+  {
+   "id": "k60-b3957431",
+   "status": "done",
+   "producedBy": "scaleway/qwen3.6-35b-a3b"
+  }
+ ],
+ "chunkRetries": [],
+ "second": [
+  {
+   "id": "0001045810-15-000036:359:inventory_writedown:59.4",
+   "label": "Inventory provisions",
+   "category": "inventory_writedown",
+   "amountAsPrinted": "$59.4 million",
+   "unit": "millions",
+   "amountM": 59.4,
+   "negative": false,
+   "conversion": "59.4 M$",
+   "sourceType": "sentence",
+   "quote": "Charges to cost of sales for inventory provisions totaled $59.4 million, $50.1 million and $89.9 million for fiscal years 2015, 2014 and 2013, unfavorably impacting our gross margin by 1.3%, 1.2% and 2.1%, respectively.",
+   "blockIndex": 359,
+   "sectionId": "item-7",
+   "sectionTitle": "MANAGEMENT’S DISCUSSION AND ANALYSIS OF FINANCIAL CONDITION AND RESULTS OF OPERATIONS",
+   "page": "29",
+   "confidence": 1,
+   "rationale": "Inventory write-downs are non-recurring charges that reduce reported gross margin and operating earnings.",
+   "summary": "Charges to cost of sales for inventory provisions to write down inventory to the lower of cost or market value or write off obsolete inventory.",
+   "proposedAdjustment": "add back to operating income",
+   "effectOnNopat": "increase",
+   "effectOnInvestedCapital": "none",
+   "status": "ai",
+   "flags": [],
+   "alsoFound": [
+    {
+     "page": "34",
+     "sectionId": "item-7"
+    }
+   ],
+   "provider": "scaleway",
+   "model": "qwen3.6-35b-a3b",
+   "promptVersion": "extract.v5",
+   "chunkTokens": 60000
+  },
+  {
+   "id": "0001045810-15-000036:359:inventory_recovery:32.4",
+   "label": "Sales of inventory previously written-off or written-down",
+   "category": "inventory_recovery",
+   "amountAsPrinted": "$32.4 million",
+   "unit": "millions",
+   "amountM": 32.4,
+   "negative": false,
+   "conversion": "32.4 M$",
+   "sourceType": "sentence",
+   "quote": "Sales of inventory that was previously written-off or written-down totaled $32.4 million, $43.4 million and $53.7 million for fiscal years 2015, 2014 and 2013, favorably impacting our gross margin by 0.7%, 1.1% and 1.3%, respectively.",
+   "blockIndex": 359,
+   "sectionId": "item-7",
+   "sectionTitle": "MANAGEMENT’S DISCUSSION AND ANALYSIS OF FINANCIAL CONDITION AND RESULTS OF OPERATIONS",
+   "page": "29",
+   "confidence": 1,
+   "rationale": "Recovery from selling previously written-down inventory boosts gross margin but is non-recurring.",
+   "summary": "Revenue from sales of inventory that had been previously written off or written down.",
+   "proposedAdjustment": "remove from operating income",
+   "effectOnNopat": "decrease",
+   "effectOnInvestedCapital": "none",
+   "status": "ai",
+   "flags": [],
+   "alsoFound": [
+    {
+     "page": "34",
+     "sectionId": "item-7"
+    }
+   ],
+   "provider": "scaleway",
+   "model": "qwen3.6-35b-a3b",
+   "promptVersion": "extract.v5",
+   "chunkTokens": 60000
+  },
+  {
+   "id": "0001045810-15-000036:556:gain_loss_sale:16.549",
+   "label": "Net gain on sale and disposal of long-lived assets and investments",
+   "category": "gain_loss_sale",
+   "amountAsPrinted": "(16,549)",
+   "unit": "thousands",
+   "amountM": 16.549,
+   "negative": true,
+   "conversion": "16,549 thousand $ → 16.5 M$",
+   "sourceType": "table-row",
+   "quote": "Net gain on sale and disposal of long-lived assets and investments | (16,549) | (8,140) | —",
+   "blockIndex": 556,
+   "sectionId": "stmt-cash-flows",
+   "sectionTitle": "Consolidated Statements of Cash Flows",
+   "page": "51",
+   "confidence": 1,
+   "rationale": "Gains on asset and investment sales are non-operating, non-recurring items that inflate reported earnings.",
+   "summary": "Net gain recognized on the sale and disposal of long-lived assets and investments.",
+   "proposedAdjustment": "remove from operating income",
+   "effectOnNopat": "decrease",
+   "effectOnInvestedCapital": "none",
+   "status": "ai",
+   "flags": [],
+   "alsoFound": [],
+   "provider": "scaleway",
+   "model": "qwen3.6-35b-a3b",
+   "promptVersion": "extract.v5",
+   "chunkTokens": 60000
+  },
+  {
+   "id": "0001045810-15-000036:557:other:25",
+   "label": "Goodwill adjustment related to previously acquired business",
+   "category": "other",
+   "amountAsPrinted": "$(25,000)",
+   "unit": "thousands",
+   "amountM": 25,
+   "negative": true,
+   "conversion": "25,000 thousand $ → 25.0 M$",
+   "sourceType": "table-row",
+   "quote": "Goodwill adjustment related to previously acquired business | $(25,000) | $— | $—",
+   "blockIndex": 557,
+   "sectionId": "stmt-cash-flows",
+   "sectionTitle": "Consolidated Statements of Cash Flows",
+   "page": "52",
+   "confidence": 1,
+   "rationale": "Reversal of a contingent liability and reduction in goodwill for the 3dfx acquisition is a non-recurring gain.",
+   "summary": "Reversal of a contingent consideration liability and corresponding reduction in goodwill for the 3dfx acquisition following the conclusion of litigation.",
+   "proposedAdjustment": "remove from operating income",
+   "effectOnNopat": "decrease",
+   "effectOnInvestedCapital": "none",
+   "status": "ai",
+   "flags": [],
+   "alsoFound": [],
+   "provider": "scaleway",
+   "model": "qwen3.6-35b-a3b",
+   "promptVersion": "extract.v5",
+   "chunkTokens": 60000
+  },
+  {
+   "id": "0001045810-15-000036:460:operating_leases:241.311",
+   "label": "Operating leases",
+   "modelLabel": "Operating leases",
+   "category": "operating_leases",
+   "amountAsPrinted": "241,311",
+   "unit": "thousands",
+   "amountM": 241.311,
+   "negative": false,
+   "conversion": "241,311 thousand $ → 241.3 M$",
+   "sourceType": "table-row",
+   "quote": "Total | $241,311",
+   "blockIndex": 849,
+   "sectionId": "note-12",
+   "sectionTitle": "Commitments and Contingencies",
+   "page": "76",
+   "confidence": 1,
+   "rationale": "Future minimum payments under non-cancelable operating leases represent off-balance-sheet obligations that should be capitalized.",
+   "summary": "Future minimum payments under non-cancelable operating leases for facilities and software licensing arrangements.",
+   "proposedAdjustment": "capitalise as asset and debt",
+   "effectOnNopat": "increase",
+   "effectOnInvestedCapital": "increase",
+   "status": "ai",
+   "flags": [
+    "label_missing"
+   ],
+   "alsoFound": [
+    {
+     "page": "40",
+     "sectionId": "item-7"
+    }
+   ],
+   "provider": "scaleway",
+   "model": "qwen3.6-35b-a3b",
+   "promptVersion": "extract.v5",
+   "chunkTokens": 60000,
+   "sourceNote": "Note preferred: the same figure is also disclosed in MD&A p.40",
+   "modelSource": {
+    "quote": "Operating leases (2) | 241,311 | 76,741 | 100,312 | 36,781 | 27,477 | —",
+    "page": "40",
+    "sectionId": "item-7"
+   }
+  },
+  {
+   "id": "0001045810-15-000036:901:tax_item:0.871",
+   "label": "Decreases in tax positions for prior years",
+   "category": "tax_item",
+   "amountAsPrinted": "(871)",
+   "unit": "thousands",
+   "amountM": 0.871,
+   "negative": true,
+   "conversion": "871 thousand $ → 0.9 M$",
+   "sourceType": "table-row",
+   "quote": "Decreases in tax positions for prior years | (871) | (714) | (304)",
+   "blockIndex": 901,
+   "sectionId": "note-13",
+   "sectionTitle": "Income Taxes",
+   "page": "81",
+   "confidence": 1,
+   "rationale": "Release of tax reserves due to statute expirations is a one-time tax benefit that distorts the effective tax rate.",
+   "summary": "Release of tax reserves due to the expiration of statutes of limitations in certain non-U.S. jurisdictions.",
+   "proposedAdjustment": "reclassify out of income tax",
+   "effectOnNopat": "unclear",
+   "effectOnInvestedCapital": "none",
+   "status": "ai",
+   "flags": [],
+   "alsoFound": [],
+   "provider": "scaleway",
+   "model": "qwen3.6-35b-a3b",
+   "promptVersion": "extract.v5",
+   "chunkTokens": 60000
+  },
+  {
+   "id": "0001045810-15-000036:935:acquisition_costs:37.355",
+   "label": "Acquisition-related costs, net",
+   "category": "acquisition_costs",
+   "amountAsPrinted": "(37,355)",
+   "unit": "thousands",
+   "amountM": 37.355,
+   "negative": true,
+   "conversion": "37,355 thousand $ → 37.4 M$",
+   "sourceType": "table-row",
+   "quote": "Acquisition-related costs, net | (37,355) | (31,652) | (36,138)",
+   "blockIndex": 935,
+   "sectionId": "note-16",
+   "sectionTitle": "Segment Information",
+   "page": "84",
+   "confidence": 1,
+   "rationale": "Transaction and integration costs related to acquisitions are non-recurring charges that depress operating earnings.",
+   "summary": "Non-recurring costs related to acquisitions, including transaction and integration expenses.",
+   "proposedAdjustment": "add back to operating income",
+   "effectOnNopat": "increase",
+   "effectOnInvestedCapital": "none",
+   "status": "ai",
+   "flags": [],
+   "alsoFound": [],
+   "provider": "scaleway",
+   "model": "qwen3.6-35b-a3b",
+   "promptVersion": "extract.v5",
+   "chunkTokens": 60000
+  }
+ ],
+ "secondClassifications": {
+  "0001045810-15-000036:359:inventory_writedown:59.4": {
+   "itemId": "0001045810-15-000036:359:inventory_writedown:59.4",
+   "operating": "operating",
+   "recurring": "recurring",
+   "treatment": "no adjustment",
+   "ai": {
+    "operating": "operating",
+    "recurring": "recurring",
+    "treatment": "no adjustment"
+   },
+   "rule": null,
+   "recurrence": null,
+   "effectOnNopat": "none",
+   "effectOnInvestedCapital": "none",
+   "confidence": 0.9,
+   "rationale": "The text reports inventory provision charges for three consecutive fiscal years as a standard part of cost of sales for a fabless semiconductor company, confirming it is a recurring operating expense rather than a one-off event.",
+   "supportingQuote": "Charges to cost of sales for inventory provisions totaled $59.4 million, $50.1 million and $89.9 million for fiscal years 2015, 2014 and 2013, unfavorably impacting our gross margin by 1.3%, 1.2% and 2.1%, respectively.",
+   "quoteVerified": true,
+   "blockIndex": 359,
+   "page": "29",
+   "sectionId": "item-7",
+   "flags": [
+    "block_id_corrected"
+   ],
+   "amountM": 59.4,
+   "provider": "scaleway",
+   "model": "qwen3.6-35b-a3b",
+   "promptVersion": "classify.v2",
+   "usage": {
+    "inputTokens": 5710,
+    "outputTokens": 2004,
+    "totalTokens": 7714
+   },
+   "contextTokens": 5966,
+   "computedAt": "2026-11-22T17:14:53.458Z"
+  },
+  "0001045810-15-000036:359:inventory_recovery:32.4": {
+   "itemId": "0001045810-15-000036:359:inventory_recovery:32.4",
+   "operating": "operating",
+   "recurring": "recurring",
+   "treatment": "no adjustment",
+   "ai": {
+    "operating": "operating",
+    "recurring": "recurring",
+    "treatment": "no adjustment"
+   },
+   "rule": null,
+   "recurrence": null,
+   "effectOnNopat": "none",
+   "effectOnInvestedCapital": "none",
+   "confidence": 0.95,
+   "rationale": "The text shows this recovery is a multi-year, ordinary business item that offsets annual inventory provisions charged to cost of sales as part of NVIDIA's semiconductor manufacturing and sales cycle.",
+   "supportingQuote": "\"Sales of inventory that was previously written-off or written-down totaled $32.4 million, $43.4 million and $53.7 million for fiscal years 2015, 2014 and 2013, favorably impacting our gross margin by 0.7%, 1.1% and 1.3%, respectively.\"",
+   "quoteVerified": false,
+   "blockIndex": null,
+   "page": null,
+   "sectionId": null,
+   "flags": [
+    "line_tag_removed",
+    "supporting_quote_not_found"
+   ],
+   "amountM": 32.4,
+   "provider": "scaleway",
+   "model": "qwen3.6-35b-a3b",
+   "promptVersion": "classify.v2",
+   "usage": {
+    "inputTokens": 5711,
+    "outputTokens": 2164,
+    "totalTokens": 7875
+   },
+   "contextTokens": 5966,
+   "computedAt": "2026-11-22T17:15:02.678Z"
+  },
+  "0001045810-15-000036:556:gain_loss_sale:16.549": {
+   "itemId": "0001045810-15-000036:556:gain_loss_sale:16.549",
+   "operating": "non-operating",
+   "recurring": "non-recurring",
+   "treatment": "remove from operating income",
+   "ai": {
+    "operating": "non-operating",
+    "recurring": "non-recurring",
+    "treatment": "remove from operating income"
+   },
+   "rule": null,
+   "recurrence": null,
+   "effectOnNopat": "decrease",
+   "effectOnInvestedCapital": "none",
+   "confidence": 0.95,
+   "rationale": "The gain on the sale of long-lived assets and investments is a non-operating, non-recurring item that must be removed from operating income to calculate NOPAT.",
+   "supportingQuote": "Net gain on sale and disposal of long-lived assets and investments | (16,549) | (8,140) | —",
+   "quoteVerified": true,
+   "blockIndex": 556,
+   "page": "51",
+   "sectionId": "stmt-cash-flows",
+   "flags": [
+    "block_id_corrected"
+   ],
+   "amountM": 16.549,
+   "provider": "scaleway",
+   "model": "qwen3.6-35b-a3b",
+   "promptVersion": "classify.v2",
+   "usage": {
+    "inputTokens": 3044,
+    "outputTokens": 1742,
+    "totalTokens": 4786
+   },
+   "contextTokens": 1164,
+   "computedAt": "2026-11-22T17:15:10.964Z"
+  },
+  "0001045810-15-000036:460:operating_leases:241.311": {
+   "itemId": "0001045810-15-000036:460:operating_leases:241.311",
+   "operating": "operating",
+   "recurring": "recurring",
+   "treatment": "capitalise as asset and debt (pre-ASC 842)",
+   "ai": {
+    "operating": "operating",
+    "recurring": "recurring",
+    "treatment": "capitalise as asset and debt (pre-ASC 842)"
+   },
+   "rule": {
+    "id": "lease-asc840",
+    "reason": "Lease rule: Pre-ASC 842 (year from 2014-01-26); no lease assets on the balance sheet. Operating leases are off the balance sheet, so the commitments are capitalised.",
+    "overrode": false
+   },
+   "recurrence": null,
+   "effectOnNopat": "increase",
+   "effectOnInvestedCapital": "increase",
+   "confidence": 0.95,
+   "rationale": "The text discloses future minimum payments for non-cancelable operating leases on office facilities and software licenses, which are off-balance-sheet under pre-ASC 842 accounting and require capitalization to properly adjust invested capital.",
+   "supportingQuote": "Future minimum lease payments under our non-cancelable operating leases as of January 25, 2015, are as follows:",
+   "quoteVerified": true,
+   "blockIndex": 848,
+   "page": "76",
+   "sectionId": "note-12",
+   "flags": [
+    "line_tag_removed"
+   ],
+   "amountM": 241.311,
+   "provider": "scaleway",
+   "model": "qwen3.6-35b-a3b",
+   "promptVersion": "classify.v2",
+   "usage": {
+    "inputTokens": 3933,
+    "outputTokens": 2392,
+    "totalTokens": 6325
+   },
+   "contextTokens": 2787,
+   "computedAt": "2026-11-22T17:15:20.797Z"
+  },
+  "0001045810-15-000036:935:acquisition_costs:37.355": {
+   "itemId": "0001045810-15-000036:935:acquisition_costs:37.355",
+   "operating": "non-operating",
+   "recurring": "non-recurring",
+   "treatment": "add back to operating income",
+   "ai": {
+    "operating": "non-operating",
+    "recurring": "non-recurring",
+    "treatment": "add back to operating income"
+   },
+   "rule": null,
+   "recurrence": null,
+   "effectOnNopat": "increase",
+   "effectOnInvestedCapital": "none",
+   "confidence": 0.9,
+   "rationale": "The filing explicitly groups acquisition-related costs with non-recurring charges and benefits in the unallocated \"All Other\" category, indicating it is a non-operating, non-recurring enterprise expense.",
+   "supportingQuote": "The revenue includes primarily patent licensing revenue and the expenses include corporate infrastructure and support costs, stock-based compensation costs, amortization of acquisition-related intangible assets, other acquisition-related costs, and other non-recurring charges and benefits that our CODM deems to be enterprise in nature.",
+   "quoteVerified": true,
+   "blockIndex": 929,
+   "page": "83",
+   "sectionId": "note-16",
+   "flags": [
+    "block_id_corrected"
+   ],
+   "amountM": 37.355,
+   "provider": "scaleway",
+   "model": "qwen3.6-35b-a3b",
+   "promptVersion": "classify.v2",
+   "usage": {
+    "inputTokens": 3764,
+    "outputTokens": 1908,
+    "totalTokens": 5672
+   },
+   "contextTokens": 2004,
+   "computedAt": "2026-11-22T17:15:30.424Z"
+  }
+ }
+}

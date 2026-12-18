@@ -1,0 +1,95 @@
+{
+ "name": "hon-fy2017",
+ "judge": "scaleway/gpt-oss-120b",
+ "promptVersion": "judge.v1",
+ "records": {
+  "0000930413-18-000292:184:tax_item:3800": {
+   "itemId": "0000930413-18-000292:184:tax_item:3800",
+   "label": "Provisional tax charge related to the Tax Cuts and Jobs Act",
+   "at": "2026-11-22T18:17:06.290Z",
+   "model": "scaleway/gpt-oss-120b",
+   "verdict": {
+    "genuineUnusual": "yes",
+    "classificationCorrect": "yes",
+    "expectedTreatment": "remove from operating income",
+    "rationale": "The $3.8 billion provisional charge is a one‑time tax expense arising from the U.S. Tax Cuts and Jobs Act. It is non‑recurring and should be excluded from operating income when calculating NOPAT.",
+    "supportingQuote": "The impacts of these changes are reflected in the 2017 tax expense which resulted in a provisional charge of approximately $3.8 billion, which is subject to adjustment given the provisional nature of the charge.",
+    "blockId": "b184 · p.19"
+   },
+   "quoteVerified": true,
+   "usage": {
+    "inputTokens": 2748,
+    "outputTokens": 901,
+    "totalTokens": 3649
+   },
+   "seconds": 9,
+   "error": null
+  },
+  "0000930413-18-000292:392:restructuring:491": {
+   "itemId": "0000930413-18-000292:392:restructuring:491",
+   "label": "Repositioning charge",
+   "at": "2026-11-22T18:17:15.182Z",
+   "model": "scaleway/gpt-oss-120b",
+   "verdict": {
+    "genuineUnusual": "yes",
+    "classificationCorrect": "no",
+    "expectedTreatment": "add back to operating income",
+    "rationale": "The repositioning charge consists of severance, asset impairments, exit costs and reserve adjustments—typical restructuring items that are non‑recurring and should be excluded from operating earnings when converting to economic earnings.",
+    "supportingQuote": "[b392 · p.47 · table] Total net repositioning charge | 491 | 260 | 163",
+    "blockId": "b392 · p.47 · table"
+   },
+   "quoteVerified": false,
+   "usage": {
+    "inputTokens": 2636,
+    "outputTokens": 437,
+    "totalTokens": 3073
+   },
+   "seconds": 3,
+   "error": null
+  },
+  "0000930413-18-000292:407:gain_loss_sale:7": {
+   "itemId": "0000930413-18-000292:407:gain_loss_sale:7",
+   "label": "Loss on sale of non-strategic businesses and assets",
+   "at": "2026-11-22T18:17:18.467Z",
+   "model": "scaleway/gpt-oss-120b",
+   "verdict": {
+    "genuineUnusual": "yes",
+    "classificationCorrect": "yes",
+    "expectedTreatment": "add back to operating income",
+    "rationale": "The item is a loss on the sale of non‑strategic businesses and assets, a classic non‑recurring, non‑operating gain/loss that analysts typically adjust out when converting reported earnings to economic earnings.",
+    "supportingQuote": "(Gain) loss on sale of non-strategic businesses and assets | 7",
+    "blockId": "b407 · p.49 · table"
+   },
+   "quoteVerified": true,
+   "usage": {
+    "inputTokens": 1003,
+    "outputTokens": 792,
+    "totalTokens": 1795
+   },
+   "seconds": 7,
+   "error": null
+  },
+  "0000930413-18-000292:275:operating_leases:1126": {
+   "itemId": "0000930413-18-000292:275:operating_leases:1126",
+   "label": "Minimum operating lease payments",
+   "at": "2026-11-22T18:17:25.656Z",
+   "model": "scaleway/gpt-oss-120b",
+   "verdict": {
+    "genuineUnusual": "yes",
+    "classificationCorrect": "yes",
+    "expectedTreatment": "capitalise as asset and debt (pre-ASC 842)",
+    "rationale": "Operating lease commitments are a standard adjustment when converting GAAP earnings to economic earnings because lease expenses are operating in nature but the related assets and liabilities are off‑balance‑sheet under pre‑ASC 842. The assistant correctly identified the item as operating and recurring and proposed capitalising it as an asset and debt.",
+    "supportingQuote": "[b491 · p.59 · table] $1,126",
+    "blockId": "b491 · p.59 · table"
+   },
+   "quoteVerified": false,
+   "usage": {
+    "inputTokens": 937,
+    "outputTokens": 583,
+    "totalTokens": 1520
+   },
+   "seconds": 4,
+   "error": null
+  }
+ }
+}

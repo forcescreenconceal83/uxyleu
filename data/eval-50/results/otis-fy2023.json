@@ -1,0 +1,362 @@
+{
+ "name": "otis-fy2023",
+ "set": "test",
+ "attempts": 1,
+ "completed": true,
+ "failedStage": null,
+ "error": null,
+ "startedAt": "2026-11-22T16:01:50.984Z",
+ "seconds": 101,
+ "stepSeconds": {
+  "1": 0,
+  "2": 41.7,
+  "3": 42.2,
+  "6": 9.1,
+  "4-5-7": 8.2
+ },
+ "meter": {
+  "models": {
+   "scaleway/qwen3.6-35b-a3b": {
+    "calls": 5,
+    "rateLimited": 0,
+    "failed": 0,
+    "inputTokens": 79505,
+    "outputTokens": 15781
+   }
+  },
+  "sec": 60,
+  "fred": 1
+ },
+ "promptVersions": {
+  "extract": "extract.v5",
+  "classify": "classify.v2",
+  "mapline": "mapline.v2"
+ },
+ "chunks": [
+  {
+   "id": "k60-cfb5cc40",
+   "status": "done",
+   "producedBy": "scaleway/qwen3.6-35b-a3b"
+  }
+ ],
+ "chunkRetries": [],
+ "classifyErrors": [],
+ "maplineErrors": [],
+ "lineProposalsAi": 1,
+ "items": [
+  {
+   "id": "0001781335-24-000013:349:restructuring:67",
+   "label": "Total restructuring costs",
+   "category": "restructuring",
+   "amountM": 67,
+   "located": true,
+   "verbatim": true,
+   "amountMatch": true,
+   "flags": [],
+   "model": "scaleway/qwen3.6-35b-a3b",
+   "status": "to_decide",
+   "reasons": [
+    "disagreement"
+   ],
+   "disagreement": true,
+   "ruleId": null,
+   "ruleOverrode": false,
+   "recurrence": false,
+   "aiTreatment": "no adjustment",
+   "treatment": "no adjustment",
+   "confidence": 1,
+   "classifyModel": "scaleway/qwen3.6-35b-a3b"
+  },
+  {
+   "id": "0001781335-24-000013:841:other:16",
+   "label": "UpLift transformation costs",
+   "category": "other",
+   "amountM": 16,
+   "located": true,
+   "verbatim": true,
+   "amountMatch": true,
+   "flags": [],
+   "model": "scaleway/qwen3.6-35b-a3b",
+   "status": "to_decide",
+   "reasons": [
+    "disagreement",
+    "rule_override",
+    "ambiguous_category"
+   ],
+   "disagreement": true,
+   "ruleId": "below-operating-income",
+   "ruleOverrode": true,
+   "recurrence": false,
+   "aiTreatment": "no adjustment",
+   "treatment": "no adjustment",
+   "confidence": 0.9,
+   "classifyModel": "scaleway/qwen3.6-35b-a3b"
+  },
+  {
+   "id": "0001781335-24-000013:893:operating_leases:448",
+   "label": "Future minimum operating lease payments",
+   "category": "operating_leases",
+   "amountM": 448,
+   "located": true,
+   "verbatim": true,
+   "amountMatch": true,
+   "flags": [],
+   "model": "scaleway/qwen3.6-35b-a3b",
+   "status": "ai",
+   "reasons": [],
+   "disagreement": false,
+   "ruleId": "lease-asc842",
+   "ruleOverrode": false,
+   "recurrence": false,
+   "aiTreatment": "already on balance sheet – no adjustment",
+   "treatment": "already on balance sheet – no adjustment",
+   "confidence": 0.95,
+   "classifyModel": "scaleway/qwen3.6-35b-a3b"
+  }
+ ],
+ "leaseRegime": "asc842",
+ "scenarios": [
+  {
+   "scenario": "reported",
+   "itemsApplied": 0,
+   "itemsNotApplied": [],
+   "nopatM": 3212.8817823732143,
+   "noaM": 1597.1800000000003,
+   "netDebtM": 6317.18,
+   "equityM": -4855,
+   "roic": 2.0115965529077586,
+   "roicNm": null,
+   "reportedRoic": 1.2251600571942205,
+   "wacc": 0.10564983860035328,
+   "economicEarningsM": 3044.1399731575025,
+   "tieOutDifferenceM": 135,
+   "tieOutOk": false,
+   "nopatCheckM": -4.547473508864641e-13,
+   "blocking": [
+    "NOA and net debt + equity differ by 135.0 M$"
+   ],
+   "checks": {
+    "pass": 16,
+    "warn": 2,
+    "fail": 2,
+    "total": 20,
+    "failed": [
+     {
+      "id": "bs.tieout",
+      "title": "NOA = net debt + equity",
+      "status": "fail",
+      "explanation": "Net operating assets (1,597.2 M$) and total capital (1,462.2 M$) differ by 135.0 M$, more than 0.5 M$. The difference is shown, never plugged."
+     },
+     {
+      "id": "src.proposals",
+      "title": "Every AI line proposal confirmed",
+      "status": "fail",
+      "explanation": "1 line proposal (1 by the AI) is still to confirm: face_PensionAndOtherPostretirementDefin → operating."
+     },
+     {
+      "id": "yoy.jumps",
+      "title": "Large moves (over 50%)",
+      "status": "warn",
+      "explanation": "1 line moved more than 50% from 2022 to 2023: Current portion of long-term debt 670.0 → 32.0 M$ (−95.2%). Not an error by itself: check it is a real change, not a different tag or scale."
+     },
+     {
+      "id": "return.roic",
+      "title": "ROIC is plausible (−50% to 100%)",
+      "status": "warn",
+      "explanation": "ROIC is 201.2%: NOPAT 3,212.9 M$ on NOA 1,597.2 M$. Otis Worldwide Corp runs on very little operating capital (NOA is 11% of sales): suppliers and customers fund most of it. A small denominator makes ROIC look very high."
+     }
+    ]
+   },
+   "roicOpen": [],
+   "pendingLineProposals": 1,
+   "assumptions": {
+    "taxRate": 0.26243229935992124,
+    "leaseRate": 5.1,
+    "operatingCashShare": 0.02
+   }
+  },
+  {
+   "scenario": "aiOnly",
+   "itemsApplied": 3,
+   "itemsNotApplied": [],
+   "nopatM": 3212.8817823732143,
+   "noaM": 1597.1800000000003,
+   "netDebtM": 6317.18,
+   "equityM": -4855,
+   "roic": 2.0115965529077586,
+   "roicNm": null,
+   "reportedRoic": 1.2251600571942205,
+   "wacc": 0.10564983860035328,
+   "economicEarningsM": 3044.1399731575025,
+   "tieOutDifferenceM": 135,
+   "tieOutOk": false,
+   "nopatCheckM": -4.547473508864641e-13,
+   "blocking": [
+    "NOA and net debt + equity differ by 135.0 M$"
+   ],
+   "checks": {
+    "pass": 16,
+    "warn": 2,
+    "fail": 2,
+    "total": 20,
+    "failed": [
+     {
+      "id": "bs.tieout",
+      "title": "NOA = net debt + equity",
+      "status": "fail",
+      "explanation": "Net operating assets (1,597.2 M$) and total capital (1,462.2 M$) differ by 135.0 M$, more than 0.5 M$. The difference is shown, never plugged."
+     },
+     {
+      "id": "src.proposals",
+      "title": "Every AI line proposal confirmed",
+      "status": "fail",
+      "explanation": "1 line proposal (1 by the AI) is still to confirm: face_PensionAndOtherPostretirementDefin → operating."
+     },
+     {
+      "id": "yoy.jumps",
+      "title": "Large moves (over 50%)",
+      "status": "warn",
+      "explanation": "1 line moved more than 50% from 2022 to 2023: Current portion of long-term debt 670.0 → 32.0 M$ (−95.2%). Not an error by itself: check it is a real change, not a different tag or scale."
+     },
+     {
+      "id": "return.roic",
+      "title": "ROIC is plausible (−50% to 100%)",
+      "status": "warn",
+      "explanation": "ROIC is 201.2%: NOPAT 3,212.9 M$ on NOA 1,597.2 M$. Otis Worldwide Corp runs on very little operating capital (NOA is 11% of sales): suppliers and customers fund most of it. A small denominator makes ROIC look very high."
+     }
+    ]
+   },
+   "roicOpen": [],
+   "pendingLineProposals": 1,
+   "assumptions": {
+    "taxRate": 0.26243229935992124,
+    "leaseRate": 5.1,
+    "operatingCashShare": 0.02
+   }
+  },
+  {
+   "scenario": "rulesAll",
+   "itemsApplied": 3,
+   "itemsNotApplied": [],
+   "nopatM": 3212.8817823732143,
+   "noaM": 1597.1800000000003,
+   "netDebtM": 6317.18,
+   "equityM": -4855,
+   "roic": 2.0115965529077586,
+   "roicNm": null,
+   "reportedRoic": 1.2251600571942205,
+   "wacc": 0.10564983860035328,
+   "economicEarningsM": 3044.1399731575025,
+   "tieOutDifferenceM": 135,
+   "tieOutOk": false,
+   "nopatCheckM": -4.547473508864641e-13,
+   "blocking": [
+    "NOA and net debt + equity differ by 135.0 M$"
+   ],
+   "checks": {
+    "pass": 16,
+    "warn": 2,
+    "fail": 2,
+    "total": 20,
+    "failed": [
+     {
+      "id": "bs.tieout",
+      "title": "NOA = net debt + equity",
+      "status": "fail",
+      "explanation": "Net operating assets (1,597.2 M$) and total capital (1,462.2 M$) differ by 135.0 M$, more than 0.5 M$. The difference is shown, never plugged."
+     },
+     {
+      "id": "src.proposals",
+      "title": "Every AI line proposal confirmed",
+      "status": "fail",
+      "explanation": "1 line proposal (1 by the AI) is still to confirm: face_PensionAndOtherPostretirementDefin → operating."
+     },
+     {
+      "id": "yoy.jumps",
+      "title": "Large moves (over 50%)",
+      "status": "warn",
+      "explanation": "1 line moved more than 50% from 2022 to 2023: Current portion of long-term debt 670.0 → 32.0 M$ (−95.2%). Not an error by itself: check it is a real change, not a different tag or scale."
+     },
+     {
+      "id": "return.roic",
+      "title": "ROIC is plausible (−50% to 100%)",
+      "status": "warn",
+      "explanation": "ROIC is 201.2%: NOPAT 3,212.9 M$ on NOA 1,597.2 M$. Otis Worldwide Corp runs on very little operating capital (NOA is 11% of sales): suppliers and customers fund most of it. A small denominator makes ROIC look very high."
+     }
+    ]
+   },
+   "roicOpen": [],
+   "pendingLineProposals": 1,
+   "assumptions": {
+    "taxRate": 0.26243229935992124,
+    "leaseRate": 5.1,
+    "operatingCashShare": 0.02
+   }
+  },
+  {
+   "scenario": "rulesQueueOut",
+   "itemsApplied": 1,
+   "itemsNotApplied": [],
+   "nopatM": 3212.8817823732143,
+   "noaM": 1597.1800000000003,
+   "netDebtM": 6317.18,
+   "equityM": -4855,
+   "roic": 2.0115965529077586,
+   "roicNm": null,
+   "reportedRoic": 1.2251600571942205,
+   "wacc": 0.10564983860035328,
+   "economicEarningsM": 3044.1399731575025,
+   "tieOutDifferenceM": 135,
+   "tieOutOk": false,
+   "nopatCheckM": -4.547473508864641e-13,
+   "blocking": [
+    "NOA and net debt + equity differ by 135.0 M$"
+   ],
+   "checks": {
+    "pass": 16,
+    "warn": 2,
+    "fail": 2,
+    "total": 20,
+    "failed": [
+     {
+      "id": "bs.tieout",
+      "title": "NOA = net debt + equity",
+      "status": "fail",
+      "explanation": "Net operating assets (1,597.2 M$) and total capital (1,462.2 M$) differ by 135.0 M$, more than 0.5 M$. The difference is shown, never plugged."
+     },
+     {
+      "id": "src.proposals",
+      "title": "Every AI line proposal confirmed",
+      "status": "fail",
+      "explanation": "1 line proposal (1 by the AI) is still to confirm: face_PensionAndOtherPostretirementDefin → operating."
+     },
+     {
+      "id": "yoy.jumps",
+      "title": "Large moves (over 50%)",
+      "status": "warn",
+      "explanation": "1 line moved more than 50% from 2022 to 2023: Current portion of long-term debt 670.0 → 32.0 M$ (−95.2%). Not an error by itself: check it is a real change, not a different tag or scale."
+     },
+     {
+      "id": "return.roic",
+      "title": "ROIC is plausible (−50% to 100%)",
+      "status": "warn",
+      "explanation": "ROIC is 201.2%: NOPAT 3,212.9 M$ on NOA 1,597.2 M$. Otis Worldwide Corp runs on very little operating capital (NOA is 11% of sales): suppliers and customers fund most of it. A small denominator makes ROIC look very high."
+     }
+    ]
+   },
+   "roicOpen": [],
+   "pendingLineProposals": 1,
+   "assumptions": {
+    "taxRate": 0.26243229935992124,
+    "leaseRate": 5.1,
+    "operatingCashShare": 0.02
+   }
+  }
+ ],
+ "peers": {
+  "status": "ok",
+  "proposed": 4,
+  "figures": 4,
+  "medianRoic": null
+ }
+}

@@ -1,0 +1,234 @@
+{
+ "name": "amat-fy2023",
+ "set": "test",
+ "attempts": 1,
+ "completed": true,
+ "failedStage": null,
+ "error": null,
+ "startedAt": "2026-11-22T15:15:16.860Z",
+ "seconds": 54,
+ "stepSeconds": {
+  "1": 0,
+  "2": 22.7,
+  "3": 7.1,
+  "6": 22.1,
+  "4-5-7": 2.1
+ },
+ "meter": {
+  "models": {
+   "scaleway/qwen3.6-35b-a3b": {
+    "calls": 2,
+    "rateLimited": 0,
+    "failed": 0,
+    "inputTokens": 19695,
+    "outputTokens": 6055
+   }
+  },
+  "sec": 111,
+  "fred": 6
+ },
+ "promptVersions": {
+  "extract": "extract.v5",
+  "classify": "classify.v2",
+  "mapline": "mapline.v2"
+ },
+ "chunks": [
+  {
+   "id": "k60-fbf11654",
+   "status": "done",
+   "producedBy": "scaleway/qwen3.6-35b-a3b"
+  }
+ ],
+ "chunkRetries": [],
+ "classifyErrors": [],
+ "maplineErrors": [],
+ "lineProposalsAi": 0,
+ "items": [
+  {
+   "id": "0000006951-23-000041:393:impairment:30",
+   "label": "impairment of fixed assets",
+   "category": "impairment",
+   "amountM": 30,
+   "located": true,
+   "verbatim": true,
+   "amountMatch": true,
+   "flags": [],
+   "model": "scaleway/qwen3.6-35b-a3b",
+   "status": "ai",
+   "reasons": [],
+   "disagreement": false,
+   "ruleId": null,
+   "ruleOverrode": false,
+   "recurrence": false,
+   "aiTreatment": "add back to operating income",
+   "treatment": "add back to operating income",
+   "confidence": 0.95,
+   "classifyModel": "scaleway/qwen3.6-35b-a3b"
+  }
+ ],
+ "leaseRegime": "asc842",
+ "scenarios": [
+  {
+   "scenario": "reported",
+   "itemsApplied": 0,
+   "itemsNotApplied": [],
+   "nopatM": 6810.661190254018,
+   "noaM": 13728.34,
+   "netDebtM": -2620.66,
+   "equityM": 16349,
+   "roic": 0.49610231027597057,
+   "roicNm": null,
+   "reportedRoic": 0.5354957798324848,
+   "wacc": 0.13578895660857052,
+   "economicEarningsM": 4946.504225686314,
+   "tieOutDifferenceM": 0,
+   "tieOutOk": true,
+   "nopatCheckM": 0,
+   "blocking": [],
+   "checks": {
+    "pass": 19,
+    "warn": 1,
+    "fail": 0,
+    "total": 20,
+    "failed": [
+     {
+      "id": "yoy.jumps",
+      "title": "Large moves (over 50%)",
+      "status": "warn",
+      "explanation": "1 line moved more than 50% from 2022 to 2023: Cash and cash equivalents 1,995.0 → 6,132.0 M$ (+207.4%). Not an error by itself: check it is a real change, not a different tag or scale."
+     }
+    ]
+   },
+   "roicOpen": [],
+   "pendingLineProposals": 0,
+   "assumptions": {
+    "taxRate": 0.11145671332296526,
+    "leaseRate": 0.031,
+    "operatingCashShare": 0.02
+   }
+  },
+  {
+   "scenario": "aiOnly",
+   "itemsApplied": 1,
+   "itemsNotApplied": [],
+   "nopatM": 6837.317488854329,
+   "noaM": 13728.34,
+   "netDebtM": -2620.66,
+   "equityM": 16349,
+   "roic": 0.498044008879029,
+   "roicNm": null,
+   "reportedRoic": 0.5354957798324848,
+   "wacc": 0.13578895660857052,
+   "economicEarningsM": 4973.160524286626,
+   "tieOutDifferenceM": 0,
+   "tieOutOk": true,
+   "nopatCheckM": 0,
+   "blocking": [],
+   "checks": {
+    "pass": 19,
+    "warn": 1,
+    "fail": 0,
+    "total": 20,
+    "failed": [
+     {
+      "id": "yoy.jumps",
+      "title": "Large moves (over 50%)",
+      "status": "warn",
+      "explanation": "1 line moved more than 50% from 2022 to 2023: Cash and cash equivalents 1,995.0 → 6,132.0 M$ (+207.4%). Not an error by itself: check it is a real change, not a different tag or scale."
+     }
+    ]
+   },
+   "roicOpen": [],
+   "pendingLineProposals": 0,
+   "assumptions": {
+    "taxRate": 0.11145671332296526,
+    "leaseRate": 0.031,
+    "operatingCashShare": 0.02
+   }
+  },
+  {
+   "scenario": "rulesAll",
+   "itemsApplied": 1,
+   "itemsNotApplied": [],
+   "nopatM": 6837.317488854329,
+   "noaM": 13728.34,
+   "netDebtM": -2620.66,
+   "equityM": 16349,
+   "roic": 0.498044008879029,
+   "roicNm": null,
+   "reportedRoic": 0.5354957798324848,
+   "wacc": 0.13578895660857052,
+   "economicEarningsM": 4973.160524286626,
+   "tieOutDifferenceM": 0,
+   "tieOutOk": true,
+   "nopatCheckM": 0,
+   "blocking": [],
+   "checks": {
+    "pass": 19,
+    "warn": 1,
+    "fail": 0,
+    "total": 20,
+    "failed": [
+     {
+      "id": "yoy.jumps",
+      "title": "Large moves (over 50%)",
+      "status": "warn",
+      "explanation": "1 line moved more than 50% from 2022 to 2023: Cash and cash equivalents 1,995.0 → 6,132.0 M$ (+207.4%). Not an error by itself: check it is a real change, not a different tag or scale."
+     }
+    ]
+   },
+   "roicOpen": [],
+   "pendingLineProposals": 0,
+   "assumptions": {
+    "taxRate": 0.11145671332296526,
+    "leaseRate": 0.031,
+    "operatingCashShare": 0.02
+   }
+  },
+  {
+   "scenario": "rulesQueueOut",
+   "itemsApplied": 1,
+   "itemsNotApplied": [],
+   "nopatM": 6837.317488854329,
+   "noaM": 13728.34,
+   "netDebtM": -2620.66,
+   "equityM": 16349,
+   "roic": 0.498044008879029,
+   "roicNm": null,
+   "reportedRoic": 0.5354957798324848,
+   "wacc": 0.13578895660857052,
+   "economicEarningsM": 4973.160524286626,
+   "tieOutDifferenceM": 0,
+   "tieOutOk": true,
+   "nopatCheckM": 0,
+   "blocking": [],
+   "checks": {
+    "pass": 19,
+    "warn": 1,
+    "fail": 0,
+    "total": 20,
+    "failed": [
+     {
+      "id": "yoy.jumps",
+      "title": "Large moves (over 50%)",
+      "status": "warn",
+      "explanation": "1 line moved more than 50% from 2022 to 2023: Cash and cash equivalents 1,995.0 → 6,132.0 M$ (+207.4%). Not an error by itself: check it is a real change, not a different tag or scale."
+     }
+    ]
+   },
+   "roicOpen": [],
+   "pendingLineProposals": 0,
+   "assumptions": {
+    "taxRate": 0.11145671332296526,
+    "leaseRate": 0.031,
+    "operatingCashShare": 0.02
+   }
+  }
+ ],
+ "peers": {
+  "status": "ok",
+  "proposed": 8,
+  "figures": 8,
+  "medianRoic": 0.044893186283867834
+ }
+}

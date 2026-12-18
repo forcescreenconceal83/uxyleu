@@ -1,0 +1,438 @@
+{
+ "name": "hca-fy2020",
+ "set": "test",
+ "attempts": 1,
+ "completed": true,
+ "failedStage": null,
+ "error": null,
+ "startedAt": "2026-11-22T16:33:14.500Z",
+ "seconds": 100,
+ "stepSeconds": {
+  "1": 0,
+  "2": 35.7,
+  "3": 42.5,
+  "6": 19.2,
+  "4-5-7": 2.1
+ },
+ "meter": {
+  "models": {
+   "scaleway/qwen3.6-35b-a3b": {
+    "calls": 5,
+    "rateLimited": 0,
+    "failed": 0,
+    "inputTokens": 76764,
+    "outputTokens": 16448
+   }
+  },
+  "sec": 88,
+  "fred": 1
+ },
+ "promptVersions": {
+  "extract": "extract.v5",
+  "classify": "classify.v2",
+  "mapline": "mapline.v2"
+ },
+ "chunks": [
+  {
+   "id": "k60-73153623",
+   "status": "done",
+   "producedBy": "scaleway/qwen3.6-35b-a3b"
+  }
+ ],
+ "chunkRetries": [],
+ "classifyErrors": [],
+ "maplineErrors": [],
+ "lineProposalsAi": 0,
+ "items": [
+  {
+   "id": "0001193125-21-048994:1517:other:60",
+   "label": "Employee retention payroll tax credits",
+   "category": "other",
+   "amountM": 60,
+   "located": true,
+   "verbatim": true,
+   "amountMatch": true,
+   "flags": [],
+   "model": "scaleway/qwen3.6-35b-a3b",
+   "status": "to_decide",
+   "reasons": [
+    "disagreement",
+    "ambiguous_category"
+   ],
+   "disagreement": true,
+   "ruleId": null,
+   "ruleOverrode": false,
+   "recurrence": false,
+   "aiTreatment": "reclassify (e.g. tax, not operating)",
+   "treatment": "reclassify (e.g. tax, not operating)",
+   "confidence": 0.9,
+   "classifyModel": "scaleway/qwen3.6-35b-a3b"
+  },
+  {
+   "id": "0001193125-21-048994:1674:gain_loss_sale:7",
+   "label": "Losses on sales of facilities",
+   "category": "gain_loss_sale",
+   "amountM": 7,
+   "located": true,
+   "verbatim": true,
+   "amountMatch": true,
+   "flags": [],
+   "model": "scaleway/qwen3.6-35b-a3b",
+   "status": "ai",
+   "reasons": [],
+   "disagreement": false,
+   "ruleId": null,
+   "ruleOverrode": false,
+   "recurrence": false,
+   "aiTreatment": "add back to operating income",
+   "treatment": "add back to operating income",
+   "confidence": 0.95,
+   "classifyModel": "scaleway/qwen3.6-35b-a3b"
+  },
+  {
+   "id": "0001193125-21-048994:1685:tax_item:92",
+   "label": "Tax benefits from settlements of employee equity awards",
+   "category": "tax_item",
+   "amountM": 92,
+   "located": true,
+   "verbatim": true,
+   "amountMatch": true,
+   "flags": [],
+   "model": "scaleway/qwen3.6-35b-a3b",
+   "status": "ai",
+   "reasons": [],
+   "disagreement": false,
+   "ruleId": "tax-item",
+   "ruleOverrode": false,
+   "recurrence": false,
+   "aiTreatment": "reclassify (e.g. tax, not operating)",
+   "treatment": "reclassify (e.g. tax, not operating)",
+   "confidence": 0.95,
+   "classifyModel": "scaleway/qwen3.6-35b-a3b"
+  },
+  {
+   "id": "0001193125-21-048994:1835:operating_leases:2702",
+   "label": "Future minimum operating lease payments",
+   "category": "operating_leases",
+   "amountM": 2702,
+   "located": true,
+   "verbatim": true,
+   "amountMatch": true,
+   "flags": [],
+   "model": "scaleway/qwen3.6-35b-a3b",
+   "status": "ai",
+   "reasons": [],
+   "disagreement": false,
+   "ruleId": "lease-asc842",
+   "ruleOverrode": false,
+   "recurrence": false,
+   "aiTreatment": "already on balance sheet – no adjustment",
+   "treatment": "already on balance sheet – no adjustment",
+   "confidence": 1,
+   "classifyModel": "scaleway/qwen3.6-35b-a3b"
+  }
+ ],
+ "leaseRegime": "asc842",
+ "scenarios": [
+  {
+   "scenario": "reported",
+   "itemsApplied": 0,
+   "itemsNotApplied": [],
+   "nopatM": 5728.248901657458,
+   "noaM": 36905.66,
+   "netDebtM": 32020.66,
+   "equityM": 2892,
+   "roic": 0.15521328982214266,
+   "roicNm": null,
+   "reportedRoic": 0.15795801104972376,
+   "wacc": null,
+   "economicEarningsM": null,
+   "tieOutDifferenceM": 1993,
+   "tieOutOk": false,
+   "nopatCheckM": 0,
+   "blocking": [
+    "Operating income: no tag found (OperatingIncomeLoss)",
+    "Finance lease liabilities (current) (128.0 M$) is not a line of its own: which line holds it?",
+    "Operating lease liabilities (current, ASC 842) (379.0 M$) is not a line of its own: which line holds it?",
+    "Professional liability risks (1,486.0 M$, the company's own element hca:ProfessionalLiabilityRisks): operating or financing?",
+    "NOA and net debt + equity differ by 1,993.0 M$"
+   ],
+   "checks": {
+    "pass": 15,
+    "warn": 2,
+    "fail": 3,
+    "total": 20,
+    "failed": [
+     {
+      "id": "bs.tieout",
+      "title": "NOA = net debt + equity",
+      "status": "fail",
+      "explanation": "Net operating assets (36,905.7 M$) and total capital (34,912.7 M$) differ by 1,993.0 M$, more than 0.5 M$. Lines not yet classified: Finance lease liabilities (current) (128.0 M$); Operating lease liabilities (current, ASC 842) (379.0 M$); Professional liability risks (1,486.0 M$)."
+     },
+     {
+      "id": "src.proposals",
+      "title": "Every AI line proposal confirmed",
+      "status": "fail",
+      "explanation": "1 line proposal (0 by the AI) is still to confirm: cl → operating."
+     },
+     {
+      "id": "yoy.jumps",
+      "title": "Large moves (over 50%)",
+      "status": "warn",
+      "explanation": "2 lines moved more than 50% from 2019 to 2020: Cash and cash equivalents 621.0 → 1,793.0 M$ (+188.7%); Income taxes and other liabilities 950.0 → 1,446.0 M$ (+52.2%). Not an error by itself: check it is a real change, not a different tag or scale."
+     },
+     {
+      "id": "return.identity",
+      "title": "ROE = ROIC + spread × leverage − one-off / equity",
+      "status": "warn",
+      "explanation": "The DuPont ROE (141.0%) differs from net income / equity (151.7%) by −10.7%: NOA and net debt + equity differ by 1,993.0 M$."
+     },
+     {
+      "id": "return.wacc",
+      "title": "Every cost-of-capital input is set",
+      "status": "fail",
+      "explanation": "Open in step 5: Needs choice: industry. WACC and economic earnings are not computed."
+     }
+    ]
+   },
+   "roicOpen": [
+    "Needs choice: industry"
+   ],
+   "pendingLineProposals": 1,
+   "assumptions": {
+    "taxRate": 0.19208103130755064,
+    "leaseRate": 0.048,
+    "operatingCashShare": 0.02
+   }
+  },
+  {
+   "scenario": "aiOnly",
+   "itemsApplied": 3,
+   "itemsNotApplied": [
+    {
+     "label": "Employee retention payroll tax credits",
+     "reason": "direction unclear"
+    }
+   ],
+   "nopatM": 5613.658335174954,
+   "noaM": 36905.66,
+   "netDebtM": 32020.66,
+   "equityM": 2892,
+   "roic": 0.15210833067813861,
+   "roicNm": null,
+   "reportedRoic": 0.15795801104972376,
+   "wacc": null,
+   "economicEarningsM": null,
+   "tieOutDifferenceM": 1993,
+   "tieOutOk": false,
+   "nopatCheckM": 0,
+   "blocking": [
+    "Operating income: no tag found (OperatingIncomeLoss)",
+    "Finance lease liabilities (current) (128.0 M$) is not a line of its own: which line holds it?",
+    "Operating lease liabilities (current, ASC 842) (379.0 M$) is not a line of its own: which line holds it?",
+    "Professional liability risks (1,486.0 M$, the company's own element hca:ProfessionalLiabilityRisks): operating or financing?",
+    "NOA and net debt + equity differ by 1,993.0 M$"
+   ],
+   "checks": {
+    "pass": 15,
+    "warn": 2,
+    "fail": 3,
+    "total": 20,
+    "failed": [
+     {
+      "id": "bs.tieout",
+      "title": "NOA = net debt + equity",
+      "status": "fail",
+      "explanation": "Net operating assets (36,905.7 M$) and total capital (34,912.7 M$) differ by 1,993.0 M$, more than 0.5 M$. Lines not yet classified: Finance lease liabilities (current) (128.0 M$); Operating lease liabilities (current, ASC 842) (379.0 M$); Professional liability risks (1,486.0 M$)."
+     },
+     {
+      "id": "src.proposals",
+      "title": "Every AI line proposal confirmed",
+      "status": "fail",
+      "explanation": "1 line proposal (0 by the AI) is still to confirm: cl → operating."
+     },
+     {
+      "id": "yoy.jumps",
+      "title": "Large moves (over 50%)",
+      "status": "warn",
+      "explanation": "2 lines moved more than 50% from 2019 to 2020: Cash and cash equivalents 621.0 → 1,793.0 M$ (+188.7%); Income taxes and other liabilities 950.0 → 1,446.0 M$ (+52.2%). Not an error by itself: check it is a real change, not a different tag or scale."
+     },
+     {
+      "id": "return.identity",
+      "title": "ROE = ROIC + spread × leverage − one-off / equity",
+      "status": "warn",
+      "explanation": "The DuPont ROE (141.2%) differs from net income / equity (151.7%) by −10.5%: NOA and net debt + equity differ by 1,993.0 M$."
+     },
+     {
+      "id": "return.wacc",
+      "title": "Every cost-of-capital input is set",
+      "status": "fail",
+      "explanation": "Open in step 5: Needs choice: industry. WACC and economic earnings are not computed."
+     }
+    ]
+   },
+   "roicOpen": [
+    "Needs choice: industry"
+   ],
+   "pendingLineProposals": 1,
+   "assumptions": {
+    "taxRate": 0.20902394106813996,
+    "leaseRate": 0.048,
+    "operatingCashShare": 0.02
+   }
+  },
+  {
+   "scenario": "rulesAll",
+   "itemsApplied": 3,
+   "itemsNotApplied": [
+    {
+     "label": "Employee retention payroll tax credits",
+     "reason": "direction unclear"
+    }
+   ],
+   "nopatM": 5613.658335174954,
+   "noaM": 36905.66,
+   "netDebtM": 32020.66,
+   "equityM": 2892,
+   "roic": 0.15210833067813861,
+   "roicNm": null,
+   "reportedRoic": 0.15795801104972376,
+   "wacc": null,
+   "economicEarningsM": null,
+   "tieOutDifferenceM": 1993,
+   "tieOutOk": false,
+   "nopatCheckM": 0,
+   "blocking": [
+    "Operating income: no tag found (OperatingIncomeLoss)",
+    "Finance lease liabilities (current) (128.0 M$) is not a line of its own: which line holds it?",
+    "Operating lease liabilities (current, ASC 842) (379.0 M$) is not a line of its own: which line holds it?",
+    "Professional liability risks (1,486.0 M$, the company's own element hca:ProfessionalLiabilityRisks): operating or financing?",
+    "NOA and net debt + equity differ by 1,993.0 M$"
+   ],
+   "checks": {
+    "pass": 15,
+    "warn": 2,
+    "fail": 3,
+    "total": 20,
+    "failed": [
+     {
+      "id": "bs.tieout",
+      "title": "NOA = net debt + equity",
+      "status": "fail",
+      "explanation": "Net operating assets (36,905.7 M$) and total capital (34,912.7 M$) differ by 1,993.0 M$, more than 0.5 M$. Lines not yet classified: Finance lease liabilities (current) (128.0 M$); Operating lease liabilities (current, ASC 842) (379.0 M$); Professional liability risks (1,486.0 M$)."
+     },
+     {
+      "id": "src.proposals",
+      "title": "Every AI line proposal confirmed",
+      "status": "fail",
+      "explanation": "1 line proposal (0 by the AI) is still to confirm: cl → operating."
+     },
+     {
+      "id": "yoy.jumps",
+      "title": "Large moves (over 50%)",
+      "status": "warn",
+      "explanation": "2 lines moved more than 50% from 2019 to 2020: Cash and cash equivalents 621.0 → 1,793.0 M$ (+188.7%); Income taxes and other liabilities 950.0 → 1,446.0 M$ (+52.2%). Not an error by itself: check it is a real change, not a different tag or scale."
+     },
+     {
+      "id": "return.identity",
+      "title": "ROE = ROIC + spread × leverage − one-off / equity",
+      "status": "warn",
+      "explanation": "The DuPont ROE (141.2%) differs from net income / equity (151.7%) by −10.5%: NOA and net debt + equity differ by 1,993.0 M$."
+     },
+     {
+      "id": "return.wacc",
+      "title": "Every cost-of-capital input is set",
+      "status": "fail",
+      "explanation": "Open in step 5: Needs choice: industry. WACC and economic earnings are not computed."
+     }
+    ]
+   },
+   "roicOpen": [
+    "Needs choice: industry"
+   ],
+   "pendingLineProposals": 1,
+   "assumptions": {
+    "taxRate": 0.20902394106813996,
+    "leaseRate": 0.048,
+    "operatingCashShare": 0.02
+   }
+  },
+  {
+   "scenario": "rulesQueueOut",
+   "itemsApplied": 3,
+   "itemsNotApplied": [],
+   "nopatM": 5613.658335174954,
+   "noaM": 36905.66,
+   "netDebtM": 32020.66,
+   "equityM": 2892,
+   "roic": 0.15210833067813861,
+   "roicNm": null,
+   "reportedRoic": 0.15795801104972376,
+   "wacc": null,
+   "economicEarningsM": null,
+   "tieOutDifferenceM": 1993,
+   "tieOutOk": false,
+   "nopatCheckM": 0,
+   "blocking": [
+    "Operating income: no tag found (OperatingIncomeLoss)",
+    "Finance lease liabilities (current) (128.0 M$) is not a line of its own: which line holds it?",
+    "Operating lease liabilities (current, ASC 842) (379.0 M$) is not a line of its own: which line holds it?",
+    "Professional liability risks (1,486.0 M$, the company's own element hca:ProfessionalLiabilityRisks): operating or financing?",
+    "NOA and net debt + equity differ by 1,993.0 M$"
+   ],
+   "checks": {
+    "pass": 15,
+    "warn": 2,
+    "fail": 3,
+    "total": 20,
+    "failed": [
+     {
+      "id": "bs.tieout",
+      "title": "NOA = net debt + equity",
+      "status": "fail",
+      "explanation": "Net operating assets (36,905.7 M$) and total capital (34,912.7 M$) differ by 1,993.0 M$, more than 0.5 M$. Lines not yet classified: Finance lease liabilities (current) (128.0 M$); Operating lease liabilities (current, ASC 842) (379.0 M$); Professional liability risks (1,486.0 M$)."
+     },
+     {
+      "id": "src.proposals",
+      "title": "Every AI line proposal confirmed",
+      "status": "fail",
+      "explanation": "1 line proposal (0 by the AI) is still to confirm: cl → operating."
+     },
+     {
+      "id": "yoy.jumps",
+      "title": "Large moves (over 50%)",
+      "status": "warn",
+      "explanation": "2 lines moved more than 50% from 2019 to 2020: Cash and cash equivalents 621.0 → 1,793.0 M$ (+188.7%); Income taxes and other liabilities 950.0 → 1,446.0 M$ (+52.2%). Not an error by itself: check it is a real change, not a different tag or scale."
+     },
+     {
+      "id": "return.identity",
+      "title": "ROE = ROIC + spread × leverage − one-off / equity",
+      "status": "warn",
+      "explanation": "The DuPont ROE (141.2%) differs from net income / equity (151.7%) by −10.5%: NOA and net debt + equity differ by 1,993.0 M$."
+     },
+     {
+      "id": "return.wacc",
+      "title": "Every cost-of-capital input is set",
+      "status": "fail",
+      "explanation": "Open in step 5: Needs choice: industry. WACC and economic earnings are not computed."
+     }
+    ]
+   },
+   "roicOpen": [
+    "Needs choice: industry"
+   ],
+   "pendingLineProposals": 1,
+   "assumptions": {
+    "taxRate": 0.20902394106813996,
+    "leaseRate": 0.048,
+    "operatingCashShare": 0.02
+   }
+  }
+ ],
+ "peers": {
+  "status": "ok",
+  "proposed": 5,
+  "figures": 5,
+  "medianRoic": null
+ }
+}

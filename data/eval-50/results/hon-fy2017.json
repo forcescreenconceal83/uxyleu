@@ -1,0 +1,410 @@
+{
+ "name": "hon-fy2017",
+ "set": "test",
+ "attempts": 1,
+ "completed": true,
+ "failedStage": null,
+ "error": null,
+ "startedAt": "2026-11-22T15:45:15.508Z",
+ "seconds": 109,
+ "stepSeconds": {
+  "1": 0,
+  "2": 40.7,
+  "3": 46.1,
+  "6": 20.4,
+  "4-5-7": 1.5
+ },
+ "meter": {
+  "models": {
+   "scaleway/qwen3.6-35b-a3b": {
+    "calls": 5,
+    "rateLimited": 0,
+    "failed": 0,
+    "inputTokens": 79426,
+    "outputTokens": 16918
+   }
+  },
+  "sec": 98,
+  "fred": 3
+ },
+ "promptVersions": {
+  "extract": "extract.v5",
+  "classify": "classify.v2",
+  "mapline": "mapline.v2"
+ },
+ "chunks": [
+  {
+   "id": "k60-c334edc7",
+   "status": "done",
+   "producedBy": "scaleway/qwen3.6-35b-a3b"
+  }
+ ],
+ "chunkRetries": [],
+ "classifyErrors": [],
+ "maplineErrors": [],
+ "lineProposalsAi": 0,
+ "items": [
+  {
+   "id": "0000930413-18-000292:184:tax_item:3800",
+   "label": "Provisional tax charge related to the Tax Cuts and Jobs Act",
+   "category": "tax_item",
+   "amountM": 3800,
+   "located": true,
+   "verbatim": true,
+   "amountMatch": true,
+   "flags": [],
+   "model": "scaleway/qwen3.6-35b-a3b",
+   "status": "ai",
+   "reasons": [],
+   "disagreement": false,
+   "ruleId": "tax-item",
+   "ruleOverrode": false,
+   "recurrence": false,
+   "aiTreatment": "reclassify (e.g. tax, not operating)",
+   "treatment": "reclassify (e.g. tax, not operating)",
+   "confidence": 1,
+   "classifyModel": "scaleway/qwen3.6-35b-a3b"
+  },
+  {
+   "id": "0000930413-18-000292:392:restructuring:491",
+   "label": "Repositioning charge",
+   "category": "restructuring",
+   "amountM": 491,
+   "located": true,
+   "verbatim": true,
+   "amountMatch": true,
+   "flags": [],
+   "model": "scaleway/qwen3.6-35b-a3b",
+   "status": "to_decide",
+   "reasons": [
+    "disagreement"
+   ],
+   "disagreement": true,
+   "ruleId": null,
+   "ruleOverrode": false,
+   "recurrence": false,
+   "aiTreatment": "no adjustment",
+   "treatment": "no adjustment",
+   "confidence": 0.9,
+   "classifyModel": "scaleway/qwen3.6-35b-a3b"
+  },
+  {
+   "id": "0000930413-18-000292:407:gain_loss_sale:7",
+   "label": "Loss on sale of non-strategic businesses and assets",
+   "category": "gain_loss_sale",
+   "amountM": 7,
+   "located": true,
+   "verbatim": true,
+   "amountMatch": true,
+   "flags": [],
+   "model": "scaleway/qwen3.6-35b-a3b",
+   "status": "to_decide",
+   "reasons": [
+    "disagreement"
+   ],
+   "disagreement": true,
+   "ruleId": null,
+   "ruleOverrode": false,
+   "recurrence": false,
+   "aiTreatment": "reclassify (e.g. tax, not operating)",
+   "treatment": "reclassify (e.g. tax, not operating)",
+   "confidence": 0.9,
+   "classifyModel": "scaleway/qwen3.6-35b-a3b"
+  },
+  {
+   "id": "0000930413-18-000292:275:operating_leases:1126",
+   "label": "Minimum operating lease payments",
+   "category": "operating_leases",
+   "amountM": 1126,
+   "located": true,
+   "verbatim": true,
+   "amountMatch": true,
+   "flags": [],
+   "model": "scaleway/qwen3.6-35b-a3b",
+   "status": "ai",
+   "reasons": [],
+   "disagreement": false,
+   "ruleId": "lease-asc840",
+   "ruleOverrode": false,
+   "recurrence": false,
+   "aiTreatment": "capitalise as asset and debt (pre-ASC 842)",
+   "treatment": "capitalise as asset and debt (pre-ASC 842)",
+   "confidence": 0.95,
+   "classifyModel": "scaleway/qwen3.6-35b-a3b"
+  }
+ ],
+ "leaseRegime": "asc840",
+ "scenarios": [
+  {
+   "scenario": "reported",
+   "itemsApplied": 0,
+   "itemsNotApplied": [],
+   "nopatM": 4550,
+   "noaM": 25159.68,
+   "netDebtM": 7875.68,
+   "equityM": 17439,
+   "roic": 0.1808449074074074,
+   "roicNm": null,
+   "reportedRoic": 0.07414062179144934,
+   "wacc": 0.06910385628249993,
+   "economicEarningsM": 2811.3690891663123,
+   "tieOutDifferenceM": -155,
+   "tieOutOk": false,
+   "nopatCheckM": 0,
+   "blocking": [
+    "Revenue: 2 tags with different values",
+    "Operating income: no tag found (OperatingIncomeLoss)",
+    "Investments and long-term receivables (667.0 M$, us-gaap:LongTermInvestmentsAndReceivablesNet): operating or financing?",
+    "Postretirement benefit obligations other than pensions (512.0 M$, us-gaap:OtherPostretirementDefinedBenefitPlanLiabilitiesNoncurrent): operating or financing?",
+    "NOA and net debt + equity differ by −155.0 M$",
+    "Needs review: unusual tax rate"
+   ],
+   "checks": {
+    "pass": 14,
+    "warn": 3,
+    "fail": 3,
+    "total": 20,
+    "failed": [
+     {
+      "id": "bs.tieout",
+      "title": "NOA = net debt + equity",
+      "status": "fail",
+      "explanation": "Net operating assets (25,159.7 M$) and total capital (25,314.7 M$) differ by −155.0 M$, more than 0.5 M$. Lines not yet classified: Investments and long-term receivables (667.0 M$); Postretirement benefit obligations other than pensions (512.0 M$)."
+     },
+     {
+      "id": "src.proposals",
+      "title": "Every AI line proposal confirmed",
+      "status": "fail",
+      "explanation": "1 line proposal (0 by the AI) is still to confirm: ncl → operating."
+     },
+     {
+      "id": "yoy.jumps",
+      "title": "Large moves (over 50%)",
+      "status": "warn",
+      "explanation": "5 lines moved more than 50% from 2016 to 2017: Net income 4,846.0 → 1,698.0 M$ (−65.0%); Short-term investments 1,520.0 → 3,758.0 M$ (+147.2%); Current maturities of long-term debt 227.0 → 1,351.0 M$ (+495.2%); Other non-current assets 1,603.0 → 3,372.0 M$ (+110.4%) and 1 more. Not an error by itself: check it is a real change, not a different tag or scale."
+     },
+     {
+      "id": "tax.sanity",
+      "title": "Effective tax rate is plausible (0–50%)",
+      "status": "warn",
+      "explanation": "The effective rate is 75.4% because of a one-off tax item in the 10-K. Operating income is taxed at the statutory rate (35.0%) until the one-off item is taken out of tax."
+     },
+     {
+      "id": "tax.provisional",
+      "title": "Provisional tax line",
+      "status": "fail",
+      "explanation": "A provisional line of 2,788.3 M$ (5,204.0 − 35% × 6,902.0 = 2,788.3) is in use but not accepted: identify the one-off tax item or accept the line."
+     },
+     {
+      "id": "return.identity",
+      "title": "ROE = ROIC + spread × leverage − one-off / equity",
+      "status": "warn",
+      "explanation": "The DuPont ROE (9.9%) differs from net income / equity (9.7%) by 0.2%: NOA and net debt + equity differ by −155.0 M$."
+     }
+    ]
+   },
+   "roicOpen": [],
+   "pendingLineProposals": 1,
+   "assumptions": {
+    "taxRate": 0.35,
+    "leaseRate": 0.0507,
+    "operatingCashShare": 0.02
+   }
+  },
+  {
+   "scenario": "aiOnly",
+   "itemsApplied": 4,
+   "itemsNotApplied": [],
+   "nopatM": 5641.210400231616,
+   "noaM": 26026.29239526901,
+   "netDebtM": 8742.292395269014,
+   "equityM": 17439,
+   "roic": 0.21675044276598768,
+   "roicNm": null,
+   "reportedRoic": 0.07140303839419812,
+   "wacc": 0.06892537857027431,
+   "economicEarningsM": 3847.338344107048,
+   "tieOutDifferenceM": -155.00000000000364,
+   "tieOutOk": false,
+   "nopatCheckM": 0,
+   "blocking": [
+    "Revenue: 2 tags with different values",
+    "Operating income: no tag found (OperatingIncomeLoss)",
+    "Investments and long-term receivables (667.0 M$, us-gaap:LongTermInvestmentsAndReceivablesNet): operating or financing?",
+    "Postretirement benefit obligations other than pensions (512.0 M$, us-gaap:OtherPostretirementDefinedBenefitPlanLiabilitiesNoncurrent): operating or financing?",
+    "NOA and net debt + equity differ by −155.0 M$"
+   ],
+   "checks": {
+    "pass": 16,
+    "warn": 2,
+    "fail": 2,
+    "total": 20,
+    "failed": [
+     {
+      "id": "bs.tieout",
+      "title": "NOA = net debt + equity",
+      "status": "fail",
+      "explanation": "Net operating assets (26,026.3 M$) and total capital (26,181.3 M$) differ by −155.0 M$, more than 0.5 M$. Lines not yet classified: Investments and long-term receivables (667.0 M$); Postretirement benefit obligations other than pensions (512.0 M$)."
+     },
+     {
+      "id": "src.proposals",
+      "title": "Every AI line proposal confirmed",
+      "status": "fail",
+      "explanation": "1 line proposal (0 by the AI) is still to confirm: ncl → operating."
+     },
+     {
+      "id": "yoy.jumps",
+      "title": "Large moves (over 50%)",
+      "status": "warn",
+      "explanation": "5 lines moved more than 50% from 2016 to 2017: Net income 4,846.0 → 1,698.0 M$ (−65.0%); Short-term investments 1,520.0 → 3,758.0 M$ (+147.2%); Current maturities of long-term debt 227.0 → 1,351.0 M$ (+495.2%); Other non-current assets 1,603.0 → 3,372.0 M$ (+110.4%) and 1 more. Not an error by itself: check it is a real change, not a different tag or scale."
+     },
+     {
+      "id": "return.identity",
+      "title": "ROE = ROIC + spread × leverage − one-off / equity",
+      "status": "warn",
+      "explanation": "The DuPont ROE (9.9%) differs from net income / equity (9.7%) by 0.2%: NOA and net debt + equity differ by −155.0 M$."
+     }
+    ]
+   },
+   "roicOpen": [],
+   "pendingLineProposals": 1,
+   "assumptions": {
+    "taxRate": 0.20341929875398435,
+    "leaseRate": 0.08629164391043145,
+    "operatingCashShare": 0.02
+   }
+  },
+  {
+   "scenario": "rulesAll",
+   "itemsApplied": 4,
+   "itemsNotApplied": [],
+   "nopatM": 5641.210400231616,
+   "noaM": 26026.29239526901,
+   "netDebtM": 8742.292395269014,
+   "equityM": 17439,
+   "roic": 0.21675044276598768,
+   "roicNm": null,
+   "reportedRoic": 0.07140303839419812,
+   "wacc": 0.06892537857027431,
+   "economicEarningsM": 3847.338344107048,
+   "tieOutDifferenceM": -155.00000000000364,
+   "tieOutOk": false,
+   "nopatCheckM": 0,
+   "blocking": [
+    "Revenue: 2 tags with different values",
+    "Operating income: no tag found (OperatingIncomeLoss)",
+    "Investments and long-term receivables (667.0 M$, us-gaap:LongTermInvestmentsAndReceivablesNet): operating or financing?",
+    "Postretirement benefit obligations other than pensions (512.0 M$, us-gaap:OtherPostretirementDefinedBenefitPlanLiabilitiesNoncurrent): operating or financing?",
+    "NOA and net debt + equity differ by −155.0 M$"
+   ],
+   "checks": {
+    "pass": 16,
+    "warn": 2,
+    "fail": 2,
+    "total": 20,
+    "failed": [
+     {
+      "id": "bs.tieout",
+      "title": "NOA = net debt + equity",
+      "status": "fail",
+      "explanation": "Net operating assets (26,026.3 M$) and total capital (26,181.3 M$) differ by −155.0 M$, more than 0.5 M$. Lines not yet classified: Investments and long-term receivables (667.0 M$); Postretirement benefit obligations other than pensions (512.0 M$)."
+     },
+     {
+      "id": "src.proposals",
+      "title": "Every AI line proposal confirmed",
+      "status": "fail",
+      "explanation": "1 line proposal (0 by the AI) is still to confirm: ncl → operating."
+     },
+     {
+      "id": "yoy.jumps",
+      "title": "Large moves (over 50%)",
+      "status": "warn",
+      "explanation": "5 lines moved more than 50% from 2016 to 2017: Net income 4,846.0 → 1,698.0 M$ (−65.0%); Short-term investments 1,520.0 → 3,758.0 M$ (+147.2%); Current maturities of long-term debt 227.0 → 1,351.0 M$ (+495.2%); Other non-current assets 1,603.0 → 3,372.0 M$ (+110.4%) and 1 more. Not an error by itself: check it is a real change, not a different tag or scale."
+     },
+     {
+      "id": "return.identity",
+      "title": "ROE = ROIC + spread × leverage − one-off / equity",
+      "status": "warn",
+      "explanation": "The DuPont ROE (9.9%) differs from net income / equity (9.7%) by 0.2%: NOA and net debt + equity differ by −155.0 M$."
+     }
+    ]
+   },
+   "roicOpen": [],
+   "pendingLineProposals": 1,
+   "assumptions": {
+    "taxRate": 0.20341929875398435,
+    "leaseRate": 0.08629164391043145,
+    "operatingCashShare": 0.02
+   }
+  },
+  {
+   "scenario": "rulesQueueOut",
+   "itemsApplied": 2,
+   "itemsNotApplied": [],
+   "nopatM": 5635.634335322895,
+   "noaM": 26026.29239526901,
+   "netDebtM": 8742.292395269014,
+   "equityM": 17439,
+   "roic": 0.216536195387835,
+   "roicNm": null,
+   "reportedRoic": 0.07140303839419812,
+   "wacc": 0.06892537857027431,
+   "economicEarningsM": 3841.7622791983267,
+   "tieOutDifferenceM": -155.00000000000364,
+   "tieOutOk": false,
+   "nopatCheckM": 9.094947017729282e-13,
+   "blocking": [
+    "Revenue: 2 tags with different values",
+    "Operating income: no tag found (OperatingIncomeLoss)",
+    "Investments and long-term receivables (667.0 M$, us-gaap:LongTermInvestmentsAndReceivablesNet): operating or financing?",
+    "Postretirement benefit obligations other than pensions (512.0 M$, us-gaap:OtherPostretirementDefinedBenefitPlanLiabilitiesNoncurrent): operating or financing?",
+    "NOA and net debt + equity differ by −155.0 M$"
+   ],
+   "checks": {
+    "pass": 16,
+    "warn": 2,
+    "fail": 2,
+    "total": 20,
+    "failed": [
+     {
+      "id": "bs.tieout",
+      "title": "NOA = net debt + equity",
+      "status": "fail",
+      "explanation": "Net operating assets (26,026.3 M$) and total capital (26,181.3 M$) differ by −155.0 M$, more than 0.5 M$. Lines not yet classified: Investments and long-term receivables (667.0 M$); Postretirement benefit obligations other than pensions (512.0 M$)."
+     },
+     {
+      "id": "src.proposals",
+      "title": "Every AI line proposal confirmed",
+      "status": "fail",
+      "explanation": "1 line proposal (0 by the AI) is still to confirm: ncl → operating."
+     },
+     {
+      "id": "yoy.jumps",
+      "title": "Large moves (over 50%)",
+      "status": "warn",
+      "explanation": "5 lines moved more than 50% from 2016 to 2017: Net income 4,846.0 → 1,698.0 M$ (−65.0%); Short-term investments 1,520.0 → 3,758.0 M$ (+147.2%); Current maturities of long-term debt 227.0 → 1,351.0 M$ (+495.2%); Other non-current assets 1,603.0 → 3,372.0 M$ (+110.4%) and 1 more. Not an error by itself: check it is a real change, not a different tag or scale."
+     },
+     {
+      "id": "return.identity",
+      "title": "ROE = ROIC + spread × leverage − one-off / equity",
+      "status": "warn",
+      "explanation": "The DuPont ROE (9.9%) differs from net income / equity (9.7%) by 0.2%: NOA and net debt + equity differ by −155.0 M$."
+     }
+    ]
+   },
+   "roicOpen": [],
+   "pendingLineProposals": 1,
+   "assumptions": {
+    "taxRate": 0.20341929875398435,
+    "leaseRate": 0.08629164391043145,
+    "operatingCashShare": 0.02
+   }
+  }
+ ],
+ "peers": {
+  "status": "ok",
+  "proposed": 5,
+  "figures": 5,
+  "medianRoic": 0.07944919278556083
+ }
+}

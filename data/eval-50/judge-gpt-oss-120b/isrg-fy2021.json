@@ -1,0 +1,183 @@
+{
+ "name": "isrg-fy2021",
+ "judge": "scaleway/gpt-oss-120b",
+ "promptVersion": "judge.v1",
+ "records": {
+  "0001035267-22-000014:803:gain_loss_sale:17": {
+   "itemId": "0001035267-22-000014:803:gain_loss_sale:17",
+   "label": "Loss on investment in Broncus Holding Corporation",
+   "at": "2026-11-22T18:28:56.648Z",
+   "model": "scaleway/gpt-oss-120b",
+   "verdict": {
+    "genuineUnusual": "yes",
+    "classificationCorrect": "no",
+    "expectedTreatment": "no adjustment",
+    "rationale": "The loss on the Broncus investment is a non‑operating, non‑recurring gain/loss on an equity investment, which is a typical unusual item that analysts adjust when moving from reported to economic earnings. However, the loss is reported under “Interest and other income, net,” i.e., below operating income, so no adjustment to operating income is required; it is already excluded from EBIT. The assistant’s proposal to “reclassify (e.g. tax, not operating)” is not the appropriate treatment.",
+    "supportingQuote": "[b803 · p.72] In the fourth quarter of 2021, we recognized a loss on this investment of approximately $17 million.",
+    "blockId": "intuitive-surgical-2021-loss-broncus"
+   },
+   "quoteVerified": false,
+   "usage": {
+    "inputTokens": 2205,
+    "outputTokens": 1022,
+    "totalTokens": 3227
+   },
+   "seconds": 8,
+   "error": null
+  },
+  "0001035267-22-000014:804:gain_loss_sale:10": {
+   "itemId": "0001035267-22-000014:804:gain_loss_sale:10",
+   "label": "Gain on sale of investment in Bolder Surgical Holdings, Inc.",
+   "at": "2026-11-22T18:29:04.319Z",
+   "model": "scaleway/gpt-oss-120b",
+   "verdict": {
+    "genuineUnusual": "yes",
+    "classificationCorrect": "yes",
+    "expectedTreatment": "remove from operating income",
+    "rationale": "A gain on the sale of an equity investment is a non‑operating, non‑recurring item that should be excluded from operating income when calculating NOPAT.",
+    "supportingQuote": "[b804 · p.72] We held an equity investment in common shares of Bolder Surgical Holdings, Inc. (“Bolder”), which was reflected in our financial statements on a cost basis. During the fourth quarter of 2021, Hologic, Inc., a publicly traded company, completed its acquisition of Bolder. Under the terms of the acquisition agreement, we received cash on the date of closing and recognized a gain on this investment of approximately $10 million.",
+    "blockId": "b804 · p.72"
+   },
+   "quoteVerified": false,
+   "usage": {
+    "inputTokens": 2234,
+    "outputTokens": 893,
+    "totalTokens": 3127
+   },
+   "seconds": 6,
+   "error": null
+  },
+  "0001035267-22-000014:805:gain_loss_sale:11": {
+   "itemId": "0001035267-22-000014:805:gain_loss_sale:11",
+   "label": "Gain on sale of investment in Teladoc Health, Inc.",
+   "at": "2026-11-22T18:29:10.258Z",
+   "model": "scaleway/gpt-oss-120b",
+   "verdict": {
+    "genuineUnusual": "yes",
+    "classificationCorrect": "yes",
+    "expectedTreatment": "remove from operating income",
+    "rationale": "The $11 million gain on the sale of the Teladoc investment is a non‑operating, non‑recurring gain that analysts normally subtract from operating income when computing economic earnings.",
+    "supportingQuote": "In January 2021, we sold all of our shares in Teladoc and recognized a gain on this investments of approximately $11 million.",
+    "blockId": "b805 · p.72"
+   },
+   "quoteVerified": true,
+   "usage": {
+    "inputTokens": 2208,
+    "outputTokens": 614,
+    "totalTokens": 2822
+   },
+   "seconds": 5,
+   "error": null
+  },
+  "0001035267-22-000014:805:gain_loss_sale:7.5": {
+   "itemId": "0001035267-22-000014:805:gain_loss_sale:7.5",
+   "label": "Loss on settlement of derivative collar contract",
+   "at": "2026-11-22T18:29:14.863Z",
+   "model": "scaleway/gpt-oss-120b",
+   "verdict": {
+    "genuineUnusual": "yes",
+    "classificationCorrect": "yes",
+    "expectedTreatment": "no adjustment",
+    "rationale": "The $7.5 million loss on settlement of a derivative collar contract is recorded in Interest and other income, net (a non‑operating line). It is therefore a non‑recurring, non‑operating item that should be excluded from operating income when calculating NOPAT, but no further adjustment is needed because it is already outside operating income.",
+    "supportingQuote": "In January 2021, the Company sold all of its shares of Teladoc Health, Inc. (“Teladoc”), a publicly traded company, for $71.5 million and recognized a gain of $11.4 million, which was reflected in Interest and other income, net. This gain was offset by a $7.5 million loss recognized upon the settlement of a corresponding derivative collar contract.",
+    "blockId": "b1093"
+   },
+   "quoteVerified": true,
+   "usage": {
+    "inputTokens": 4692,
+    "outputTokens": 1294,
+    "totalTokens": 5986
+   },
+   "seconds": 10,
+   "error": null
+  },
+  "0001035267-22-000014:1133:operating_leases:862.6": {
+   "itemId": "0001035267-22-000014:1133:operating_leases:862.6",
+   "label": "Future minimum lease payments under non-cancelable operating leases",
+   "at": "2026-11-22T18:29:25.279Z",
+   "model": "scaleway/gpt-oss-120b",
+   "verdict": {
+    "genuineUnusual": "no",
+    "classificationCorrect": "yes",
+    "expectedTreatment": "already on balance sheet – no adjustment",
+    "rationale": "Future minimum lease payments for non‑cancellable operating leases are a standard recurring operating‑lease commitment that is already reflected on the balance sheet as right‑of‑use assets and lease liabilities under ASC 842. They are not a one‑off gain, loss, or other unusual item requiring adjustment to operating income.",
+    "supportingQuote": "[b1133 · p.103 · table] Total | $862.6",
+    "blockId": "intuitive-surgical-2021-lease-future-minimum-payments"
+   },
+   "quoteVerified": false,
+   "usage": {
+    "inputTokens": 2246,
+    "outputTokens": 514,
+    "totalTokens": 2760
+   },
+   "seconds": 4,
+   "error": null
+  },
+  "0001035267-22-000014:809:tax_item:13.6": {
+   "itemId": "0001035267-22-000014:809:tax_item:13.6",
+   "label": "One-time tax charge related to Ninth Circuit Court of Appeals opinion on share-based compensation",
+   "at": "2026-11-22T18:29:29.578Z",
+   "model": "scaleway/gpt-oss-120b",
+   "verdict": {
+    "genuineUnusual": "no",
+    "classificationCorrect": "no",
+    "expectedTreatment": "no adjustment",
+    "rationale": "The quoted text describes a deferred cash payment portion of the purchase consideration for the Schölly acquisition, not a one‑time tax charge. Therefore the item is not a tax‑related unusual expense that should be reviewed for NOPAT adjustments, and the proposed classification as a tax re‑classifying item is incorrect.",
+    "supportingQuote": "The total purchase consideration of $101.4 million consisted of an initial cash payment of $34.4 million and deferred cash payments totaling approximately $67.0 million, of which $13.6 million was deferred as of December 31, 2020.",
+    "blockId": "b1155 · p.105"
+   },
+   "quoteVerified": true,
+   "usage": {
+    "inputTokens": 2842,
+    "outputTokens": 874,
+    "totalTokens": 3716
+   },
+   "seconds": 6,
+   "error": null
+  },
+  "0001035267-22-000014:803:gain_loss_sale:8": {
+   "itemId": "0001035267-22-000014:803:gain_loss_sale:8",
+   "label": "Gain on conversion of preferred shares to common stock in Broncus Holding Corporation",
+   "at": "2026-11-22T18:29:35.753Z",
+   "model": "scaleway/gpt-oss-120b",
+   "verdict": {
+    "genuineUnusual": "no",
+    "classificationCorrect": "no",
+    "expectedTreatment": "no adjustment",
+    "rationale": "The quoted text describes a stock repurchase transaction that reduced common stock and additional paid‑in capital by $8 million and charged retained earnings. This is an equity‑financing activity, not a gain or loss from the sale of assets, restructuring, impairment, or other typical operating‑adjustment items. Consequently it is not a genuine unusual item that should be reviewed when converting reported earnings to economic earnings, and no adjustment to operating income is required.",
+    "supportingQuote": "The Company uses the par value method of accounting for its stock repurchases. As a result of share repurchase activities during the years ended December 31, 2021, 2020, and 2019, the Company reduced common stock and additional paid-in capital by an aggregate of zero, $8 million, and $15 million, respectively, and charged zero, $126 million, and $255 million, respectively, to retained earnings.",
+    "blockId": "b1201 · p.109"
+   },
+   "quoteVerified": true,
+   "usage": {
+    "inputTokens": 1877,
+    "outputTokens": 811,
+    "totalTokens": 2688
+   },
+   "seconds": 7,
+   "error": null
+  },
+  "0001035267-22-000014:809:tax_item:66.4": {
+   "itemId": "0001035267-22-000014:809:tax_item:66.4",
+   "label": "One-time tax benefit from re-measurement of Swiss deferred tax assets",
+   "at": "2026-11-22T18:29:42.463Z",
+   "model": "scaleway/gpt-oss-120b",
+   "verdict": {
+    "genuineUnusual": "yes",
+    "classificationCorrect": "yes",
+    "expectedTreatment": "reclassify (e.g. tax, not operating)",
+    "rationale": "The $66.4 million benefit is described as a one‑time tax benefit arising from a re‑measurement of Swiss deferred tax assets. It is a non‑recurring tax item that should be removed from operating income when calculating NOPAT.",
+    "supportingQuote": "The Company’s 2021 income tax expense included a one-time benefit of $66.4 million from re-measurement of its Swiss deferred tax assets resulting from the extension of the economic useful life of certain intangible assets.",
+    "blockId": "b1248 · p.115"
+   },
+   "quoteVerified": true,
+   "usage": {
+    "inputTokens": 3704,
+    "outputTokens": 812,
+    "totalTokens": 4516
+   },
+   "seconds": 6,
+   "error": null
+  }
+ }
+}

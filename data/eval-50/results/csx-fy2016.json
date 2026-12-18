@@ -1,0 +1,377 @@
+{
+ "name": "csx-fy2016",
+ "set": "test",
+ "attempts": 1,
+ "completed": true,
+ "failedStage": null,
+ "error": null,
+ "startedAt": "2026-11-22T15:48:15.194Z",
+ "seconds": 168,
+ "stepSeconds": {
+  "1": 0,
+  "2": 64.9,
+  "3": 63.8,
+  "6": 20.4,
+  "4-5-7": 19
+ },
+ "meter": {
+  "models": {
+   "scaleway/qwen3.6-35b-a3b": {
+    "calls": 9,
+    "rateLimited": 0,
+    "failed": 0,
+    "inputTokens": 107738,
+    "outputTokens": 26600
+   }
+  },
+  "sec": 73,
+  "fred": 1
+ },
+ "promptVersions": {
+  "extract": "extract.v5",
+  "classify": "classify.v2",
+  "mapline": "mapline.v2"
+ },
+ "chunks": [
+  {
+   "id": "k60-d8e5c848",
+   "status": "done",
+   "producedBy": "scaleway/qwen3.6-35b-a3b"
+  },
+  {
+   "id": "k60-d45d01b8",
+   "status": "done",
+   "producedBy": "scaleway/qwen3.6-35b-a3b"
+  }
+ ],
+ "chunkRetries": [],
+ "classifyErrors": [],
+ "maplineErrors": [],
+ "lineProposalsAi": 2,
+ "items": [
+  {
+   "id": "0000277948-17-000009:553:operating_leases:217",
+   "label": "Operating Leases - Net (See Note 7) (b)",
+   "category": "operating_leases",
+   "amountM": 217,
+   "located": true,
+   "verbatim": true,
+   "amountMatch": true,
+   "flags": [],
+   "model": "scaleway/qwen3.6-35b-a3b",
+   "status": "ai",
+   "reasons": [],
+   "disagreement": false,
+   "ruleId": "lease-asc840",
+   "ruleOverrode": false,
+   "recurrence": false,
+   "aiTreatment": "capitalise as asset and debt (pre-ASC 842)",
+   "treatment": "capitalise as asset and debt (pre-ASC 842)",
+   "confidence": 1,
+   "classifyModel": "scaleway/qwen3.6-35b-a3b"
+  },
+  {
+   "id": "0000277948-17-000009:574:other:28",
+   "label": "Personal injury reserve reduction",
+   "category": "other",
+   "amountM": 28,
+   "located": true,
+   "verbatim": true,
+   "amountMatch": true,
+   "flags": [],
+   "model": "scaleway/qwen3.6-35b-a3b",
+   "status": "to_decide",
+   "reasons": [
+    "disagreement",
+    "ambiguous_category"
+   ],
+   "disagreement": true,
+   "ruleId": null,
+   "ruleOverrode": false,
+   "recurrence": false,
+   "aiTreatment": "no adjustment",
+   "treatment": "no adjustment",
+   "confidence": 0.9,
+   "classifyModel": "scaleway/qwen3.6-35b-a3b"
+  },
+  {
+   "id": "0000277948-17-000009:1024:gain_loss_sale:115",
+   "label": "Gain on sale of operating property",
+   "category": "gain_loss_sale",
+   "amountM": 115,
+   "located": true,
+   "verbatim": true,
+   "amountMatch": true,
+   "flags": [],
+   "model": "scaleway/qwen3.6-35b-a3b",
+   "status": "ai",
+   "reasons": [],
+   "disagreement": false,
+   "ruleId": null,
+   "ruleOverrode": false,
+   "recurrence": false,
+   "aiTreatment": "remove from operating income",
+   "treatment": "remove from operating income",
+   "confidence": 0.9,
+   "classifyModel": "scaleway/qwen3.6-35b-a3b"
+  },
+  {
+   "id": "0000277948-17-000009:1185:other:115",
+   "label": "Debt repurchase expense",
+   "category": "other",
+   "amountM": 115,
+   "located": true,
+   "verbatim": true,
+   "amountMatch": true,
+   "flags": [],
+   "model": "scaleway/qwen3.6-35b-a3b",
+   "status": "to_decide",
+   "reasons": [
+    "disagreement",
+    "ambiguous_category"
+   ],
+   "disagreement": true,
+   "ruleId": null,
+   "ruleOverrode": false,
+   "recurrence": false,
+   "aiTreatment": "reclassify (e.g. tax, not operating)",
+   "treatment": "reclassify (e.g. tax, not operating)",
+   "confidence": 0.95,
+   "classifyModel": "scaleway/qwen3.6-35b-a3b"
+  },
+  {
+   "id": "0000277948-17-000009:1215:tax_item:10",
+   "label": "State income tax apportionment adjustment",
+   "category": "tax_item",
+   "amountM": 10,
+   "located": true,
+   "verbatim": true,
+   "amountMatch": true,
+   "flags": [],
+   "model": "scaleway/qwen3.6-35b-a3b",
+   "status": "ai",
+   "reasons": [],
+   "disagreement": false,
+   "ruleId": "tax-item",
+   "ruleOverrode": false,
+   "recurrence": false,
+   "aiTreatment": "reclassify (e.g. tax, not operating)",
+   "treatment": "reclassify (e.g. tax, not operating)",
+   "confidence": 0.9,
+   "classifyModel": "scaleway/qwen3.6-35b-a3b"
+  }
+ ],
+ "leaseRegime": "asc840",
+ "scenarios": [
+  {
+   "scenario": "reported",
+   "itemsApplied": 0,
+   "itemsNotApplied": [],
+   "nopatM": 2119.206858810653,
+   "noaM": 21348.38,
+   "netDebtM": 9654.38,
+   "equityM": 11694,
+   "roic": 0.09926780668184906,
+   "roicNm": null,
+   "reportedRoic": 0.09826571837828547,
+   "wacc": 0.0780884329729752,
+   "economicEarningsM": 452.1453180990486,
+   "tieOutDifferenceM": 3.637978807091713e-12,
+   "tieOutOk": true,
+   "nopatCheckM": 0,
+   "blocking": [],
+   "checks": {
+    "pass": 17,
+    "warn": 2,
+    "fail": 1,
+    "total": 20,
+    "failed": [
+     {
+      "id": "bs.tieout",
+      "title": "NOA = net debt + equity",
+      "status": "warn",
+      "explanation": "2016 ties out (difference 0.0 M$); the prior year, shown for comparison, differs by −941.0 M$ because Materials and Supplies (350.0 M$); Affiliates and Other Companies (591.0 M$) is not classified."
+     },
+     {
+      "id": "src.proposals",
+      "title": "Every AI line proposal confirmed",
+      "status": "fail",
+      "explanation": "2 line proposals (2 by the AI) are still to confirm: face_MaterialsSuppliesAndOther → operating; printed14 → operating."
+     },
+     {
+      "id": "yoy.jumps",
+      "title": "Large moves (over 50%)",
+      "status": "warn",
+      "explanation": "1 line moved more than 50% from 2015 to 2016: Other current liabilities 439.0 → 114.0 M$ (−74.0%). Not an error by itself: check it is a real change, not a different tag or scale."
+     }
+    ]
+   },
+   "roicOpen": [],
+   "pendingLineProposals": 2,
+   "assumptions": {
+    "taxRate": 0.3746807734403502,
+    "leaseRate": 0.0507,
+    "operatingCashShare": 0.02
+   }
+  },
+  {
+   "scenario": "aiOnly",
+   "itemsApplied": 5,
+   "itemsNotApplied": [],
+   "nopatM": 2210.1314312503523,
+   "noaM": 21752.619146200486,
+   "netDebtM": 10058.619146200484,
+   "equityM": 11694,
+   "roic": 0.10160300313244781,
+   "roicNm": null,
+   "reportedRoic": 0.09826571837828547,
+   "wacc": 0.07801235762082309,
+   "economicEarningsM": 513.1583272273965,
+   "tieOutDifferenceM": 0,
+   "tieOutOk": true,
+   "nopatCheckM": -4.547473508864641e-13,
+   "blocking": [],
+   "checks": {
+    "pass": 17,
+    "warn": 2,
+    "fail": 1,
+    "total": 20,
+    "failed": [
+     {
+      "id": "bs.tieout",
+      "title": "NOA = net debt + equity",
+      "status": "warn",
+      "explanation": "2016 ties out (difference 0.0 M$); the prior year, shown for comparison, differs by −941.0 M$ because Materials and Supplies (350.0 M$); Affiliates and Other Companies (591.0 M$) is not classified."
+     },
+     {
+      "id": "src.proposals",
+      "title": "Every AI line proposal confirmed",
+      "status": "fail",
+      "explanation": "2 line proposals (2 by the AI) are still to confirm: face_MaterialsSuppliesAndOther → operating; printed14 → operating."
+     },
+     {
+      "id": "yoy.jumps",
+      "title": "Large moves (over 50%)",
+      "status": "warn",
+      "explanation": "1 line moved more than 50% from 2015 to 2016: Other current liabilities 439.0 → 114.0 M$ (−74.0%). Not an error by itself: check it is a real change, not a different tag or scale."
+     }
+    ]
+   },
+   "roicOpen": [],
+   "pendingLineProposals": 2,
+   "assumptions": {
+    "taxRate": 0.3710324699014958,
+    "leaseRate": 0.0245,
+    "operatingCashShare": 0.02
+   }
+  },
+  {
+   "scenario": "rulesAll",
+   "itemsApplied": 5,
+   "itemsNotApplied": [],
+   "nopatM": 2210.1314312503523,
+   "noaM": 21752.619146200486,
+   "netDebtM": 10058.619146200484,
+   "equityM": 11694,
+   "roic": 0.10160300313244781,
+   "roicNm": null,
+   "reportedRoic": 0.09826571837828547,
+   "wacc": 0.07801235762082309,
+   "economicEarningsM": 513.1583272273965,
+   "tieOutDifferenceM": 0,
+   "tieOutOk": true,
+   "nopatCheckM": -4.547473508864641e-13,
+   "blocking": [],
+   "checks": {
+    "pass": 17,
+    "warn": 2,
+    "fail": 1,
+    "total": 20,
+    "failed": [
+     {
+      "id": "bs.tieout",
+      "title": "NOA = net debt + equity",
+      "status": "warn",
+      "explanation": "2016 ties out (difference 0.0 M$); the prior year, shown for comparison, differs by −941.0 M$ because Materials and Supplies (350.0 M$); Affiliates and Other Companies (591.0 M$) is not classified."
+     },
+     {
+      "id": "src.proposals",
+      "title": "Every AI line proposal confirmed",
+      "status": "fail",
+      "explanation": "2 line proposals (2 by the AI) are still to confirm: face_MaterialsSuppliesAndOther → operating; printed14 → operating."
+     },
+     {
+      "id": "yoy.jumps",
+      "title": "Large moves (over 50%)",
+      "status": "warn",
+      "explanation": "1 line moved more than 50% from 2015 to 2016: Other current liabilities 439.0 → 114.0 M$ (−74.0%). Not an error by itself: check it is a real change, not a different tag or scale."
+     }
+    ]
+   },
+   "roicOpen": [],
+   "pendingLineProposals": 2,
+   "assumptions": {
+    "taxRate": 0.3710324699014958,
+    "leaseRate": 0.0245,
+    "operatingCashShare": 0.02
+   }
+  },
+  {
+   "scenario": "rulesQueueOut",
+   "itemsApplied": 3,
+   "itemsNotApplied": [],
+   "nopatM": 2137.8001652890243,
+   "noaM": 21752.619146200486,
+   "netDebtM": 10058.619146200484,
+   "equityM": 11694,
+   "roic": 0.0982778281052391,
+   "roicNm": null,
+   "reportedRoic": 0.09826571837828547,
+   "wacc": 0.07801235762082309,
+   "economicEarningsM": 440.82706126606865,
+   "tieOutDifferenceM": 0,
+   "tieOutOk": true,
+   "nopatCheckM": 0,
+   "blocking": [],
+   "checks": {
+    "pass": 17,
+    "warn": 2,
+    "fail": 1,
+    "total": 20,
+    "failed": [
+     {
+      "id": "bs.tieout",
+      "title": "NOA = net debt + equity",
+      "status": "warn",
+      "explanation": "2016 ties out (difference 0.0 M$); the prior year, shown for comparison, differs by −941.0 M$ because Materials and Supplies (350.0 M$); Affiliates and Other Companies (591.0 M$) is not classified."
+     },
+     {
+      "id": "src.proposals",
+      "title": "Every AI line proposal confirmed",
+      "status": "fail",
+      "explanation": "2 line proposals (2 by the AI) are still to confirm: face_MaterialsSuppliesAndOther → operating; printed14 → operating."
+     },
+     {
+      "id": "yoy.jumps",
+      "title": "Large moves (over 50%)",
+      "status": "warn",
+      "explanation": "1 line moved more than 50% from 2015 to 2016: Other current liabilities 439.0 → 114.0 M$ (−74.0%). Not an error by itself: check it is a real change, not a different tag or scale."
+     }
+    ]
+   },
+   "roicOpen": [],
+   "pendingLineProposals": 2,
+   "assumptions": {
+    "taxRate": 0.3710324699014958,
+    "leaseRate": 0.0245,
+    "operatingCashShare": 0.02
+   }
+  }
+ ],
+ "peers": {
+  "status": "ok",
+  "proposed": 5,
+  "figures": 5,
+  "medianRoic": null
+ }
+}

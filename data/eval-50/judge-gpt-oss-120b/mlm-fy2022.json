@@ -1,0 +1,117 @@
+{
+ "name": "mlm-fy2022",
+ "judge": "scaleway/gpt-oss-120b",
+ "promptVersion": "judge.v1",
+ "records": {
+  "0000950170-23-004361:1159:gain_loss_sale:151.9": {
+   "itemId": "0000950170-23-004361:1159:gain_loss_sale:151.9",
+   "label": "Pretax gain on divestiture",
+   "at": "2026-11-22T18:37:14.731Z",
+   "model": "scaleway/gpt-oss-120b",
+   "verdict": {
+    "genuineUnusual": "yes",
+    "classificationCorrect": "yes",
+    "expectedTreatment": "remove from operating income",
+    "rationale": "The pretax gain on divestiture is a non‑recurring gain from the sale of a business segment and is reported in Other operating income, net. Such gains are typically excluded from operating income when computing NOPAT.",
+    "supportingQuote": "In April 2022, the Company divested its Colorado and Central Texas ready mixed concrete operations to Smyrna Ready Mix Concrete LLC. This transaction optimized the Company's aggregates-led portfolio and improved its ability to generate more attractive margins over the long term by reducing both business cyclicality and exposure to raw material cost inflation. The transaction resulted in a pretax gain of $151.9 million, which is included in Other operating income, net, on the Company's consolidated statement of earnings for the year ended December 31, 2022 and is inclusive of expenses incurred due to the divestiture.",
+    "blockId": "b1159 · p.—"
+   },
+   "quoteVerified": true,
+   "usage": {
+    "inputTokens": 3841,
+    "outputTokens": 846,
+    "totalTokens": 4687
+   },
+   "seconds": 4,
+   "error": null
+  },
+  "0000950170-23-004361:1242:tax_item:2.1": {
+   "itemId": "0000950170-23-004361:1242:tax_item:2.1",
+   "label": "Reversal of unrecognized tax benefits",
+   "at": "2026-11-22T18:37:18.732Z",
+   "model": "scaleway/gpt-oss-120b",
+   "verdict": {
+    "genuineUnusual": "yes",
+    "classificationCorrect": "yes",
+    "expectedTreatment": "reclassify (e.g. tax, not operating)",
+    "rationale": "The reversal of unrecognized tax benefits is a one‑off tax benefit that is not part of core operating performance and should be removed from operating income.",
+    "supportingQuote": "For the year ended December 31, 2022, $2.1 million was reversed into income upon the statute of limitations expiration for 2018.",
+    "blockId": "b1242 · p.—"
+   },
+   "quoteVerified": true,
+   "usage": {
+    "inputTokens": 3128,
+    "outputTokens": 713,
+    "totalTokens": 3841
+   },
+   "seconds": 5,
+   "error": null
+  },
+  "0000950170-23-004361:1254:other:4.6": {
+   "itemId": "0000950170-23-004361:1254:other:4.6",
+   "label": "Pension settlement charge",
+   "at": "2026-11-22T18:37:23.937Z",
+   "model": "scaleway/gpt-oss-120b",
+   "verdict": {
+    "genuineUnusual": "yes",
+    "classificationCorrect": "no",
+    "expectedTreatment": "no adjustment",
+    "rationale": "The settlement charge is a one‑time pension expense that is reported as part of net periodic benefit cost and, per the filing, is included in the line item \"Other nonoperating income, net\". Because it is already classified outside operating income, no re‑classification or add‑back is needed; the proposed treatment to reclassify it is unnecessary.",
+    "supportingQuote": "[b1255 · p.—] The components of net periodic benefit cost, other than service cost, are included in the line item Other nonoperating income, net, in the consolidated statements of earnings.",
+    "blockId": "b1255"
+   },
+   "quoteVerified": false,
+   "usage": {
+    "inputTokens": 6827,
+    "outputTokens": 1732,
+    "totalTokens": 8559
+   },
+   "seconds": 13,
+   "error": null
+  },
+  "0000950170-23-004361:1364:operating_leases:516.7": {
+   "itemId": "0000950170-23-004361:1364:operating_leases:516.7",
+   "label": "Total future operating lease payments",
+   "at": "2026-11-22T18:37:36.942Z",
+   "model": "scaleway/gpt-oss-120b",
+   "verdict": {
+    "genuineUnusual": "yes",
+    "classificationCorrect": "yes",
+    "expectedTreatment": "already on balance sheet – no adjustment",
+    "rationale": "The item is a disclosure of total future operating lease payments, which represents operating‑lease commitments. Such commitments are listed among the typical unusual items analysts review when converting reported earnings to economic earnings because they affect invested capital. The lease right‑of‑use assets and lease liabilities are already presented on the balance sheet under ASC 842, so no further adjustment to operating income is required.",
+    "supportingQuote": "Total lease payments | 516.7 | 257.1",
+    "blockId": "b1364 · p.— · table"
+   },
+   "quoteVerified": true,
+   "usage": {
+    "inputTokens": 2162,
+    "outputTokens": 1293,
+    "totalTokens": 3455
+   },
+   "seconds": 9,
+   "error": null
+  },
+  "0000950170-23-004361:1426:gain_loss_sale:12": {
+   "itemId": "0000950170-23-004361:1426:gain_loss_sale:12",
+   "label": "Pretax gain on debt repurchase",
+   "at": "2026-11-22T18:37:46.047Z",
+   "model": "scaleway/gpt-oss-120b",
+   "verdict": {
+    "genuineUnusual": "yes",
+    "classificationCorrect": "yes",
+    "expectedTreatment": "remove from operating income",
+    "rationale": "The $12.0 million pretax gain on debt repurchase is a non‑operating, non‑recurring gain that is disclosed in Other Nonoperating Income, Net. Such gains should be removed from operating income when calculating NOPAT.",
+    "supportingQuote": "[b1426 · p.—] Other nonoperating income, net, for the year ended December 31, 2022 included a $12.0 million pretax gain related to the repurchase of the Company's debt, $8.2 million of third-party railroad track maintenance expense and a $13.3 million increase in interest income compared with 2021 primarily related to the Company's restricted investments.",
+    "blockId": "b1426"
+   },
+   "quoteVerified": false,
+   "usage": {
+    "inputTokens": 10043,
+    "outputTokens": 690,
+    "totalTokens": 10733
+   },
+   "seconds": 6,
+   "error": null
+  }
+ }
+}

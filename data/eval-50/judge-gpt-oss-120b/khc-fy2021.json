@@ -1,0 +1,227 @@
+{
+ "name": "khc-fy2021",
+ "judge": "scaleway/gpt-oss-120b",
+ "promptVersion": "judge.v1",
+ "records": {
+  "0001637459-22-000018:426:operating_leases:748": {
+   "itemId": "0001637459-22-000018:426:operating_leases:748",
+   "label": "Operating leases",
+   "at": "2026-11-22T18:14:16.211Z",
+   "model": "scaleway/gpt-oss-120b",
+   "verdict": {
+    "genuineUnusual": "yes",
+    "classificationCorrect": "yes",
+    "expectedTreatment": "already on balance sheet – no adjustment",
+    "rationale": "Operating lease commitments are a recurring operating obligation that, under ASC 842 (effective for 2021), are already recorded on the balance sheet as right‑of‑use assets and lease liabilities. The MD&A table shows the total future minimum payments (748 million) but does not affect operating income directly, so no add‑back or removal from operating income is needed.",
+    "supportingQuote": "[b426 · p.33 · table] Operating leases(c) | 155 | 214 | 150 | 229 | 748",
+    "blockId": "b426 · p.33 · table"
+   },
+   "quoteVerified": false,
+   "usage": {
+    "inputTokens": 2592,
+    "outputTokens": 1084,
+    "totalTokens": 3676
+   },
+   "seconds": 10,
+   "error": null
+  },
+  "0001637459-22-000018:529:tax_item:235": {
+   "itemId": "0001637459-22-000018:529:tax_item:235",
+   "label": "Certain significant discrete income tax items",
+   "at": "2026-11-22T18:14:25.745Z",
+   "model": "scaleway/gpt-oss-120b",
+   "verdict": {
+    "genuineUnusual": "yes",
+    "classificationCorrect": "yes",
+    "expectedTreatment": "reclassify (e.g. tax, not operating)",
+    "rationale": "The item is a discrete, non‑recurring tax expense arising from a deferred tax revaluation, which is a classic example of a non‑operating tax adjustment that analysts typically remove when converting GAAP earnings to economic earnings.",
+    "supportingQuote": "[b529 · p.44] Certain significant discrete income tax items were an expense of $235 million in 2021 and a benefit of $81 million in 2020. The impact in 2021 relates to the revaluation of our deferred tax balances due to an increase in U.K. tax rates.",
+    "blockId": "b529 · p.44"
+   },
+   "quoteVerified": false,
+   "usage": {
+    "inputTokens": 3747,
+    "outputTokens": 694,
+    "totalTokens": 4441
+   },
+   "seconds": 6,
+   "error": null
+  },
+  "0001637459-22-000018:742:restructuring:84": {
+   "itemId": "0001637459-22-000018:742:restructuring:84",
+   "label": "Restructuring activities",
+   "at": "2026-11-22T18:14:31.536Z",
+   "model": "scaleway/gpt-oss-120b",
+   "verdict": {
+    "genuineUnusual": "yes",
+    "classificationCorrect": "yes",
+    "expectedTreatment": "add back to operating income",
+    "rationale": "Restructuring expenses are explicitly described as non‑recurring costs that impact operating income (they are allocated to Cost of Products Sold and SG&A). Analysts typically adjust for such items when converting reported earnings to economic earnings.",
+    "supportingQuote": "In 2021, restructuring activities resulted in expenses of $84 million and included $34 million of severance and employee benefit costs and $50 million of other implementation costs.",
+    "blockId": "b742 · p.66"
+   },
+   "quoteVerified": true,
+   "usage": {
+    "inputTokens": 1986,
+    "outputTokens": 519,
+    "totalTokens": 2505
+   },
+   "seconds": 5,
+   "error": null
+  },
+  "0001637459-22-000018:526:litigation:62": {
+   "itemId": "0001637459-22-000018:526:litigation:62",
+   "label": "Certain non-ordinary course legal and regulatory matters",
+   "at": "2026-11-22T18:14:36.577Z",
+   "model": "scaleway/gpt-oss-120b",
+   "verdict": {
+    "genuineUnusual": "yes",
+    "classificationCorrect": "yes",
+    "expectedTreatment": "add back to operating income",
+    "rationale": "The $62 million civil penalty is a litigation settlement recorded in SG&A, i.e., within operating expenses, and is a non‑recurring, non‑operating event that analysts typically add back when converting reported earnings to economic earnings.",
+    "supportingQuote": "Under the terms of the settlement, we, without admitting or denying the findings in the administrative order issued by the SEC, agreed to pay a civil penalty of $62 million and to cease and desist from violations of specified provisions of the federal securities laws and rules promulgated thereunder. We recorded an accrual for the full amount of the penalty in the second quarter of 2021, which was reflected in other current liabilities in our condensed consolidated balance sheet at June 26, 2021 and in SG&A in our condensed consolidated statements of income, and paid the penalty in the third quarter of 2021.",
+    "blockId": "b1084"
+   },
+   "quoteVerified": true,
+   "usage": {
+    "inputTokens": 2769,
+    "outputTokens": 928,
+    "totalTokens": 3697
+   },
+   "seconds": 8,
+   "error": null
+  },
+  "0001637459-22-000018:1132:other:636": {
+   "itemId": "0001637459-22-000018:1132:other:636",
+   "label": "Loss on debt extinguishment",
+   "at": "2026-11-22T18:14:44.359Z",
+   "model": "scaleway/gpt-oss-120b",
+   "verdict": {
+    "genuineUnusual": "yes",
+    "classificationCorrect": "no",
+    "expectedTreatment": "no adjustment",
+    "rationale": "The loss on extinguishment of debt is a non‑operating, non‑recurring financing charge that is already recorded within interest expense, i.e., below operating income. Therefore it does not need to be removed from operating income or re‑classified; it requires no adjustment for NOPAT or invested capital calculations.",
+    "supportingQuote": "Related to the 2021 Tender Offers, we recognized a loss on extinguishment of debt of $636 million within interest expense on the consolidated statement of income for the year ended December 25, 2021, which included a loss of $106 million in the first quarter of 2021 related to the Q1 2021 Tender Offer, a loss of $256 million in the second quarter of 2021 related to the Q2 2021 Tender Offers, and a loss of $274 million in the fourth quarter of 2021 related to the Q4 2021 Tender Offer.",
+    "blockId": "b1132 · p.104"
+   },
+   "quoteVerified": true,
+   "usage": {
+    "inputTokens": 9210,
+    "outputTokens": 989,
+    "totalTokens": 10199
+   },
+   "seconds": 10,
+   "error": null
+  },
+  "0001637459-22-000018:1185:operating_leases:696": {
+   "itemId": "0001637459-22-000018:1185:operating_leases:696",
+   "label": "Total future undiscounted lease payments",
+   "at": "2026-11-22T18:14:53.982Z",
+   "model": "scaleway/gpt-oss-120b",
+   "verdict": {
+    "genuineUnusual": "no",
+    "classificationCorrect": "yes",
+    "expectedTreatment": "already on balance sheet – no adjustment",
+    "rationale": "The disclosed total future undiscounted lease payments are a standard lease commitment disclosure. Under ASC 842 the related lease liabilities are already reflected on the balance sheet, and the lease expense is included in operating income. Therefore it is not a one‑off or unusual item that requires adjustment to NOPAT, and no re‑classification is needed.",
+    "supportingQuote": "[b1185 · p.109 · table] Total future undiscounted lease payments | 696 | 165",
+    "blockId": "b1185"
+   },
+   "quoteVerified": false,
+   "usage": {
+    "inputTokens": 2282,
+    "outputTokens": 626,
+    "totalTokens": 2908
+   },
+   "seconds": 5,
+   "error": null
+  },
+  "0001637459-22-000018:512:impairment:1634": {
+   "itemId": "0001637459-22-000018:512:impairment:1634",
+   "label": "Impairment losses",
+   "at": "2026-11-22T18:14:58.696Z",
+   "model": "scaleway/gpt-oss-120b",
+   "verdict": {
+    "genuineUnusual": "yes",
+    "classificationCorrect": "yes",
+    "expectedTreatment": "add back to operating income",
+    "rationale": "Impairment losses are non‑recurring charges that are excluded from Segment Adjusted EBITDA and are added back in the cash‑flow reconciliation, indicating they should be added back to operating income when converting reported earnings to economic earnings.",
+    "supportingQuote": "[b1203 · p.110 · table] Impairment losses | (1,634) | (3,413) | (1,899)",
+    "blockId": "b1203 · p.110 · table"
+   },
+   "quoteVerified": false,
+   "usage": {
+    "inputTokens": 4663,
+    "outputTokens": 750,
+    "totalTokens": 5413
+   },
+   "seconds": 6,
+   "error": null
+  },
+  "0001637459-22-000018:1203:acquisition_costs:11": {
+   "itemId": "0001637459-22-000018:1203:acquisition_costs:11",
+   "label": "Deal costs",
+   "at": "2026-11-22T18:15:04.416Z",
+   "model": "scaleway/gpt-oss-120b",
+   "verdict": {
+    "genuineUnusual": "yes",
+    "classificationCorrect": "yes",
+    "expectedTreatment": "add back to operating income",
+    "rationale": "Deal costs are acquisition‑related expenses that are non‑recurring and are shown as a separate deduction before operating income. Analysts typically add them back when converting reported earnings to economic earnings.",
+    "supportingQuote": "Deal costs | (11) | (8) | (19)",
+    "blockId": "b1203 · p.110 · table"
+   },
+   "quoteVerified": true,
+   "usage": {
+    "inputTokens": 3346,
+    "outputTokens": 894,
+    "totalTokens": 4240
+   },
+   "seconds": 7,
+   "error": null
+  },
+  "0001637459-22-000018:1203:other:4": {
+   "itemId": "0001637459-22-000018:1203:other:4",
+   "label": "Divestiture-related license income",
+   "at": "2026-11-22T18:15:11.390Z",
+   "model": "scaleway/gpt-oss-120b",
+   "verdict": {
+    "genuineUnusual": "yes",
+    "classificationCorrect": "yes",
+    "expectedTreatment": "remove from operating income",
+    "rationale": "Divestiture-related license income is a one‑time gain from the sale of licenses associated with a divestiture. The 10‑K explicitly states that such items are excluded from Segment Adjusted EBITDA, indicating they are non‑operating and non‑recurring. Therefore it should be removed from operating income when normalising earnings.",
+    "supportingQuote": "[b1203 · p.110 · table] Divestiture-related license income | 4 | — | —",
+    "blockId": "KraftHeinz-2021-DivestitureLicenseIncome"
+   },
+   "quoteVerified": false,
+   "usage": {
+    "inputTokens": 4656,
+    "outputTokens": 885,
+    "totalTokens": 5541
+   },
+   "seconds": 6,
+   "error": null
+  },
+  "0001637459-22-000018:527:gain_loss_sale:44": {
+   "itemId": "0001637459-22-000018:527:gain_loss_sale:44",
+   "label": "Losses/(gains) on sale of business",
+   "at": "2026-11-22T18:15:17.337Z",
+   "model": "scaleway/gpt-oss-120b",
+   "verdict": {
+    "genuineUnusual": "yes",
+    "classificationCorrect": "no",
+    "expectedTreatment": "no adjustment",
+    "rationale": "Loss/(gain) on sale of business is a classic non‑operating, non‑recurring item that analysts normally adjust when moving from GAAP earnings to economic earnings. The 10‑K places it in the “Other expense/(income)” line, which is reported below operating income, so it is already excluded from operating income. Therefore the proposal to “remove from operating income” is inappropriate; the correct treatment is to make no further adjustment.",
+    "supportingQuote": "[b1225 · p.112 · table] Loss/(gain) on sale of business(b) | (44) | 2 | (420)",
+    "blockId": "KraftHeinz-2021-LossOnSale"
+   },
+   "quoteVerified": false,
+   "usage": {
+    "inputTokens": 2954,
+    "outputTokens": 842,
+    "totalTokens": 3796
+   },
+   "seconds": 6,
+   "error": null
+  }
+ }
+}

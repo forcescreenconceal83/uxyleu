@@ -1,0 +1,954 @@
+{
+ "schema": "footnote.run.v1",
+ "exportedAt": "2026-10-25T13:08:22.951Z",
+ "filing": {
+  "ticker": "NVDA",
+  "cik": "1045810",
+  "accession": "0001045810-15-000036",
+  "doc": "nvda-2015x10k.htm",
+  "company": "NVIDIA CORP",
+  "fiscalYear": "FY2015"
+ },
+ "run": {
+  "chunkTokens": 60000,
+  "chunks": [
+   {
+    "id": "k60-b3957431",
+    "ranges": [
+     {
+      "start": 315,
+      "end": 469
+     },
+     {
+      "start": 554,
+      "end": 560
+     },
+     {
+      "start": 561,
+      "end": 658
+     },
+     {
+      "start": 658,
+      "end": 718
+     },
+     {
+      "start": 718,
+      "end": 726
+     },
+     {
+      "start": 726,
+      "end": 731
+     },
+     {
+      "start": 731,
+      "end": 743
+     },
+     {
+      "start": 743,
+      "end": 750
+     },
+     {
+      "start": 750,
+      "end": 768
+     },
+     {
+      "start": 768,
+      "end": 785
+     },
+     {
+      "start": 785,
+      "end": 806
+     },
+     {
+      "start": 806,
+      "end": 818
+     },
+     {
+      "start": 818,
+      "end": 840
+     },
+     {
+      "start": 840,
+      "end": 878
+     },
+     {
+      "start": 878,
+      "end": 909
+     },
+     {
+      "start": 909,
+      "end": 918
+     },
+     {
+      "start": 918,
+      "end": 923
+     },
+     {
+      "start": 923,
+      "end": 951
+     },
+     {
+      "start": 951,
+      "end": 956
+     }
+    ],
+    "sectionIds": [
+     "item-7",
+     "stmt-cash-flows",
+     "note-1",
+     "note-2",
+     "note-3",
+     "note-4",
+     "note-5",
+     "note-6",
+     "note-7",
+     "note-8",
+     "note-9",
+     "note-10",
+     "note-11",
+     "note-12",
+     "note-13",
+     "note-14",
+     "note-15",
+     "note-16",
+     "note-17"
+    ],
+    "estTokens": 47666,
+    "label": "MD&A, Cash flows … Note 17 (19 sections)",
+    "status": "done",
+    "attempt": 1,
+    "items": 6,
+    "usage": {
+     "inputTokens": 54739,
+     "outputTokens": 7822,
+     "totalTokens": 62561
+    },
+    "producedBy": "scaleway/qwen3.6-35b-a3b"
+   }
+  ],
+  "items": [
+   {
+    "id": "0001045810-15-000036:359:inventory_writedown:59.4",
+    "label": "Charges to cost of sales for inventory provisions",
+    "category": "inventory_writedown",
+    "amountAsPrinted": "$59.4 million",
+    "unit": "millions",
+    "amountM": 59.4,
+    "negative": false,
+    "conversion": "59.4 M$",
+    "sourceType": "sentence",
+    "quote": "Charges to cost of sales for inventory provisions totaled $59.4 million, $50.1 million and $89.9 million for fiscal years 2015, 2014 and 2013, unfavorably impacting our gross margin by 1.3%, 1.2% and 2.1%, respectively.",
+    "blockIndex": 359,
+    "sectionId": "item-7",
+    "sectionTitle": "MANAGEMENT’S DISCUSSION AND ANALYSIS OF FINANCIAL CONDITION AND RESULTS OF OPERATIONS",
+    "page": "29",
+    "confidence": 1,
+    "rationale": "Non-recurring inventory write-downs distort gross margin and operating income, requiring an add-back to normalize earnings.",
+    "summary": "Inventory provisions charged to cost of sales to write down inventory to the lower of cost or market value or to completely write off obsolete or excess inventory.",
+    "proposedAdjustment": "add back to operating income",
+    "effectOnNopat": "increase",
+    "effectOnInvestedCapital": "none",
+    "status": "ai",
+    "flags": [],
+    "alsoFound": [
+     {
+      "page": "34",
+      "sectionId": "item-7"
+     }
+    ],
+    "provider": "scaleway",
+    "model": "qwen3.6-35b-a3b",
+    "promptVersion": "extract.v4",
+    "chunkTokens": 60000
+   },
+   {
+    "id": "0001045810-15-000036:359:inventory_recovery:32.4",
+    "label": "Sales of inventory that was previously written-off or written-down",
+    "category": "inventory_recovery",
+    "amountAsPrinted": "$32.4 million",
+    "unit": "millions",
+    "amountM": 32.4,
+    "negative": false,
+    "conversion": "32.4 M$",
+    "sourceType": "sentence",
+    "quote": "Sales of inventory that was previously written-off or written-down totaled $32.4 million, $43.4 million and $53.7 million for fiscal years 2015, 2014 and 2013, favorably impacting our gross margin by 0.7%, 1.1% and 1.3%, respectively.",
+    "blockIndex": 359,
+    "sectionId": "item-7",
+    "sectionTitle": "MANAGEMENT’S DISCUSSION AND ANALYSIS OF FINANCIAL CONDITION AND RESULTS OF OPERATIONS",
+    "page": "29",
+    "confidence": 1,
+    "rationale": "Recovery from previously written-down inventory sales is a non-recurring gain that inflates operating income and must be removed.",
+    "summary": "Sales of inventory that was previously written-off or written-down, which favorably impacted gross margin.",
+    "proposedAdjustment": "remove from operating income",
+    "effectOnNopat": "decrease",
+    "effectOnInvestedCapital": "none",
+    "status": "ai",
+    "flags": [],
+    "alsoFound": [
+     {
+      "page": "34",
+      "sectionId": "item-7"
+     }
+    ],
+    "provider": "scaleway",
+    "model": "qwen3.6-35b-a3b",
+    "promptVersion": "extract.v4",
+    "chunkTokens": 60000
+   },
+   {
+    "id": "0001045810-15-000036:556:gain_loss_sale:16.549",
+    "label": "Net gain on sale and disposal of long-lived assets and investments",
+    "category": "gain_loss_sale",
+    "amountAsPrinted": "(16,549)",
+    "unit": "thousands",
+    "amountM": 16.549,
+    "negative": true,
+    "conversion": "16,549 thousand $ → 16.5 M$",
+    "sourceType": "table-row",
+    "quote": "Net gain on sale and disposal of long-lived assets and investments | (16,549) | (8,140) | —",
+    "blockIndex": 556,
+    "sectionId": "stmt-cash-flows",
+    "sectionTitle": "Consolidated Statements of Cash Flows",
+    "page": "51",
+    "confidence": 1,
+    "rationale": "Gains on asset and investment sales are non-operating and non-recurring, distorting core operating earnings.",
+    "summary": "Net gain recognized on the sale and disposal of long-lived assets and investments.",
+    "proposedAdjustment": "remove from operating income",
+    "effectOnNopat": "decrease",
+    "effectOnInvestedCapital": "none",
+    "status": "ai",
+    "flags": [],
+    "alsoFound": [],
+    "provider": "scaleway",
+    "model": "qwen3.6-35b-a3b",
+    "promptVersion": "extract.v4",
+    "chunkTokens": 60000
+   },
+   {
+    "id": "0001045810-15-000036:729:litigation:5.6",
+    "label": "Legal expenses for 3dfx litigation",
+    "category": "litigation",
+    "amountAsPrinted": "$5.6 million",
+    "unit": "millions",
+    "amountM": 5.6,
+    "negative": false,
+    "conversion": "5.6 M$",
+    "sourceType": "sentence",
+    "quote": "As a result, we paid $5.6 million in related legal expenses. The case concluded on February 5, 2015 and we reversed the $25.0 million liability for additional contingent consideration and reduced the goodwill related to our 3dfx acquisition by the same amount as of January 25, 2015.",
+    "blockIndex": 729,
+    "sectionId": "note-4",
+    "sectionTitle": "3dfx",
+    "page": "65",
+    "confidence": 0.9,
+    "rationale": "Legal settlement and litigation expenses are non-recurring charges that distort operating earnings.",
+    "summary": "Legal expenses paid related to the conclusion of the 3dfx bankruptcy litigation.",
+    "proposedAdjustment": "add back to operating income",
+    "effectOnNopat": "increase",
+    "effectOnInvestedCapital": "none",
+    "status": "ai",
+    "flags": [],
+    "alsoFound": [],
+    "provider": "scaleway",
+    "model": "qwen3.6-35b-a3b",
+    "promptVersion": "extract.v4",
+    "chunkTokens": 60000
+   },
+   {
+    "id": "0001045810-15-000036:849:operating_leases:241.311",
+    "label": "Operating leases (total)",
+    "modelLabel": "Operating leases",
+    "category": "operating_leases",
+    "amountAsPrinted": "$241,311",
+    "unit": "thousands",
+    "amountM": 241.311,
+    "negative": false,
+    "conversion": "241,311 thousand $ → 241.3 M$",
+    "sourceType": "table-row",
+    "quote": "Total | $241,311",
+    "blockIndex": 849,
+    "sectionId": "note-12",
+    "sectionTitle": "Commitments and Contingencies",
+    "page": "76",
+    "confidence": 1,
+    "rationale": "Operating lease commitments are off-balance-sheet obligations that should be capitalized to reflect true economic leverage and asset base.",
+    "summary": "Total future minimum payments under non-cancelable operating leases.",
+    "proposedAdjustment": "capitalise as asset and debt",
+    "effectOnNopat": "increase",
+    "effectOnInvestedCapital": "increase",
+    "status": "ai",
+    "flags": [
+     "label_missing"
+    ],
+    "alsoFound": [
+     {
+      "page": "40",
+      "sectionId": "item-7"
+     }
+    ],
+    "provider": "scaleway",
+    "model": "qwen3.6-35b-a3b",
+    "promptVersion": "extract.v4",
+    "chunkTokens": 60000
+   },
+   {
+    "id": "0001045810-15-000036:935:acquisition_costs:37.355",
+    "label": "Acquisition-related costs, net",
+    "category": "acquisition_costs",
+    "amountAsPrinted": "(37,355)",
+    "unit": "thousands",
+    "amountM": 37.355,
+    "negative": true,
+    "conversion": "37,355 thousand $ → 37.4 M$",
+    "sourceType": "table-row",
+    "quote": "Acquisition-related costs, net | (37,355) | (31,652) | (36,138)",
+    "blockIndex": 935,
+    "sectionId": "note-16",
+    "sectionTitle": "Segment Information",
+    "page": "84",
+    "confidence": 1,
+    "rationale": "Transaction and integration costs are non-recurring expenses that depress operating income and should be added back.",
+    "summary": "Non-recurring acquisition-related costs and benefits recorded in the All Other corporate category.",
+    "proposedAdjustment": "add back to operating income",
+    "effectOnNopat": "increase",
+    "effectOnInvestedCapital": "none",
+    "status": "ai",
+    "flags": [],
+    "alsoFound": [],
+    "provider": "scaleway",
+    "model": "qwen3.6-35b-a3b",
+    "promptVersion": "extract.v4",
+    "chunkTokens": 60000
+   }
+  ],
+  "journal": [
+   {
+    "id": "2026-10-21T19:28:29.742Z:0001045810-15-000036:849:operating_leases:241.311:explain",
+    "at": "2026-10-21T19:28:29.742Z",
+    "tool": "2-extract",
+    "itemId": "0001045810-15-000036:849:operating_leases:241.311",
+    "itemLabel": "Operating leases (total)",
+    "aiProposal": {
+     "amountAsPrinted": "$241,311",
+     "unit": "thousands",
+     "amountM": 241.311,
+     "quote": "Total | $241,311",
+     "page": "76",
+     "sectionId": "note-12",
+     "status": "ai",
+     "confidence": 1,
+     "flags": [
+      "label_missing"
+     ]
+    },
+    "decision": "explain",
+    "provider": "scaleway",
+    "model": "qwen3.6-35b-a3b",
+    "promptVersion": "extract.v4",
+    "chunkTokens": 60000,
+    "reason": null,
+    "newAmountM": null,
+    "explanation": {
+     "promptVersion": "explain.v2",
+     "status": "verified",
+     "verificationRate": 1,
+     "unsupported": [],
+     "cached": false,
+     "provider": "scaleway",
+     "model": "qwen3.6-35b-a3b"
+    }
+   },
+   {
+    "id": "2026-10-21T21:01:00.000Z:0001045810-15-000036:359:inventory_recovery:32.4:accept",
+    "at": "2026-10-21T21:01:00.000Z",
+    "tool": "2-extract",
+    "itemId": "0001045810-15-000036:359:inventory_recovery:32.4",
+    "itemLabel": "Sales of inventory that was previously written-off or written-down",
+    "aiProposal": {
+     "amountAsPrinted": "$32.4 million",
+     "unit": "millions",
+     "amountM": 32.4,
+     "quote": "Sales of inventory that was previously written-off or written-down totaled $32.4 million, $43.4 million and $53.7 million for fiscal years 2015, 2014 and 2013, favorably impacting our gross margin by 0.7%, 1.1% and 1.3%, respectively.",
+     "page": "29",
+     "sectionId": "item-7",
+     "status": "ai",
+     "confidence": 1,
+     "flags": []
+    },
+    "decision": "accept",
+    "provider": "scaleway",
+    "model": "qwen3.6-35b-a3b",
+    "promptVersion": "extract.v4",
+    "chunkTokens": 60000,
+    "reason": "Demo decision: matches the group's hand-checked reference set (lib/reference). Prepared for the presentation; review before relying on it.",
+    "newAmountM": null,
+    "previousStatus": "ai"
+   },
+   {
+    "id": "2026-10-21T21:02:00.000Z:0001045810-15-000036:359:inventory_writedown:59.4:accept",
+    "at": "2026-10-21T21:02:00.000Z",
+    "tool": "2-extract",
+    "itemId": "0001045810-15-000036:359:inventory_writedown:59.4",
+    "itemLabel": "Charges to cost of sales for inventory provisions",
+    "aiProposal": {
+     "amountAsPrinted": "$59.4 million",
+     "unit": "millions",
+     "amountM": 59.4,
+     "quote": "Charges to cost of sales for inventory provisions totaled $59.4 million, $50.1 million and $89.9 million for fiscal years 2015, 2014 and 2013, unfavorably impacting our gross margin by 1.3%, 1.2% and 2.1%, respectively.",
+     "page": "29",
+     "sectionId": "item-7",
+     "status": "ai",
+     "confidence": 1,
+     "flags": []
+    },
+    "decision": "accept",
+    "provider": "scaleway",
+    "model": "qwen3.6-35b-a3b",
+    "promptVersion": "extract.v4",
+    "chunkTokens": 60000,
+    "reason": "Demo decision: matches the group's hand-checked reference set (lib/reference). Prepared for the presentation; review before relying on it.",
+    "newAmountM": null,
+    "previousStatus": "ai"
+   },
+   {
+    "id": "2026-10-21T21:03:00.000Z:0001045810-15-000036:556:gain_loss_sale:16.549:accept",
+    "at": "2026-10-21T21:03:00.000Z",
+    "tool": "2-extract",
+    "itemId": "0001045810-15-000036:556:gain_loss_sale:16.549",
+    "itemLabel": "Net gain on sale and disposal of long-lived assets and investments",
+    "aiProposal": {
+     "amountAsPrinted": "(16,549)",
+     "unit": "thousands",
+     "amountM": 16.549,
+     "quote": "Net gain on sale and disposal of long-lived assets and investments | (16,549) | (8,140) | —",
+     "page": "51",
+     "sectionId": "stmt-cash-flows",
+     "status": "ai",
+     "confidence": 1,
+     "flags": []
+    },
+    "decision": "accept",
+    "provider": "scaleway",
+    "model": "qwen3.6-35b-a3b",
+    "promptVersion": "extract.v4",
+    "chunkTokens": 60000,
+    "reason": "Demo decision: matches the group's hand-checked reference set (lib/reference). Prepared for the presentation; review before relying on it.",
+    "newAmountM": null,
+    "previousStatus": "ai"
+   },
+   {
+    "id": "2026-10-21T21:04:00.000Z:0001045810-15-000036:935:acquisition_costs:37.355:accept",
+    "at": "2026-10-21T21:04:00.000Z",
+    "tool": "2-extract",
+    "itemId": "0001045810-15-000036:935:acquisition_costs:37.355",
+    "itemLabel": "Acquisition-related costs, net",
+    "aiProposal": {
+     "amountAsPrinted": "(37,355)",
+     "unit": "thousands",
+     "amountM": 37.355,
+     "quote": "Acquisition-related costs, net | (37,355) | (31,652) | (36,138)",
+     "page": "84",
+     "sectionId": "note-16",
+     "status": "ai",
+     "confidence": 1,
+     "flags": []
+    },
+    "decision": "accept",
+    "provider": "scaleway",
+    "model": "qwen3.6-35b-a3b",
+    "promptVersion": "extract.v4",
+    "chunkTokens": 60000,
+    "reason": "Demo decision: matches the group's hand-checked reference set (lib/reference). Prepared for the presentation; review before relying on it.",
+    "newAmountM": null,
+    "previousStatus": "ai"
+   },
+   {
+    "id": "2026-10-21T21:05:00.000Z:0001045810-15-000036:849:operating_leases:241.311:accept",
+    "at": "2026-10-21T21:05:00.000Z",
+    "tool": "2-extract",
+    "itemId": "0001045810-15-000036:849:operating_leases:241.311",
+    "itemLabel": "Operating leases (total)",
+    "aiProposal": {
+     "amountAsPrinted": "$241,311",
+     "unit": "thousands",
+     "amountM": 241.311,
+     "quote": "Total | $241,311",
+     "page": "76",
+     "sectionId": "note-12",
+     "status": "ai",
+     "confidence": 1,
+     "flags": [
+      "label_missing"
+     ]
+    },
+    "decision": "accept",
+    "provider": "scaleway",
+    "model": "qwen3.6-35b-a3b",
+    "promptVersion": "extract.v4",
+    "chunkTokens": 60000,
+    "reason": "Demo decision: matches the group's hand-checked reference set (lib/reference). Prepared for the presentation; review before relying on it.",
+    "newAmountM": null,
+    "previousStatus": "ai"
+   },
+   {
+    "id": "2026-10-25T16:00:01.000Z:0001045810-15-000036:359:inventory_recovery:32.4:3:modify",
+    "at": "2026-10-25T16:00:01.000Z",
+    "tool": "3-classify",
+    "itemId": "0001045810-15-000036:359:inventory_recovery:32.4",
+    "itemLabel": "Sales of inventory that was previously written-off or written-down",
+    "aiProposal": {
+     "amountAsPrinted": "$32.4 million",
+     "unit": "millions",
+     "amountM": 32.4,
+     "quote": "Sales of inventory that was previously written-off or written-down totaled $32.4 million, $43.4 million and $53.7 million for fiscal years 2015, 2014 and 2013, favorably impacting our gross margin by 0.7%, 1.1% and 1.3%, respectively.",
+     "page": "29",
+     "sectionId": "item-7",
+     "status": "validated",
+     "confidence": 1,
+     "flags": []
+    },
+    "decision": "modify",
+    "reason": "Validation decision — to be redone by the group",
+    "newAmountM": null,
+    "provider": "scaleway",
+    "model": "qwen3.6-35b-a3b",
+    "promptVersion": "classify.v1",
+    "chunkTokens": 0,
+    "classification": {
+     "proposed": {
+      "operating": "operating",
+      "recurring": "recurring",
+      "treatment": "no adjustment",
+      "confidence": 0.9,
+      "rule": null,
+      "ai": {
+       "operating": "operating",
+       "recurring": "recurring",
+       "treatment": "no adjustment"
+      }
+     },
+     "decided": {
+      "operating": "operating",
+      "recurring": "non-recurring",
+      "treatment": "remove from operating income"
+     }
+    }
+   },
+   {
+    "id": "2026-10-25T16:00:02.000Z:0001045810-15-000036:556:gain_loss_sale:16.549:3:accept",
+    "at": "2026-10-25T16:00:02.000Z",
+    "tool": "3-classify",
+    "itemId": "0001045810-15-000036:556:gain_loss_sale:16.549",
+    "itemLabel": "Net gain on sale and disposal of long-lived assets and investments",
+    "aiProposal": {
+     "amountAsPrinted": "(16,549)",
+     "unit": "thousands",
+     "amountM": 16.549,
+     "quote": "Net gain on sale and disposal of long-lived assets and investments | (16,549) | (8,140) | —",
+     "page": "51",
+     "sectionId": "stmt-cash-flows",
+     "status": "validated",
+     "confidence": 1,
+     "flags": []
+    },
+    "decision": "accept",
+    "reason": "Validation decision — to be redone by the group",
+    "newAmountM": null,
+    "provider": "scaleway",
+    "model": "qwen3.6-35b-a3b",
+    "promptVersion": "classify.v1",
+    "chunkTokens": 0,
+    "classification": {
+     "proposed": {
+      "operating": "non-operating",
+      "recurring": "non-recurring",
+      "treatment": "remove from operating income",
+      "confidence": 0.95,
+      "rule": null,
+      "ai": {
+       "operating": "non-operating",
+       "recurring": "non-recurring",
+       "treatment": "remove from operating income"
+      }
+     }
+    }
+   },
+   {
+    "id": "2026-10-25T16:00:04.000Z:0001045810-15-000036:849:operating_leases:241.311:3:accept",
+    "at": "2026-10-25T16:00:04.000Z",
+    "tool": "3-classify",
+    "itemId": "0001045810-15-000036:849:operating_leases:241.311",
+    "itemLabel": "Operating leases (total)",
+    "aiProposal": {
+     "amountAsPrinted": "$241,311",
+     "unit": "thousands",
+     "amountM": 241.311,
+     "quote": "Total | $241,311",
+     "page": "76",
+     "sectionId": "note-12",
+     "status": "validated",
+     "confidence": 1,
+     "flags": [
+      "label_missing"
+     ]
+    },
+    "decision": "accept",
+    "reason": "Validation decision — to be redone by the group",
+    "newAmountM": null,
+    "provider": "scaleway",
+    "model": "qwen3.6-35b-a3b",
+    "promptVersion": "classify.v1",
+    "chunkTokens": 0,
+    "classification": {
+     "proposed": {
+      "operating": "operating",
+      "recurring": "recurring",
+      "treatment": "capitalise as asset and debt (pre-ASC 842)",
+      "confidence": 1,
+      "rule": null,
+      "ai": {
+       "operating": "operating",
+       "recurring": "recurring",
+       "treatment": "capitalise as asset and debt (pre-ASC 842)"
+      }
+     }
+    }
+   },
+   {
+    "id": "2026-10-25T16:00:05.000Z:0001045810-15-000036:935:acquisition_costs:37.355:3:accept",
+    "at": "2026-10-25T16:00:05.000Z",
+    "tool": "3-classify",
+    "itemId": "0001045810-15-000036:935:acquisition_costs:37.355",
+    "itemLabel": "Acquisition-related costs, net",
+    "aiProposal": {
+     "amountAsPrinted": "(37,355)",
+     "unit": "thousands",
+     "amountM": 37.355,
+     "quote": "Acquisition-related costs, net | (37,355) | (31,652) | (36,138)",
+     "page": "84",
+     "sectionId": "note-16",
+     "status": "validated",
+     "confidence": 1,
+     "flags": []
+    },
+    "decision": "accept",
+    "reason": "Validation decision — to be redone by the group",
+    "newAmountM": null,
+    "provider": "scaleway",
+    "model": "qwen3.6-35b-a3b",
+    "promptVersion": "classify.v1",
+    "chunkTokens": 0,
+    "classification": {
+     "proposed": {
+      "operating": "non-operating",
+      "recurring": "non-recurring",
+      "treatment": "add back to operating income",
+      "confidence": 0.9,
+      "rule": null,
+      "ai": {
+       "operating": "non-operating",
+       "recurring": "non-recurring",
+       "treatment": "add back to operating income"
+      }
+     }
+    }
+   }
+  ],
+  "usage": {
+   "inputTokens": 54739,
+   "outputTokens": 7822,
+   "totalTokens": 62561
+  },
+  "promptVersion": "extract.v4",
+  "newSinceLastRun": [],
+  "dropped": [],
+  "filing": {
+   "ticker": "NVDA",
+   "cik": "1045810",
+   "accession": "0001045810-15-000036",
+   "doc": "nvda-2015x10k.htm",
+   "company": "NVIDIA CORP",
+   "fiscalYear": "FY2015"
+  },
+  "explanations": {
+   "0001045810-15-000036:849:operating_leases:241.311": {
+    "whatHappened": "NVIDIA CORP entered into non-cancelable operating leases for its Santa Clara headquarters complex (eight buildings), other domestic and international office facilities, and certain software licensing arrangements. These leases extend through fiscal year 2025.",
+    "howReported": "The $241,311 thousand represents the total undiscounted future minimum lease payments under non-cancelable operating leases as of January 25, 2015. It is disclosed in the Lease Obligations table in Note 12. The actual cash outflow is recognized as rent expense on the income statement, which was $47.3 million for FY2015. No asset or liability is recorded on the balance sheet for these operating leases.",
+    "whyItDistorts": "The $241,311 thousand is a forward-looking commitment table, not a recognized balance sheet amount. Because these long-term lease obligations are kept off the balance sheet, they do not reflect the company's true invested capital or its actual financing structure. The annual rent expense of $47.3 million also understates the economic cost of these multi-year commitments, distorting profitability and return-on-capital metrics.",
+    "proposedAdjustment": "capitalise as asset and debt",
+    "effectOnNopat": "none",
+    "effectOnInvestedCapital": "increase",
+    "adjustmentReason": "To recognize the economic reality of long-term lease commitments by recording the leased assets and corresponding lease liabilities on the balance sheet, ensuring invested capital reflects all sources of long-term funding.",
+    "analystChecks": [
+     "Verify that the $241,311 thousand is an undiscounted total of future payments rather than a present value or balance sheet liability.",
+     "Confirm that no right-of-use assets or lease liabilities are recorded on the balance sheet for these operating leases.",
+     "Check how the software licensing arrangements included in the operating lease total are treated in the financial statements."
+    ],
+    "evidence": [
+     {
+      "supports": "whatHappened",
+      "quote": "Our headquarters complex is located in Santa Clara, California and includes eight buildings that are leased properties.",
+      "verified": true,
+      "blockIndex": 846,
+      "page": "76",
+      "sectionId": "note-12",
+      "corrected": true
+     },
+     {
+      "supports": "howReported",
+      "quote": "Total | $241,311",
+      "verified": true,
+      "blockIndex": 849,
+      "page": "76",
+      "sectionId": "note-12",
+      "corrected": true
+     },
+     {
+      "supports": "whyItDistorts",
+      "quote": "In addition to the commitment of our headquarters, we have other domestic and international office facilities under operating leases expiring through fiscal year 2025.",
+      "verified": true,
+      "blockIndex": 847,
+      "page": "76",
+      "sectionId": "note-12",
+      "corrected": true
+     }
+    ],
+    "status": "verified",
+    "unsupported": [],
+    "uncited": [
+     "proposedAdjustment",
+     "analystChecks"
+    ],
+    "ungrounded": [],
+    "verificationRate": 1,
+    "itemId": "0001045810-15-000036:849:operating_leases:241.311",
+    "accession": "0001045810-15-000036",
+    "promptVersion": "explain.v2",
+    "provider": "scaleway",
+    "model": "qwen3.6-35b-a3b",
+    "usage": {
+     "inputTokens": 3716,
+     "outputTokens": 5794,
+     "totalTokens": 9510
+    },
+    "contextTokens": 2787,
+    "computedAt": "2026-10-21T19:28:29.722Z"
+   }
+  },
+  "classifications": {
+   "0001045810-15-000036:359:inventory_writedown:59.4": {
+    "itemId": "0001045810-15-000036:359:inventory_writedown:59.4",
+    "operating": "operating",
+    "recurring": "recurring",
+    "treatment": "no adjustment",
+    "ai": {
+     "operating": "operating",
+     "recurring": "recurring",
+     "treatment": "no adjustment"
+    },
+    "rule": null,
+    "effectOnNopat": "none",
+    "effectOnInvestedCapital": "none",
+    "confidence": 0.9,
+    "rationale": "The charges represent routine inventory write-downs for excess GPU and Tegra products driven by standard demand forecasting and product transitions, occurring consistently across fiscal years 2013–2015.",
+    "supportingQuote": "Charges to cost of sales for inventory provisions totaled $59.4 million, $50.1 million and $89.9 million for fiscal years 2015, 2014 and 2013, unfavorably impacting our gross margin by 1.3%, 1.2% and 2.1%, respectively.",
+    "quoteVerified": true,
+    "blockIndex": 359,
+    "page": "29",
+    "sectionId": "item-7",
+    "flags": [
+     "block_id_corrected"
+    ],
+    "amountM": 59.4,
+    "provider": "scaleway",
+    "model": "qwen3.6-35b-a3b",
+    "promptVersion": "classify.v1",
+    "usage": {
+     "inputTokens": 5552,
+     "outputTokens": 2577,
+     "totalTokens": 8129
+    },
+    "contextTokens": 5966,
+    "computedAt": "2026-10-25T12:39:03.077Z"
+   },
+   "0001045810-15-000036:359:inventory_recovery:32.4": {
+    "itemId": "0001045810-15-000036:359:inventory_recovery:32.4",
+    "operating": "operating",
+    "recurring": "recurring",
+    "treatment": "no adjustment",
+    "ai": {
+     "operating": "operating",
+     "recurring": "recurring",
+     "treatment": "no adjustment"
+    },
+    "rule": null,
+    "effectOnNopat": "none",
+    "effectOnInvestedCapital": "none",
+    "confidence": 0.9,
+    "rationale": "The item represents a standard recovery of previously written-down inventory that is integral to NVIDIA's core semiconductor business, occurs annually, and is already embedded in reported gross margin without distorting normalized operating performance.",
+    "supportingQuote": "Sales of inventory that was previously written-off or written-down totaled $32.4 million, $43.4 million and $53.7 million for fiscal years 2015, 2014 and 2013, favorably impacting our gross margin by 0.7%, 1.1% and 1.3%, respectively.",
+    "quoteVerified": true,
+    "blockIndex": 359,
+    "page": "29",
+    "sectionId": "item-7",
+    "flags": [
+     "block_id_corrected"
+    ],
+    "amountM": 32.4,
+    "provider": "scaleway",
+    "model": "qwen3.6-35b-a3b",
+    "promptVersion": "classify.v1",
+    "usage": {
+     "inputTokens": 5553,
+     "outputTokens": 2519,
+     "totalTokens": 8072
+    },
+    "contextTokens": 5966,
+    "computedAt": "2026-10-25T13:07:05.883Z"
+   },
+   "0001045810-15-000036:556:gain_loss_sale:16.549": {
+    "itemId": "0001045810-15-000036:556:gain_loss_sale:16.549",
+    "operating": "non-operating",
+    "recurring": "non-recurring",
+    "treatment": "remove from operating income",
+    "ai": {
+     "operating": "non-operating",
+     "recurring": "non-recurring",
+     "treatment": "remove from operating income"
+    },
+    "rule": null,
+    "effectOnNopat": "decrease",
+    "effectOnInvestedCapital": "none",
+    "confidence": 0.95,
+    "rationale": "The gain on the sale of long-lived assets and investments stems from non-core investing activities rather than NVIDIA's primary semiconductor business, making it a non-recurring item that must be removed from operating income to calculate NOPAT.",
+    "supportingQuote": "Net gain on sale and disposal of long-lived assets and investments | (16,549) | (8,140) | —",
+    "quoteVerified": true,
+    "blockIndex": 556,
+    "page": "51",
+    "sectionId": "stmt-cash-flows",
+    "flags": [
+     "block_id_corrected"
+    ],
+    "amountM": 16.549,
+    "provider": "scaleway",
+    "model": "qwen3.6-35b-a3b",
+    "promptVersion": "classify.v1",
+    "usage": {
+     "inputTokens": 2886,
+     "outputTokens": 1734,
+     "totalTokens": 4620
+    },
+    "contextTokens": 1164,
+    "computedAt": "2026-10-25T12:53:07.620Z"
+   },
+   "0001045810-15-000036:729:litigation:5.6": {
+    "itemId": "0001045810-15-000036:729:litigation:5.6",
+    "operating": "operating",
+    "recurring": "non-recurring",
+    "treatment": "add back to operating income",
+    "ai": {
+     "operating": "operating",
+     "recurring": "non-recurring",
+     "treatment": "add back to operating income"
+    },
+    "rule": null,
+    "effectOnNopat": "increase",
+    "effectOnInvestedCapital": "none",
+    "confidence": 0.9,
+    "rationale": "The $5.6 million represents a one-time legal expense incurred upon the conclusion of a decade-long lawsuit regarding the 3dfx acquisition, constituting a non-recurring charge that should be added back to operating income.",
+    "supportingQuote": "As a result, we paid $5.6 million in related legal expenses.",
+    "quoteVerified": true,
+    "blockIndex": 729,
+    "page": "65",
+    "sectionId": "note-4",
+    "flags": [
+     "block_id_corrected"
+    ],
+    "amountM": 5.6,
+    "provider": "scaleway",
+    "model": "qwen3.6-35b-a3b",
+    "promptVersion": "classify.v1",
+    "usage": {
+     "inputTokens": 1474,
+     "outputTokens": 2375,
+     "totalTokens": 3849
+    },
+    "contextTokens": 695,
+    "computedAt": "2026-10-25T12:53:19.596Z"
+   },
+   "0001045810-15-000036:849:operating_leases:241.311": {
+    "itemId": "0001045810-15-000036:849:operating_leases:241.311",
+    "operating": "operating",
+    "recurring": "recurring",
+    "treatment": "capitalise as asset and debt (pre-ASC 842)",
+    "ai": {
+     "operating": "operating",
+     "recurring": "recurring",
+     "treatment": "capitalise as asset and debt (pre-ASC 842)"
+    },
+    "rule": {
+     "id": "lease-asc840",
+     "reason": "Lease rule: Pre-ASC 842 (year from 2014-01-26); no lease assets on the balance sheet. Operating leases are off the balance sheet, so the commitments are capitalised.",
+     "overrode": false
+    },
+    "effectOnNopat": "increase",
+    "effectOnInvestedCapital": "increase",
+    "confidence": 1,
+    "rationale": "The text identifies the amount as future minimum payments for non-cancelable operating leases that were off-balance sheet in FY2015, necessitating capitalization to calculate invested capital and adjust operating income.",
+    "supportingQuote": "Total | $241,311",
+    "quoteVerified": true,
+    "blockIndex": 849,
+    "page": "76",
+    "sectionId": "note-12",
+    "flags": [
+     "line_tag_removed"
+    ],
+    "amountM": 241.311,
+    "provider": "scaleway",
+    "model": "qwen3.6-35b-a3b",
+    "promptVersion": "classify.v1",
+    "usage": {
+     "inputTokens": 3778,
+     "outputTokens": 3175,
+     "totalTokens": 6953
+    },
+    "contextTokens": 2787,
+    "computedAt": "2026-10-25T12:53:39.192Z"
+   },
+   "0001045810-15-000036:935:acquisition_costs:37.355": {
+    "itemId": "0001045810-15-000036:935:acquisition_costs:37.355",
+    "operating": "non-operating",
+    "recurring": "non-recurring",
+    "treatment": "add back to operating income",
+    "ai": {
+     "operating": "non-operating",
+     "recurring": "non-recurring",
+     "treatment": "add back to operating income"
+    },
+    "rule": null,
+    "effectOnNopat": "increase",
+    "effectOnInvestedCapital": "none",
+    "confidence": 0.9,
+    "rationale": "The filing explicitly categorizes acquisition-related costs as enterprise-level, non-recurring charges that fall outside the core GPU and Tegra operating segments, warranting an add-back to operating income.",
+    "supportingQuote": "The revenue includes primarily patent licensing revenue and the expenses include corporate infrastructure and support costs, stock-based compensation costs, amortization of acquisition-related intangible assets, other acquisition-related costs, and other non-recurring charges and benefits that our CODM deems to be enterprise in nature.",
+    "quoteVerified": true,
+    "blockIndex": 929,
+    "page": "83",
+    "sectionId": "note-16",
+    "flags": [
+     "block_id_corrected"
+    ],
+    "amountM": 37.355,
+    "provider": "scaleway",
+    "model": "qwen3.6-35b-a3b",
+    "promptVersion": "classify.v1",
+    "usage": {
+     "inputTokens": 3606,
+     "outputTokens": 2341,
+     "totalTokens": 5947
+    },
+    "contextTokens": 2004,
+    "computedAt": "2026-10-25T12:31:56.960Z"
+   }
+  }
+ }
+}

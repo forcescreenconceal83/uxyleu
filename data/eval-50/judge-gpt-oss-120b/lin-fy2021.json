@@ -1,0 +1,161 @@
+{
+ "name": "lin-fy2021",
+ "judge": "scaleway/gpt-oss-120b",
+ "promptVersion": "judge.v1",
+ "records": {
+  "0001628280-22-004180:564:gain_loss_sale:52": {
+   "itemId": "0001628280-22-004180:564:gain_loss_sale:52",
+   "label": "Gain on deconsolidation of a joint venture in the APAC segment",
+   "at": "2026-11-22T18:36:36.390Z",
+   "model": "scaleway/gpt-oss-120b",
+   "verdict": {
+    "genuineUnusual": "yes",
+    "classificationCorrect": "yes",
+    "expectedTreatment": "remove from operating income",
+    "rationale": "The $52 million gain arises from the deconsolidation of a joint venture, a one‑time accounting event with no cash consideration. Such gains are non‑recurring and not part of core operations, so they should be subtracted from operating income when calculating economic earnings.",
+    "supportingQuote": "The deconsolidation resulted in a gain of $52 million recorded within cost reduction programs and other charges (see Note 3) related to the release of the CTA balance recorded within AOCI.",
+    "blockId": "b564"
+   },
+   "quoteVerified": true,
+   "usage": {
+    "inputTokens": 2024,
+    "outputTokens": 664,
+    "totalTokens": 2688
+   },
+   "seconds": 5,
+   "error": null
+  },
+  "0001628280-22-004180:567:restructuring:273": {
+   "itemId": "0001628280-22-004180:567:restructuring:273",
+   "label": "Cost reduction programs and other charges",
+   "at": "2026-11-22T18:36:41.636Z",
+   "model": "scaleway/gpt-oss-120b",
+   "verdict": {
+    "genuineUnusual": "yes",
+    "classificationCorrect": "yes",
+    "expectedTreatment": "add back to operating income",
+    "rationale": "The item is a restructuring charge (severance, other cost‑reduction, merger‑related) that is presented as a separate line within operating profit. Such non‑recurring expenses are typically added back to operating income when normalizing earnings.",
+    "supportingQuote": "[b567 · p.59] Cost reduction programs and other charges were $273 million, $506 million, and $567 million for the 12 months ended December 31, 2021, 2020, and 2019, respectively.",
+    "blockId": "b567 · p.59"
+   },
+   "quoteVerified": false,
+   "usage": {
+    "inputTokens": 4010,
+    "outputTokens": 659,
+    "totalTokens": 4669
+   },
+   "seconds": 4,
+   "error": null
+  },
+  "0001628280-22-004180:581:impairment:35": {
+   "itemId": "0001628280-22-004180:581:impairment:35",
+   "label": "Impairment charge related to a joint venture in the APAC segment",
+   "at": "2026-11-22T18:36:45.584Z",
+   "model": "scaleway/gpt-oss-120b",
+   "verdict": {
+    "genuineUnusual": "yes",
+    "classificationCorrect": "yes",
+    "expectedTreatment": "remove from operating income",
+    "rationale": "The impairment charge is a non‑recurring, non‑operating item that is disclosed as being shown within income from equity investments, i.e., outside operating profit. It should therefore be excluded from operating income when calculating NOPAT.",
+    "supportingQuote": "2021 also includes an impairment charge of $35 million ($35 million, after tax) related to a joint venture in the APAC segment. The charge is shown within income from equity investments in the consolidated statements of income.",
+    "blockId": "b581 · p.61"
+   },
+   "quoteVerified": true,
+   "usage": {
+    "inputTokens": 3011,
+    "outputTokens": 811,
+    "totalTokens": 3822
+   },
+   "seconds": 5,
+   "error": null
+  },
+  "0001628280-22-004180:600:operating_leases:931": {
+   "itemId": "0001628280-22-004180:600:operating_leases:931",
+   "label": "Total future undiscounted lease payments",
+   "at": "2026-11-22T18:36:50.757Z",
+   "model": "scaleway/gpt-oss-120b",
+   "verdict": {
+    "genuineUnusual": "no",
+    "classificationCorrect": "no",
+    "expectedTreatment": "no adjustment",
+    "rationale": "The disclosed total future undiscounted lease payments are a standard lease‑commitment disclosure, not a one‑off gain, loss, impairment, or other unusual item that would require adjustment to reported earnings. The amount is not recorded on the balance sheet (it is undiscounted), so the proposal that it is “already on balance sheet – no adjustment” is inaccurate. The appropriate treatment for NOPAT is to make no adjustment to operating income, while the present‑value lease liability already appears on the balance sheet for invested‑capital calculations.",
+    "supportingQuote": "Total future undiscounted lease payments | 931 | 221",
+    "blockId": "b600 · p.63 · table"
+   },
+   "quoteVerified": true,
+   "usage": {
+    "inputTokens": 1798,
+    "outputTokens": 1363,
+    "totalTokens": 3161
+   },
+   "seconds": 6,
+   "error": null
+  },
+  "0001628280-22-004180:616:tax_item:83": {
+   "itemId": "0001628280-22-004180:616:tax_item:83",
+   "label": "Deferred income tax charge related to a tax rate increase in the United Kingdom",
+   "at": "2026-11-22T18:36:56.591Z",
+   "model": "scaleway/gpt-oss-120b",
+   "verdict": {
+    "genuineUnusual": "yes",
+    "classificationCorrect": "yes",
+    "expectedTreatment": "reclassify (e.g. tax, not operating)",
+    "rationale": "The $83 million deferred income tax charge stems from a one‑time UK tax rate increase and is disclosed separately in the tax reconciliation, making it a non‑operating, non‑recurring item that analysts typically adjust out of operating earnings.",
+    "supportingQuote": "(c)2021 includes an $83 million deferred income tax charge related to a tax rate increase in the United Kingdom.",
+    "blockId": "b616 · p.64"
+   },
+   "quoteVerified": true,
+   "usage": {
+    "inputTokens": 4447,
+    "outputTokens": 676,
+    "totalTokens": 5123
+   },
+   "seconds": 7,
+   "error": null
+  },
+  "0001628280-22-004180:289:other:4": {
+   "itemId": "0001628280-22-004180:289:other:4",
+   "label": "Pension settlement charges",
+   "at": "2026-11-22T18:37:03.538Z",
+   "model": "scaleway/gpt-oss-120b",
+   "verdict": {
+    "genuineUnusual": "no",
+    "classificationCorrect": "no",
+    "expectedTreatment": "no adjustment",
+    "rationale": "The quoted line describes components of deferred tax assets (tax credits) and does not refer to a pension settlement charge. It is a routine tax balance‑sheet item, not a one‑off or unusual expense that should be adjusted when converting reported earnings to economic earnings. Consequently, the proposed classification as a non‑operating, recurring tax re‑classification is inappropriate; the item requires no adjustment to operating income.",
+    "supportingQuote": "[b630 · p.66] The deferred tax assets also include $92 million related to credits of which $5 million expire within 5 years, $83 million expire after 5 years, and $4 million have no expiration.",
+    "blockId": "b630 · p.66"
+   },
+   "quoteVerified": false,
+   "usage": {
+    "inputTokens": 4449,
+    "outputTokens": 1071,
+    "totalTokens": 5520
+   },
+   "seconds": 6,
+   "error": null
+  },
+  "0001628280-22-004180:884:other:1919": {
+   "itemId": "0001628280-22-004180:884:other:1919",
+   "label": "Purchase accounting impacts - Linde AG",
+   "at": "2026-11-22T18:37:09.709Z",
+   "model": "scaleway/gpt-oss-120b",
+   "verdict": {
+    "genuineUnusual": "yes",
+    "classificationCorrect": "yes",
+    "expectedTreatment": "add back to operating income",
+    "rationale": "Purchase accounting impacts are a non‑recurring charge arising from the Linde AG merger and are subtracted from reported segment operating profit. Analysts typically add back such acquisition‑related accounting adjustments when converting GAAP operating profit to economic operating profit.",
+    "supportingQuote": "[b884 · p.94 · table] Purchase accounting impacts - Linde AG | (1,919) | (1,969) | (1,952)",
+    "blockId": "Linde-2021-PurchaseAccountingImpacts"
+   },
+   "quoteVerified": false,
+   "usage": {
+    "inputTokens": 5583,
+    "outputTokens": 768,
+    "totalTokens": 6351
+   },
+   "seconds": 5,
+   "error": null
+  }
+ }
+}

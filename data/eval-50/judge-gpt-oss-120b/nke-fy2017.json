@@ -1,0 +1,51 @@
+{
+ "name": "nke-fy2017",
+ "judge": "scaleway/gpt-oss-120b",
+ "promptVersion": "judge.v1",
+ "records": {
+  "0000320187-17-000090:735:tax_item:3.2": {
+   "itemId": "0000320187-17-000090:735:tax_item:3.2",
+   "label": "Resolution of a U.S. tax matter",
+   "at": "2026-11-22T18:11:45.054Z",
+   "model": "scaleway/gpt-oss-120b",
+   "verdict": {
+    "genuineUnusual": "yes",
+    "classificationCorrect": "yes",
+    "expectedTreatment": "reclassify (e.g. tax, not operating)",
+    "rationale": "The line refers to a one‑time benefit from the resolution of a U.S. tax matter that lowered the effective tax rate. Such one‑off tax items are non‑recurring and belong outside operating income, so they should be re‑classified rather than added back to operating profit.",
+    "supportingQuote": "Resolution of a U.S. tax matter | -3.2% | —% | —%",
+    "blockId": "b735 · p.61 · table"
+   },
+   "quoteVerified": true,
+   "usage": {
+    "inputTokens": 3508,
+    "outputTokens": 998,
+    "totalTokens": 4506
+   },
+   "seconds": 13,
+   "error": null
+  },
+  "0000320187-17-000090:509:operating_leases:3905": {
+   "itemId": "0000320187-17-000090:509:operating_leases:3905",
+   "label": "Operating Leases",
+   "at": "2026-11-22T18:11:58.180Z",
+   "model": "scaleway/gpt-oss-120b",
+   "verdict": {
+    "genuineUnusual": "yes",
+    "classificationCorrect": "yes",
+    "expectedTreatment": "capitalise as asset and debt (pre-ASC 842)",
+    "rationale": "Operating lease commitments are an off‑balance‑sheet liability under pre‑ASC 842 that must be added back to operating income (rent expense) and capitalised as a right‑of‑use asset and corresponding lease liability for invested capital calculations. This is a non‑recurring, non‑core adjustment that analysts should review.",
+    "supportingQuote": "[b794 · p.66 · table] Operating leases | $537 | $509 | $438 | $399 | $350 | $1,672 | $3,905",
+    "blockId": "b794"
+   },
+   "quoteVerified": false,
+   "usage": {
+    "inputTokens": 1292,
+    "outputTokens": 648,
+    "totalTokens": 1940
+   },
+   "seconds": 11,
+   "error": null
+  }
+ }
+}

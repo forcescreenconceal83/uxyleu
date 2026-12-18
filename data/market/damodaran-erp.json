@@ -1,0 +1,398 @@
+{
+ "source": "Aswath Damodaran, Historical Implied Equity Risk Premiums for the S&P 500 (histimpl), NYU Stern",
+ "url": "https://pages.stern.nyu.edu/~adamodar/New_Home_Page/datafile/histimpl.html",
+ "retrieved": "2026-10-27",
+ "note": "Implied ERP (FCFE) at each year end, published in early January of the following year. T.Bond rate: the 10-year Treasury at the same date.",
+ "values": [
+  {
+   "year": 1961,
+   "asOf": "1961-12-31",
+   "erpFcfe": 0.0292,
+   "tbond": 0.0235
+  },
+  {
+   "year": 1962,
+   "asOf": "1962-12-31",
+   "erpFcfe": 0.0356,
+   "tbond": 0.0385
+  },
+  {
+   "year": 1963,
+   "asOf": "1963-12-31",
+   "erpFcfe": 0.0338,
+   "tbond": 0.0414
+  },
+  {
+   "year": 1964,
+   "asOf": "1964-12-31",
+   "erpFcfe": 0.0331,
+   "tbond": 0.0421
+  },
+  {
+   "year": 1965,
+   "asOf": "1965-12-31",
+   "erpFcfe": 0.0332,
+   "tbond": 0.0465
+  },
+  {
+   "year": 1966,
+   "asOf": "1966-12-31",
+   "erpFcfe": 0.0368,
+   "tbond": 0.0464
+  },
+  {
+   "year": 1967,
+   "asOf": "1967-12-31",
+   "erpFcfe": 0.032,
+   "tbond": 0.057
+  },
+  {
+   "year": 1968,
+   "asOf": "1968-12-31",
+   "erpFcfe": 0.03,
+   "tbond": 0.0616
+  },
+  {
+   "year": 1969,
+   "asOf": "1969-12-31",
+   "erpFcfe": 0.0374,
+   "tbond": 0.0788
+  },
+  {
+   "year": 1970,
+   "asOf": "1970-12-31",
+   "erpFcfe": 0.0341,
+   "tbond": 0.065
+  },
+  {
+   "year": 1971,
+   "asOf": "1971-12-31",
+   "erpFcfe": 0.0309,
+   "tbond": 0.0589
+  },
+  {
+   "year": 1972,
+   "asOf": "1972-12-31",
+   "erpFcfe": 0.0272,
+   "tbond": 0.0641
+  },
+  {
+   "year": 1973,
+   "asOf": "1973-12-31",
+   "erpFcfe": 0.043,
+   "tbond": 0.069
+  },
+  {
+   "year": 1974,
+   "asOf": "1974-12-31",
+   "erpFcfe": 0.0559,
+   "tbond": 0.074
+  },
+  {
+   "year": 1975,
+   "asOf": "1975-12-31",
+   "erpFcfe": 0.0413,
+   "tbond": 0.0776
+  },
+  {
+   "year": 1976,
+   "asOf": "1976-12-31",
+   "erpFcfe": 0.0455,
+   "tbond": 0.0681
+  },
+  {
+   "year": 1977,
+   "asOf": "1977-12-31",
+   "erpFcfe": 0.0592,
+   "tbond": 0.0778
+  },
+  {
+   "year": 1978,
+   "asOf": "1978-12-31",
+   "erpFcfe": 0.0572,
+   "tbond": 0.0915
+  },
+  {
+   "year": 1979,
+   "asOf": "1979-12-31",
+   "erpFcfe": 0.0645,
+   "tbond": 0.1033
+  },
+  {
+   "year": 1980,
+   "asOf": "1980-12-31",
+   "erpFcfe": 0.0503,
+   "tbond": 0.1243
+  },
+  {
+   "year": 1981,
+   "asOf": "1981-12-31",
+   "erpFcfe": 0.0573,
+   "tbond": 0.1398
+  },
+  {
+   "year": 1982,
+   "asOf": "1982-12-31",
+   "erpFcfe": 0.049,
+   "tbond": 0.1047
+  },
+  {
+   "year": 1983,
+   "asOf": "1983-12-31",
+   "erpFcfe": 0.0431,
+   "tbond": 0.118
+  },
+  {
+   "year": 1984,
+   "asOf": "1984-12-31",
+   "erpFcfe": 0.0511,
+   "tbond": 0.1151
+  },
+  {
+   "year": 1985,
+   "asOf": "1985-12-31",
+   "erpFcfe": 0.0384,
+   "tbond": 0.0899
+  },
+  {
+   "year": 1986,
+   "asOf": "1986-12-31",
+   "erpFcfe": 0.0358,
+   "tbond": 0.0722
+  },
+  {
+   "year": 1987,
+   "asOf": "1987-12-31",
+   "erpFcfe": 0.0399,
+   "tbond": 0.0886
+  },
+  {
+   "year": 1988,
+   "asOf": "1988-12-31",
+   "erpFcfe": 0.0377,
+   "tbond": 0.0914
+  },
+  {
+   "year": 1989,
+   "asOf": "1989-12-31",
+   "erpFcfe": 0.0351,
+   "tbond": 0.0793
+  },
+  {
+   "year": 1990,
+   "asOf": "1990-12-31",
+   "erpFcfe": 0.0389,
+   "tbond": 0.0807
+  },
+  {
+   "year": 1991,
+   "asOf": "1991-12-31",
+   "erpFcfe": 0.0348,
+   "tbond": 0.067
+  },
+  {
+   "year": 1992,
+   "asOf": "1992-12-31",
+   "erpFcfe": 0.0355,
+   "tbond": 0.0668
+  },
+  {
+   "year": 1993,
+   "asOf": "1993-12-31",
+   "erpFcfe": 0.0317,
+   "tbond": 0.0579
+  },
+  {
+   "year": 1994,
+   "asOf": "1994-12-31",
+   "erpFcfe": 0.0355,
+   "tbond": 0.0782
+  },
+  {
+   "year": 1995,
+   "asOf": "1995-12-31",
+   "erpFcfe": 0.0329,
+   "tbond": 0.0557
+  },
+  {
+   "year": 1996,
+   "asOf": "1996-12-31",
+   "erpFcfe": 0.032,
+   "tbond": 0.0641
+  },
+  {
+   "year": 1997,
+   "asOf": "1997-12-31",
+   "erpFcfe": 0.0273,
+   "tbond": 0.0574
+  },
+  {
+   "year": 1998,
+   "asOf": "1998-12-31",
+   "erpFcfe": 0.0226,
+   "tbond": 0.0465
+  },
+  {
+   "year": 1999,
+   "asOf": "1999-12-31",
+   "erpFcfe": 0.0205,
+   "tbond": 0.0644
+  },
+  {
+   "year": 2000,
+   "asOf": "2000-12-31",
+   "erpFcfe": 0.0287,
+   "tbond": 0.0511
+  },
+  {
+   "year": 2001,
+   "asOf": "2001-12-31",
+   "erpFcfe": 0.0362,
+   "tbond": 0.0505
+  },
+  {
+   "year": 2002,
+   "asOf": "2002-12-31",
+   "erpFcfe": 0.041,
+   "tbond": 0.0381
+  },
+  {
+   "year": 2003,
+   "asOf": "2003-12-31",
+   "erpFcfe": 0.0369,
+   "tbond": 0.0425
+  },
+  {
+   "year": 2004,
+   "asOf": "2004-12-31",
+   "erpFcfe": 0.0365,
+   "tbond": 0.0422
+  },
+  {
+   "year": 2005,
+   "asOf": "2005-12-31",
+   "erpFcfe": 0.0408,
+   "tbond": 0.0439
+  },
+  {
+   "year": 2006,
+   "asOf": "2006-12-31",
+   "erpFcfe": 0.0416,
+   "tbond": 0.047
+  },
+  {
+   "year": 2007,
+   "asOf": "2007-12-31",
+   "erpFcfe": 0.0437,
+   "tbond": 0.0402
+  },
+  {
+   "year": 2008,
+   "asOf": "2008-12-31",
+   "erpFcfe": 0.0643,
+   "tbond": 0.0221
+  },
+  {
+   "year": 2009,
+   "asOf": "2009-12-31",
+   "erpFcfe": 0.0436,
+   "tbond": 0.0384
+  },
+  {
+   "year": 2010,
+   "asOf": "2010-12-31",
+   "erpFcfe": 0.052,
+   "tbond": 0.0329
+  },
+  {
+   "year": 2011,
+   "asOf": "2011-12-31",
+   "erpFcfe": 0.0601,
+   "tbond": 0.0188
+  },
+  {
+   "year": 2012,
+   "asOf": "2012-12-31",
+   "erpFcfe": 0.0578,
+   "tbond": 0.0176
+  },
+  {
+   "year": 2013,
+   "asOf": "2013-12-31",
+   "erpFcfe": 0.0496,
+   "tbond": 0.0304
+  },
+  {
+   "year": 2014,
+   "asOf": "2014-12-31",
+   "erpFcfe": 0.0578,
+   "tbond": 0.0217
+  },
+  {
+   "year": 2015,
+   "asOf": "2015-12-31",
+   "erpFcfe": 0.0612,
+   "tbond": 0.0227
+  },
+  {
+   "year": 2016,
+   "asOf": "2016-12-31",
+   "erpFcfe": 0.0569,
+   "tbond": 0.0245
+  },
+  {
+   "year": 2017,
+   "asOf": "2017-12-31",
+   "erpFcfe": 0.0508,
+   "tbond": 0.0241
+  },
+  {
+   "year": 2018,
+   "asOf": "2018-12-31",
+   "erpFcfe": 0.0596,
+   "tbond": 0.0268
+  },
+  {
+   "year": 2019,
+   "asOf": "2019-12-31",
+   "erpFcfe": 0.052,
+   "tbond": 0.0192
+  },
+  {
+   "year": 2020,
+   "asOf": "2020-12-31",
+   "erpFcfe": 0.0472,
+   "tbond": 0.0093
+  },
+  {
+   "year": 2021,
+   "asOf": "2021-12-31",
+   "erpFcfe": 0.0424,
+   "tbond": 0.0151
+  },
+  {
+   "year": 2022,
+   "asOf": "2022-12-31",
+   "erpFcfe": 0.0594,
+   "tbond": 0.0388
+  },
+  {
+   "year": 2023,
+   "asOf": "2023-12-31",
+   "erpFcfe": 0.046,
+   "tbond": 0.0388
+  },
+  {
+   "year": 2024,
+   "asOf": "2024-12-31",
+   "erpFcfe": 0.0433,
+   "tbond": 0.0458
+  },
+  {
+   "year": 2025,
+   "asOf": "2025-12-31",
+   "erpFcfe": 0.0423,
+   "tbond": 0.0418
+  }
+ ]
+}

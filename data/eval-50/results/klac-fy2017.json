@@ -1,0 +1,385 @@
+{
+ "name": "klac-fy2017",
+ "set": "test",
+ "attempts": 1,
+ "completed": true,
+ "failedStage": null,
+ "error": null,
+ "startedAt": "2026-11-22T15:10:06.825Z",
+ "seconds": 146,
+ "stepSeconds": {
+  "1": 0,
+  "2": 61.8,
+  "3": 43.7,
+  "6": 31.5,
+  "4-5-7": 9.2
+ },
+ "meter": {
+  "models": {
+   "scaleway/qwen3.6-35b-a3b": {
+    "calls": 7,
+    "rateLimited": 0,
+    "failed": 0,
+    "inputTokens": 105189,
+    "outputTokens": 18597
+   }
+  },
+  "sec": 132,
+  "fred": 4
+ },
+ "promptVersions": {
+  "extract": "extract.v5",
+  "classify": "classify.v2",
+  "mapline": "mapline.v2"
+ },
+ "chunks": [
+  {
+   "id": "k60-d3f6e8d8",
+   "status": "done",
+   "producedBy": "scaleway/qwen3.6-35b-a3b"
+  },
+  {
+   "id": "k60-7f5a110a",
+   "status": "done",
+   "producedBy": "scaleway/qwen3.6-35b-a3b"
+  }
+ ],
+ "chunkRetries": [],
+ "classifyErrors": [],
+ "maplineErrors": [],
+ "lineProposalsAi": 1,
+ "items": [
+  {
+   "id": "0000319201-17-000034:562:impairment:0.358",
+   "label": "Asset impairment charges",
+   "category": "impairment",
+   "amountM": 0.358,
+   "located": true,
+   "verbatim": true,
+   "amountMatch": true,
+   "flags": [
+    "effect_conflict"
+   ],
+   "model": "scaleway/qwen3.6-35b-a3b",
+   "status": "to_decide",
+   "reasons": [
+    "disagreement",
+    "extraction_check"
+   ],
+   "disagreement": true,
+   "ruleId": null,
+   "ruleOverrode": false,
+   "recurrence": false,
+   "aiTreatment": "no adjustment",
+   "treatment": "no adjustment",
+   "confidence": 0.9,
+   "classifyModel": "scaleway/qwen3.6-35b-a3b"
+  },
+  {
+   "id": "0000319201-17-000034:562:gain_loss_sale:1.207",
+   "label": "Net gain on sales of marketable securities and other investments",
+   "category": "gain_loss_sale",
+   "amountM": 1.207,
+   "located": true,
+   "verbatim": true,
+   "amountMatch": true,
+   "flags": [],
+   "model": "scaleway/qwen3.6-35b-a3b",
+   "status": "to_decide",
+   "reasons": [
+    "disagreement"
+   ],
+   "disagreement": true,
+   "ruleId": null,
+   "ruleOverrode": false,
+   "recurrence": false,
+   "aiTreatment": "reclassify (e.g. tax, not operating)",
+   "treatment": "reclassify (e.g. tax, not operating)",
+   "confidence": 0.9,
+   "classifyModel": "scaleway/qwen3.6-35b-a3b"
+  },
+  {
+   "id": "0000319201-17-000034:627:tax_item:6.6",
+   "label": "Discrete tax benefit from stock-based compensation",
+   "category": "tax_item",
+   "amountM": 6.6,
+   "located": true,
+   "verbatim": true,
+   "amountMatch": true,
+   "flags": [],
+   "model": "scaleway/qwen3.6-35b-a3b",
+   "status": "ai",
+   "reasons": [],
+   "disagreement": false,
+   "ruleId": "tax-item",
+   "ruleOverrode": false,
+   "recurrence": false,
+   "aiTreatment": "reclassify (e.g. tax, not operating)",
+   "treatment": "reclassify (e.g. tax, not operating)",
+   "confidence": 0.95,
+   "classifyModel": "scaleway/qwen3.6-35b-a3b"
+  },
+  {
+   "id": "0000319201-17-000034:503:operating_leases:25.515",
+   "label": "Future minimum operating lease payments",
+   "category": "operating_leases",
+   "amountM": 25.515,
+   "located": true,
+   "verbatim": true,
+   "amountMatch": true,
+   "flags": [],
+   "model": "scaleway/qwen3.6-35b-a3b",
+   "status": "ai",
+   "reasons": [],
+   "disagreement": false,
+   "ruleId": "lease-asc840",
+   "ruleOverrode": false,
+   "recurrence": false,
+   "aiTreatment": "capitalise as asset and debt (pre-ASC 842)",
+   "treatment": "capitalise as asset and debt (pre-ASC 842)",
+   "confidence": 0.95,
+   "classifyModel": "scaleway/qwen3.6-35b-a3b"
+  }
+ ],
+ "leaseRegime": "asc840",
+ "scenarios": [
+  {
+   "scenario": "reported",
+   "itemsApplied": 0,
+   "itemsNotApplied": [],
+   "nopatM": 1007.0334334282837,
+   "noaM": 1309.7342800000001,
+   "netDebtM": -16.682719999999335,
+   "equityM": 1326.417,
+   "roic": 0.7688837719268398,
+   "roicNm": null,
+   "reportedRoic": 0.8098980275062919,
+   "wacc": null,
+   "economicEarningsM": null,
+   "tieOutDifferenceM": -4.547473508864641e-13,
+   "tieOutOk": true,
+   "nopatCheckM": 0,
+   "blocking": [
+    "Operating income: no tag found (OperatingIncomeLoss)"
+   ],
+   "checks": {
+    "pass": 17,
+    "warn": 1,
+    "fail": 2,
+    "total": 20,
+    "failed": [
+     {
+      "id": "bs.tieout",
+      "title": "NOA = net debt + equity",
+      "status": "warn",
+      "explanation": "2017 ties out (difference 0.0 M$); the prior year, shown for comparison, differs by −641.8 M$ because Deferred system profit (174.6 M$) is not classified."
+     },
+     {
+      "id": "src.proposals",
+      "title": "Every AI line proposal confirmed",
+      "status": "fail",
+      "explanation": "1 line proposal (1 by the AI) is still to confirm: face_DeferredSystemProfit → operating."
+     },
+     {
+      "id": "return.wacc",
+      "title": "Every cost-of-capital input is set",
+      "status": "fail",
+      "explanation": "Open in step 5: Needs choice: industry. WACC and economic earnings are not computed."
+     }
+    ]
+   },
+   "roicOpen": [
+    "Needs choice: industry"
+   ],
+   "pendingLineProposals": 1,
+   "assumptions": {
+    "taxRate": 0.21067193069484147,
+    "leaseRate": 0.0507,
+    "operatingCashShare": 0.02
+   }
+  },
+  {
+   "scenario": "aiOnly",
+   "itemsApplied": 4,
+   "itemsNotApplied": [],
+   "nopatM": 1004.171581964461,
+   "noaM": 1316.585225184393,
+   "netDebtM": -9.831774815606423,
+   "equityM": 1326.417,
+   "roic": 0.7627091378181179,
+   "roicNm": null,
+   "reportedRoic": 0.8098980275062919,
+   "wacc": null,
+   "economicEarningsM": null,
+   "tieOutDifferenceM": -4.547473508864641e-13,
+   "tieOutOk": true,
+   "nopatCheckM": 0,
+   "blocking": [
+    "Operating income: no tag found (OperatingIncomeLoss)"
+   ],
+   "checks": {
+    "pass": 16,
+    "warn": 2,
+    "fail": 2,
+    "total": 20,
+    "failed": [
+     {
+      "id": "bs.tieout",
+      "title": "NOA = net debt + equity",
+      "status": "warn",
+      "explanation": "2017 ties out (difference 0.0 M$); the prior year, shown for comparison, differs by −641.8 M$ because Deferred system profit (174.6 M$) is not classified."
+     },
+     {
+      "id": "signs.items",
+      "title": "Adjustments go the right way",
+      "status": "warn",
+      "explanation": "Asset impairment charges: the AI's direction on NOPAT differed from its adjustment (code's direction used)."
+     },
+     {
+      "id": "src.proposals",
+      "title": "Every AI line proposal confirmed",
+      "status": "fail",
+      "explanation": "1 line proposal (1 by the AI) is still to confirm: face_DeferredSystemProfit → operating."
+     },
+     {
+      "id": "return.wacc",
+      "title": "Every cost-of-capital input is set",
+      "status": "fail",
+      "explanation": "Open in step 5: Needs choice: industry. WACC and economic earnings are not computed."
+     }
+    ]
+   },
+   "roicOpen": [
+    "Needs choice: industry"
+   ],
+   "pendingLineProposals": 1,
+   "assumptions": {
+    "taxRate": 0.2162973494049841,
+    "leaseRate": 0.9798746314749402,
+    "operatingCashShare": 0.02
+   }
+  },
+  {
+   "scenario": "rulesAll",
+   "itemsApplied": 4,
+   "itemsNotApplied": [],
+   "nopatM": 1004.171581964461,
+   "noaM": 1316.585225184393,
+   "netDebtM": -9.831774815606423,
+   "equityM": 1326.417,
+   "roic": 0.7627091378181179,
+   "roicNm": null,
+   "reportedRoic": 0.8098980275062919,
+   "wacc": null,
+   "economicEarningsM": null,
+   "tieOutDifferenceM": -4.547473508864641e-13,
+   "tieOutOk": true,
+   "nopatCheckM": 0,
+   "blocking": [
+    "Operating income: no tag found (OperatingIncomeLoss)"
+   ],
+   "checks": {
+    "pass": 16,
+    "warn": 2,
+    "fail": 2,
+    "total": 20,
+    "failed": [
+     {
+      "id": "bs.tieout",
+      "title": "NOA = net debt + equity",
+      "status": "warn",
+      "explanation": "2017 ties out (difference 0.0 M$); the prior year, shown for comparison, differs by −641.8 M$ because Deferred system profit (174.6 M$) is not classified."
+     },
+     {
+      "id": "signs.items",
+      "title": "Adjustments go the right way",
+      "status": "warn",
+      "explanation": "Asset impairment charges: the AI's direction on NOPAT differed from its adjustment (code's direction used)."
+     },
+     {
+      "id": "src.proposals",
+      "title": "Every AI line proposal confirmed",
+      "status": "fail",
+      "explanation": "1 line proposal (1 by the AI) is still to confirm: face_DeferredSystemProfit → operating."
+     },
+     {
+      "id": "return.wacc",
+      "title": "Every cost-of-capital input is set",
+      "status": "fail",
+      "explanation": "Open in step 5: Needs choice: industry. WACC and economic earnings are not computed."
+     }
+    ]
+   },
+   "roicOpen": [
+    "Needs choice: industry"
+   ],
+   "pendingLineProposals": 1,
+   "assumptions": {
+    "taxRate": 0.2162973494049841,
+    "leaseRate": 0.9798746314749402,
+    "operatingCashShare": 0.02
+   }
+  },
+  {
+   "scenario": "rulesQueueOut",
+   "itemsApplied": 2,
+   "itemsNotApplied": [],
+   "nopatM": 1005.1175110637294,
+   "noaM": 1316.585225184393,
+   "netDebtM": -9.831774815606423,
+   "equityM": 1326.417,
+   "roic": 0.7634276094226704,
+   "roicNm": null,
+   "reportedRoic": 0.8098980275062919,
+   "wacc": null,
+   "economicEarningsM": null,
+   "tieOutDifferenceM": -4.547473508864641e-13,
+   "tieOutOk": true,
+   "nopatCheckM": 2.2737367544323206e-13,
+   "blocking": [
+    "Operating income: no tag found (OperatingIncomeLoss)"
+   ],
+   "checks": {
+    "pass": 17,
+    "warn": 1,
+    "fail": 2,
+    "total": 20,
+    "failed": [
+     {
+      "id": "bs.tieout",
+      "title": "NOA = net debt + equity",
+      "status": "warn",
+      "explanation": "2017 ties out (difference 0.0 M$); the prior year, shown for comparison, differs by −641.8 M$ because Deferred system profit (174.6 M$) is not classified."
+     },
+     {
+      "id": "src.proposals",
+      "title": "Every AI line proposal confirmed",
+      "status": "fail",
+      "explanation": "1 line proposal (1 by the AI) is still to confirm: face_DeferredSystemProfit → operating."
+     },
+     {
+      "id": "return.wacc",
+      "title": "Every cost-of-capital input is set",
+      "status": "fail",
+      "explanation": "Open in step 5: Needs choice: industry. WACC and economic earnings are not computed."
+     }
+    ]
+   },
+   "roicOpen": [
+    "Needs choice: industry"
+   ],
+   "pendingLineProposals": 1,
+   "assumptions": {
+    "taxRate": 0.2162973494049841,
+    "leaseRate": 0.9798746314749402,
+    "operatingCashShare": 0.02
+   }
+  }
+ ],
+ "peers": {
+  "status": "ok",
+  "proposed": 8,
+  "figures": 8,
+  "medianRoic": 0.12315695055306973
+ }
+}

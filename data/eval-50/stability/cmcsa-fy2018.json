@@ -1,0 +1,543 @@
+{
+ "name": "cmcsa-fy2018",
+ "set": "test",
+ "seconds": 162,
+ "meter": {
+  "models": {
+   "scaleway/qwen3.6-35b-a3b": {
+    "calls": 8,
+    "rateLimited": 0,
+    "failed": 0,
+    "inputTokens": 110985,
+    "outputTokens": 30401
+   }
+  },
+  "sec": 0,
+  "fred": 0
+ },
+ "strict": {
+  "first": 6,
+  "second": 6,
+  "both": 4,
+  "union": 8,
+  "share": 0.5
+ },
+ "loose": {
+  "first": 6,
+  "second": 6,
+  "both": 5,
+  "union": 7,
+  "share": 0.7142857142857143
+ },
+ "classification": {
+  "compared": 6,
+  "same": 4,
+  "sameAi": 4,
+  "sameTreatment": 6,
+  "changes": [
+   {
+    "label": "Sky transaction-related costs",
+    "first": "non-operating / non-recurring / add back to operating income",
+    "second": "operating / non-recurring / add back to operating income",
+    "firstAi": "non-operating / non-recurring / add back to operating income",
+    "secondAi": "operating / non-recurring / add back to operating income"
+   },
+   {
+    "label": "Income tax benefit related to Sky acquisition deferred tax liability reduction",
+    "first": "non-operating / recurring / reclassify (e.g. tax, not operating)",
+    "second": "non-operating / non-recurring / reclassify (e.g. tax, not operating)",
+    "firstAi": "non-operating / recurring / reclassify (e.g. tax, not operating)",
+    "secondAi": "non-operating / non-recurring / reclassify (e.g. tax, not operating)"
+   }
+  ]
+ },
+ "classifyErrors": [],
+ "chunks": [
+  {
+   "id": "k60-e2882590",
+   "status": "done",
+   "producedBy": "scaleway/qwen3.6-35b-a3b"
+  },
+  {
+   "id": "k60-0d0dc668",
+   "status": "done",
+   "producedBy": "scaleway/qwen3.6-35b-a3b"
+  }
+ ],
+ "chunkRetries": [],
+ "second": [
+  {
+   "id": "0001166691-19-000005:497:gain_loss_sale:341",
+   "label": "Other operating gains",
+   "category": "gain_loss_sale",
+   "amountAsPrinted": "(341)",
+   "unit": "millions",
+   "amountM": 341,
+   "negative": true,
+   "conversion": "341 M$",
+   "sourceType": "table-row",
+   "quote": "Other operating gains | 341 | 442 | —",
+   "blockIndex": 1066,
+   "sectionId": "note-2",
+   "sectionTitle": "Segment Information",
+   "page": "75",
+   "confidence": 0.95,
+   "rationale": "Non-recurring gains on asset dispositions distort core operating performance and should be excluded.",
+   "summary": "Gains recognized from the sale of a controlling interest in arena management businesses and a business in the Filmed Entertainment segment.",
+   "proposedAdjustment": "remove from operating income",
+   "effectOnNopat": "decrease",
+   "effectOnInvestedCapital": "none",
+   "status": "ai",
+   "flags": [],
+   "alsoFound": [
+    {
+     "page": null,
+     "sectionId": "item-7"
+    },
+    {
+     "page": "55",
+     "sectionId": "item-7"
+    },
+    {
+     "page": null,
+     "sectionId": "note-19"
+    }
+   ],
+   "provider": "scaleway",
+   "model": "qwen3.6-35b-a3b",
+   "promptVersion": "extract.v5",
+   "chunkTokens": 60000,
+   "sourceNote": "Note preferred: the same figure is also disclosed in MD&A p.—",
+   "modelSource": {
+    "quote": "Other operating gains | (341) | (442) | — | NM | NM",
+    "page": null,
+    "sectionId": "item-7"
+   }
+  },
+  {
+   "id": "0001166691-19-000005:831:acquisition_costs:355",
+   "label": "Sky transaction-related costs",
+   "category": "acquisition_costs",
+   "amountAsPrinted": "355",
+   "unit": "millions",
+   "amountM": 355,
+   "negative": false,
+   "conversion": "355 M$",
+   "sourceType": "table-row",
+   "quote": "Adjustment for Sky transaction-related costs | (355) | — | —",
+   "blockIndex": 1066,
+   "sectionId": "note-2",
+   "sectionTitle": "Segment Information",
+   "page": "75",
+   "confidence": 0.95,
+   "rationale": "Transaction and integration costs are non-recurring and should be added back to operating income.",
+   "summary": "Costs incurred in connection with the Sky acquisition, including U.K. share acquisition tax and investment banker fees.",
+   "proposedAdjustment": "add back to operating income",
+   "effectOnNopat": "increase",
+   "effectOnInvestedCapital": "none",
+   "status": "ai",
+   "flags": [],
+   "alsoFound": [
+    {
+     "page": "55",
+     "sectionId": "item-7"
+    },
+    {
+     "page": null,
+     "sectionId": "item-7"
+    }
+   ],
+   "provider": "scaleway",
+   "model": "qwen3.6-35b-a3b",
+   "promptVersion": "extract.v5",
+   "chunkTokens": 60000,
+   "sourceNote": "Note preferred: the same figure is also disclosed in MD&A p.55",
+   "modelSource": {
+    "quote": "Adjustment for Sky transaction-related costs | 355 | — | —",
+    "page": "55",
+    "sectionId": "item-7"
+   }
+  },
+  {
+   "id": "0001166691-19-000005:831:litigation:125",
+   "label": "Legal settlement expense",
+   "category": "litigation",
+   "amountAsPrinted": "125",
+   "unit": "millions",
+   "amountM": 125,
+   "negative": false,
+   "conversion": "125 M$",
+   "sourceType": "table-row",
+   "quote": "Adjustment for legal settlement | (125) | (250) | —",
+   "blockIndex": 1066,
+   "sectionId": "note-2",
+   "sectionTitle": "Segment Information",
+   "page": "75",
+   "confidence": 0.95,
+   "rationale": "Legal settlements are non-recurring charges that distort operating earnings.",
+   "summary": "Expenses related to a legal settlement excluded from Adjusted EBITDA.",
+   "proposedAdjustment": "add back to operating income",
+   "effectOnNopat": "increase",
+   "effectOnInvestedCapital": "none",
+   "status": "ai",
+   "flags": [],
+   "alsoFound": [
+    {
+     "page": "55",
+     "sectionId": "item-7"
+    },
+    {
+     "page": null,
+     "sectionId": "item-7"
+    }
+   ],
+   "provider": "scaleway",
+   "model": "qwen3.6-35b-a3b",
+   "promptVersion": "extract.v5",
+   "chunkTokens": 60000,
+   "sourceNote": "Note preferred: the same figure is also disclosed in MD&A p.55",
+   "modelSource": {
+    "quote": "Adjustment for legal settlement | 125 | 250 | —",
+    "page": "55",
+    "sectionId": "item-7"
+   }
+  },
+  {
+   "id": "0001166691-19-000005:546:tax_item:244",
+   "label": "Income tax benefit from Sky acquisition deferred tax liability reduction",
+   "category": "tax_item",
+   "amountAsPrinted": "244",
+   "unit": "millions",
+   "amountM": 244,
+   "negative": false,
+   "conversion": "244 M$",
+   "sourceType": "sentence",
+   "quote": "As a result, we also recorded a $244 million net decrease in the deferred state tax liability, net of federal benefit, on our existing temporary differences, which was included in income tax expense in the fourth quarter of 2018.",
+   "blockIndex": 1152,
+   "sectionId": "note-5",
+   "sectionTitle": "Income Taxes",
+   "page": null,
+   "confidence": 0.95,
+   "rationale": "One-off tax items related to acquisition accounting should be reclassified out of income tax to reflect normalized tax rates.",
+   "summary": "One-time income tax benefit recognized from reducing the net deferred tax liability due to the Sky acquisition.",
+   "proposedAdjustment": "reclassify out of income tax",
+   "effectOnNopat": "unclear",
+   "effectOnInvestedCapital": "none",
+   "modelEffects": {
+    "nopat": "none",
+    "investedCapital": "none"
+   },
+   "status": "ai",
+   "flags": [
+    "effect_conflict"
+   ],
+   "alsoFound": [
+    {
+     "page": null,
+     "sectionId": "item-7"
+    }
+   ],
+   "provider": "scaleway",
+   "model": "qwen3.6-35b-a3b",
+   "promptVersion": "extract.v5",
+   "chunkTokens": 60000,
+   "sourceNote": "Note preferred: the same figure is also disclosed in MD&A p.—",
+   "modelSource": {
+    "quote": "We recognized an income tax benefit of $244 million during the fourth quarter of 2018 related to a reduction of our net deferred tax liability as a result of the acquisition of Sky.",
+    "page": null,
+    "sectionId": "item-7"
+   }
+  },
+  {
+   "id": "0001166691-19-000005:1298:gain_loss_sale:64",
+   "label": "Gain on sale of The Weather Channel investment",
+   "category": "gain_loss_sale",
+   "amountAsPrinted": "64",
+   "unit": "millions",
+   "amountM": 64,
+   "negative": false,
+   "conversion": "64 M$",
+   "sourceType": "sentence",
+   "quote": "In March 2018, we sold our investment in The Weather Channel cable network and recognized a pretax gain of $64 million in other income (loss), net.",
+   "blockIndex": 1298,
+   "sectionId": "note-10",
+   "sectionTitle": "Investments",
+   "page": null,
+   "confidence": 0.95,
+   "rationale": "Non-recurring gains on investment sales distort core operating performance and should be excluded.",
+   "summary": "Pretax gain recognized from the sale of the company's investment in The Weather Channel cable network.",
+   "proposedAdjustment": "remove from operating income",
+   "effectOnNopat": "decrease",
+   "effectOnInvestedCapital": "none",
+   "status": "ai",
+   "flags": [],
+   "alsoFound": [],
+   "provider": "scaleway",
+   "model": "qwen3.6-35b-a3b",
+   "promptVersion": "extract.v5",
+   "chunkTokens": 60000
+  },
+  {
+   "id": "0001166691-19-000005:1405:operating_leases:5263",
+   "label": "As of December 31, 2018 (in millions)",
+   "modelLabel": "Operating leases",
+   "category": "operating_leases",
+   "amountAsPrinted": "5,263",
+   "unit": "millions",
+   "amountM": 5263,
+   "negative": false,
+   "conversion": "5,263 M$",
+   "sourceType": "table-row",
+   "quote": "As of December 31, 2018 (in millions) | Programming and Talent Commitments | Operating Leases\n2019 | $11,741 | $759\n2020 | $10,468 | $709\n2021 | $8,865 | $616\n2022 | $5,193 | $480\n2023 | $3,060 | $414\nThereafter | $17,142 | $2,285",
+   "blockIndex": 1405,
+   "sectionId": "note-17",
+   "sectionTitle": "Commitments and Contingencies",
+   "page": null,
+   "confidence": 0.95,
+   "rationale": "Operating lease commitments are off-balance sheet obligations that should be capitalized to accurately reflect the company's economic assets and liabilities.",
+   "summary": "Total future minimum payments under non-cancelable operating leases for office space, equipment, and transponder service agreements amount to $5,263 million.",
+   "proposedAdjustment": "capitalise as asset and debt",
+   "effectOnNopat": "increase",
+   "effectOnInvestedCapital": "increase",
+   "status": "ai",
+   "flags": [
+    "amount_not_in_quote",
+    "label_missing"
+   ],
+   "alsoFound": [
+    {
+     "page": null,
+     "sectionId": "item-7"
+    }
+   ],
+   "provider": "scaleway",
+   "model": "qwen3.6-35b-a3b",
+   "promptVersion": "extract.v5",
+   "chunkTokens": 60000
+  }
+ ],
+ "secondClassifications": {
+  "0001166691-19-000005:831:acquisition_costs:355": {
+   "itemId": "0001166691-19-000005:831:acquisition_costs:355",
+   "operating": "operating",
+   "recurring": "non-recurring",
+   "treatment": "add back to operating income",
+   "ai": {
+    "operating": "operating",
+    "recurring": "non-recurring",
+    "treatment": "add back to operating income"
+   },
+   "rule": null,
+   "recurrence": null,
+   "effectOnNopat": "increase",
+   "effectOnInvestedCapital": "none",
+   "confidence": 0.95,
+   "rationale": "The filing explicitly lists the $355 million charge as a one-time adjustment for Sky acquisition costs within the operating performance reconciliation, so it should be added back to operating income to normalize recurring earnings.",
+   "supportingQuote": "Adjustment for Sky transaction-related costs | (355) | — | —",
+   "quoteVerified": true,
+   "blockIndex": 1066,
+   "page": "75",
+   "sectionId": "note-2",
+   "flags": [
+    "block_id_corrected"
+   ],
+   "amountM": 355,
+   "provider": "scaleway",
+   "model": "qwen3.6-35b-a3b",
+   "promptVersion": "classify.v2",
+   "usage": {
+    "inputTokens": 4460,
+    "outputTokens": 3620,
+    "totalTokens": 8080
+   },
+   "contextTokens": 2744,
+   "computedAt": "2026-11-22T17:38:36.765Z"
+  },
+  "0001166691-19-000005:831:litigation:125": {
+   "itemId": "0001166691-19-000005:831:litigation:125",
+   "operating": "operating",
+   "recurring": "non-recurring",
+   "treatment": "add back to operating income",
+   "ai": {
+    "operating": "operating",
+    "recurring": "non-recurring",
+    "treatment": "add back to operating income"
+   },
+   "rule": null,
+   "recurrence": null,
+   "effectOnNopat": "increase",
+   "effectOnInvestedCapital": "none",
+   "confidence": 0.9,
+   "rationale": "The filing explicitly identifies the legal settlement as a charge excluded from Adjusted EBITDA because it affects period-to-period comparability, confirming it is a non-recurring operating item that should be added back to operating income.",
+   "supportingQuote": "From time to time we may exclude from Adjusted EBITDA the impact of certain events, gains, losses or other charges (such as significant legal settlements) that affect the period-to-period comparability of our operating performance.",
+   "quoteVerified": true,
+   "blockIndex": 1065,
+   "page": "75",
+   "sectionId": "note-2",
+   "flags": [
+    "block_id_corrected"
+   ],
+   "amountM": 125,
+   "provider": "scaleway",
+   "model": "qwen3.6-35b-a3b",
+   "promptVersion": "classify.v2",
+   "usage": {
+    "inputTokens": 4459,
+    "outputTokens": 2341,
+    "totalTokens": 6800
+   },
+   "contextTokens": 2744,
+   "computedAt": "2026-11-22T17:38:46.879Z"
+  },
+  "0001166691-19-000005:497:gain_loss_sale:341": {
+   "itemId": "0001166691-19-000005:497:gain_loss_sale:341",
+   "operating": "operating",
+   "recurring": "non-recurring",
+   "treatment": "remove from operating income",
+   "ai": {
+    "operating": "operating",
+    "recurring": "non-recurring",
+    "treatment": "remove from operating income"
+   },
+   "rule": null,
+   "recurrence": null,
+   "effectOnNopat": "decrease",
+   "effectOnInvestedCapital": "none",
+   "confidence": 0.7,
+   "rationale": "The text defines the item as gains or losses on the sale of long-lived assets and impairments, which are typically one-off events that should be excluded from operating income to derive NOPAT.",
+   "supportingQuote": "other operating gains and losses (such as impairment charges related to fixed and intangible assets and gains or losses on the sale of long-lived assets), if any.",
+   "quoteVerified": true,
+   "blockIndex": 1065,
+   "page": "75",
+   "sectionId": "note-2",
+   "flags": [
+    "block_id_corrected"
+   ],
+   "amountM": 341,
+   "provider": "scaleway",
+   "model": "qwen3.6-35b-a3b",
+   "promptVersion": "classify.v2",
+   "usage": {
+    "inputTokens": 5285,
+    "outputTokens": 3667,
+    "totalTokens": 8952
+   },
+   "contextTokens": 3173,
+   "computedAt": "2026-11-22T17:39:06.857Z"
+  },
+  "0001166691-19-000005:546:tax_item:244": {
+   "itemId": "0001166691-19-000005:546:tax_item:244",
+   "operating": "non-operating",
+   "recurring": "non-recurring",
+   "treatment": "reclassify (e.g. tax, not operating)",
+   "ai": {
+    "operating": "non-operating",
+    "recurring": "non-recurring",
+    "treatment": "reclassify (e.g. tax, not operating)"
+   },
+   "rule": {
+    "id": "tax-item",
+    "reason": "Tax rule: an income tax item is not part of operating income (nor operating litigation); it is kept out of NOPAT's operating items.",
+    "overrode": false
+   },
+   "recurrence": null,
+   "effectOnNopat": "decrease",
+   "effectOnInvestedCapital": "none",
+   "confidence": 0.95,
+   "rationale": "The text explicitly identifies the $244 million as an income tax benefit recorded in connection with the Sky acquisition, making it a non-operating, non-recurring tax item that must be kept out of NOPAT's operating items.",
+   "supportingQuote": "As a result, we also recorded a $244 million net decrease in the deferred state tax liability, net of federal benefit, on our existing temporary differences, which was included in income tax expense in the fourth quarter of 2018.",
+   "quoteVerified": true,
+   "blockIndex": 1152,
+   "page": null,
+   "sectionId": "note-5",
+   "flags": [
+    "block_id_corrected"
+   ],
+   "amountM": 244,
+   "provider": "scaleway",
+   "model": "qwen3.6-35b-a3b",
+   "promptVersion": "classify.v2",
+   "usage": {
+    "inputTokens": 5358,
+    "outputTokens": 1528,
+    "totalTokens": 6886
+   },
+   "contextTokens": 4179,
+   "computedAt": "2026-11-22T17:39:14.867Z"
+  },
+  "0001166691-19-000005:1359:restructuring:243": {
+   "itemId": "0001166691-19-000005:1359:restructuring:243",
+   "operating": "operating",
+   "recurring": "recurring",
+   "treatment": "no adjustment",
+   "ai": {
+    "operating": "operating",
+    "recurring": "recurring",
+    "treatment": "no adjustment"
+   },
+   "rule": null,
+   "recurrence": null,
+   "effectOnNopat": "none",
+   "effectOnInvestedCapital": "none",
+   "confidence": 0.9,
+   "rationale": "The text reports severance costs for three consecutive fiscal years, indicating they are a regular part of Comcast's operating expenses rather than a one-off event.",
+   "supportingQuote": "In 2018, 2017 and 2016, we recorded severance costs of $243 million, $203 million and $315 million, respectively.",
+   "quoteVerified": true,
+   "blockIndex": 1359,
+   "page": "99",
+   "sectionId": "note-13",
+   "flags": [
+    "block_id_corrected"
+   ],
+   "amountM": 243,
+   "provider": "scaleway",
+   "model": "qwen3.6-35b-a3b",
+   "promptVersion": "classify.v2",
+   "usage": {
+    "inputTokens": 2492,
+    "outputTokens": 1633,
+    "totalTokens": 4125
+   },
+   "contextTokens": 1664,
+   "computedAt": "2026-11-22T17:39:21.886Z"
+  },
+  "0001166691-19-000005:1405:operating_leases:5263": {
+   "itemId": "0001166691-19-000005:1405:operating_leases:5263",
+   "operating": "operating",
+   "recurring": "recurring",
+   "treatment": "capitalise as asset and debt (pre-ASC 842)",
+   "ai": {
+    "operating": "operating",
+    "recurring": "recurring",
+    "treatment": "capitalise as asset and debt (pre-ASC 842)"
+   },
+   "rule": {
+    "id": "lease-asc840",
+    "reason": "Lease rule: Pre-ASC 842 (year from 2018-01-01); no lease assets on the balance sheet. Operating leases are off the balance sheet, so the commitments are capitalised.",
+    "overrode": false
+   },
+   "recurrence": null,
+   "effectOnNopat": "increase",
+   "effectOnInvestedCapital": "increase",
+   "confidence": 1,
+   "rationale": "The text explicitly identifies these amounts as minimum annual rental commitments for operating leases covering office space, equipment, and transponder service agreements, which are standard off-balance-sheet operating obligations requiring capitalization under pre-ASC 842 rules.",
+   "supportingQuote": "The table below summarizes our minimum annual programming and talent commitments and our minimum annual rental commitments under operating leases for office space, equipment and transponder service agreements.",
+   "quoteVerified": true,
+   "blockIndex": 1404,
+   "page": null,
+   "sectionId": "note-17",
+   "flags": [],
+   "amountM": 5263,
+   "provider": "scaleway",
+   "model": "qwen3.6-35b-a3b",
+   "promptVersion": "classify.v2",
+   "usage": {
+    "inputTokens": 2385,
+    "outputTokens": 1891,
+    "totalTokens": 4276
+   },
+   "contextTokens": 1504,
+   "computedAt": "2026-11-22T17:39:29.875Z"
+  }
+ }
+}

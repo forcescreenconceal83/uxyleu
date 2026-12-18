@@ -1,0 +1,161 @@
+{
+ "name": "stz-fy2017",
+ "judge": "scaleway/gpt-oss-120b",
+ "promptVersion": "judge.v1",
+ "records": {
+  "0000016918-17-000029:383:gain_loss_sale:262.4": {
+   "itemId": "0000016918-17-000029:383:gain_loss_sale:262.4",
+   "label": "Gain on sale of business",
+   "at": "2026-11-22T18:12:53.375Z",
+   "model": "scaleway/gpt-oss-120b",
+   "verdict": {
+    "genuineUnusual": "yes",
+    "classificationCorrect": "yes",
+    "expectedTreatment": "remove from operating income",
+    "rationale": "A gain on the sale of a business is a non‑operating, non‑recurring item that should be excluded from operating income when converting reported earnings to economic earnings.",
+    "supportingQuote": "[b383 · p.32 · table] Gain on sale of business | 262.4 | — | —",
+    "blockId": "b383 · p.32 · table"
+   },
+   "quoteVerified": false,
+   "usage": {
+    "inputTokens": 3717,
+    "outputTokens": 586,
+    "totalTokens": 4303
+   },
+   "seconds": 4,
+   "error": null
+  },
+  "0000016918-17-000029:383:impairment:37.6": {
+   "itemId": "0000016918-17-000029:383:impairment:37.6",
+   "label": "Impairment of intangible assets",
+   "at": "2026-11-22T18:12:57.147Z",
+   "model": "scaleway/gpt-oss-120b",
+   "verdict": {
+    "genuineUnusual": "yes",
+    "classificationCorrect": "yes",
+    "expectedTreatment": "add back to operating income",
+    "rationale": "Impairment of intangible assets is a non‑recurring, non‑cash charge that management lists under SG&A. Such items are typical adjustments analysts add back when converting reported earnings to economic earnings.",
+    "supportingQuote": "[b383 · p.32 · table] Impairment of intangible assets | (37.6) | — | —",
+    "blockId": "b383 · p.32 · table"
+   },
+   "quoteVerified": false,
+   "usage": {
+    "inputTokens": 2354,
+    "outputTokens": 641,
+    "totalTokens": 2995
+   },
+   "seconds": 3,
+   "error": null
+  },
+  "0000016918-17-000029:383:other:20.4": {
+   "itemId": "0000016918-17-000029:383:other:20.4",
+   "label": "Costs associated with the Canadian Divestiture and related activities",
+   "at": "2026-11-22T18:13:00.427Z",
+   "model": "scaleway/gpt-oss-120b",
+   "verdict": {
+    "genuineUnusual": "yes",
+    "classificationCorrect": "yes",
+    "expectedTreatment": "add back to operating income",
+    "rationale": "The item is a one‑time expense related to evaluating and executing a divestiture, including an intangible‑asset impairment. Such costs are non‑recurring and are disclosed separately, matching the typical unusual items analysts adjust for when moving from reported to economic earnings.",
+    "supportingQuote": "[b383 · p.32 · table] Costs associated with the Canadian Divestiture and related activities | (20.4) | — | —",
+    "blockId": "analysis"
+   },
+   "quoteVerified": false,
+   "usage": {
+    "inputTokens": 2364,
+    "outputTokens": 715,
+    "totalTokens": 3079
+   },
+   "seconds": 4,
+   "error": null
+  },
+  "0000016918-17-000029:383:acquisition_costs:14.2": {
+   "itemId": "0000016918-17-000029:383:acquisition_costs:14.2",
+   "label": "Transaction, integration and other acquisition-related costs",
+   "at": "2026-11-22T18:13:04.824Z",
+   "model": "scaleway/gpt-oss-120b",
+   "verdict": {
+    "genuineUnusual": "yes",
+    "classificationCorrect": "yes",
+    "expectedTreatment": "add back to operating income",
+    "rationale": "Transaction, integration and other acquisition-related costs are acquisition‑related expenses that are non‑recurring and not part of core operating performance. They should be added back to operating income when normalizing earnings.",
+    "supportingQuote": "[b383 · p.32 · table] Transaction, integration and other acquisition-related costs | (14.2) | (15.4) | (30.5)",
+    "blockId": "b383·p.32·table"
+   },
+   "quoteVerified": false,
+   "usage": {
+    "inputTokens": 2369,
+    "outputTokens": 535,
+    "totalTokens": 2904
+   },
+   "seconds": 11,
+   "error": null
+  },
+  "0000016918-17-000029:383:restructuring:0.9": {
+   "itemId": "0000016918-17-000029:383:restructuring:0.9",
+   "label": "Restructuring and related charges",
+   "at": "2026-11-22T18:13:15.565Z",
+   "model": "scaleway/gpt-oss-120b",
+   "verdict": {
+    "genuineUnusual": "yes",
+    "classificationCorrect": "yes",
+    "expectedTreatment": "add back to operating income",
+    "rationale": "Restructuring charges are non‑recurring, one‑off expenses that are disclosed separately in SG&A and described as employee termination benefits. Analysts typically add back such items when converting reported operating income to an economic measure of core operating performance.",
+    "supportingQuote": "[b383 · p.32 · table] Restructuring and related charges | (0.9) | (16.4) | —",
+    "blockId": "b383 · p.32 · table"
+   },
+   "quoteVerified": false,
+   "usage": {
+    "inputTokens": 2358,
+    "outputTokens": 782,
+    "totalTokens": 3140
+   },
+   "seconds": 7,
+   "error": null
+  },
+  "0000016918-17-000029:383:gain_loss_sale:1.7": {
+   "itemId": "0000016918-17-000029:383:gain_loss_sale:1.7",
+   "label": "Earnings (losses) from unconsolidated investments",
+   "at": "2026-11-22T18:13:22.722Z",
+   "model": "scaleway/gpt-oss-120b",
+   "verdict": {
+    "genuineUnusual": "yes",
+    "classificationCorrect": "yes",
+    "expectedTreatment": "remove from operating income",
+    "rationale": "Earnings (losses) from unconsolidated investments are a non‑operating equity‑method result that does not reflect the company’s core operating performance and therefore should be excluded from operating income when calculating NOPAT and invested capital.",
+    "supportingQuote": "Earnings (losses) from unconsolidated investments | (1.7) | 24.5 | —",
+    "blockId": "b383 · p.32 · table"
+   },
+   "quoteVerified": true,
+   "usage": {
+    "inputTokens": 2374,
+    "outputTokens": 628,
+    "totalTokens": 3002
+   },
+   "seconds": 7,
+   "error": null
+  },
+  "0000016918-17-000029:550:operating_leases:497.7": {
+   "itemId": "0000016918-17-000029:550:operating_leases:497.7",
+   "label": "Operating leases",
+   "at": "2026-11-22T18:13:29.304Z",
+   "model": "scaleway/gpt-oss-120b",
+   "verdict": {
+    "genuineUnusual": "yes",
+    "classificationCorrect": "yes",
+    "expectedTreatment": "capitalise as asset and debt (pre-ASC 842)",
+    "rationale": "Operating lease commitments are disclosed as off‑balance‑sheet obligations that affect invested capital. Analysts typically adjust for them when converting reported earnings to economic earnings. The MD&A table shows the total lease commitment of $497.7 million, matching the extracted amount, and the item is not an ordinary recurring expense line in operating income. Therefore the proposed treatment—capitalising the lease as an asset and corresponding debt under pre‑ASC 842 guidance—is appropriate.",
+    "supportingQuote": "[b550 · p.46 · table] Operating leases | 497.7 | 41.6 | 92.0 | 78.6 | 285.5",
+    "blockId": "CONSTELLATION_BRANDS_2017_OPLEASE"
+   },
+   "quoteVerified": false,
+   "usage": {
+    "inputTokens": 4144,
+    "outputTokens": 1166,
+    "totalTokens": 5310
+   },
+   "seconds": 13,
+   "error": null
+  }
+ }
+}

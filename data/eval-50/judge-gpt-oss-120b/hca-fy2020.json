@@ -1,0 +1,95 @@
+{
+ "name": "hca-fy2020",
+ "judge": "scaleway/gpt-oss-120b",
+ "promptVersion": "judge.v1",
+ "records": {
+  "0001193125-21-048994:1517:other:60": {
+   "itemId": "0001193125-21-048994:1517:other:60",
+   "label": "Employee retention payroll tax credits",
+   "at": "2026-11-22T18:30:09.346Z",
+   "model": "scaleway/gpt-oss-120b",
+   "verdict": {
+    "genuineUnusual": "yes",
+    "classificationCorrect": "yes",
+    "expectedTreatment": "reclassify (e.g. tax, not operating)",
+    "rationale": "The employee retention payroll tax credit is a one‑off tax benefit related to the CARES Act, recorded as a reduction of salaries and benefits. Such tax credits are non‑operating, non‑recurring items that analysts typically adjust when converting GAAP earnings to economic earnings. The proposed classification to reclassify it out of operating income matches the description in the filing.",
+    "supportingQuote": "During the year ended December 31, 2020, the Company evaluated its eligibility for this credit and recorded $60 million of employee retention payroll tax credits pursuant to the CARES Act. These tax credits were recorded as a reduction of salaries and benefits in our consolidated income statement.",
+    "blockId": "b1517 · p.F-11"
+   },
+   "quoteVerified": true,
+   "usage": {
+    "inputTokens": 8436,
+    "outputTokens": 938,
+    "totalTokens": 9374
+   },
+   "seconds": 8,
+   "error": null
+  },
+  "0001193125-21-048994:1674:gain_loss_sale:7": {
+   "itemId": "0001193125-21-048994:1674:gain_loss_sale:7",
+   "label": "Losses on sales of facilities",
+   "at": "2026-11-22T18:30:16.868Z",
+   "model": "scaleway/gpt-oss-120b",
+   "verdict": {
+    "genuineUnusual": "yes",
+    "classificationCorrect": "yes",
+    "expectedTreatment": "add back to operating income",
+    "rationale": "The loss on the sale of a hospital facility is a non‑recurring gain/loss on disposal of assets, which analysts typically adjust out of operating earnings. The proposed treatment to add it back to operating income matches this logic.",
+    "supportingQuote": "During 2020, we received proceeds of $68 million and recognized a pretax loss of $7 million ($9 million after tax) related to the sale of a hospital facility from our American Group (Mississippi market) and sales of real estate and other investments.",
+    "blockId": "b1674 · p.F-20"
+   },
+   "quoteVerified": true,
+   "usage": {
+    "inputTokens": 2419,
+    "outputTokens": 1189,
+    "totalTokens": 3608
+   },
+   "seconds": 10,
+   "error": null
+  },
+  "0001193125-21-048994:1685:tax_item:92": {
+   "itemId": "0001193125-21-048994:1685:tax_item:92",
+   "label": "Tax benefits from settlements of employee equity awards",
+   "at": "2026-11-22T18:30:27.065Z",
+   "model": "scaleway/gpt-oss-120b",
+   "verdict": {
+    "genuineUnusual": "yes",
+    "classificationCorrect": "yes",
+    "expectedTreatment": "reclassify (e.g. tax, not operating)",
+    "rationale": "The item is a one‑time tax benefit arising from the settlement of employee equity awards, which is not part of recurring operating performance and therefore should be removed from operating income for economic earnings calculations.",
+    "supportingQuote": "[b1685 · p.F-21] Our provision for income taxes for the years ended December 31, 2020, 2019 and 2018 included tax benefits of $92 million, $65 million and $124 million, respectively, related to the settlement of employee equity awards.",
+    "blockId": "b1685 · p.F-21"
+   },
+   "quoteVerified": false,
+   "usage": {
+    "inputTokens": 2596,
+    "outputTokens": 667,
+    "totalTokens": 3263
+   },
+   "seconds": 6,
+   "error": null
+  },
+  "0001193125-21-048994:1835:operating_leases:2702": {
+   "itemId": "0001193125-21-048994:1835:operating_leases:2702",
+   "label": "Future minimum operating lease payments",
+   "at": "2026-11-22T18:30:32.693Z",
+   "model": "scaleway/gpt-oss-120b",
+   "verdict": {
+    "genuineUnusual": "no",
+    "classificationCorrect": "yes",
+    "expectedTreatment": "no adjustment",
+    "rationale": "Future minimum operating lease payments are a normal, recurring operating lease commitment. The amount shown (2,702 million) is the undiscounted minimum lease payment, which is already reflected in the balance‑sheet right‑of‑use lease liability (present value 2,052 million). Since lease expense is already included in operating income and the lease liability is on the balance sheet under ASC 842, no adjustment to operating income or invested capital is required.",
+    "supportingQuote": "[b1835 · p.F-31 · table] Total minimum lease payments | 2,702 | 847 | 2,530 | 800",
+    "blockId": "b1835"
+   },
+   "quoteVerified": false,
+   "usage": {
+    "inputTokens": 2407,
+    "outputTokens": 880,
+    "totalTokens": 3287
+   },
+   "seconds": 6,
+   "error": null
+  }
+ }
+}

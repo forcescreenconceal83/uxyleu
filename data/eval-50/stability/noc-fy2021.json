@@ -1,0 +1,362 @@
+{
+ "name": "noc-fy2021",
+ "set": "test",
+ "seconds": 58,
+ "meter": {
+  "models": {
+   "scaleway/qwen3.6-35b-a3b": {
+    "calls": 3,
+    "rateLimited": 0,
+    "failed": 0,
+    "inputTokens": 66841,
+    "outputTokens": 13026
+   }
+  },
+  "sec": 0,
+  "fred": 0
+ },
+ "strict": {
+  "first": 4,
+  "second": 6,
+  "both": 0,
+  "union": 10,
+  "share": 0
+ },
+ "loose": {
+  "first": 4,
+  "second": 6,
+  "both": 4,
+  "union": 6,
+  "share": 0.6666666666666666
+ },
+ "classification": {
+  "compared": 2,
+  "same": 2,
+  "sameAi": 2,
+  "sameTreatment": 2,
+  "changes": []
+ },
+ "classifyErrors": [],
+ "chunks": [
+  {
+   "id": "k60-e5047c6e",
+   "status": "done",
+   "producedBy": "scaleway/qwen3.6-35b-a3b"
+  }
+ ],
+ "chunkRetries": [],
+ "second": [
+  {
+   "id": "0001133421-22-000004:464:gain_loss_sale:1980",
+   "label": "Gain on sale of business",
+   "category": "gain_loss_sale",
+   "amountAsPrinted": "1,980",
+   "unit": "millions",
+   "amountM": 1980,
+   "negative": false,
+   "conversion": "1,980 M$",
+   "sourceType": "table-row",
+   "quote": "Gain on sale of business | 1,980 | — | —",
+   "blockIndex": 464,
+   "sectionId": "item-7",
+   "sectionTitle": "Management’s Discussion and Analysis of Financial Condition and Results of Operations",
+   "page": "34",
+   "confidence": 1,
+   "rationale": "Non-recurring gain from business divestiture significantly distorts core operating profitability.",
+   "summary": "Pre-tax gain recognized on the divestiture of the IT and mission support services business for $3.4 billion in cash.",
+   "proposedAdjustment": "remove from operating income",
+   "effectOnNopat": "decrease",
+   "effectOnInvestedCapital": "none",
+   "status": "ai",
+   "flags": [],
+   "alsoFound": [
+    {
+     "page": "36",
+     "sectionId": "item-7"
+    },
+    {
+     "page": "38",
+     "sectionId": "item-7"
+    },
+    {
+     "page": "43",
+     "sectionId": "item-7"
+    },
+    {
+     "page": "55",
+     "sectionId": "stmt-cash-flows"
+    }
+   ],
+   "provider": "scaleway",
+   "model": "qwen3.6-35b-a3b",
+   "promptVersion": "extract.v5",
+   "chunkTokens": 60000
+  },
+  {
+   "id": "0001133421-22-000004:478:other:2355",
+   "label": "Mark-to-market pension and OPB benefit",
+   "category": "other",
+   "amountAsPrinted": "$2,355",
+   "unit": "millions",
+   "amountM": 2355,
+   "negative": false,
+   "conversion": "2,355 M$",
+   "sourceType": "table-row",
+   "quote": "MTM benefit (expense) | $2,355 | $(1,034) | $(1,800)",
+   "blockIndex": 478,
+   "sectionId": "item-7",
+   "sectionTitle": "Management’s Discussion and Analysis of Financial Condition and Results of Operations",
+   "page": "35",
+   "confidence": 0.9,
+   "rationale": "Large non-cash actuarial gain is non-recurring and distorts operating performance.",
+   "summary": "Actuarial gain on pension and other postretirement benefit plans driven by a higher discount rate and favorable plan asset returns.",
+   "proposedAdjustment": "remove from operating income",
+   "effectOnNopat": "decrease",
+   "effectOnInvestedCapital": "none",
+   "status": "ai",
+   "flags": [],
+   "alsoFound": [
+    {
+     "page": "34",
+     "sectionId": "item-7"
+    },
+    {
+     "page": "36",
+     "sectionId": "item-7"
+    },
+    {
+     "page": "55",
+     "sectionId": "stmt-cash-flows"
+    }
+   ],
+   "provider": "scaleway",
+   "model": "qwen3.6-35b-a3b",
+   "promptVersion": "extract.v5",
+   "chunkTokens": 60000
+  },
+  {
+   "id": "0001133421-22-000004:485:acquisition_costs:32",
+   "label": "Transaction costs",
+   "category": "acquisition_costs",
+   "amountAsPrinted": "32",
+   "unit": "millions",
+   "amountM": 32,
+   "negative": false,
+   "conversion": "32 M$",
+   "sourceType": "table-row",
+   "quote": "Transaction costs | 32 | — | —",
+   "blockIndex": 485,
+   "sectionId": "item-7",
+   "sectionTitle": "Management’s Discussion and Analysis of Financial Condition and Results of Operations",
+   "page": "36",
+   "confidence": 0.9,
+   "rationale": "One-off transaction expenses related to the divestiture distort recurring operating costs.",
+   "summary": "Transaction costs associated with the IT services divestiture.",
+   "proposedAdjustment": "add back to operating income",
+   "effectOnNopat": "increase",
+   "effectOnInvestedCapital": "none",
+   "status": "ai",
+   "flags": [],
+   "alsoFound": [],
+   "provider": "scaleway",
+   "model": "qwen3.6-35b-a3b",
+   "promptVersion": "extract.v5",
+   "chunkTokens": 60000
+  },
+  {
+   "id": "0001133421-22-000004:871:tax_item:250",
+   "label": "IT services divestiture nondeductible goodwill tax expense",
+   "category": "tax_item",
+   "amountAsPrinted": "250",
+   "unit": "millions",
+   "amountM": 250,
+   "negative": false,
+   "conversion": "250 M$",
+   "sourceType": "table-row",
+   "quote": "IT services divestiture nondeductible goodwill | 250 | 2.8 | — | — | — | —",
+   "blockIndex": 871,
+   "sectionId": "note-7",
+   "sectionTitle": "INCOME TAXES",
+   "page": "68",
+   "confidence": 0.9,
+   "rationale": "One-off tax charge from divestiture distorts the effective tax rate and net income.",
+   "summary": "One-time federal income tax expense related to $1.2 billion of nondeductible goodwill in the divested business.",
+   "proposedAdjustment": "reclassify out of income tax",
+   "effectOnNopat": "unclear",
+   "effectOnInvestedCapital": "none",
+   "modelEffects": {
+    "nopat": "increase",
+    "investedCapital": "unclear"
+   },
+   "status": "ai",
+   "flags": [
+    "effect_conflict"
+   ],
+   "alsoFound": [
+    {
+     "page": "35",
+     "sectionId": "item-7"
+    },
+    {
+     "page": "36",
+     "sectionId": "item-7"
+    },
+    {
+     "page": "37",
+     "sectionId": "item-7"
+    }
+   ],
+   "provider": "scaleway",
+   "model": "qwen3.6-35b-a3b",
+   "promptVersion": "extract.v5",
+   "chunkTokens": 60000
+  },
+  {
+   "id": "0001133421-22-000004:485:other:54",
+   "label": "Make-whole premium",
+   "category": "other",
+   "amountAsPrinted": "54",
+   "unit": "millions",
+   "amountM": 54,
+   "negative": false,
+   "conversion": "54 M$",
+   "sourceType": "sentence",
+   "quote": "The company recorded a pre-tax charge of $54 million principally related to the premium paid on the redemption, which was recorded in Other, net in the unaudited condensed consolidated statements of earnings and comprehensive income.",
+   "blockIndex": 922,
+   "sectionId": "note-10",
+   "sectionTitle": "DEBT",
+   "page": "71",
+   "confidence": 0.9,
+   "rationale": "Non-recurring debt extinguishment cost distorts operating earnings.",
+   "summary": "Pre-tax charge for early redemption of $1.5 billion of unsecured notes.",
+   "proposedAdjustment": "add back to operating income",
+   "effectOnNopat": "increase",
+   "effectOnInvestedCapital": "none",
+   "status": "ai",
+   "flags": [],
+   "alsoFound": [
+    {
+     "page": "36",
+     "sectionId": "item-7"
+    },
+    {
+     "page": "40",
+     "sectionId": "item-7"
+    }
+   ],
+   "provider": "scaleway",
+   "model": "qwen3.6-35b-a3b",
+   "promptVersion": "extract.v5",
+   "chunkTokens": 60000,
+   "sourceNote": "Note preferred: the same figure is also disclosed in MD&A p.36",
+   "modelSource": {
+    "quote": "Make-whole premium | 54 | — | —",
+    "page": "36",
+    "sectionId": "item-7"
+   }
+  },
+  {
+   "id": "0001133421-22-000004:1049:operating_leases:2307",
+   "label": "Future minimum operating lease payments",
+   "category": "operating_leases",
+   "amountAsPrinted": "2,307",
+   "unit": "millions",
+   "amountM": 2307,
+   "negative": false,
+   "conversion": "2,307 M$",
+   "sourceType": "table-row",
+   "quote": "Total lease payments | 2,307",
+   "blockIndex": 1049,
+   "sectionId": "note-15",
+   "sectionTitle": "LEASES",
+   "page": "83",
+   "confidence": 0.9,
+   "rationale": "Operating leases are already capitalized on the balance sheet, requiring no off-balance-sheet adjustment.",
+   "summary": "Total undiscounted future minimum payments under non-cancelable operating leases.",
+   "proposedAdjustment": "already on balance sheet – no adjustment",
+   "effectOnNopat": "none",
+   "effectOnInvestedCapital": "none",
+   "status": "ai",
+   "flags": [],
+   "alsoFound": [],
+   "provider": "scaleway",
+   "model": "qwen3.6-35b-a3b",
+   "promptVersion": "extract.v5",
+   "chunkTokens": 60000
+  }
+ ],
+ "secondClassifications": {
+  "0001133421-22-000004:709:gain_loss_sale:1980": {
+   "itemId": "0001133421-22-000004:709:gain_loss_sale:1980",
+   "operating": "non-operating",
+   "recurring": "non-recurring",
+   "treatment": "remove from operating income",
+   "ai": {
+    "operating": "non-operating",
+    "recurring": "non-recurring",
+    "treatment": "remove from operating income"
+   },
+   "rule": null,
+   "recurrence": null,
+   "effectOnNopat": "decrease",
+   "effectOnInvestedCapital": "none",
+   "confidence": 0.95,
+   "rationale": "The gain arises from the divestiture of the IT services business, a one-time strategic exit that falls outside the company's core operations.",
+   "supportingQuote": "Gain on sale of business | (1,980) | — | —",
+   "quoteVerified": true,
+   "blockIndex": 709,
+   "page": "55",
+   "sectionId": "stmt-cash-flows",
+   "flags": [
+    "block_id_corrected"
+   ],
+   "amountM": 1980,
+   "provider": "scaleway",
+   "model": "qwen3.6-35b-a3b",
+   "promptVersion": "classify.v2",
+   "usage": {
+    "inputTokens": 2283,
+    "outputTokens": 1587,
+    "totalTokens": 3870
+   },
+   "contextTokens": 773,
+   "computedAt": "2026-11-22T17:27:40.605Z"
+  },
+  "0001133421-22-000004:709:other:2355": {
+   "itemId": "0001133421-22-000004:709:other:2355",
+   "operating": "non-operating",
+   "recurring": "non-recurring",
+   "treatment": "remove from operating income",
+   "ai": {
+    "operating": "non-operating",
+    "recurring": "non-recurring",
+    "treatment": "remove from operating income"
+   },
+   "rule": null,
+   "recurrence": null,
+   "effectOnNopat": "decrease",
+   "effectOnInvestedCapital": "none",
+   "confidence": 0.9,
+   "rationale": "The mark-to-market fluctuation on pension and other post-benefit plans is driven by investment and interest rate market conditions rather than core business operations, making it a non-recurring non-operating gain that must be removed from operating income.",
+   "supportingQuote": "Mark-to-market pension and OPB (benefit) expense | (2,355) | 1,034 | 1,800",
+   "quoteVerified": true,
+   "blockIndex": 709,
+   "page": "55",
+   "sectionId": "stmt-cash-flows",
+   "flags": [
+    "block_id_corrected"
+   ],
+   "amountM": 2355,
+   "provider": "scaleway",
+   "model": "qwen3.6-35b-a3b",
+   "promptVersion": "classify.v2",
+   "usage": {
+    "inputTokens": 2305,
+    "outputTokens": 2844,
+    "totalTokens": 5149
+   },
+   "contextTokens": 773,
+   "computedAt": "2026-11-22T17:27:51.822Z"
+  }
+ }
+}

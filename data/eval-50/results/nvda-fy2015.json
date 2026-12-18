@@ -1,0 +1,349 @@
+{
+ "name": "nvda-fy2015",
+ "set": "development",
+ "attempts": 1,
+ "completed": true,
+ "failedStage": null,
+ "error": null,
+ "startedAt": "2026-11-22T14:42:03.625Z",
+ "seconds": 182,
+ "stepSeconds": {
+  "1": 0,
+  "2": 44.5,
+  "3": 62.3,
+  "6": 73,
+  "4-5-7": 2.1
+ },
+ "meter": {
+  "models": {
+   "scaleway/qwen3.6-35b-a3b": {
+    "calls": 6,
+    "rateLimited": 0,
+    "failed": 0,
+    "inputTokens": 77005,
+    "outputTokens": 23388
+   }
+  },
+  "sec": 122,
+  "fred": 6
+ },
+ "promptVersions": {
+  "extract": "extract.v5",
+  "classify": "classify.v2",
+  "mapline": "mapline.v2"
+ },
+ "chunks": [
+  {
+   "id": "k60-b3957431",
+   "status": "done",
+   "producedBy": "scaleway/qwen3.6-35b-a3b"
+  }
+ ],
+ "classifyErrors": [],
+ "maplineErrors": [],
+ "lineProposalsAi": 0,
+ "items": [
+  {
+   "id": "0001045810-15-000036:359:inventory_writedown:59.4",
+   "label": "Charges to cost of sales for inventory provisions",
+   "category": "inventory_writedown",
+   "amountM": 59.4,
+   "located": true,
+   "verbatim": true,
+   "amountMatch": true,
+   "flags": [],
+   "model": "scaleway/qwen3.6-35b-a3b",
+   "status": "to_decide",
+   "reasons": [
+    "disagreement",
+    "ambiguous_category"
+   ],
+   "disagreement": true,
+   "ruleId": null,
+   "ruleOverrode": false,
+   "recurrence": false,
+   "aiTreatment": "no adjustment",
+   "treatment": "no adjustment",
+   "confidence": 0.95,
+   "classifyModel": "scaleway/qwen3.6-35b-a3b"
+  },
+  {
+   "id": "0001045810-15-000036:359:inventory_recovery:32.4",
+   "label": "Sales of inventory that was previously written-off or written-down",
+   "category": "inventory_recovery",
+   "amountM": 32.4,
+   "located": true,
+   "verbatim": true,
+   "amountMatch": true,
+   "flags": [],
+   "model": "scaleway/qwen3.6-35b-a3b",
+   "status": "to_decide",
+   "reasons": [
+    "disagreement",
+    "ambiguous_category"
+   ],
+   "disagreement": true,
+   "ruleId": null,
+   "ruleOverrode": false,
+   "recurrence": false,
+   "aiTreatment": "no adjustment",
+   "treatment": "no adjustment",
+   "confidence": 0.9,
+   "classifyModel": "scaleway/qwen3.6-35b-a3b"
+  },
+  {
+   "id": "0001045810-15-000036:556:gain_loss_sale:16.549",
+   "label": "Net gain on sale and disposal of long-lived assets and investments",
+   "category": "gain_loss_sale",
+   "amountM": 16.549,
+   "located": true,
+   "verbatim": true,
+   "amountMatch": true,
+   "flags": [],
+   "model": "scaleway/qwen3.6-35b-a3b",
+   "status": "ai",
+   "reasons": [],
+   "disagreement": false,
+   "ruleId": null,
+   "ruleOverrode": false,
+   "recurrence": false,
+   "aiTreatment": "remove from operating income",
+   "treatment": "remove from operating income",
+   "confidence": 0.9,
+   "classifyModel": "scaleway/qwen3.6-35b-a3b"
+  },
+  {
+   "id": "0001045810-15-000036:460:operating_leases:241.311",
+   "label": "Operating leases",
+   "category": "operating_leases",
+   "amountM": 241.311,
+   "located": true,
+   "verbatim": true,
+   "amountMatch": true,
+   "flags": [
+    "label_missing"
+   ],
+   "model": "scaleway/qwen3.6-35b-a3b",
+   "status": "ai",
+   "reasons": [],
+   "disagreement": false,
+   "ruleId": "lease-asc840",
+   "ruleOverrode": false,
+   "recurrence": false,
+   "aiTreatment": "capitalise as asset and debt (pre-ASC 842)",
+   "treatment": "capitalise as asset and debt (pre-ASC 842)",
+   "confidence": 1,
+   "classifyModel": "scaleway/qwen3.6-35b-a3b"
+  },
+  {
+   "id": "0001045810-15-000036:935:acquisition_costs:37.355",
+   "label": "Acquisition-related costs, net",
+   "category": "acquisition_costs",
+   "amountM": 37.355,
+   "located": true,
+   "verbatim": true,
+   "amountMatch": true,
+   "flags": [],
+   "model": "scaleway/qwen3.6-35b-a3b",
+   "status": "to_decide",
+   "reasons": [
+    "disagreement",
+    "ambiguous_category"
+   ],
+   "disagreement": true,
+   "ruleId": null,
+   "ruleOverrode": false,
+   "recurrence": false,
+   "aiTreatment": "no adjustment",
+   "treatment": "no adjustment",
+   "confidence": 0.8,
+   "classifyModel": "scaleway/qwen3.6-35b-a3b"
+  }
+ ],
+ "leaseRegime": "asc840",
+ "scenarios": [
+  {
+   "scenario": "reported",
+   "itemsApplied": 0,
+   "itemsNotApplied": [],
+   "nopatM": 634.0563997252384,
+   "noaM": 1290.1151399999999,
+   "netDebtM": -3127.8668599999996,
+   "equityM": 4417.982,
+   "roic": 0.49147272213644316,
+   "roicNm": null,
+   "reportedRoic": 0.539630710476305,
+   "wacc": 0.08300990301282332,
+   "economicEarningsM": 526.9640670784634,
+   "tieOutDifferenceM": -4.547473508864641e-13,
+   "tieOutOk": true,
+   "nopatCheckM": 1.1368683772161603e-13,
+   "blocking": [],
+   "checks": {
+    "pass": 19,
+    "warn": 1,
+    "fail": 0,
+    "total": 20,
+    "failed": [
+     {
+      "id": "yoy.jumps",
+      "title": "Large moves (over 50%)",
+      "status": "warn",
+      "explanation": "2 lines moved more than 50% from 2014 to 2015: Operating income 496.2 → 759.0 M$ (+53.0%); Cash and cash equivalents 1,151.6 → 496.7 M$ (−56.9%). Not an error by itself: check it is a real change, not a different tag or scale."
+     }
+    ]
+   },
+   "roicOpen": [],
+   "pendingLineProposals": 0,
+   "assumptions": {
+    "taxRate": 0.1646039669544113,
+    "leaseRate": 0.0507,
+    "operatingCashShare": 0.02
+   }
+  },
+  {
+   "scenario": "aiOnly",
+   "itemsApplied": 4,
+   "itemsNotApplied": [
+    {
+     "label": "Net gain on sale and disposal of long-lived assets and investments",
+     "reason": "location unclear"
+    }
+   ],
+   "nopatM": 640.1890880931735,
+   "noaM": 1511.194470339035,
+   "netDebtM": -2906.7875296609645,
+   "equityM": 4417.982,
+   "roic": 0.4236311743183839,
+   "roicNm": null,
+   "reportedRoic": 0.539630710476305,
+   "wacc": 0.08265751035993152,
+   "economicEarningsM": 515.2775155052535,
+   "tieOutDifferenceM": -4.547473508864641e-13,
+   "tieOutOk": true,
+   "nopatCheckM": 1.1368683772161603e-13,
+   "blocking": [
+    "To decide: is “Net gain on sale and disposal of long-lived assets and investments” reported inside or below operating income?"
+   ],
+   "checks": {
+    "pass": 19,
+    "warn": 1,
+    "fail": 0,
+    "total": 20,
+    "failed": [
+     {
+      "id": "yoy.jumps",
+      "title": "Large moves (over 50%)",
+      "status": "warn",
+      "explanation": "2 lines moved more than 50% from 2014 to 2015: Operating income 496.2 → 759.0 M$ (+53.0%); Cash and cash equivalents 1,151.6 → 496.7 M$ (−56.9%). Not an error by itself: check it is a real change, not a different tag or scale."
+     }
+    ]
+   },
+   "roicOpen": [],
+   "pendingLineProposals": 0,
+   "assumptions": {
+    "taxRate": 0.1646039669544113,
+    "leaseRate": 0.033205524729057516,
+    "operatingCashShare": 0.02
+   }
+  },
+  {
+   "scenario": "rulesAll",
+   "itemsApplied": 4,
+   "itemsNotApplied": [
+    {
+     "label": "Net gain on sale and disposal of long-lived assets and investments",
+     "reason": "location unclear"
+    }
+   ],
+   "nopatM": 640.1890880931735,
+   "noaM": 1511.194470339035,
+   "netDebtM": -2906.7875296609645,
+   "equityM": 4417.982,
+   "roic": 0.4236311743183839,
+   "roicNm": null,
+   "reportedRoic": 0.539630710476305,
+   "wacc": 0.08265751035993152,
+   "economicEarningsM": 515.2775155052535,
+   "tieOutDifferenceM": -4.547473508864641e-13,
+   "tieOutOk": true,
+   "nopatCheckM": 1.1368683772161603e-13,
+   "blocking": [
+    "To decide: is “Net gain on sale and disposal of long-lived assets and investments” reported inside or below operating income?"
+   ],
+   "checks": {
+    "pass": 19,
+    "warn": 1,
+    "fail": 0,
+    "total": 20,
+    "failed": [
+     {
+      "id": "yoy.jumps",
+      "title": "Large moves (over 50%)",
+      "status": "warn",
+      "explanation": "2 lines moved more than 50% from 2014 to 2015: Operating income 496.2 → 759.0 M$ (+53.0%); Cash and cash equivalents 1,151.6 → 496.7 M$ (−56.9%). Not an error by itself: check it is a real change, not a different tag or scale."
+     }
+    ]
+   },
+   "roicOpen": [],
+   "pendingLineProposals": 0,
+   "assumptions": {
+    "taxRate": 0.1646039669544113,
+    "leaseRate": 0.033205524729057516,
+    "operatingCashShare": 0.02
+   }
+  },
+  {
+   "scenario": "rulesQueueOut",
+   "itemsApplied": 1,
+   "itemsNotApplied": [
+    {
+     "label": "Net gain on sale and disposal of long-lived assets and investments",
+     "reason": "location unclear"
+    }
+   ],
+   "nopatM": 640.1890880931735,
+   "noaM": 1511.194470339035,
+   "netDebtM": -2906.7875296609645,
+   "equityM": 4417.982,
+   "roic": 0.4236311743183839,
+   "roicNm": null,
+   "reportedRoic": 0.539630710476305,
+   "wacc": 0.08265751035993152,
+   "economicEarningsM": 515.2775155052535,
+   "tieOutDifferenceM": -4.547473508864641e-13,
+   "tieOutOk": true,
+   "nopatCheckM": 1.1368683772161603e-13,
+   "blocking": [
+    "To decide: is “Net gain on sale and disposal of long-lived assets and investments” reported inside or below operating income?"
+   ],
+   "checks": {
+    "pass": 19,
+    "warn": 1,
+    "fail": 0,
+    "total": 20,
+    "failed": [
+     {
+      "id": "yoy.jumps",
+      "title": "Large moves (over 50%)",
+      "status": "warn",
+      "explanation": "2 lines moved more than 50% from 2014 to 2015: Operating income 496.2 → 759.0 M$ (+53.0%); Cash and cash equivalents 1,151.6 → 496.7 M$ (−56.9%). Not an error by itself: check it is a real change, not a different tag or scale."
+     }
+    ]
+   },
+   "roicOpen": [],
+   "pendingLineProposals": 0,
+   "assumptions": {
+    "taxRate": 0.1646039669544113,
+    "leaseRate": 0.033205524729057516,
+    "operatingCashShare": 0.02
+   }
+  }
+ ],
+ "peers": {
+  "status": "ok",
+  "proposed": 8,
+  "figures": 8,
+  "medianRoic": 0.08075478134135597
+ }
+}

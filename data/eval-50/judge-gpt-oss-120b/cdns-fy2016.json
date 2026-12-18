@@ -1,0 +1,139 @@
+{
+ "name": "cdns-fy2016",
+ "judge": "scaleway/gpt-oss-120b",
+ "promptVersion": "judge.v1",
+ "records": {
+  "0000813672-17-000006:495:restructuring:41": {
+   "itemId": "0000813672-17-000006:495:restructuring:41",
+   "label": "Restructuring and other charges, net",
+   "at": "2026-11-22T18:08:27.437Z",
+   "model": "scaleway/gpt-oss-120b",
+   "verdict": {
+    "genuineUnusual": "yes",
+    "classificationCorrect": "yes",
+    "expectedTreatment": "add back to operating income",
+    "rationale": "Restructuring charges are non‑recurring expenses that are typically included in operating income. Analysts usually add them back when converting reported earnings to economic earnings.",
+    "supportingQuote": "[b495 · p.35 · table] Fiscal 2016 | $40.4 | $0.6 | $— | $41.0",
+    "blockId": "analysis-1"
+   },
+   "quoteVerified": false,
+   "usage": {
+    "inputTokens": 2450,
+    "outputTokens": 594,
+    "totalTokens": 3044
+   },
+   "seconds": 6,
+   "error": null
+  },
+  "0000813672-17-000006:544:operating_leases:91": {
+   "itemId": "0000813672-17-000006:544:operating_leases:91",
+   "label": "Operating lease obligations",
+   "at": "2026-11-22T18:08:33.303Z",
+   "model": "scaleway/gpt-oss-120b",
+   "verdict": {
+    "genuineUnusual": "yes",
+    "classificationCorrect": "yes",
+    "expectedTreatment": "capitalise as asset and debt (pre-ASC 842)",
+    "rationale": "Operating lease obligations are an off‑balance‑sheet commitment that analysts typically adjust for when converting reported earnings to economic earnings, as they affect invested capital but are not reflected on the balance sheet under pre‑ASC 842 accounting.",
+    "supportingQuote": "[b544 · p.38 · table] Operating lease obligations | $91.0 | $20.7 | $31.6 | $16.5 | $22.2",
+    "blockId": "b544 · p.38 · table"
+   },
+   "quoteVerified": false,
+   "usage": {
+    "inputTokens": 3471,
+    "outputTokens": 1027,
+    "totalTokens": 4498
+   },
+   "seconds": 7,
+   "error": null
+  },
+  "0000813672-17-000006:695:gain_loss_sale:4.725": {
+   "itemId": "0000813672-17-000006:695:gain_loss_sale:4.725",
+   "label": "Gain on investments, net",
+   "at": "2026-11-22T18:08:39.837Z",
+   "model": "scaleway/gpt-oss-120b",
+   "verdict": {
+    "genuineUnusual": "yes",
+    "classificationCorrect": "no",
+    "expectedTreatment": "add back to operating income",
+    "rationale": "The line shows a non‑cash gain on investments that is subtracted in the reconciliation of net income to cash provided by operating activities. Such gains are non‑operating and should be removed from operating income (i.e., added back) when converting reported earnings to economic earnings.",
+    "supportingQuote": "Gain on investments, net | (4,725) | (2,124) | (4,707)",
+    "blockId": "b695 · p.53 · table"
+   },
+   "quoteVerified": true,
+   "usage": {
+    "inputTokens": 2333,
+    "outputTokens": 589,
+    "totalTokens": 2922
+   },
+   "seconds": 5,
+   "error": null
+  },
+  "0000813672-17-000006:855:acquisition_costs:1.1": {
+   "itemId": "0000813672-17-000006:855:acquisition_costs:1.1",
+   "label": "Acquisition-related transaction costs",
+   "at": "2026-11-22T18:08:44.726Z",
+   "model": "scaleway/gpt-oss-120b",
+   "verdict": {
+    "genuineUnusual": "yes",
+    "classificationCorrect": "yes",
+    "expectedTreatment": "add back to operating income",
+    "rationale": "Acquisition‑related transaction costs are non‑recurring expenses that are expensed as incurred and therefore should be added back when converting reported earnings to economic earnings.",
+    "supportingQuote": "Transaction costs associated with acquisitions were $1.1 million, $0.7 million and $3.7 million during fiscal 2016, 2015 and 2014, respectively. These costs consist of professional fees and administrative costs and were expensed as incurred in Cadence’s consolidated income statements.",
+    "blockId": "b855"
+   },
+   "quoteVerified": true,
+   "usage": {
+    "inputTokens": 1506,
+    "outputTokens": 760,
+    "totalTokens": 2266
+   },
+   "seconds": 6,
+   "error": null
+  },
+  "0000813672-17-000006:506:tax_item:17.2": {
+   "itemId": "0000813672-17-000006:506:tax_item:17.2",
+   "label": "Tax benefit related to stock-based compensation",
+   "at": "2026-11-22T18:08:51.172Z",
+   "model": "scaleway/gpt-oss-120b",
+   "verdict": {
+    "genuineUnusual": "yes",
+    "classificationCorrect": "yes",
+    "expectedTreatment": "reclassify (e.g. tax, not operating)",
+    "rationale": "The $17.2 million excess tax benefit from stock‑based compensation is a tax effect that is reported within the provision for income taxes, not within operating income. Analysts typically adjust for such tax items when converting reported earnings to economic earnings, so it is a genuine unusual item to review. The proposed classification as a non‑operating tax item to be re‑classified out of operating income is appropriate.",
+    "supportingQuote": "[b918 · p.72] Cadence adopted the new accounting standard related to stock-based compensation in fiscal 2016, which requires the excess tax benefits or deficiencies to be reflected in the consolidated income statements as a component of the provision for income taxes, whereas these income tax effects were previously recognized in stockholders’ equity in the consolidated balance sheets. Total excess tax benefits recognized in the provision for income taxes in fiscal 2016 were $17.2 million.",
+    "blockId": "b918·p.72"
+   },
+   "quoteVerified": false,
+   "usage": {
+    "inputTokens": 4534,
+    "outputTokens": 1336,
+    "totalTokens": 5870
+   },
+   "seconds": 11,
+   "error": null
+  },
+  "0000813672-17-000006:695:gain_loss_sale:0.923": {
+   "itemId": "0000813672-17-000006:695:gain_loss_sale:0.923",
+   "label": "Gain on sale of property, plant and equipment",
+   "at": "2026-11-22T18:09:02.507Z",
+   "model": "scaleway/gpt-oss-120b",
+   "verdict": {
+    "genuineUnusual": "yes",
+    "classificationCorrect": "yes",
+    "expectedTreatment": "remove from operating income",
+    "rationale": "The item is a one‑time gain on the sale of property, plant and equipment, which is non‑operating and non‑recurring. Such gains are typically excluded from operating earnings when calculating NOPAT.",
+    "supportingQuote": "Gain on sale of property, plant and equipment | 923 | — | —",
+    "blockId": "b975 · p.77 · table"
+   },
+   "quoteVerified": true,
+   "usage": {
+    "inputTokens": 2609,
+    "outputTokens": 802,
+    "totalTokens": 3411
+   },
+   "seconds": 7,
+   "error": null
+  }
+ }
+}

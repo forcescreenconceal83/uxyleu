@@ -1,0 +1,161 @@
+{
+ "name": "chtr-fy2022",
+ "judge": "scaleway/gpt-oss-120b",
+ "promptVersion": "judge.v1",
+ "records": {
+  "0001091667-23-000024:715:operating_leases:1585": {
+   "itemId": "0001091667-23-000024:715:operating_leases:1585",
+   "label": "Undiscounted lease cash flow commitments",
+   "at": "2026-11-22T18:38:38.757Z",
+   "model": "scaleway/gpt-oss-120b",
+   "verdict": {
+    "genuineUnusual": "yes",
+    "classificationCorrect": "yes",
+    "expectedTreatment": "already on balance sheet – no adjustment",
+    "rationale": "The undiscounted lease cash flow commitments are a disclosure of operating‑lease obligations. While they are not a recurring expense or gain in the income statement, they represent lease commitments that analysts typically consider when adjusting reported earnings to economic earnings and when calculating invested capital. Since the leases are already recorded on the balance sheet under ASC 842 (right‑of‑use assets and lease liabilities), no additional adjustment to operating income or invested capital is required.",
+    "supportingQuote": "[b715 · p.F-15 · table] Undiscounted lease cash flow commitments | 1,585",
+    "blockId": "1"
+   },
+   "quoteVerified": false,
+   "usage": {
+    "inputTokens": 1783,
+    "outputTokens": 952,
+    "totalTokens": 2735
+   },
+   "seconds": 6,
+   "error": null
+  },
+  "0001091667-23-000024:858:other:273": {
+   "itemId": "0001091667-23-000024:858:other:273",
+   "label": "Special charges, net",
+   "at": "2026-11-22T18:38:44.977Z",
+   "model": "scaleway/gpt-oss-120b",
+   "verdict": {
+    "genuineUnusual": "yes",
+    "classificationCorrect": "yes",
+    "expectedTreatment": "add back to operating income",
+    "rationale": "Special charges, net consist of litigation settlements, employee termination costs, and an impairment on non‑strategic assets – items that are non‑recurring and not part of core operations. Adding them back to operating income removes the one‑off expense from the operating earnings used for economic analysis.",
+    "supportingQuote": "[b858 · p.F-25 · table] Special charges, net | $273 | $249 | $90",
+    "blockId": "b858"
+   },
+   "quoteVerified": false,
+   "usage": {
+    "inputTokens": 1167,
+    "outputTokens": 605,
+    "totalTokens": 1772
+   },
+   "seconds": 4,
+   "error": null
+  },
+  "0001091667-23-000024:858:gain_loss_sale:8": {
+   "itemId": "0001091667-23-000024:858:gain_loss_sale:8",
+   "label": "(Gain) loss on sale of assets, net",
+   "at": "2026-11-22T18:38:49.134Z",
+   "model": "scaleway/gpt-oss-120b",
+   "verdict": {
+    "genuineUnusual": "yes",
+    "classificationCorrect": "yes",
+    "expectedTreatment": "remove from operating income",
+    "rationale": "A gain or loss on the sale of assets is a classic non‑operating, non‑recurring item that analysts adjust when converting GAAP earnings to economic earnings. The line appears under Other Operating Expenses, Net, indicating it is currently included in operating income and should be removed (i.e., the gain subtracted).",
+    "supportingQuote": "(Gain) loss on sale of assets, net | 8 | 80 | (32)",
+    "blockId": "b858 · p.F-25 · table"
+   },
+   "quoteVerified": true,
+   "usage": {
+    "inputTokens": 1181,
+    "outputTokens": 743,
+    "totalTokens": 1924
+   },
+   "seconds": 5,
+   "error": null
+  },
+  "0001091667-23-000024:869:other:3": {
+   "itemId": "0001091667-23-000024:869:other:3",
+   "label": "Loss on extinguishment of debt",
+   "at": "2026-11-22T18:38:54.558Z",
+   "model": "scaleway/gpt-oss-120b",
+   "verdict": {
+    "genuineUnusual": "yes",
+    "classificationCorrect": "yes",
+    "expectedTreatment": "remove from operating income",
+    "rationale": "A loss on extinguishment of debt is a non‑operating, non‑recurring charge that should be excluded from operating earnings when converting reported earnings to economic earnings.",
+    "supportingQuote": "Loss on extinguishment of debt (see Note 8) | $(3) | $(144) | $(143)",
+    "blockId": "b869 · p.F-26 · table"
+   },
+   "quoteVerified": true,
+   "usage": {
+    "inputTokens": 1000,
+    "outputTokens": 791,
+    "totalTokens": 1791
+   },
+   "seconds": 5,
+   "error": null
+  },
+  "0001091667-23-000024:869:gain_loss_sale:100": {
+   "itemId": "0001091667-23-000024:869:gain_loss_sale:100",
+   "label": "Loss on equity investments, net",
+   "at": "2026-11-22T18:38:59.894Z",
+   "model": "scaleway/gpt-oss-120b",
+   "verdict": {
+    "genuineUnusual": "yes",
+    "classificationCorrect": "yes",
+    "expectedTreatment": "remove from operating income",
+    "rationale": "The loss on equity investments is a non‑operating, one‑off type item that should be excluded from operating earnings when calculating NOPAT.",
+    "supportingQuote": "Loss on equity investments, net (see Note 5) | (100) | (176) | (31)",
+    "blockId": "b869 · p.F-26 · table"
+   },
+   "quoteVerified": true,
+   "usage": {
+    "inputTokens": 1000,
+    "outputTokens": 1321,
+    "totalTokens": 2321
+   },
+   "seconds": 7,
+   "error": null
+  },
+  "0001091667-23-000024:901:tax_item:163": {
+   "itemId": "0001091667-23-000024:901:tax_item:163",
+   "label": "Change in uncertain tax positions",
+   "at": "2026-11-22T18:39:07.286Z",
+   "model": "scaleway/gpt-oss-120b",
+   "verdict": {
+    "genuineUnusual": "yes",
+    "classificationCorrect": "yes",
+    "expectedTreatment": "reclassify (e.g. tax, not operating)",
+    "rationale": "The line item is a component of the income tax provision that reflects adjustments to reserves for uncertain tax positions. It is not part of operating income and analysts typically review such tax adjustments when converting GAAP earnings to economic earnings. The appropriate treatment is to reclassify it out of operating income, as it belongs to the tax expense category.",
+    "supportingQuote": "Change in uncertain tax positions | (163) | (79) | (57)",
+    "blockId": "b901 · p.F-29 · table"
+   },
+   "quoteVerified": true,
+   "usage": {
+    "inputTokens": 3963,
+    "outputTokens": 632,
+    "totalTokens": 4595
+   },
+   "seconds": 4,
+   "error": null
+  },
+  "0001091667-23-000024:901:tax_item:47": {
+   "itemId": "0001091667-23-000024:901:tax_item:47",
+   "label": "Tax rate changes",
+   "at": "2026-11-22T18:39:11.460Z",
+   "model": "scaleway/gpt-oss-120b",
+   "verdict": {
+    "genuineUnusual": "no",
+    "classificationCorrect": "yes",
+    "expectedTreatment": "reclassify (e.g. tax, not operating)",
+    "rationale": "The line “Tax rate changes | 47 | 191 | 33” is a component of the income‑tax reconciliation, not a gain or loss within operating income. Tax rate changes are a normal, recurring tax provision item rather than a one‑off or unusual operating event, so it is not a genuine unusual item. For NOPAT calculations the amount should be treated as a non‑operating tax item and therefore re‑classified out of operating income.",
+    "supportingQuote": "[b901 · p.F-29 · table] Tax rate changes | 47 | 191 | 33",
+    "blockId": "CHARTER_COMMUNICATIONS_2022_TaxRateChanges"
+   },
+   "quoteVerified": false,
+   "usage": {
+    "inputTokens": 3956,
+    "outputTokens": 869,
+    "totalTokens": 4825
+   },
+   "seconds": 6,
+   "error": null
+  }
+ }
+}

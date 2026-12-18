@@ -1,0 +1,51 @@
+{
+ "name": "cost-fy2018",
+ "judge": "scaleway/gpt-oss-120b",
+ "promptVersion": "judge.v1",
+ "records": {
+  "0000909832-18-000013:508:operating_leases:3207": {
+   "itemId": "0000909832-18-000013:508:operating_leases:3207",
+   "label": "future minimum payments under non-cancelable operating leases",
+   "at": "2026-11-22T18:12:37.925Z",
+   "model": "scaleway/gpt-oss-120b",
+   "verdict": {
+    "genuineUnusual": "yes",
+    "classificationCorrect": "yes",
+    "expectedTreatment": "capitalise as asset and debt (pre-ASC 842)",
+    "rationale": "The item is a disclosure of future minimum payments under non‑cancelable operating leases, which is an operating‑lease commitment – a classic unusual item that analysts adjust when converting reported earnings to economic earnings. Because FY2018 is pre‑ASC 842, operating leases are off‑balance‑sheet, so the appropriate treatment is to capitalize the lease liability (using the net present value) as debt and record a corresponding right‑of‑use asset.",
+    "supportingQuote": "Total | $3,207 | 824",
+    "blockId": "b508 · p.52 · table"
+   },
+   "quoteVerified": true,
+   "usage": {
+    "inputTokens": 1278,
+    "outputTokens": 1085,
+    "totalTokens": 2363
+   },
+   "seconds": 5,
+   "error": null
+  },
+  "0000909832-18-000013:542:tax_item:19": {
+   "itemId": "0000909832-18-000013:542:tax_item:19",
+   "label": "2017 Tax Act",
+   "at": "2026-11-22T18:12:42.908Z",
+   "model": "scaleway/gpt-oss-120b",
+   "verdict": {
+    "genuineUnusual": "yes",
+    "classificationCorrect": "yes",
+    "expectedTreatment": "reclassify (e.g. tax, not operating)",
+    "rationale": "The 2017 Tax Act line represents a one‑time tax expense related to a change in tax law. It is a non‑operating, non‑recurring tax item that should be excluded from operating income when converting reported earnings to economic earnings (NOPAT). The assistant’s suggestion to treat it as a tax reclassification is appropriate.",
+    "supportingQuote": "[b542 · p.55 · table] 2017 Tax Act | 19 | 0.4 | — | — | —",
+    "blockId": "20231122-001"
+   },
+   "quoteVerified": false,
+   "usage": {
+    "inputTokens": 3030,
+    "outputTokens": 972,
+    "totalTokens": 4002
+   },
+   "seconds": 10,
+   "error": null
+  }
+ }
+}

@@ -1,0 +1,95 @@
+{
+ "name": "el-fy2023",
+ "judge": "scaleway/gpt-oss-120b",
+ "promptVersion": "judge.v1",
+ "records": {
+  "0001001250-23-000112:616:gain_loss_sale:13": {
+   "itemId": "0001001250-23-000112:616:gain_loss_sale:13",
+   "label": "Net loss on disposal of property, plant and equipment",
+   "at": "2026-11-22T18:13:42.429Z",
+   "model": "scaleway/gpt-oss-120b",
+   "verdict": {
+    "genuineUnusual": "yes",
+    "classificationCorrect": "yes",
+    "expectedTreatment": "add back to operating income",
+    "rationale": "The cash‑flow statement lists a $13 million net loss on disposal of property, plant and equipment, a non‑recurring, non‑operating loss that should be added back to operating income when normalising earnings.",
+    "supportingQuote": "[b616 · p.F-10 · table] Net loss on disposal of property, plant and equipment | 13 | 8 | 23",
+    "blockId": "b616"
+   },
+   "quoteVerified": false,
+   "usage": {
+    "inputTokens": 5284,
+    "outputTokens": 875,
+    "totalTokens": 6159
+   },
+   "seconds": 9,
+   "error": null
+  },
+  "0001001250-23-000112:1023:impairment:207": {
+   "itemId": "0001001250-23-000112:1023:impairment:207",
+   "label": "Impairment charges",
+   "at": "2026-11-22T18:13:50.990Z",
+   "model": "scaleway/gpt-oss-120b",
+   "verdict": {
+    "genuineUnusual": "yes",
+    "classificationCorrect": "yes",
+    "expectedTreatment": "add back to operating income",
+    "rationale": "The $207 million impairment charges are disclosed as non‑recurring Level 3 fair‑value adjustments to intangible assets. Such impairments are non‑operating, one‑off expenses that are typically added back when converting reported earnings to economic earnings.",
+    "supportingQuote": "[b1023 · p.F-53 · table] Total | $207 | $511",
+    "blockId": "b1023 · p.F-53 · table"
+   },
+   "quoteVerified": false,
+   "usage": {
+    "inputTokens": 4173,
+    "outputTokens": 589,
+    "totalTokens": 4762
+   },
+   "seconds": 6,
+   "error": null
+  },
+  "0001001250-23-000112:404:other:22": {
+   "itemId": "0001001250-23-000112:404:other:22",
+   "label": "Change in fair value of acquisition-related stock options",
+   "at": "2026-11-22T18:13:57.440Z",
+   "model": "scaleway/gpt-oss-120b",
+   "verdict": {
+    "genuineUnusual": "yes",
+    "classificationCorrect": "no",
+    "expectedTreatment": "add back to operating income",
+    "rationale": "The change in fair‑value of the DECIEM stock‑option liability is a non‑cash compensation expense recorded in SG&A (an operating expense). It is therefore appropriate to add it back to operating income, but it is not a non‑operating or non‑recurring item.",
+    "supportingQuote": "[b1045 · p.F-55 · table] Changes in fair value, net of foreign currency remeasurements(1) | 22",
+    "blockId": "analysis"
+   },
+   "quoteVerified": false,
+   "usage": {
+    "inputTokens": 4191,
+    "outputTokens": 1162,
+    "totalTokens": 5353
+   },
+   "seconds": 9,
+   "error": null
+  },
+  "0001001250-23-000112:226:restructuring:85": {
+   "itemId": "0001001250-23-000112:226:restructuring:85",
+   "label": "Charges associated with restructuring and other activities",
+   "at": "2026-11-22T18:14:06.109Z",
+   "model": "scaleway/gpt-oss-120b",
+   "verdict": {
+    "genuineUnusual": "yes",
+    "classificationCorrect": "yes",
+    "expectedTreatment": "add back to operating income",
+    "rationale": "Restructuring charges are a classic non‑recurring expense that analysts typically add back when converting GAAP operating income to economic earnings.",
+    "supportingQuote": "[b1266 · p.F-76 · table] Charges associated with restructuring and other activities | (85) | (144) | (228)",
+    "blockId": "b1266"
+   },
+   "quoteVerified": false,
+   "usage": {
+    "inputTokens": 3213,
+    "outputTokens": 565,
+    "totalTokens": 3778
+   },
+   "seconds": 10,
+   "error": null
+  }
+ }
+}

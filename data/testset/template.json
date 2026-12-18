@@ -1,0 +1,21 @@
+{
+  "schema": "footnote.testset.v1",
+  "filing": {
+    "company": "",
+    "ticker": "",
+    "accession": "0000000000-00-000000",
+    "fiscalYear": ""
+  },
+  "items": [],
+  "itemTemplate": {
+    "item": "",
+    "quote": "",
+    "page": "",
+    "operating": "operating | non-operating",
+    "recurring": "recurring | non-recurring",
+    "treatment": "add back to operating income | remove from operating income | capitalise as asset and debt (pre-ASC 842) | already on balance sheet – no adjustment | reclassify (e.g. tax, not operating) | no adjustment",
+    "labeller": "",
+    "justification": "",
+    "amountM": null
+  }
+}

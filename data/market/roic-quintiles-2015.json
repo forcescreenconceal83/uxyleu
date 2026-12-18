@@ -1,0 +1,58 @@
+{
+ "source": "SEC EDGAR XBRL frames API (us-gaap), companies' own 10-K data",
+ "url": "https://data.sec.gov/api/xbrl/frames/",
+ "frame": "CY2015",
+ "year": 2015,
+ "retrieved": "2026-11-01",
+ "method": "Reported-basis ROIC = OperatingIncomeLoss (CY2015) × (1 − 35%) ÷ invested capital at CY2015Q4I, invested capital = StockholdersEquity + debt − cash − current marketable securities, kept when > 10 M$. US companies (frames location US-…), SIC from EDGAR submissions; banks, insurers (6000–6499), real estate and REITs (6500–6799), blank checks (6770) and companies without a SIC excluded. Cut-offs: 20th/40th/60th/80th percentiles, linear interpolation; no winsorising (percentiles do not move with the tails). Balances are at the calendar year-end while operating income is each company's fiscal year: an approximation for fiscal years not ending in December.",
+ "taxRate": 0.35,
+ "tags": {
+  "operatingIncome": [
+   "OperatingIncomeLoss"
+  ],
+  "equity": [
+   "StockholdersEquity"
+  ],
+  "longTermDebt": [
+   "LongTermDebt"
+  ],
+  "longTermDebtParts": [
+   "LongTermDebtNoncurrent",
+   "LongTermDebtCurrent"
+  ],
+  "shortTermDebt": [
+   "ShortTermBorrowings",
+   "CommercialPaper"
+  ],
+  "cash": [
+   "CashAndCashEquivalentsAtCarryingValue",
+   "CashCashEquivalentsRestrictedCashAndRestrictedCashEquivalents"
+  ],
+  "securities": [
+   "MarketableSecuritiesCurrent",
+   "ShortTermInvestments"
+  ]
+ },
+ "universe": {
+  "candidates": 5575,
+  "kept": 2382
+ },
+ "exclusions": {
+  "nonUS": 659,
+  "missingData": 694,
+  "icNonPositive": 1056,
+  "icBelowFloor": 452,
+  "nonFinite": 0,
+  "financial": 99,
+  "spac": 3,
+  "realEstate": 229,
+  "noSic": 1
+ },
+ "extremeAbs100": 112,
+ "cutoffs": [
+  -0.10596692440096674,
+  0.03268383094970933,
+  0.07897028031765678,
+  0.15357651988528664
+ ]
+}

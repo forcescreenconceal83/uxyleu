@@ -1,0 +1,73 @@
+{
+ "name": "gd-fy2018",
+ "judge": "scaleway/gpt-oss-120b",
+ "promptVersion": "judge.v1",
+ "records": {
+  "0000040533-19-000010:401:acquisition_costs:45": {
+   "itemId": "0000040533-19-000010:401:acquisition_costs:45",
+   "label": "one-time transaction-related charges associated with the costs to complete the CSRA acquisition",
+   "at": "2026-11-22T18:17:30.128Z",
+   "model": "scaleway/gpt-oss-120b",
+   "verdict": {
+    "genuineUnusual": "yes",
+    "classificationCorrect": "yes",
+    "expectedTreatment": "add back to operating income",
+    "rationale": "The $45 million charge is described as a one‑time transaction‑related expense related to the CSRA acquisition, which is a non‑recurring acquisition cost that should be removed from operating income when normalizing earnings.",
+    "supportingQuote": "Corporate operating results in 2018 included one-time transaction-related charges of approximately $45 associated with the costs to complete the CSRA acquisition.",
+    "blockId": "b401 · p.38"
+   },
+   "quoteVerified": true,
+   "usage": {
+    "inputTokens": 4855,
+    "outputTokens": 17133,
+    "totalTokens": 21988
+   },
+   "seconds": 138,
+   "error": null
+  },
+  "0000040533-19-000010:435:tax_item:13": {
+   "itemId": "0000040533-19-000010:435:tax_item:13",
+   "label": "tax expense",
+   "at": "2026-11-22T18:19:48.287Z",
+   "model": "scaleway/gpt-oss-120b",
+   "verdict": {
+    "genuineUnusual": "yes",
+    "classificationCorrect": "yes",
+    "expectedTreatment": "reclassify (e.g. tax, not operating)",
+    "rationale": "The $13 million tax expense stems from a taxable gain on the sale of discontinued operations that did not generate a recognized gain for financial reporting. This is a one‑time, non‑operating tax item that analysts typically adjust when converting reported earnings to economic earnings.",
+    "supportingQuote": "In 2018, we sold these operations. In accordance with U.S. generally accepted accounting principles (GAAP), the sale did not result in a gain for financial reporting purposes. However, the sale generated a taxable gain, resulting in tax expense of $13.",
+    "blockId": "b435 · p.41"
+   },
+   "quoteVerified": true,
+   "usage": {
+    "inputTokens": 2832,
+    "outputTokens": 1003,
+    "totalTokens": 3835
+   },
+   "seconds": 8,
+   "error": null
+  },
+  "0000040533-19-000010:532:operating_leases:1689": {
+   "itemId": "0000040533-19-000010:532:operating_leases:1689",
+   "label": "Operating leases",
+   "at": "2026-11-22T18:19:56.515Z",
+   "model": "scaleway/gpt-oss-120b",
+   "verdict": {
+    "genuineUnusual": "yes",
+    "classificationCorrect": "yes",
+    "expectedTreatment": "capitalise as asset and debt (pre-ASC 842)",
+    "rationale": "Operating lease commitments are off‑balance‑sheet financing under pre‑ASC 842 GAAP and are typically added back to operating income and capitalised for invested‑capital calculations. The MD&A table lists the total operating‑lease commitment of $1,689 million, confirming the item’s relevance.",
+    "supportingQuote": "[b532 · p.51 · table] Operating leases | 1,689 | 297 | 430 | 264 | 698",
+    "blockId": "general-dynamics-2018-operating-leases"
+   },
+   "quoteVerified": false,
+   "usage": {
+    "inputTokens": 4807,
+    "outputTokens": 798,
+    "totalTokens": 5605
+   },
+   "seconds": 6,
+   "error": null
+  }
+ }
+}

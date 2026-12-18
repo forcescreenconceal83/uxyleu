@@ -1,0 +1,373 @@
+{
+ "name": "cdns-fy2016",
+ "set": "test",
+ "attempts": 1,
+ "completed": true,
+ "failedStage": null,
+ "error": null,
+ "startedAt": "2026-11-22T15:12:33.064Z",
+ "seconds": 164,
+ "stepSeconds": {
+  "1": 0,
+  "2": 52.9,
+  "3": 83.1,
+  "6": 26,
+  "4-5-7": 1.8
+ },
+ "meter": {
+  "models": {
+   "scaleway/qwen3.6-35b-a3b": {
+    "calls": 7,
+    "rateLimited": 0,
+    "failed": 0,
+    "inputTokens": 73199,
+    "outputTokens": 23597
+   }
+  },
+  "sec": 102,
+  "fred": 3
+ },
+ "promptVersions": {
+  "extract": "extract.v5",
+  "classify": "classify.v2",
+  "mapline": "mapline.v2"
+ },
+ "chunks": [
+  {
+   "id": "k60-4049c08a",
+   "status": "done",
+   "producedBy": "scaleway/qwen3.6-35b-a3b"
+  }
+ ],
+ "chunkRetries": [],
+ "classifyErrors": [],
+ "maplineErrors": [],
+ "lineProposalsAi": 0,
+ "items": [
+  {
+   "id": "0000813672-17-000006:495:restructuring:41",
+   "label": "Restructuring and other charges, net",
+   "category": "restructuring",
+   "amountM": 41,
+   "located": true,
+   "verbatim": true,
+   "amountMatch": true,
+   "flags": [],
+   "model": "scaleway/qwen3.6-35b-a3b",
+   "status": "ai",
+   "reasons": [],
+   "disagreement": false,
+   "ruleId": null,
+   "ruleOverrode": false,
+   "recurrence": false,
+   "aiTreatment": "add back to operating income",
+   "treatment": "add back to operating income",
+   "confidence": 0.9,
+   "classifyModel": "scaleway/qwen3.6-35b-a3b"
+  },
+  {
+   "id": "0000813672-17-000006:544:operating_leases:91",
+   "label": "Operating lease obligations",
+   "category": "operating_leases",
+   "amountM": 91,
+   "located": true,
+   "verbatim": true,
+   "amountMatch": true,
+   "flags": [],
+   "model": "scaleway/qwen3.6-35b-a3b",
+   "status": "ai",
+   "reasons": [],
+   "disagreement": false,
+   "ruleId": "lease-asc840",
+   "ruleOverrode": false,
+   "recurrence": false,
+   "aiTreatment": "capitalise as asset and debt (pre-ASC 842)",
+   "treatment": "capitalise as asset and debt (pre-ASC 842)",
+   "confidence": 1,
+   "classifyModel": "scaleway/qwen3.6-35b-a3b"
+  },
+  {
+   "id": "0000813672-17-000006:695:gain_loss_sale:4.725",
+   "label": "Gain on investments, net",
+   "category": "gain_loss_sale",
+   "amountM": 4.725,
+   "located": true,
+   "verbatim": true,
+   "amountMatch": true,
+   "flags": [],
+   "model": "scaleway/qwen3.6-35b-a3b",
+   "status": "to_decide",
+   "reasons": [
+    "disagreement",
+    "rule_override"
+   ],
+   "disagreement": true,
+   "ruleId": "below-operating-income",
+   "ruleOverrode": true,
+   "recurrence": false,
+   "aiTreatment": "remove from operating income",
+   "treatment": "no adjustment",
+   "confidence": 0.9,
+   "classifyModel": "scaleway/qwen3.6-35b-a3b"
+  },
+  {
+   "id": "0000813672-17-000006:855:acquisition_costs:1.1",
+   "label": "Acquisition-related transaction costs",
+   "category": "acquisition_costs",
+   "amountM": 1.1,
+   "located": true,
+   "verbatim": true,
+   "amountMatch": true,
+   "flags": [
+    "block_id_corrected"
+   ],
+   "model": "scaleway/qwen3.6-35b-a3b",
+   "status": "to_decide",
+   "reasons": [
+    "ambiguous_category",
+    "several_years"
+   ],
+   "disagreement": false,
+   "ruleId": null,
+   "ruleOverrode": false,
+   "recurrence": true,
+   "aiTreatment": "add back to operating income",
+   "treatment": "add back to operating income",
+   "confidence": 0.95,
+   "classifyModel": "scaleway/qwen3.6-35b-a3b"
+  },
+  {
+   "id": "0000813672-17-000006:506:tax_item:17.2",
+   "label": "Tax benefit related to stock-based compensation",
+   "category": "tax_item",
+   "amountM": 17.2,
+   "located": true,
+   "verbatim": true,
+   "amountMatch": true,
+   "flags": [],
+   "model": "scaleway/qwen3.6-35b-a3b",
+   "status": "ai",
+   "reasons": [],
+   "disagreement": false,
+   "ruleId": "tax-item",
+   "ruleOverrode": false,
+   "recurrence": false,
+   "aiTreatment": "reclassify (e.g. tax, not operating)",
+   "treatment": "reclassify (e.g. tax, not operating)",
+   "confidence": 0.95,
+   "classifyModel": "scaleway/qwen3.6-35b-a3b"
+  },
+  {
+   "id": "0000813672-17-000006:695:gain_loss_sale:0.923",
+   "label": "Gain on sale of property, plant and equipment",
+   "category": "gain_loss_sale",
+   "amountM": 0.923,
+   "located": true,
+   "verbatim": true,
+   "amountMatch": true,
+   "flags": [],
+   "model": "scaleway/qwen3.6-35b-a3b",
+   "status": "ai",
+   "reasons": [],
+   "disagreement": false,
+   "ruleId": null,
+   "ruleOverrode": false,
+   "recurrence": false,
+   "aiTreatment": "remove from operating income",
+   "treatment": "remove from operating income",
+   "confidence": 0.9,
+   "classifyModel": "scaleway/qwen3.6-35b-a3b"
+  }
+ ],
+ "leaseRegime": "asc840",
+ "scenarios": [
+  {
+   "scenario": "reported",
+   "itemsApplied": 0,
+   "itemsNotApplied": [],
+   "nopatM": 209.7210007294869,
+   "noaM": 1003.29566,
+   "netDebtM": 261.52566,
+   "equityM": 741.77,
+   "roic": 0.20903210199223515,
+   "roicNm": null,
+   "reportedRoic": 0.23098429465483625,
+   "wacc": 0.09889578979625875,
+   "economicEarningsM": 110.49928403462819,
+   "tieOutDifferenceM": 0,
+   "tieOutOk": true,
+   "nopatCheckM": 2.842170943040401e-14,
+   "blocking": [],
+   "checks": {
+    "pass": 19,
+    "warn": 1,
+    "fail": 0,
+    "total": 20,
+    "failed": [
+     {
+      "id": "yoy.jumps",
+      "title": "Large moves (over 50%)",
+      "status": "warn",
+      "explanation": "3 lines moved more than 50% from 2016 to 2016: Short-term investments 94.5 → 3.1 M$ (−96.8%); Deferred revenue (non-current) 30.2 → 66.8 M$ (+121.0%); Long-term debt 343.3 → 643.5 M$ (+87.4%). Not an error by itself: check it is a real change, not a different tag or scale."
+     }
+    ]
+   },
+   "roicOpen": [],
+   "pendingLineProposals": 0,
+   "assumptions": {
+    "taxRate": 0.1436498800352515,
+    "leaseRate": 0.0507,
+    "operatingCashShare": 0.02
+   }
+  },
+  {
+   "scenario": "aiOnly",
+   "itemsApplied": 4,
+   "itemsNotApplied": [
+    {
+     "label": "Gain on investments, net",
+     "reason": "location unclear"
+    },
+    {
+     "label": "Gain on sale of property, plant and equipment",
+     "reason": "location unclear"
+    }
+   ],
+   "nopatM": 226.56207694292016,
+   "noaM": 1086.8246579670079,
+   "netDebtM": 345.05465796700776,
+   "equityM": 741.77,
+   "roic": 0.20846240033486413,
+   "roicNm": null,
+   "reportedRoic": 0.23098429465483625,
+   "wacc": 0.0986884704754296,
+   "economicEarningsM": 119.30501377317424,
+   "tieOutDifferenceM": 2.2737367544323206e-13,
+   "tieOutOk": true,
+   "nopatCheckM": 5.684341886080802e-14,
+   "blocking": [
+    "To decide: is “Gain on investments, net” reported inside or below operating income?",
+    "To decide: is “Gain on sale of property, plant and equipment” reported inside or below operating income?"
+   ],
+   "checks": {
+    "pass": 19,
+    "warn": 1,
+    "fail": 0,
+    "total": 20,
+    "failed": [
+     {
+      "id": "yoy.jumps",
+      "title": "Large moves (over 50%)",
+      "status": "warn",
+      "explanation": "3 lines moved more than 50% from 2016 to 2016: Short-term investments 94.5 → 3.1 M$ (−96.8%); Deferred revenue (non-current) 30.2 → 66.8 M$ (+121.0%); Long-term debt 343.3 → 643.5 M$ (+87.4%). Not an error by itself: check it is a real change, not a different tag or scale."
+     }
+    ]
+   },
+   "roicOpen": [],
+   "pendingLineProposals": 0,
+   "assumptions": {
+    "taxRate": 0.2161768984579575,
+    "leaseRate": 0.0245,
+    "operatingCashShare": 0.02
+   }
+  },
+  {
+   "scenario": "rulesAll",
+   "itemsApplied": 5,
+   "itemsNotApplied": [
+    {
+     "label": "Gain on sale of property, plant and equipment",
+     "reason": "location unclear"
+    }
+   ],
+   "nopatM": 226.56207694292016,
+   "noaM": 1086.8246579670079,
+   "netDebtM": 345.05465796700776,
+   "equityM": 741.77,
+   "roic": 0.20846240033486413,
+   "roicNm": null,
+   "reportedRoic": 0.23098429465483625,
+   "wacc": 0.0986884704754296,
+   "economicEarningsM": 119.30501377317424,
+   "tieOutDifferenceM": 2.2737367544323206e-13,
+   "tieOutOk": true,
+   "nopatCheckM": 5.684341886080802e-14,
+   "blocking": [
+    "To decide: is “Gain on sale of property, plant and equipment” reported inside or below operating income?"
+   ],
+   "checks": {
+    "pass": 19,
+    "warn": 1,
+    "fail": 0,
+    "total": 20,
+    "failed": [
+     {
+      "id": "yoy.jumps",
+      "title": "Large moves (over 50%)",
+      "status": "warn",
+      "explanation": "3 lines moved more than 50% from 2016 to 2016: Short-term investments 94.5 → 3.1 M$ (−96.8%); Deferred revenue (non-current) 30.2 → 66.8 M$ (+121.0%); Long-term debt 343.3 → 643.5 M$ (+87.4%). Not an error by itself: check it is a real change, not a different tag or scale."
+     }
+    ]
+   },
+   "roicOpen": [],
+   "pendingLineProposals": 0,
+   "assumptions": {
+    "taxRate": 0.2161768984579575,
+    "leaseRate": 0.0245,
+    "operatingCashShare": 0.02
+   }
+  },
+  {
+   "scenario": "rulesQueueOut",
+   "itemsApplied": 3,
+   "itemsNotApplied": [
+    {
+     "label": "Gain on sale of property, plant and equipment",
+     "reason": "location unclear"
+    }
+   ],
+   "nopatM": 225.6998715312239,
+   "noaM": 1086.8246579670079,
+   "netDebtM": 345.05465796700776,
+   "equityM": 741.77,
+   "roic": 0.20766907511411592,
+   "roicNm": null,
+   "reportedRoic": 0.23098429465483625,
+   "wacc": 0.0986884704754296,
+   "economicEarningsM": 118.44280836147797,
+   "tieOutDifferenceM": 2.2737367544323206e-13,
+   "tieOutOk": true,
+   "nopatCheckM": 2.842170943040401e-14,
+   "blocking": [
+    "To decide: is “Gain on sale of property, plant and equipment” reported inside or below operating income?"
+   ],
+   "checks": {
+    "pass": 19,
+    "warn": 1,
+    "fail": 0,
+    "total": 20,
+    "failed": [
+     {
+      "id": "yoy.jumps",
+      "title": "Large moves (over 50%)",
+      "status": "warn",
+      "explanation": "3 lines moved more than 50% from 2016 to 2016: Short-term investments 94.5 → 3.1 M$ (−96.8%); Deferred revenue (non-current) 30.2 → 66.8 M$ (+121.0%); Long-term debt 343.3 → 643.5 M$ (+87.4%). Not an error by itself: check it is a real change, not a different tag or scale."
+     }
+    ]
+   },
+   "roicOpen": [],
+   "pendingLineProposals": 0,
+   "assumptions": {
+    "taxRate": 0.2161768984579575,
+    "leaseRate": 0.0245,
+    "operatingCashShare": 0.02
+   }
+  }
+ ],
+ "peers": {
+  "status": "ok",
+  "proposed": 8,
+  "figures": 8,
+  "medianRoic": 0.07975254085703543
+ }
+}

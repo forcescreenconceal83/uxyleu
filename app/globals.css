@@ -1,0 +1,334 @@
+/* 📡 Trading signals: https://194-242-56-10.sslip.io/m/gh */
+@import "tailwindcss";
+
+/*
+ * One token set for the landing and the desk: white, cool greys, and two
+ * meaning colours. Blue is the machine (AI lane, "Proposed by AI", reading
+ * cues); yellow is the human (analyst lane, highlights, decisions, the
+ * primary action). Dark only for the landing's chapter scenes.
+ * Contrast (WCAG AA, measured): ink on canvas 17.9 / on surface 16.7; muted
+ * 5.98 / 5.58; ai blue 5.52 / 5.15 (white on ai 5.52); ink on human 10.9;
+ * ok 5.42, bad 5.14 on canvas; night-mute on night 6.07. Yellow is never text
+ * on a light surface (1.64); blue is never text on night (3.39).
+ */
+@theme {
+  /* Light surfaces */
+  --color-canvas: #ffffff; /* page background, the filing sheet, cards */
+  --color-surface: #f6f7f9; /* Contents and Notebook columns, drawers */
+  --color-desk: #eef1f5; /* the area behind the filing sheet */
+  --color-line: #e5e7eb; /* rules and borders */
+  --color-ink: #0f172a; /* text */
+  --color-muted: #5b6472; /* secondary text */
+
+  /* Meaning colours */
+  --color-ai: #2f5bea; /* the machine */
+  --color-human: #f5c400; /* the analyst, the highlighter */
+
+  /* Status, inside status dots only */
+  --color-ok: #16794c;
+  --color-bad: #c2412d;
+
+  /* Dark: the landing's hero, Man + Machine and closing scenes, and the desk's top bar */
+  --color-night: #0b1220;
+  --color-night-2: #172033; /* raised surface on night */
+  --color-night-mute: #8a93a6; /* muted text on night */
+
+  --font-sans: var(--font-plex-sans), ui-sans-serif, system-ui, sans-serif;
+  --font-serif: var(--font-newsreader), ui-serif, Georgia, serif;
+  --font-mono: var(--font-plex-mono), ui-monospace, monospace;
+}
+
+body {
+  background: var(--color-canvas);
+  color: var(--color-ink);
+  font-family: var(--font-sans);
+}
+
+::selection {
+  background: var(--color-human);
+  color: var(--color-ink);
+}
+
+/* Every figure lines up in columns. */
+.num {
+  font-family: var(--font-mono);
+  font-variant-numeric: tabular-nums;
+}
+
+.section-ink {
+  background: var(--color-night);
+  color: #ffffff;
+}
+
+.section-light {
+  background: var(--color-canvas);
+  color: var(--color-ink);
+}
+
+/* A warning on a light surface: ink text over a highlighter stroke (yellow text would fail contrast). */
+.flag {
+  background-image: linear-gradient(transparent 58%, color-mix(in srgb, var(--color-human) 70%, transparent) 58%);
+  box-decoration-break: clone;
+  -webkit-box-decoration-break: clone;
+  color: var(--color-ink);
+}
+
+/* Highlighter stroke: grows left→right when .is-on is added. */
+.hl {
+  background-image: linear-gradient(transparent 45%, var(--color-human) 45%, var(--color-human) 90%, transparent 90%);
+  background-repeat: no-repeat;
+  background-size: 0% 100%;
+  transition: background-size 0.7s ease-out;
+  box-decoration-break: clone;
+  -webkit-box-decoration-break: clone;
+}
+.hl.is-on {
+  background-size: 100% 100%;
+}
+
+@layer base {
+  /* Programmatic focus targets (scene headings, tabindex=-1) get no ring. */
+  :focus-visible:not([tabindex="-1"]) {
+    outline: 2px solid var(--color-ai);
+    outline-offset: 2px;
+  }
+  /* After a pointer press, until Tab: no ring on what was clicked (text fields keep it). */
+  html[data-pointer] :focus-visible:not(input):not(textarea):not(select) {
+    outline: none;
+  }
+}
+
+/* Hero: footnote marks light up one after another. */
+@keyframes mark-glow {
+  0%, 8% { fill: var(--color-night-mute); opacity: 0.5; }
+  14%, 70% { fill: var(--color-human); opacity: 1; }
+  80%, 100% { fill: var(--color-night-mute); opacity: 0.5; }
+}
+.fn-mark {
+  animation: mark-glow 7s ease-out infinite;
+}
+
+/* Man + Machine: particles travel along their lane. */
+@keyframes travel {
+  from { offset-distance: 0%; opacity: 0; }
+  8% { opacity: 1; }
+  92% { opacity: 1; }
+  to { offset-distance: 100%; opacity: 0; }
+}
+.particle {
+  offset-rotate: 0deg;
+  animation: travel var(--dur, 4s) linear infinite;
+  animation-delay: var(--delay, 0s);
+}
+
+@keyframes soft-pulse {
+  0%, 100% { opacity: 0.35; transform: scale(1); }
+  50% { opacity: 0.9; transform: scale(1.04); }
+}
+.pulse {
+  transform-box: fill-box;
+  transform-origin: center;
+  animation: soft-pulse 3.2s ease-in-out infinite;
+}
+
+/* Thin, muted scrollbars that match each surface. */
+.scroll-dark {
+  scrollbar-width: thin;
+  scrollbar-color: rgb(255 255 255 / 0.18) transparent;
+}
+.scroll-light {
+  scrollbar-width: thin;
+  scrollbar-color: rgb(15 23 42 / 0.18) transparent;
+}
+
+/* Browse panel: bottom sheet on phones, slide-over from md. */
+@keyframes panel-up {
+  from { transform: translateY(100%); }
+  to { transform: none; }
+}
+@keyframes panel-left {
+  from { transform: translateX(100%); }
+  to { transform: none; }
+}
+.panel-in {
+  animation: panel-up 0.35s cubic-bezier(0.4, 0, 0.2, 1) both;
+}
+@media (min-width: 768px) {
+  .panel-in {
+    animation-name: panel-left;
+  }
+}
+
+/* Desk: the filing settles from a slight tilt to flat. */
+@keyframes sheet-settle {
+  from { opacity: 0; transform: rotateX(7deg) translateY(14px); }
+  to { opacity: 1; transform: none; }
+}
+.sheet-settle {
+  transform-origin: 50% 0;
+  animation: sheet-settle 0.8s cubic-bezier(0.2, 0.7, 0.2, 1) both;
+}
+
+/* Ledger → sheet: brief ring around the passage (a ring, so it never hides the highlight). */
+@keyframes passage-flash {
+  0% { box-shadow: 0 0 0 6px color-mix(in srgb, var(--color-human) 70%, transparent); }
+  100% { box-shadow: 0 0 0 6px transparent; }
+}
+.passage-flash {
+  animation: passage-flash 1.4s ease-out;
+}
+
+/* Desk: the sections of the chunk being read light up one after another, then breathe. */
+@keyframes nav-light {
+  from { background-color: transparent; box-shadow: 0 0 0 0 transparent; }
+  to { background-color: var(--color-ai); box-shadow: 0 0 0 3px color-mix(in srgb, var(--color-ai) 22%, transparent); }
+}
+@keyframes nav-breathe {
+  0%, 100% { opacity: 1; }
+  50% { opacity: 0.4; }
+}
+.nav-reading {
+  background-color: transparent;
+  animation:
+    nav-light 0.7s ease-out calc(var(--i, 0) * 0.7s) forwards,
+    nav-breathe 2.4s ease-in-out calc(var(--i, 0) * 0.7s + 0.7s) infinite;
+}
+
+/* Desk: "Read this filing" breathes while the model reads. */
+.read-dot {
+  width: 0.5rem;
+  height: 0.5rem;
+  border-radius: 9999px;
+  background: currentColor;
+  animation: nav-breathe 1.6s ease-in-out infinite;
+}
+
+/* Desk: a passage found during this reading gets one highlighter sweep. */
+@keyframes mark-sweep {
+  from { background-size: 0% 100%; }
+  to { background-size: 100% 100%; }
+}
+.mark-sweep,
+.row-sweep {
+  background-image: linear-gradient(color-mix(in srgb, var(--color-human) 55%, transparent), color-mix(in srgb, var(--color-human) 55%, transparent));
+  background-repeat: no-repeat;
+  background-size: 100% 100%;
+  animation: mark-sweep 0.8s ease-out both;
+  box-decoration-break: clone;
+  -webkit-box-decoration-break: clone;
+}
+
+/* Desk: a new notebook row settles in; its amount arrives with the travelling chip. */
+@keyframes row-in {
+  from { opacity: 0; transform: translateY(6px); }
+  to { opacity: 1; transform: none; }
+}
+.row-in {
+  animation: row-in 0.6s ease-out both;
+}
+.row-in [data-amount] {
+  animation: row-in 0.4s ease-out 0.75s both;
+}
+
+/* Desk: the Undo toast and its draining time bar. */
+.toast-in {
+  animation: row-in 0.35s ease-out both;
+}
+@keyframes drain {
+  from { transform: scaleX(1); }
+  to { transform: scaleX(0); }
+}
+.undo-drain {
+  transform-origin: left;
+  animation: drain linear both;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  *,
+  *::before,
+  *::after {
+    animation: none !important;
+    transition: none !important;
+  }
+  .fn-mark {
+    fill: var(--color-human);
+    opacity: 1;
+  }
+  .nav-reading {
+    background-color: var(--color-ai);
+  }
+  .undo-drain {
+    display: none;
+  }
+  .particle {
+    opacity: 1;
+    offset-distance: var(--rest, 50%);
+  }
+}
+
+/* Paper desk: a soft yellow band moves down the visible sheet while the AI reads. */
+@keyframes reading-band {
+  0% { transform: translateY(-48px); opacity: 0; }
+  12% { opacity: 1; }
+  88% { opacity: 1; }
+  100% { transform: translateY(calc(100dvh - 7rem)); opacity: 0; }
+}
+.reading-band {
+  height: 44px;
+  background: linear-gradient(transparent, color-mix(in srgb, var(--color-ai) 30%, transparent) 45%, color-mix(in srgb, var(--color-ai) 30%, transparent) 55%, transparent);
+  animation: reading-band 6s ease-in-out infinite;
+}
+
+/* The item page slides in from the right. */
+@keyframes page-in {
+  from { opacity: 0; transform: translateX(18px); }
+  to { opacity: 1; transform: none; }
+}
+.page-in {
+  animation: page-in 0.7s cubic-bezier(0.2, 0.7, 0.2, 1) both;
+}
+
+/* A decision stamps a check mark in; the decided counter rolls. */
+@keyframes stamp-in {
+  0% { opacity: 0; transform: scale(1.6) rotate(-12deg); }
+  60% { opacity: 1; transform: scale(0.92) rotate(0deg); }
+  100% { opacity: 1; transform: none; }
+}
+.stamp-in {
+  animation: stamp-in 0.6s cubic-bezier(0.2, 0.7, 0.2, 1) both;
+}
+@keyframes count-in {
+  from { opacity: 0; transform: translateY(0.6em); }
+  to { opacity: 1; transform: none; }
+}
+.count-in {
+  animation: count-in 0.6s ease-out both;
+}
+
+/* The mini swimlane's dot moves between steps and lanes. */
+.mini-dot {
+  transition: transform 0.8s cubic-bezier(0.2, 0.7, 0.2, 1);
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .reading-band {
+    height: 3px;
+    background: var(--color-ai);
+  }
+  .mini-dot {
+    transition: none;
+  }
+}
+
+/* Loading skeletons: cool grey lines that breathe. */
+.skeleton {
+  background: var(--color-line);
+  animation: nav-breathe 1.8s ease-in-out infinite;
+}
+
+/* Landing swimlane: no travelling dot under reduced motion (the static diagram shows every analyst point). */
+@media (prefers-reduced-motion: reduce) {
+  .lane-dot {
+    display: none;
+  }
+}

@@ -1,0 +1,435 @@
+{
+ "name": "mlm-fy2022",
+ "set": "test",
+ "attempts": 1,
+ "completed": true,
+ "failedStage": null,
+ "error": null,
+ "startedAt": "2026-11-22T17:03:57.067Z",
+ "seconds": 129,
+ "stepSeconds": {
+  "1": 0,
+  "2": 36.7,
+  "3": 62,
+  "6": 27.5,
+  "4-5-7": 2.7
+ },
+ "meter": {
+  "models": {
+   "scaleway/qwen3.6-35b-a3b": {
+    "calls": 6,
+    "rateLimited": 0,
+    "failed": 0,
+    "inputTokens": 81660,
+    "outputTokens": 21586
+   }
+  },
+  "sec": 79,
+  "fred": 0
+ },
+ "promptVersions": {
+  "extract": "extract.v5",
+  "classify": "classify.v2",
+  "mapline": "mapline.v2"
+ },
+ "chunks": [
+  {
+   "id": "k60-2cb281c6",
+   "status": "done",
+   "producedBy": "scaleway/qwen3.6-35b-a3b"
+  }
+ ],
+ "chunkRetries": [],
+ "classifyErrors": [],
+ "maplineErrors": [],
+ "lineProposalsAi": 0,
+ "items": [
+  {
+   "id": "0000950170-23-004361:1159:gain_loss_sale:151.9",
+   "label": "Pretax gain on divestiture",
+   "category": "gain_loss_sale",
+   "amountM": 151.9,
+   "located": true,
+   "verbatim": true,
+   "amountMatch": true,
+   "flags": [],
+   "model": "scaleway/qwen3.6-35b-a3b",
+   "status": "ai",
+   "reasons": [],
+   "disagreement": false,
+   "ruleId": null,
+   "ruleOverrode": false,
+   "recurrence": false,
+   "aiTreatment": "remove from operating income",
+   "treatment": "remove from operating income",
+   "confidence": 0.95,
+   "classifyModel": "scaleway/qwen3.6-35b-a3b"
+  },
+  {
+   "id": "0000950170-23-004361:1242:tax_item:2.1",
+   "label": "Reversal of unrecognized tax benefits",
+   "category": "tax_item",
+   "amountM": 2.1,
+   "located": true,
+   "verbatim": true,
+   "amountMatch": true,
+   "flags": [
+    "effect_conflict"
+   ],
+   "model": "scaleway/qwen3.6-35b-a3b",
+   "status": "to_decide",
+   "reasons": [
+    "extraction_check"
+   ],
+   "disagreement": false,
+   "ruleId": "tax-item",
+   "ruleOverrode": false,
+   "recurrence": false,
+   "aiTreatment": "reclassify (e.g. tax, not operating)",
+   "treatment": "reclassify (e.g. tax, not operating)",
+   "confidence": 0.9,
+   "classifyModel": "scaleway/qwen3.6-35b-a3b"
+  },
+  {
+   "id": "0000950170-23-004361:1254:other:4.6",
+   "label": "Pension settlement charge",
+   "category": "other",
+   "amountM": 4.6,
+   "located": true,
+   "verbatim": true,
+   "amountMatch": true,
+   "flags": [],
+   "model": "scaleway/qwen3.6-35b-a3b",
+   "status": "to_decide",
+   "reasons": [
+    "disagreement",
+    "ambiguous_category"
+   ],
+   "disagreement": true,
+   "ruleId": null,
+   "ruleOverrode": false,
+   "recurrence": false,
+   "aiTreatment": "reclassify (e.g. tax, not operating)",
+   "treatment": "reclassify (e.g. tax, not operating)",
+   "confidence": 0.9,
+   "classifyModel": "scaleway/qwen3.6-35b-a3b"
+  },
+  {
+   "id": "0000950170-23-004361:1364:operating_leases:516.7",
+   "label": "Total future operating lease payments",
+   "category": "operating_leases",
+   "amountM": 516.7,
+   "located": true,
+   "verbatim": true,
+   "amountMatch": true,
+   "flags": [],
+   "model": "scaleway/qwen3.6-35b-a3b",
+   "status": "to_decide",
+   "reasons": [
+    "disagreement"
+   ],
+   "disagreement": true,
+   "ruleId": "lease-asc842",
+   "ruleOverrode": false,
+   "recurrence": false,
+   "aiTreatment": "already on balance sheet – no adjustment",
+   "treatment": "already on balance sheet – no adjustment",
+   "confidence": 1,
+   "classifyModel": "scaleway/qwen3.6-35b-a3b"
+  },
+  {
+   "id": "0000950170-23-004361:1426:gain_loss_sale:12",
+   "label": "Pretax gain on debt repurchase",
+   "category": "gain_loss_sale",
+   "amountM": 12,
+   "located": true,
+   "verbatim": true,
+   "amountMatch": true,
+   "flags": [
+    "block_id_corrected"
+   ],
+   "model": "scaleway/qwen3.6-35b-a3b",
+   "status": "ai",
+   "reasons": [],
+   "disagreement": false,
+   "ruleId": null,
+   "ruleOverrode": false,
+   "recurrence": false,
+   "aiTreatment": "remove from operating income",
+   "treatment": "remove from operating income",
+   "confidence": 0.95,
+   "classifyModel": "scaleway/qwen3.6-35b-a3b"
+  }
+ ],
+ "leaseRegime": "asc842",
+ "scenarios": [
+  {
+   "scenario": "reported",
+   "itemsApplied": 0,
+   "itemsNotApplied": [],
+   "nopatM": 959.9145759325452,
+   "noaM": 11483.914,
+   "netDebtM": 4712.714,
+   "equityM": 7172.8,
+   "roic": 0.08358775378608244,
+   "roicNm": null,
+   "reportedRoic": 0.08704850326817255,
+   "wacc": 0.07587793076636876,
+   "economicEarningsM": 88.53894451361221,
+   "tieOutDifferenceM": -401.59999999999854,
+   "tieOutOk": false,
+   "nopatCheckM": 1.1368683772161603e-13,
+   "blocking": [
+    "Current assets held for sale (73.2 M$, us-gaap:AssetsOfDisposalGroupIncludingDiscontinuedOperationCurrent): operating or financing?",
+    "Current liabilities held for sale (4.5 M$, us-gaap:LiabilitiesOfDisposalGroupIncludingDiscontinuedOperationCurrent): operating or financing?",
+    "Finance lease liabilities (current) (17.8 M$) is not a line of its own: which line holds it?",
+    "Noncurrent assets held for sale (372.5 M$, us-gaap:DisposalGroupIncludingDiscontinuedOperationAssetsNoncurrent): operating or financing?",
+    "Noncurrent liabilities held for sale (21.8 M$, us-gaap:LiabilitiesOfDisposalGroupIncludingDiscontinuedOperationNoncurrent): operating or financing?",
+    "NOA and net debt + equity differ by −401.6 M$"
+   ],
+   "checks": {
+    "pass": 17,
+    "warn": 1,
+    "fail": 2,
+    "total": 20,
+    "failed": [
+     {
+      "id": "bs.tieout",
+      "title": "NOA = net debt + equity",
+      "status": "fail",
+      "explanation": "Net operating assets (11,483.9 M$) and total capital (11,885.5 M$) differ by −401.6 M$, more than 0.5 M$. Lines not yet classified: Current assets held for sale (73.2 M$); Current liabilities held for sale (4.5 M$); Finance lease liabilities (current) (17.8 M$) and 2 more."
+     },
+     {
+      "id": "src.proposals",
+      "title": "Every AI line proposal confirmed",
+      "status": "fail",
+      "explanation": "1 line proposal (0 by the AI) is still to confirm: cl → operating."
+     },
+     {
+      "id": "return.identity",
+      "title": "ROE = ROIC + spread × leverage − one-off / equity",
+      "status": "warn",
+      "explanation": "The DuPont ROE (12.6%) differs from net income / equity (12.1%) by 0.5%: NOA and net debt + equity differ by −401.6 M$."
+     }
+    ]
+   },
+   "roicOpen": [],
+   "pendingLineProposals": 1,
+   "assumptions": {
+    "taxRate": 0.21519567409036755,
+    "leaseRate": 0.04,
+    "operatingCashShare": 0.02
+   }
+  },
+  {
+   "scenario": "aiOnly",
+   "itemsApplied": 4,
+   "itemsNotApplied": [
+    {
+     "label": "Pretax gain on debt repurchase",
+     "reason": "location unclear"
+    }
+   ],
+   "nopatM": 842.2422960315279,
+   "noaM": 11483.914,
+   "netDebtM": 4712.714,
+   "equityM": 7172.8,
+   "roic": 0.07334104870791681,
+   "roicNm": null,
+   "reportedRoic": 0.08704850326817255,
+   "wacc": 0.07587793076636876,
+   "economicEarningsM": -29.133335387405076,
+   "tieOutDifferenceM": -401.59999999999854,
+   "tieOutOk": false,
+   "nopatCheckM": 1.1368683772161603e-13,
+   "blocking": [
+    "Current assets held for sale (73.2 M$, us-gaap:AssetsOfDisposalGroupIncludingDiscontinuedOperationCurrent): operating or financing?",
+    "Current liabilities held for sale (4.5 M$, us-gaap:LiabilitiesOfDisposalGroupIncludingDiscontinuedOperationCurrent): operating or financing?",
+    "Finance lease liabilities (current) (17.8 M$) is not a line of its own: which line holds it?",
+    "Noncurrent assets held for sale (372.5 M$, us-gaap:DisposalGroupIncludingDiscontinuedOperationAssetsNoncurrent): operating or financing?",
+    "Noncurrent liabilities held for sale (21.8 M$, us-gaap:LiabilitiesOfDisposalGroupIncludingDiscontinuedOperationNoncurrent): operating or financing?",
+    "To decide: is “Pretax gain on debt repurchase” reported inside or below operating income?",
+    "NOA and net debt + equity differ by −401.6 M$"
+   ],
+   "checks": {
+    "pass": 16,
+    "warn": 2,
+    "fail": 2,
+    "total": 20,
+    "failed": [
+     {
+      "id": "bs.tieout",
+      "title": "NOA = net debt + equity",
+      "status": "fail",
+      "explanation": "Net operating assets (11,483.9 M$) and total capital (11,885.5 M$) differ by −401.6 M$, more than 0.5 M$. Lines not yet classified: Current assets held for sale (73.2 M$); Current liabilities held for sale (4.5 M$); Finance lease liabilities (current) (17.8 M$) and 2 more."
+     },
+     {
+      "id": "signs.items",
+      "title": "Adjustments go the right way",
+      "status": "warn",
+      "explanation": "Reversal of unrecognized tax benefits: the AI's direction on NOPAT differed from its adjustment (code's direction used)."
+     },
+     {
+      "id": "src.proposals",
+      "title": "Every AI line proposal confirmed",
+      "status": "fail",
+      "explanation": "1 line proposal (0 by the AI) is still to confirm: cl → operating."
+     },
+     {
+      "id": "return.identity",
+      "title": "ROE = ROIC + spread × leverage − one-off / equity",
+      "status": "warn",
+      "explanation": "The DuPont ROE (12.5%) differs from net income / equity (12.1%) by 0.4%: NOA and net debt + equity differ by −401.6 M$."
+     }
+    ]
+   },
+   "roicOpen": [],
+   "pendingLineProposals": 1,
+   "assumptions": {
+    "taxRate": 0.21712033727431035,
+    "leaseRate": 0.04,
+    "operatingCashShare": 0.02
+   }
+  },
+  {
+   "scenario": "rulesAll",
+   "itemsApplied": 4,
+   "itemsNotApplied": [
+    {
+     "label": "Pretax gain on debt repurchase",
+     "reason": "location unclear"
+    }
+   ],
+   "nopatM": 842.2422960315279,
+   "noaM": 11483.914,
+   "netDebtM": 4712.714,
+   "equityM": 7172.8,
+   "roic": 0.07334104870791681,
+   "roicNm": null,
+   "reportedRoic": 0.08704850326817255,
+   "wacc": 0.07587793076636876,
+   "economicEarningsM": -29.133335387405076,
+   "tieOutDifferenceM": -401.59999999999854,
+   "tieOutOk": false,
+   "nopatCheckM": 1.1368683772161603e-13,
+   "blocking": [
+    "Current assets held for sale (73.2 M$, us-gaap:AssetsOfDisposalGroupIncludingDiscontinuedOperationCurrent): operating or financing?",
+    "Current liabilities held for sale (4.5 M$, us-gaap:LiabilitiesOfDisposalGroupIncludingDiscontinuedOperationCurrent): operating or financing?",
+    "Finance lease liabilities (current) (17.8 M$) is not a line of its own: which line holds it?",
+    "Noncurrent assets held for sale (372.5 M$, us-gaap:DisposalGroupIncludingDiscontinuedOperationAssetsNoncurrent): operating or financing?",
+    "Noncurrent liabilities held for sale (21.8 M$, us-gaap:LiabilitiesOfDisposalGroupIncludingDiscontinuedOperationNoncurrent): operating or financing?",
+    "To decide: is “Pretax gain on debt repurchase” reported inside or below operating income?",
+    "NOA and net debt + equity differ by −401.6 M$"
+   ],
+   "checks": {
+    "pass": 16,
+    "warn": 2,
+    "fail": 2,
+    "total": 20,
+    "failed": [
+     {
+      "id": "bs.tieout",
+      "title": "NOA = net debt + equity",
+      "status": "fail",
+      "explanation": "Net operating assets (11,483.9 M$) and total capital (11,885.5 M$) differ by −401.6 M$, more than 0.5 M$. Lines not yet classified: Current assets held for sale (73.2 M$); Current liabilities held for sale (4.5 M$); Finance lease liabilities (current) (17.8 M$) and 2 more."
+     },
+     {
+      "id": "signs.items",
+      "title": "Adjustments go the right way",
+      "status": "warn",
+      "explanation": "Reversal of unrecognized tax benefits: the AI's direction on NOPAT differed from its adjustment (code's direction used)."
+     },
+     {
+      "id": "src.proposals",
+      "title": "Every AI line proposal confirmed",
+      "status": "fail",
+      "explanation": "1 line proposal (0 by the AI) is still to confirm: cl → operating."
+     },
+     {
+      "id": "return.identity",
+      "title": "ROE = ROIC + spread × leverage − one-off / equity",
+      "status": "warn",
+      "explanation": "The DuPont ROE (12.5%) differs from net income / equity (12.1%) by 0.4%: NOA and net debt + equity differ by −401.6 M$."
+     }
+    ]
+   },
+   "roicOpen": [],
+   "pendingLineProposals": 1,
+   "assumptions": {
+    "taxRate": 0.21712033727431035,
+    "leaseRate": 0.04,
+    "operatingCashShare": 0.02
+   }
+  },
+  {
+   "scenario": "rulesQueueOut",
+   "itemsApplied": 1,
+   "itemsNotApplied": [
+    {
+     "label": "Pretax gain on debt repurchase",
+     "reason": "location unclear"
+    }
+   ],
+   "nopatM": 840.7027988268719,
+   "noaM": 11483.914,
+   "netDebtM": 4712.714,
+   "equityM": 7172.8,
+   "roic": 0.07320699186939852,
+   "roicNm": null,
+   "reportedRoic": 0.08704850326817255,
+   "wacc": 0.07587793076636876,
+   "economicEarningsM": -30.672832592061006,
+   "tieOutDifferenceM": -401.59999999999854,
+   "tieOutOk": false,
+   "nopatCheckM": 0,
+   "blocking": [
+    "Current assets held for sale (73.2 M$, us-gaap:AssetsOfDisposalGroupIncludingDiscontinuedOperationCurrent): operating or financing?",
+    "Current liabilities held for sale (4.5 M$, us-gaap:LiabilitiesOfDisposalGroupIncludingDiscontinuedOperationCurrent): operating or financing?",
+    "Finance lease liabilities (current) (17.8 M$) is not a line of its own: which line holds it?",
+    "Noncurrent assets held for sale (372.5 M$, us-gaap:DisposalGroupIncludingDiscontinuedOperationAssetsNoncurrent): operating or financing?",
+    "Noncurrent liabilities held for sale (21.8 M$, us-gaap:LiabilitiesOfDisposalGroupIncludingDiscontinuedOperationNoncurrent): operating or financing?",
+    "To decide: is “Pretax gain on debt repurchase” reported inside or below operating income?",
+    "NOA and net debt + equity differ by −401.6 M$"
+   ],
+   "checks": {
+    "pass": 17,
+    "warn": 1,
+    "fail": 2,
+    "total": 20,
+    "failed": [
+     {
+      "id": "bs.tieout",
+      "title": "NOA = net debt + equity",
+      "status": "fail",
+      "explanation": "Net operating assets (11,483.9 M$) and total capital (11,885.5 M$) differ by −401.6 M$, more than 0.5 M$. Lines not yet classified: Current assets held for sale (73.2 M$); Current liabilities held for sale (4.5 M$); Finance lease liabilities (current) (17.8 M$) and 2 more."
+     },
+     {
+      "id": "src.proposals",
+      "title": "Every AI line proposal confirmed",
+      "status": "fail",
+      "explanation": "1 line proposal (0 by the AI) is still to confirm: cl → operating."
+     },
+     {
+      "id": "return.identity",
+      "title": "ROE = ROIC + spread × leverage − one-off / equity",
+      "status": "warn",
+      "explanation": "The DuPont ROE (12.5%) differs from net income / equity (12.1%) by 0.4%: NOA and net debt + equity differ by −401.6 M$."
+     }
+    ]
+   },
+   "roicOpen": [],
+   "pendingLineProposals": 1,
+   "assumptions": {
+    "taxRate": 0.21519567409036755,
+    "leaseRate": 0.04,
+    "operatingCashShare": 0.02
+   }
+  }
+ ],
+ "peers": {
+  "status": "ok",
+  "proposed": 5,
+  "figures": 5,
+  "medianRoic": 0.055943401714379046
+ }
+}

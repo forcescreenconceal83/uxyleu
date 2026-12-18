@@ -1,0 +1,205 @@
+{
+ "name": "bdx-fy2017",
+ "judge": "scaleway/gpt-oss-120b",
+ "promptVersion": "judge.v1",
+ "records": {
+  "0000010795-17-000021:314:acquisition_costs:237": {
+   "itemId": "0000010795-17-000021:314:acquisition_costs:237",
+   "label": "Integration costs",
+   "at": "2026-11-22T18:27:26.219Z",
+   "model": "scaleway/gpt-oss-120b",
+   "verdict": {
+    "genuineUnusual": "yes",
+    "classificationCorrect": "yes",
+    "expectedTreatment": "add back to operating income",
+    "rationale": "Integration costs are disclosed as a specified item associated with acquisitions and are recorded in the Acquisitions and other restructurings line of operating expenses. These costs are non‑recurring and therefore should be added back to operating income when normalizing earnings.",
+    "supportingQuote": "[b314 · p.29 · table] Integration costs (A) | $237 | $192 | $95",
+    "blockId": "b314 · p.29 · table"
+   },
+   "quoteVerified": false,
+   "usage": {
+    "inputTokens": 2618,
+    "outputTokens": 572,
+    "totalTokens": 3190
+   },
+   "seconds": 5,
+   "error": null
+  },
+  "0000010795-17-000021:314:restructuring:85": {
+   "itemId": "0000010795-17-000021:314:restructuring:85",
+   "label": "Restructuring costs",
+   "at": "2026-11-22T18:27:31.545Z",
+   "model": "scaleway/gpt-oss-120b",
+   "verdict": {
+    "genuineUnusual": "yes",
+    "classificationCorrect": "yes",
+    "expectedTreatment": "add back to operating income",
+    "rationale": "Restructuring costs are listed among “specified items” that are non‑recurring charges recorded in operating expense (Acquisitions and other restructurings). Analysts typically add back such charges when converting reported earnings to economic earnings.",
+    "supportingQuote": "[b314 · p.29 · table] Restructuring costs (A) | 85 | 526 | 271",
+    "blockId": "BectonDickinson-2017-RestructuringCosts"
+   },
+   "quoteVerified": false,
+   "usage": {
+    "inputTokens": 2618,
+    "outputTokens": 689,
+    "totalTokens": 3307
+   },
+   "seconds": 5,
+   "error": null
+  },
+  "0000010795-17-000021:314:other:131": {
+   "itemId": "0000010795-17-000021:314:other:131",
+   "label": "Financing costs",
+   "at": "2026-11-22T18:27:36.661Z",
+   "model": "scaleway/gpt-oss-120b",
+   "verdict": {
+    "genuineUnusual": "no",
+    "classificationCorrect": "yes",
+    "expectedTreatment": "reclassify (e.g. tax, not operating)",
+    "rationale": "The financing costs are described as fees recorded in interest expense, i.e., a non‑operating item. They are acquisition‑related financing fees, not a charge embedded in operating income, so they do not need to be added back to EBIT for NOPAT. The assistant’s suggestion to treat them as a non‑operating, non‑recurring reclassification is appropriate.",
+    "supportingQuote": "[b316 · p.29 · table] (B) | The amount in 2017 represents financing costs incurred in connection with the agreement to acquire Bard, including bridge financing commitment fees of $79 million, which were recorded in Interest expense.",
+    "blockId": "b316 · p.29 · table"
+   },
+   "quoteVerified": false,
+   "usage": {
+    "inputTokens": 2622,
+    "outputTokens": 1060,
+    "totalTokens": 3682
+   },
+   "seconds": 7,
+   "error": null
+  },
+  "0000010795-17-000021:314:litigation:337": {
+   "itemId": "0000010795-17-000021:314:litigation:337",
+   "label": "Litigation-related items",
+   "at": "2026-11-22T18:27:43.831Z",
+   "model": "scaleway/gpt-oss-120b",
+   "verdict": {
+    "genuineUnusual": "yes",
+    "classificationCorrect": "yes",
+    "expectedTreatment": "remove from operating income",
+    "rationale": "The item is a non‑recurring reversal of litigation reserves recorded in Other operating expense, net, which inflates operating income. Analysts should adjust economic earnings by removing this gain.",
+    "supportingQuote": "[b319 · p.29 · table] (E) | The amount in 2017 largely represents the reversal of certain reserves related to an appellate court decision recorded in Other operating expense, net as further discussed below.",
+    "blockId": "b319"
+   },
+   "quoteVerified": false,
+   "usage": {
+    "inputTokens": 2617,
+    "outputTokens": 657,
+    "totalTokens": 3274
+   },
+   "seconds": 5,
+   "error": null
+  },
+  "0000010795-17-000021:314:tax_item:495": {
+   "itemId": "0000010795-17-000021:314:tax_item:495",
+   "label": "Tax impact of specified items",
+   "at": "2026-11-22T18:27:48.341Z",
+   "model": "scaleway/gpt-oss-120b",
+   "verdict": {
+    "genuineUnusual": "yes",
+    "classificationCorrect": "yes",
+    "expectedTreatment": "reclassify (e.g. tax, not operating)",
+    "rationale": "The line reports the tax effect of a set of non‑recurring items (integration, restructuring, acquisition‑related costs, etc.). Tax impacts of such specified items are not part of core operating performance and should be removed from operating income when converting reported earnings to economic earnings.",
+    "supportingQuote": "[b314 · p.29 · table] Tax impact of specified items | 495 | 369 | 400",
+    "blockId": "BECTON DICKINSON & CO FY2017"
+   },
+   "quoteVerified": false,
+   "usage": {
+    "inputTokens": 2624,
+    "outputTokens": 649,
+    "totalTokens": 3273
+   },
+   "seconds": 7,
+   "error": null
+  },
+  "0000010795-17-000021:414:operating_leases:277": {
+   "itemId": "0000010795-17-000021:414:operating_leases:277",
+   "label": "Operating leases",
+   "at": "2026-11-22T18:27:55.415Z",
+   "model": "scaleway/gpt-oss-120b",
+   "verdict": {
+    "genuineUnusual": "yes",
+    "classificationCorrect": "yes",
+    "expectedTreatment": "capitalise as asset and debt (pre-ASC 842)",
+    "rationale": "Operating lease commitments are listed in the MD&A contractual obligations table and represent off‑balance‑sheet obligations for FY2017 (pre‑ASC 842). Analysts typically adjust for these when converting reported earnings to economic earnings and when computing invested capital.",
+    "supportingQuote": "[b414 · p.38 · table] Operating leases | 277 | 67 | 104 | 66 | 39",
+    "blockId": "b414 · p.38 · table"
+   },
+   "quoteVerified": false,
+   "usage": {
+    "inputTokens": 2750,
+    "outputTokens": 886,
+    "totalTokens": 3636
+   },
+   "seconds": 5,
+   "error": null
+  },
+  "0000010795-17-000021:314:acquisition_costs:39": {
+   "itemId": "0000010795-17-000021:314:acquisition_costs:39",
+   "label": "Transaction costs",
+   "at": "2026-11-22T18:28:00.520Z",
+   "model": "scaleway/gpt-oss-120b",
+   "verdict": {
+    "genuineUnusual": "no",
+    "classificationCorrect": "yes",
+    "expectedTreatment": "capitalise as asset and debt (pre-ASC 842)",
+    "rationale": "The item is a disclosure of future minimum rental commitments for operating leases, a normal recurring obligation rather than a one‑off or unusual charge. It should be treated as an operating‑lease commitment that, for FY‑2017 (pre‑ASC 842), is added to invested capital as both an asset and a liability.",
+    "supportingQuote": "Future minimum rental commitments on non-cancelable leases are as follows: 2018 — $67 million; 2019 — $57 million; 2020 — $47 million; 2021 — $35 million; 2022 — $31 million and an aggregate of $39 million thereafter.",
+    "blockId": "b641"
+   },
+   "quoteVerified": true,
+   "usage": {
+    "inputTokens": 2711,
+    "outputTokens": 898,
+    "totalTokens": 3609
+   },
+   "seconds": 6,
+   "error": null
+  },
+  "0000010795-17-000021:314:other:748": {
+   "itemId": "0000010795-17-000021:314:other:748",
+   "label": "Lease contract modification-related charge",
+   "at": "2026-11-22T18:28:06.062Z",
+   "model": "scaleway/gpt-oss-120b",
+   "verdict": {
+    "genuineUnusual": "yes",
+    "classificationCorrect": "yes",
+    "expectedTreatment": "add back to operating income",
+    "rationale": "The $748 million non‑cash charge is described as a lease‑contract‑modification charge, a non‑recurring, non‑cash item that is not part of core operating performance and therefore should be added back when normalizing earnings.",
+    "supportingQuote": "[b552 · p.52 · table] Lease contract modification-related charge | 748 | — | —",
+    "blockId": "b552"
+   },
+   "quoteVerified": false,
+   "usage": {
+    "inputTokens": 4141,
+    "outputTokens": 782,
+    "totalTokens": 4923
+   },
+   "seconds": 4,
+   "error": null
+  },
+  "0000010795-17-000021:314:gain_loss_sale:73": {
+   "itemId": "0000010795-17-000021:314:gain_loss_sale:73",
+   "label": "Losses on debt extinguishment",
+   "at": "2026-11-22T18:28:10.531Z",
+   "model": "scaleway/gpt-oss-120b",
+   "verdict": {
+    "genuineUnusual": "yes",
+    "classificationCorrect": "no",
+    "expectedTreatment": "no adjustment",
+    "rationale": "Losses on debt extinguishment are a non‑operating, non‑recurring financing loss that should be excluded from operating income, but they are already presented below operating income in the 'Other Income (Expense), Net' line. Therefore no adjustment to operating income is required.",
+    "supportingQuote": "[b959 · p.92 · table] Losses on debt extinguishment | $(73) | $— | $—",
+    "blockId": "analysis"
+   },
+   "quoteVerified": false,
+   "usage": {
+    "inputTokens": 2524,
+    "outputTokens": 754,
+    "totalTokens": 3278
+   },
+   "seconds": 4,
+   "error": null
+  }
+ }
+}

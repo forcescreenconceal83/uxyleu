@@ -1,0 +1,139 @@
+{
+ "name": "lmt-fy2022",
+ "judge": "scaleway/gpt-oss-120b",
+ "promptVersion": "judge.v1",
+ "records": {
+  "0000936468-23-000009:385:other:1500": {
+   "itemId": "0000936468-23-000009:385:other:1500",
+   "label": "Pension settlement charge",
+   "at": "2026-11-22T18:21:12.121Z",
+   "model": "scaleway/gpt-oss-120b",
+   "verdict": {
+    "genuineUnusual": "yes",
+    "classificationCorrect": "no",
+    "expectedTreatment": "add back to operating income",
+    "rationale": "The pension settlement charge is a non‑cash, non‑operating, one‑time expense related to transferring pension obligations to an insurer. It is not part of recurring operating performance and should be added back when converting GAAP earnings to economic earnings. The assistant’s proposal to “reclassify (e.g. tax, not operating)” mislabels the item as a tax adjustment, which is inaccurate.",
+    "supportingQuote": "Non-service FAS pension expense in 2022 includes a noncash, non-operating pension settlement charge of $1.5 billion ($1.2 billion, or $4.33 per share, after-tax), related to the transfer of $4.3 billion of our gross defined benefit pension obligations and related plan assets to an insurance company in the second quarter of 2022.",
+    "blockId": "b385"
+   },
+   "quoteVerified": true,
+   "usage": {
+    "inputTokens": 5782,
+    "outputTokens": 901,
+    "totalTokens": 6683
+   },
+   "seconds": 7,
+   "error": null
+  },
+  "0000936468-23-000009:392:tax_item:660": {
+   "itemId": "0000936468-23-000009:392:tax_item:660",
+   "label": "Cash tax liability from TCJA R&D amortization provision",
+   "at": "2026-11-22T18:21:19.213Z",
+   "model": "scaleway/gpt-oss-120b",
+   "verdict": {
+    "genuineUnusual": "yes",
+    "classificationCorrect": "yes",
+    "expectedTreatment": "reclassify (e.g. tax, not operating)",
+    "rationale": "The $660 million cash tax liability stems from a new tax law (TCJA R&D amortization) and is a one‑time tax effect that does not arise from core operating activities. Analysts typically review such tax‑related, non‑recurring items when converting GAAP earnings to economic earnings.",
+    "supportingQuote": "This provision resulted in a cash tax liability for the 2022 tax year of approximately $660 million.",
+    "blockId": "b392 · p.37"
+   },
+   "quoteVerified": true,
+   "usage": {
+    "inputTokens": 5377,
+    "outputTokens": 872,
+    "totalTokens": 6249
+   },
+   "seconds": 8,
+   "error": null
+  },
+  "0000936468-23-000009:377:restructuring:100": {
+   "itemId": "0000936468-23-000009:377:restructuring:100",
+   "label": "Severance and other charges",
+   "at": "2026-11-22T18:21:27.045Z",
+   "model": "scaleway/gpt-oss-120b",
+   "verdict": {
+    "genuineUnusual": "yes",
+    "classificationCorrect": "no",
+    "expectedTreatment": "add back to operating income",
+    "rationale": "Severance and other charges are identified as a restructuring expense, which is typically a non‑recurring or irregular charge that analysts adjust out of operating earnings to arrive at economic earnings. The assistant classified it as a recurring operating item with no adjustment, which is inconsistent with standard practice.",
+    "supportingQuote": "[b609 · p.66 · table] Severance and other charges | 100 | 36 | 27",
+    "blockId": "analysis"
+   },
+   "quoteVerified": false,
+   "usage": {
+    "inputTokens": 11417,
+    "outputTokens": 756,
+    "totalTokens": 12173
+   },
+   "seconds": 6,
+   "error": null
+  },
+  "0000936468-23-000009:496:operating_leases:1342": {
+   "itemId": "0000936468-23-000009:496:operating_leases:1342",
+   "label": "Operating lease obligations",
+   "at": "2026-11-22T18:21:33.453Z",
+   "model": "scaleway/gpt-oss-120b",
+   "verdict": {
+    "genuineUnusual": "no",
+    "classificationCorrect": "yes",
+    "expectedTreatment": "no adjustment",
+    "rationale": "The item is a schedule of future minimum operating‑lease payments, a normal recurring obligation that is already reflected in the lease liability balance under ASC 842. It is not a one‑off gain or loss, nor an unusual charge, so it does not require special review as an unusual item. Since the lease liability is already on the balance sheet and the expense is recorded in operating income, no further adjustment to operating income or invested capital is needed.",
+    "supportingQuote": "[b757 · p.83 · table] Operating leases | $1,342 | $327 | $226 | $178 | $131 | $101 | $379",
+    "blockId": "LOCKHEED_MARTIN_CORP_2022_OperatingLeaseObligations"
+   },
+   "quoteVerified": false,
+   "usage": {
+    "inputTokens": 1082,
+    "outputTokens": 1056,
+    "totalTokens": 2138
+   },
+   "seconds": 9,
+   "error": null
+  },
+  "0000936468-23-000009:493:gain_loss_sale:34": {
+   "itemId": "0000936468-23-000009:493:gain_loss_sale:34",
+   "label": "Loss on early extinguishment of debt",
+   "at": "2026-11-22T18:21:42.342Z",
+   "model": "scaleway/gpt-oss-120b",
+   "verdict": {
+    "genuineUnusual": "no",
+    "classificationCorrect": "yes",
+    "expectedTreatment": "reclassify (e.g. tax, not operating)",
+    "rationale": "The quoted line is a foreign income tax expense line, not a loss on early extinguishment of debt. Tax expense is a non‑operating item that should be excluded from operating income, so the suggested treatment of reclassifying it as a tax item (i.e., no adjustment to operating income) is appropriate.",
+    "supportingQuote": "Total foreign income tax expense | 106 | 104 | 34",
+    "blockId": "b761 · p.83 · table"
+   },
+   "quoteVerified": true,
+   "usage": {
+    "inputTokens": 2667,
+    "outputTokens": 704,
+    "totalTokens": 3371
+   },
+   "seconds": 6,
+   "error": null
+  },
+  "0000936468-23-000009:802:gain_loss_sale:1470": {
+   "itemId": "0000936468-23-000009:802:gain_loss_sale:1470",
+   "label": "Settlement charge",
+   "at": "2026-11-22T18:21:48.239Z",
+   "model": "scaleway/gpt-oss-120b",
+   "verdict": {
+    "genuineUnusual": "yes",
+    "classificationCorrect": "no",
+    "expectedTreatment": "no adjustment",
+    "rationale": "The settlement charge is a non‑cash, non‑operating pension settlement charge related to the transfer of pension obligations to an insurer. It is disclosed as a non‑operating component of FAS expense and appears as a positive adjustment in the cash‑flow reconciliation, indicating it is already excluded from operating income. Therefore, no further re‑classification or adjustment to operating income is needed.",
+    "supportingQuote": "[b802 · p.88 · table] Settlement charge | (1,470) | (1,665) | — | — | — | —",
+    "blockId": "LOCKHEED_MARTIN_CORP_2022_SettlementCharge"
+   },
+   "quoteVerified": false,
+   "usage": {
+    "inputTokens": 9311,
+    "outputTokens": 978,
+    "totalTokens": 10289
+   },
+   "seconds": 8,
+   "error": null
+  }
+ }
+}

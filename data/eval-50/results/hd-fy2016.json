@@ -1,0 +1,291 @@
+{
+ "name": "hd-fy2016",
+ "set": "test",
+ "attempts": 1,
+ "completed": true,
+ "failedStage": null,
+ "error": null,
+ "startedAt": "2026-11-22T15:24:35.162Z",
+ "seconds": 84,
+ "stepSeconds": {
+  "1": 0,
+  "2": 34.7,
+  "3": 33.2,
+  "6": 14.6,
+  "4-5-7": 1.4
+ },
+ "meter": {
+  "models": {
+   "scaleway/qwen3.6-35b-a3b": {
+    "calls": 3,
+    "rateLimited": 0,
+    "failed": 0,
+    "inputTokens": 79302,
+    "outputTokens": 12143
+   }
+  },
+  "sec": 65,
+  "fred": 4
+ },
+ "promptVersions": {
+  "extract": "extract.v5",
+  "classify": "classify.v2",
+  "mapline": "mapline.v2"
+ },
+ "chunks": [
+  {
+   "id": "k60-d2ddb3dc",
+   "status": "done",
+   "producedBy": "scaleway/qwen3.6-35b-a3b"
+  }
+ ],
+ "chunkRetries": [],
+ "classifyErrors": [],
+ "maplineErrors": [],
+ "lineProposalsAi": 0,
+ "items": [
+  {
+   "id": "0000354950-16-000060:472:gain_loss_sale:144",
+   "label": "Gain on sale of HD Supply investment",
+   "category": "gain_loss_sale",
+   "amountM": 144,
+   "located": true,
+   "verbatim": true,
+   "amountMatch": true,
+   "flags": [],
+   "model": "scaleway/qwen3.6-35b-a3b",
+   "status": "to_decide",
+   "reasons": [
+    "disagreement",
+    "rule_override"
+   ],
+   "disagreement": true,
+   "ruleId": "below-operating-income",
+   "ruleOverrode": true,
+   "recurrence": false,
+   "aiTreatment": "remove from operating income",
+   "treatment": "no adjustment",
+   "confidence": 0.95,
+   "classifyModel": "scaleway/qwen3.6-35b-a3b"
+  },
+  {
+   "id": "0000354950-16-000060:206:litigation:128",
+   "label": "Data Breach expenses",
+   "category": "litigation",
+   "amountM": 128,
+   "located": true,
+   "verbatim": true,
+   "amountMatch": true,
+   "flags": [],
+   "model": "scaleway/qwen3.6-35b-a3b",
+   "status": "to_decide",
+   "reasons": [
+    "ambiguous_category"
+   ],
+   "disagreement": false,
+   "ruleId": null,
+   "ruleOverrode": false,
+   "recurrence": false,
+   "aiTreatment": "add back to operating income",
+   "treatment": "add back to operating income",
+   "confidence": 0.95,
+   "classifyModel": "scaleway/qwen3.6-35b-a3b"
+  },
+  {
+   "id": "0000354950-16-000060:x:operating_leases:7423",
+   "label": "Future minimum payments under operating leases",
+   "category": "operating_leases",
+   "amountM": 7423,
+   "located": false,
+   "verbatim": false,
+   "amountMatch": true,
+   "flags": [
+    "quote_not_found"
+   ],
+   "model": "scaleway/qwen3.6-35b-a3b",
+   "status": "to_decide",
+   "reasons": [
+    "quote_not_found"
+   ],
+   "disagreement": false,
+   "ruleId": null,
+   "ruleOverrode": false,
+   "recurrence": false,
+   "aiTreatment": null,
+   "treatment": null,
+   "confidence": null,
+   "classifyModel": null
+  }
+ ],
+ "leaseRegime": "asc840",
+ "scenarios": [
+  {
+   "scenario": "reported",
+   "itemsApplied": 0,
+   "itemsNotApplied": [],
+   "nopatM": 7487.883676617367,
+   "noaM": 27948.38,
+   "netDebtM": 21632.38,
+   "equityM": 6316,
+   "roic": 0.26791834362554706,
+   "roicNm": null,
+   "reportedRoic": 0.26774390709756285,
+   "wacc": 0.09487966180314862,
+   "economicEarningsM": 4836.150834271485,
+   "tieOutDifferenceM": 0,
+   "tieOutOk": true,
+   "nopatCheckM": 0,
+   "blocking": [],
+   "checks": {
+    "pass": 19,
+    "warn": 1,
+    "fail": 0,
+    "total": 20,
+    "failed": [
+     {
+      "id": "yoy.jumps",
+      "title": "Large moves (over 50%)",
+      "status": "warn",
+      "explanation": "2 lines moved more than 50% from 2015 to 2016: Goodwill 1,353.0 → 2,102.0 M$ (+55.4%); Other non-current assets 571.0 → 1,263.0 M$ (+121.2%). Not an error by itself: check it is a real change, not a different tag or scale."
+     }
+    ]
+   },
+   "roicOpen": [],
+   "pendingLineProposals": 0,
+   "assumptions": {
+    "taxRate": 0.36403230196896835,
+    "leaseRate": 0.0507,
+    "operatingCashShare": 0.02
+   }
+  },
+  {
+   "scenario": "aiOnly",
+   "itemsApplied": 3,
+   "itemsNotApplied": [],
+   "nopatM": 7650.680493734712,
+   "noaM": 34545.43357802321,
+   "netDebtM": 28229.433578023203,
+   "equityM": 6316,
+   "roic": 0.22146720134385145,
+   "roicNm": null,
+   "reportedRoic": 0.26774390709756285,
+   "wacc": 0.09376117920253413,
+   "economicEarningsM": 4411.659905396438,
+   "tieOutDifferenceM": 0,
+   "tieOutOk": true,
+   "nopatCheckM": -9.094947017729282e-13,
+   "blocking": [],
+   "checks": {
+    "pass": 18,
+    "warn": 1,
+    "fail": 1,
+    "total": 20,
+    "failed": [
+     {
+      "id": "src.quotes",
+      "title": "Every accepted item has a quote or a note",
+      "status": "fail",
+      "explanation": "1 accepted item has no quote found in the filing and no analyst note: Future minimum payments under operating leases."
+     },
+     {
+      "id": "yoy.jumps",
+      "title": "Large moves (over 50%)",
+      "status": "warn",
+      "explanation": "2 lines moved more than 50% from 2015 to 2016: Goodwill 1,353.0 → 2,102.0 M$ (+55.4%); Other non-current assets 571.0 → 1,263.0 M$ (+121.2%). Not an error by itself: check it is a real change, not a different tag or scale."
+     }
+    ]
+   },
+   "roicOpen": [],
+   "pendingLineProposals": 0,
+   "assumptions": {
+    "taxRate": 0.36403230196896835,
+    "leaseRate": 0.0194,
+    "operatingCashShare": 0.02
+   }
+  },
+  {
+   "scenario": "rulesAll",
+   "itemsApplied": 2,
+   "itemsNotApplied": [],
+   "nopatM": 7569.287541965339,
+   "noaM": 27948.38,
+   "netDebtM": 21632.38,
+   "equityM": 6316,
+   "roic": 0.2708309942102311,
+   "roicNm": null,
+   "reportedRoic": 0.26774390709756285,
+   "wacc": 0.09487966180314862,
+   "economicEarningsM": 4917.554699619456,
+   "tieOutDifferenceM": 0,
+   "tieOutOk": true,
+   "nopatCheckM": 0,
+   "blocking": [],
+   "checks": {
+    "pass": 19,
+    "warn": 1,
+    "fail": 0,
+    "total": 20,
+    "failed": [
+     {
+      "id": "yoy.jumps",
+      "title": "Large moves (over 50%)",
+      "status": "warn",
+      "explanation": "2 lines moved more than 50% from 2015 to 2016: Goodwill 1,353.0 → 2,102.0 M$ (+55.4%); Other non-current assets 571.0 → 1,263.0 M$ (+121.2%). Not an error by itself: check it is a real change, not a different tag or scale."
+     }
+    ]
+   },
+   "roicOpen": [],
+   "pendingLineProposals": 0,
+   "assumptions": {
+    "taxRate": 0.36403230196896835,
+    "leaseRate": 0.0507,
+    "operatingCashShare": 0.02
+   }
+  },
+  {
+   "scenario": "rulesQueueOut",
+   "itemsApplied": 0,
+   "itemsNotApplied": [],
+   "nopatM": 7487.883676617367,
+   "noaM": 27948.38,
+   "netDebtM": 21632.38,
+   "equityM": 6316,
+   "roic": 0.26791834362554706,
+   "roicNm": null,
+   "reportedRoic": 0.26774390709756285,
+   "wacc": 0.09487966180314862,
+   "economicEarningsM": 4836.150834271485,
+   "tieOutDifferenceM": 0,
+   "tieOutOk": true,
+   "nopatCheckM": 0,
+   "blocking": [],
+   "checks": {
+    "pass": 19,
+    "warn": 1,
+    "fail": 0,
+    "total": 20,
+    "failed": [
+     {
+      "id": "yoy.jumps",
+      "title": "Large moves (over 50%)",
+      "status": "warn",
+      "explanation": "2 lines moved more than 50% from 2015 to 2016: Goodwill 1,353.0 → 2,102.0 M$ (+55.4%); Other non-current assets 571.0 → 1,263.0 M$ (+121.2%). Not an error by itself: check it is a real change, not a different tag or scale."
+     }
+    ]
+   },
+   "roicOpen": [],
+   "pendingLineProposals": 0,
+   "assumptions": {
+    "taxRate": 0.36403230196896835,
+    "leaseRate": 0.0507,
+    "operatingCashShare": 0.02
+   }
+  }
+ ],
+ "peers": {
+  "status": "ok",
+  "proposed": 5,
+  "figures": 4,
+  "medianRoic": -0.08659869211970057
+ }
+}

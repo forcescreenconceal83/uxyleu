@@ -1,0 +1,363 @@
+{
+ "name": "akam-fy2024",
+ "set": "test",
+ "attempts": 1,
+ "completed": true,
+ "failedStage": null,
+ "error": null,
+ "startedAt": "2026-11-22T15:20:56.531Z",
+ "seconds": 150,
+ "stepSeconds": {
+  "1": 0,
+  "2": 59.7,
+  "3": 65.1,
+  "6": 21.3,
+  "4-5-7": 4.3
+ },
+ "meter": {
+  "models": {
+   "scaleway/qwen3.6-35b-a3b": {
+    "calls": 7,
+    "rateLimited": 0,
+    "failed": 0,
+    "inputTokens": 91149,
+    "outputTokens": 24642
+   }
+  },
+  "sec": 116,
+  "fred": 1
+ },
+ "promptVersions": {
+  "extract": "extract.v5",
+  "classify": "classify.v2",
+  "mapline": "mapline.v2"
+ },
+ "chunks": [
+  {
+   "id": "k60-447c9e3f",
+   "status": "done",
+   "producedBy": "scaleway/qwen3.6-35b-a3b"
+  }
+ ],
+ "chunkRetries": [],
+ "classifyErrors": [],
+ "maplineErrors": [],
+ "lineProposalsAi": 0,
+ "items": [
+  {
+   "id": "0001086222-25-000028:391:litigation:2.5",
+   "label": "Legal settlements",
+   "category": "litigation",
+   "amountM": 2.5,
+   "located": true,
+   "verbatim": true,
+   "amountMatch": true,
+   "flags": [],
+   "model": "scaleway/qwen3.6-35b-a3b",
+   "status": "to_decide",
+   "reasons": [
+    "ambiguous_category"
+   ],
+   "disagreement": false,
+   "ruleId": null,
+   "ruleOverrode": false,
+   "recurrence": false,
+   "aiTreatment": "add back to operating income",
+   "treatment": "add back to operating income",
+   "confidence": 0.9,
+   "classifyModel": "scaleway/qwen3.6-35b-a3b"
+  },
+  {
+   "id": "0001086222-25-000028:393:gain_loss_sale:5.066",
+   "label": "Loss (gain) on cost method investments",
+   "category": "gain_loss_sale",
+   "amountM": 5.066,
+   "located": true,
+   "verbatim": true,
+   "amountMatch": true,
+   "flags": [],
+   "model": "scaleway/qwen3.6-35b-a3b",
+   "status": "to_decide",
+   "reasons": [
+    "disagreement",
+    "rule_override"
+   ],
+   "disagreement": true,
+   "ruleId": "below-operating-income",
+   "ruleOverrode": true,
+   "recurrence": false,
+   "aiTreatment": "reclassify (e.g. tax, not operating)",
+   "treatment": "no adjustment",
+   "confidence": 0.9,
+   "classifyModel": "scaleway/qwen3.6-35b-a3b"
+  },
+  {
+   "id": "0001086222-25-000028:430:operating_leases:1231.6",
+   "label": "Operating lease obligations",
+   "category": "operating_leases",
+   "amountM": 1231.6,
+   "located": true,
+   "verbatim": true,
+   "amountMatch": true,
+   "flags": [
+    "block_id_corrected"
+   ],
+   "model": "scaleway/qwen3.6-35b-a3b",
+   "status": "ai",
+   "reasons": [],
+   "disagreement": false,
+   "ruleId": "lease-asc842",
+   "ruleOverrode": false,
+   "recurrence": false,
+   "aiTreatment": "already on balance sheet – no adjustment",
+   "treatment": "already on balance sheet – no adjustment",
+   "confidence": 0.95,
+   "classifyModel": "scaleway/qwen3.6-35b-a3b"
+  },
+  {
+   "id": "0001086222-25-000028:705:restructuring:95.441",
+   "label": "Restructuring charge",
+   "category": "restructuring",
+   "amountM": 95.441,
+   "located": true,
+   "verbatim": true,
+   "amountMatch": true,
+   "flags": [],
+   "model": "scaleway/qwen3.6-35b-a3b",
+   "status": "ai",
+   "reasons": [],
+   "disagreement": false,
+   "ruleId": null,
+   "ruleOverrode": false,
+   "recurrence": false,
+   "aiTreatment": "add back to operating income",
+   "treatment": "add back to operating income",
+   "confidence": 0.9,
+   "classifyModel": "scaleway/qwen3.6-35b-a3b"
+  },
+  {
+   "id": "0001086222-25-000028:826:tax_item:4.089",
+   "label": "Change in valuation allowance",
+   "category": "tax_item",
+   "amountM": 4.089,
+   "located": true,
+   "verbatim": true,
+   "amountMatch": true,
+   "flags": [],
+   "model": "scaleway/qwen3.6-35b-a3b",
+   "status": "ai",
+   "reasons": [],
+   "disagreement": false,
+   "ruleId": "tax-item",
+   "ruleOverrode": false,
+   "recurrence": false,
+   "aiTreatment": "reclassify (e.g. tax, not operating)",
+   "treatment": "reclassify (e.g. tax, not operating)",
+   "confidence": 0.95,
+   "classifyModel": "scaleway/qwen3.6-35b-a3b"
+  },
+  {
+   "id": "0001086222-25-000028:346:acquisition_costs:7.502",
+   "label": "Acquisition-related costs",
+   "category": "acquisition_costs",
+   "amountM": 7.502,
+   "located": true,
+   "verbatim": true,
+   "amountMatch": true,
+   "flags": [],
+   "model": "scaleway/qwen3.6-35b-a3b",
+   "status": "to_decide",
+   "reasons": [
+    "ambiguous_category"
+   ],
+   "disagreement": false,
+   "ruleId": null,
+   "ruleOverrode": false,
+   "recurrence": false,
+   "aiTreatment": "add back to operating income",
+   "treatment": "add back to operating income",
+   "confidence": 0.95,
+   "classifyModel": "scaleway/qwen3.6-35b-a3b"
+  }
+ ],
+ "leaseRegime": "asc842",
+ "scenarios": [
+  {
+   "scenario": "reported",
+   "itemsApplied": 0,
+   "itemsNotApplied": [],
+   "nopatM": 501.16479364781924,
+   "noaM": 7720.610360000001,
+   "netDebtM": 2842.2533599999992,
+   "equityM": 4878.357,
+   "roic": 0.06491258725402368,
+   "roicNm": null,
+   "reportedRoic": 0.06913458399510511,
+   "wacc": 0.07606011670668046,
+   "economicEarningsM": -86.06573138058704,
+   "tieOutDifferenceM": 1.8189894035458565e-12,
+   "tieOutOk": true,
+   "nopatCheckM": -5.684341886080802e-14,
+   "blocking": [],
+   "checks": {
+    "pass": 19,
+    "warn": 1,
+    "fail": 0,
+    "total": 20,
+    "failed": [
+     {
+      "id": "yoy.jumps",
+      "title": "Large moves (over 50%)",
+      "status": "warn",
+      "explanation": "2 lines moved more than 50% from 2023 to 2024: Short-term investments 375.0 → 1,078.9 M$ (+187.7%); Long-term investments 1,431.4 → 275.6 M$ (−80.7%). Not an error by itself: check it is a real change, not a different tag or scale."
+     }
+    ]
+   },
+   "roicOpen": [],
+   "pendingLineProposals": 0,
+   "assumptions": {
+    "taxRate": 0.1398520986758385,
+    "leaseRate": 0.04719627957490802,
+    "operatingCashShare": 0.02
+   }
+  },
+  {
+   "scenario": "aiOnly",
+   "itemsApplied": 5,
+   "itemsNotApplied": [
+    {
+     "label": "Change in valuation allowance",
+     "reason": "direction unclear"
+    }
+   ],
+   "nopatM": 587.5038595390346,
+   "noaM": 7720.610360000001,
+   "netDebtM": 2842.2533599999992,
+   "equityM": 4878.357,
+   "roic": 0.07609551993231718,
+   "roicNm": null,
+   "reportedRoic": 0.06913458399510511,
+   "wacc": 0.07606011670668046,
+   "economicEarningsM": 0.2733345106282853,
+   "tieOutDifferenceM": 1.8189894035458565e-12,
+   "tieOutOk": true,
+   "nopatCheckM": -1.1368683772161603e-13,
+   "blocking": [],
+   "checks": {
+    "pass": 19,
+    "warn": 1,
+    "fail": 0,
+    "total": 20,
+    "failed": [
+     {
+      "id": "yoy.jumps",
+      "title": "Large moves (over 50%)",
+      "status": "warn",
+      "explanation": "2 lines moved more than 50% from 2023 to 2024: Short-term investments 375.0 → 1,078.9 M$ (+187.7%); Long-term investments 1,431.4 → 275.6 M$ (−80.7%). Not an error by itself: check it is a real change, not a different tag or scale."
+     }
+    ]
+   },
+   "roicOpen": [],
+   "pendingLineProposals": 0,
+   "assumptions": {
+    "taxRate": 0.1398520986758385,
+    "leaseRate": 0.04719627957490802,
+    "operatingCashShare": 0.02
+   }
+  },
+  {
+   "scenario": "rulesAll",
+   "itemsApplied": 5,
+   "itemsNotApplied": [
+    {
+     "label": "Change in valuation allowance",
+     "reason": "direction unclear"
+    }
+   ],
+   "nopatM": 591.8613688071428,
+   "noaM": 7720.610360000001,
+   "netDebtM": 2842.2533599999992,
+   "equityM": 4878.357,
+   "roic": 0.07665991951537142,
+   "roicNm": null,
+   "reportedRoic": 0.06913458399510511,
+   "wacc": 0.07606011670668046,
+   "economicEarningsM": 4.630843778736508,
+   "tieOutDifferenceM": 1.8189894035458565e-12,
+   "tieOutOk": true,
+   "nopatCheckM": -1.1368683772161603e-13,
+   "blocking": [],
+   "checks": {
+    "pass": 19,
+    "warn": 1,
+    "fail": 0,
+    "total": 20,
+    "failed": [
+     {
+      "id": "yoy.jumps",
+      "title": "Large moves (over 50%)",
+      "status": "warn",
+      "explanation": "2 lines moved more than 50% from 2023 to 2024: Short-term investments 375.0 → 1,078.9 M$ (+187.7%); Long-term investments 1,431.4 → 275.6 M$ (−80.7%). Not an error by itself: check it is a real change, not a different tag or scale."
+     }
+    ]
+   },
+   "roicOpen": [],
+   "pendingLineProposals": 0,
+   "assumptions": {
+    "taxRate": 0.1398520986758385,
+    "leaseRate": 0.04719627957490802,
+    "operatingCashShare": 0.02
+   }
+  },
+  {
+   "scenario": "rulesQueueOut",
+   "itemsApplied": 2,
+   "itemsNotApplied": [
+    {
+     "label": "Change in valuation allowance",
+     "reason": "direction unclear"
+    }
+   ],
+   "nopatM": 583.2581694980986,
+   "noaM": 7720.610360000001,
+   "netDebtM": 2842.2533599999992,
+   "equityM": 4878.357,
+   "roic": 0.07554560356004011,
+   "roicNm": null,
+   "reportedRoic": 0.06913458399510511,
+   "wacc": 0.07606011670668046,
+   "economicEarningsM": -3.9723555303076616,
+   "tieOutDifferenceM": 1.8189894035458565e-12,
+   "tieOutOk": true,
+   "nopatCheckM": 0,
+   "blocking": [],
+   "checks": {
+    "pass": 19,
+    "warn": 1,
+    "fail": 0,
+    "total": 20,
+    "failed": [
+     {
+      "id": "yoy.jumps",
+      "title": "Large moves (over 50%)",
+      "status": "warn",
+      "explanation": "2 lines moved more than 50% from 2023 to 2024: Short-term investments 375.0 → 1,078.9 M$ (+187.7%); Long-term investments 1,431.4 → 275.6 M$ (−80.7%). Not an error by itself: check it is a real change, not a different tag or scale."
+     }
+    ]
+   },
+   "roicOpen": [],
+   "pendingLineProposals": 0,
+   "assumptions": {
+    "taxRate": 0.1398520986758385,
+    "leaseRate": 0.04719627957490802,
+    "operatingCashShare": 0.02
+   }
+  }
+ ],
+ "peers": {
+  "status": "ok",
+  "proposed": 8,
+  "figures": 8,
+  "medianRoic": 0.22153650108852238
+ }
+}

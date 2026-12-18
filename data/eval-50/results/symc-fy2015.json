@@ -1,0 +1,302 @@
+{
+ "name": "symc-fy2015",
+ "set": "development",
+ "attempts": 1,
+ "completed": true,
+ "failedStage": null,
+ "error": null,
+ "startedAt": "2026-11-22T14:59:43.025Z",
+ "seconds": 140,
+ "stepSeconds": {
+  "1": 0,
+  "2": 46.4,
+  "3": 41.5,
+  "6": 45.4,
+  "4-5-7": 6.9
+ },
+ "meter": {
+  "models": {
+   "scaleway/qwen3.6-35b-a3b": {
+    "calls": 5,
+    "rateLimited": 0,
+    "failed": 0,
+    "inputTokens": 57106,
+    "outputTokens": 17034
+   }
+  },
+  "sec": 126,
+  "fred": 4
+ },
+ "promptVersions": {
+  "extract": "extract.v5",
+  "classify": "classify.v2",
+  "mapline": "mapline.v2"
+ },
+ "chunks": [
+  {
+   "id": "k60-bbb8c8fb",
+   "status": "done",
+   "producedBy": "scaleway/qwen3.6-35b-a3b"
+  }
+ ],
+ "chunkRetries": [],
+ "classifyErrors": [],
+ "maplineErrors": [],
+ "lineProposalsAi": 0,
+ "items": [
+  {
+   "id": "0000849399-15-000007:769:restructuring:252",
+   "label": "Restructuring, separation, and transition costs",
+   "category": "restructuring",
+   "amountM": 252,
+   "located": true,
+   "verbatim": true,
+   "amountMatch": true,
+   "flags": [],
+   "model": "scaleway/qwen3.6-35b-a3b",
+   "status": "ai",
+   "reasons": [],
+   "disagreement": false,
+   "ruleId": null,
+   "ruleOverrode": false,
+   "recurrence": false,
+   "aiTreatment": "add back to operating income",
+   "treatment": "add back to operating income",
+   "confidence": 0.9,
+   "classifyModel": "scaleway/qwen3.6-35b-a3b"
+  },
+  {
+   "id": "0000849399-15-000007:775:operating_leases:442",
+   "label": "Total minimum future lease payments",
+   "category": "operating_leases",
+   "amountM": 442,
+   "located": true,
+   "verbatim": true,
+   "amountMatch": true,
+   "flags": [
+    "label_missing"
+   ],
+   "model": "scaleway/qwen3.6-35b-a3b",
+   "status": "ai",
+   "reasons": [],
+   "disagreement": false,
+   "ruleId": "lease-asc840",
+   "ruleOverrode": false,
+   "recurrence": false,
+   "aiTreatment": "capitalise as asset and debt (pre-ASC 842)",
+   "treatment": "capitalise as asset and debt (pre-ASC 842)",
+   "confidence": 0.9,
+   "classifyModel": "scaleway/qwen3.6-35b-a3b"
+  },
+  {
+   "id": "0000849399-15-000007:863:tax_item:59",
+   "label": "Tax benefit from IRS audit settlement",
+   "category": "tax_item",
+   "amountM": 59,
+   "located": true,
+   "verbatim": true,
+   "amountMatch": true,
+   "flags": [],
+   "model": "scaleway/qwen3.6-35b-a3b",
+   "status": "ai",
+   "reasons": [],
+   "disagreement": false,
+   "ruleId": "tax-item",
+   "ruleOverrode": false,
+   "recurrence": false,
+   "aiTreatment": "reclassify (e.g. tax, not operating)",
+   "treatment": "reclassify (e.g. tax, not operating)",
+   "confidence": 0.95,
+   "classifyModel": "scaleway/qwen3.6-35b-a3b"
+  },
+  {
+   "id": "0000849399-15-000007:872:litigation:30",
+   "label": "Litigation settlement",
+   "category": "litigation",
+   "amountM": 30,
+   "located": true,
+   "verbatim": true,
+   "amountMatch": true,
+   "flags": [],
+   "model": "scaleway/qwen3.6-35b-a3b",
+   "status": "to_decide",
+   "reasons": [
+    "disagreement",
+    "ambiguous_category"
+   ],
+   "disagreement": true,
+   "ruleId": null,
+   "ruleOverrode": false,
+   "recurrence": false,
+   "aiTreatment": "add back to operating income",
+   "treatment": "add back to operating income",
+   "confidence": 0.9,
+   "classifyModel": "scaleway/qwen3.6-35b-a3b"
+  }
+ ],
+ "leaseRegime": "asc840",
+ "scenarios": [
+  {
+   "scenario": "reported",
+   "itemsApplied": 0,
+   "itemsNotApplied": [],
+   "nopatM": 922.9844464775847,
+   "noaM": 4270.16,
+   "netDebtM": -1664.8400000000001,
+   "equityM": 5935,
+   "roic": 0.21614750887029638,
+   "roicNm": null,
+   "reportedRoic": 0.2250774582211791,
+   "wacc": 0.07805329378852255,
+   "economicEarningsM": 589.6843934735873,
+   "tieOutDifferenceM": 0,
+   "tieOutOk": true,
+   "nopatCheckM": 1.1368683772161603e-13,
+   "blocking": [],
+   "checks": {
+    "pass": 19,
+    "warn": 1,
+    "fail": 0,
+    "total": 20,
+    "failed": [
+     {
+      "id": "yoy.jumps",
+      "title": "Large moves (over 50%)",
+      "status": "warn",
+      "explanation": "1 line moved more than 50% from 2014 to 2015: Short-term investments 377.0 → 1,017.0 M$ (+169.8%). Not an error by itself: check it is a real change, not a different tag or scale."
+     }
+    ]
+   },
+   "roicOpen": [],
+   "pendingLineProposals": 0,
+   "assumptions": {
+    "taxRate": 0.19670631290027446,
+    "leaseRate": 0.0507,
+    "operatingCashShare": 0.02
+   }
+  },
+  {
+   "scenario": "aiOnly",
+   "itemsApplied": 4,
+   "itemsNotApplied": [],
+   "nopatM": 1083.291832113854,
+   "noaM": 4660.395419463031,
+   "netDebtM": -1274.6045805369681,
+   "equityM": 5935,
+   "roic": 0.23244633440109905,
+   "roicNm": null,
+   "reportedRoic": 0.2250774582211791,
+   "wacc": 0.07776632610996638,
+   "economicEarningsM": 720.8700021224984,
+   "tieOutDifferenceM": 0,
+   "tieOutOk": true,
+   "nopatCheckM": -2.2737367544323206e-13,
+   "blocking": [],
+   "checks": {
+    "pass": 19,
+    "warn": 1,
+    "fail": 0,
+    "total": 20,
+    "failed": [
+     {
+      "id": "yoy.jumps",
+      "title": "Large moves (over 50%)",
+      "status": "warn",
+      "explanation": "1 line moved more than 50% from 2014 to 2015: Short-term investments 377.0 → 1,017.0 M$ (+169.8%). Not an error by itself: check it is a real change, not a different tag or scale."
+     }
+    ]
+   },
+   "roicOpen": [],
+   "pendingLineProposals": 0,
+   "assumptions": {
+    "taxRate": 0.2506861848124428,
+    "leaseRate": 0.03769983297542353,
+    "operatingCashShare": 0.02
+   }
+  },
+  {
+   "scenario": "rulesAll",
+   "itemsApplied": 4,
+   "itemsNotApplied": [],
+   "nopatM": 1083.291832113854,
+   "noaM": 4660.395419463031,
+   "netDebtM": -1274.6045805369681,
+   "equityM": 5935,
+   "roic": 0.23244633440109905,
+   "roicNm": null,
+   "reportedRoic": 0.2250774582211791,
+   "wacc": 0.07776632610996638,
+   "economicEarningsM": 720.8700021224984,
+   "tieOutDifferenceM": 0,
+   "tieOutOk": true,
+   "nopatCheckM": -2.2737367544323206e-13,
+   "blocking": [],
+   "checks": {
+    "pass": 19,
+    "warn": 1,
+    "fail": 0,
+    "total": 20,
+    "failed": [
+     {
+      "id": "yoy.jumps",
+      "title": "Large moves (over 50%)",
+      "status": "warn",
+      "explanation": "1 line moved more than 50% from 2014 to 2015: Short-term investments 377.0 → 1,017.0 M$ (+169.8%). Not an error by itself: check it is a real change, not a different tag or scale."
+     }
+    ]
+   },
+   "roicOpen": [],
+   "pendingLineProposals": 0,
+   "assumptions": {
+    "taxRate": 0.2506861848124428,
+    "leaseRate": 0.03769983297542353,
+    "operatingCashShare": 0.02
+   }
+  },
+  {
+   "scenario": "rulesQueueOut",
+   "itemsApplied": 3,
+   "itemsNotApplied": [],
+   "nopatM": 1060.8124176582273,
+   "noaM": 4660.395419463031,
+   "netDebtM": -1274.6045805369681,
+   "equityM": 5935,
+   "roic": 0.227622835012668,
+   "roicNm": null,
+   "reportedRoic": 0.2250774582211791,
+   "wacc": 0.07776632610996638,
+   "economicEarningsM": 698.3905876668717,
+   "tieOutDifferenceM": 0,
+   "tieOutOk": true,
+   "nopatCheckM": -2.2737367544323206e-13,
+   "blocking": [],
+   "checks": {
+    "pass": 19,
+    "warn": 1,
+    "fail": 0,
+    "total": 20,
+    "failed": [
+     {
+      "id": "yoy.jumps",
+      "title": "Large moves (over 50%)",
+      "status": "warn",
+      "explanation": "1 line moved more than 50% from 2014 to 2015: Short-term investments 377.0 → 1,017.0 M$ (+169.8%). Not an error by itself: check it is a real change, not a different tag or scale."
+     }
+    ]
+   },
+   "roicOpen": [],
+   "pendingLineProposals": 0,
+   "assumptions": {
+    "taxRate": 0.2506861848124428,
+    "leaseRate": 0.03769983297542353,
+    "operatingCashShare": 0.02
+   }
+  }
+ ],
+ "peers": {
+  "status": "ok",
+  "proposed": 8,
+  "figures": 8,
+  "medianRoic": 0.708546600714914
+ }
+}

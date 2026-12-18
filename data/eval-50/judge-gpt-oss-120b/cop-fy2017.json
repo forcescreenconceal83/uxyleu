@@ -1,0 +1,403 @@
+{
+ "name": "cop-fy2017",
+ "judge": "scaleway/gpt-oss-120b",
+ "promptVersion": "judge.v1",
+ "records": {
+  "0001193125-18-049729:488:other:302": {
+   "itemId": "0001193125-18-049729:488:other:302",
+   "label": "Early debt retirement premiums",
+   "at": "2026-11-22T18:31:10.208Z",
+   "model": "scaleway/gpt-oss-120b",
+   "verdict": {
+    "genuineUnusual": "yes",
+    "classificationCorrect": "yes",
+    "expectedTreatment": "add back to operating income",
+    "rationale": "Early debt retirement premiums are a one‑time financing charge, not part of core operating performance, and therefore should be reviewed and removed from operating income when converting reported earnings to economic earnings.",
+    "supportingQuote": "Other expense included before-tax charges of $302 million in 2017 for premiums on early debt retirements.",
+    "blockId": "b488 · p.39"
+   },
+   "quoteVerified": true,
+   "usage": {
+    "inputTokens": 3014,
+    "outputTokens": 938,
+    "totalTokens": 3952
+   },
+   "seconds": 7,
+   "error": null
+  },
+  "0001193125-18-049729:987:gain_loss_sale:2100": {
+   "itemId": "0001193125-18-049729:987:gain_loss_sale:2100",
+   "label": "Gain on dispositions",
+   "at": "2026-11-22T18:31:17.241Z",
+   "model": "scaleway/gpt-oss-120b",
+   "verdict": {
+    "genuineUnusual": "yes",
+    "classificationCorrect": "yes",
+    "expectedTreatment": "remove from operating income",
+    "rationale": "The $2.1 billion before‑tax gain on asset dispositions is a non‑recurring, non‑operating item that should be excluded from operating earnings when calculating economic earnings.",
+    "supportingQuote": "A before-tax gain of $2.1 billion was included in the “Gain on disposition” line on our consolidated income statement in 2017.",
+    "blockId": "b987 · p.90"
+   },
+   "quoteVerified": true,
+   "usage": {
+    "inputTokens": 3480,
+    "outputTokens": 768,
+    "totalTokens": 4248
+   },
+   "seconds": 6,
+   "error": null
+  },
+  "0001193125-18-049729:1056:impairment:6601": {
+   "itemId": "0001193125-18-049729:1056:impairment:6601",
+   "label": "Impairments",
+   "at": "2026-11-22T18:31:23.378Z",
+   "model": "scaleway/gpt-oss-120b",
+   "verdict": {
+    "genuineUnusual": "yes",
+    "classificationCorrect": "yes",
+    "expectedTreatment": "add back to operating income",
+    "rationale": "Impairment charges are non‑recurring, non‑cash expenses that are included in the operating “Exploration expenses” line. For economic earnings they are typically added back to operating income.",
+    "supportingQuote": "[b1056 · p.96 · table] $6,601 | 139 | 2,245",
+    "blockId": "b1056"
+   },
+   "quoteVerified": false,
+   "usage": {
+    "inputTokens": 2297,
+    "outputTokens": 497,
+    "totalTokens": 2794
+   },
+   "seconds": 4,
+   "error": null
+  },
+  "0001193125-18-049729:477:litigation:337": {
+   "itemId": "0001193125-18-049729:477:litigation:337",
+   "label": "Ecuador arbitration settlement",
+   "at": "2026-11-22T18:31:27.169Z",
+   "model": "scaleway/gpt-oss-120b",
+   "verdict": {
+    "genuineUnusual": "yes",
+    "classificationCorrect": "yes",
+    "expectedTreatment": "remove from operating income",
+    "rationale": "The settlement is a one‑time litigation receipt that is not part of core operations and therefore should be excluded from operating income when converting reported earnings to economic earnings.",
+    "supportingQuote": "In December 2017, Burlington and Ecuador entered into a settlement agreement by which Ecuador agreed to pay Burlington $337 million in two installments.",
+    "blockId": "b1152 · p.106"
+   },
+   "quoteVerified": true,
+   "usage": {
+    "inputTokens": 3185,
+    "outputTokens": 630,
+    "totalTokens": 3815
+   },
+   "seconds": 6,
+   "error": null
+  },
+  "0001193125-18-049729:1152:litigation:75": {
+   "itemId": "0001193125-18-049729:1152:litigation:75",
+   "label": "Litigation settlement recovery (Ecuador)",
+   "at": "2026-11-22T18:31:32.697Z",
+   "model": "scaleway/gpt-oss-120b",
+   "verdict": {
+    "genuineUnusual": "yes",
+    "classificationCorrect": "yes",
+    "expectedTreatment": "remove from operating income",
+    "rationale": "The $75 million settlement payment is a one‑off, non‑operating gain from a legal settlement, which analysts typically adjust out of operating earnings when computing economic earnings.",
+    "supportingQuote": "[b1152 · p.106] In December 2017, Burlington and Ecuador entered into a settlement agreement by which Ecuador agreed to pay Burlington $337 million in two installments. The first installment of $75 million was timely paid on December 1, 2017.",
+    "blockId": "b1152"
+   },
+   "quoteVerified": false,
+   "usage": {
+    "inputTokens": 3206,
+    "outputTokens": 588,
+    "totalTokens": 3794
+   },
+   "seconds": 5,
+   "error": null
+  },
+  "0001193125-18-049729:1207:impairment:3882": {
+   "itemId": "0001193125-18-049729:1207:impairment:3882",
+   "label": "Impairment of long-lived assets held for sale",
+   "at": "2026-11-22T18:31:37.632Z",
+   "model": "scaleway/gpt-oss-120b",
+   "verdict": {
+    "genuineUnusual": "yes",
+    "classificationCorrect": "yes",
+    "expectedTreatment": "add back to operating income",
+    "rationale": "The $3,882 million before‑tax loss is a non‑recurring impairment of assets held for sale, which analysts typically add back when converting reported earnings to economic earnings.",
+    "supportingQuote": "Net PP&E (held for sale) | June 30, 2017 | 2,830 | 2,830 | - | 3,882",
+    "blockId": "b1207 · p.111 · table"
+   },
+   "quoteVerified": true,
+   "usage": {
+    "inputTokens": 3619,
+    "outputTokens": 780,
+    "totalTokens": 4399
+   },
+   "seconds": 6,
+   "error": null
+  },
+  "0001193125-18-049729:1207:impairment:154": {
+   "itemId": "0001193125-18-049729:1207:impairment:154",
+   "label": "Impairment of long-lived assets held for use",
+   "at": "2026-11-22T18:31:43.450Z",
+   "model": "scaleway/gpt-oss-120b",
+   "verdict": {
+    "genuineUnusual": "yes",
+    "classificationCorrect": "yes",
+    "expectedTreatment": "add back to operating income",
+    "rationale": "The item is a non‑recurring impairment of property, plant and equipment held for use, which is a classic unusual, non‑operating charge that analysts typically add back when converting reported earnings to economic earnings.",
+    "supportingQuote": "[b1207 · p.111 · table] December 31, 2017 | $75 | - | 75 | 154",
+    "blockId": "b1207"
+   },
+   "quoteVerified": false,
+   "usage": {
+    "inputTokens": 3611,
+    "outputTokens": 894,
+    "totalTokens": 4505
+   },
+   "seconds": 6,
+   "error": null
+  },
+  "0001193125-18-049729:1213:impairment:2384": {
+   "itemId": "0001193125-18-049729:1213:impairment:2384",
+   "label": "Impairment of equity method investments (APLNG)",
+   "at": "2026-11-22T18:31:49.699Z",
+   "model": "scaleway/gpt-oss-120b",
+   "verdict": {
+    "genuineUnusual": "yes",
+    "classificationCorrect": "no",
+    "expectedTreatment": "no adjustment",
+    "rationale": "The $2,384 million before‑tax charge is an impairment of an equity‑method investment (APLNG). Impairments of equity‑method investments are non‑recurring, non‑operating items that are normally reported below operating income. Therefore they do not need to be added back to operating income; the operating income figure is already free of this charge.",
+    "supportingQuote": "[b1213 · p.112] Certain cost and equity method investments were determined to have fair values below their carrying amounts, and the impairments were considered to be other than temporary under the guidance of FASB ASC Topic 323. During 2017, this included our investment in APLNG, which was written down to its fair value of $7,656 million, resulting in a before‑tax‑charge of $2,384 million.",
+    "blockId": "b1213 · p.112"
+   },
+   "quoteVerified": false,
+   "usage": {
+    "inputTokens": 3629,
+    "outputTokens": 1191,
+    "totalTokens": 4820
+   },
+   "seconds": 9,
+   "error": null
+  },
+  "0001193125-18-049729:701:operating_leases:1548": {
+   "itemId": "0001193125-18-049729:701:operating_leases:1548",
+   "label": "Operating lease obligations",
+   "at": "2026-11-22T18:31:58.614Z",
+   "model": "scaleway/gpt-oss-120b",
+   "verdict": {
+    "genuineUnusual": "yes",
+    "classificationCorrect": "yes",
+    "expectedTreatment": "capitalise as asset and debt (pre-ASC 842)",
+    "rationale": "Operating lease obligations represent off‑balance‑sheet commitments that analysts typically adjust for when converting reported earnings to economic earnings. Under pre‑ASC 842 they should be capitalized as a lease liability and a corresponding right‑of‑use asset.",
+    "supportingQuote": "Total | 1,548",
+    "blockId": "b1239 · p.114 · table"
+   },
+   "quoteVerified": false,
+   "usage": {
+    "inputTokens": 1230,
+    "outputTokens": 824,
+    "totalTokens": 2054
+   },
+   "seconds": 6,
+   "error": null
+  },
+  "0001193125-18-049729:1239:operating_leases:1537": {
+   "itemId": "0001193125-18-049729:1239:operating_leases:1537",
+   "label": "Net minimum operating lease payments",
+   "at": "2026-11-22T18:32:04.347Z",
+   "model": "scaleway/gpt-oss-120b",
+   "verdict": {
+    "genuineUnusual": "yes",
+    "classificationCorrect": "yes",
+    "expectedTreatment": "capitalise as asset and debt (pre-ASC 842)",
+    "rationale": "Operating lease commitments are off‑balance‑sheet items under pre‑ASC 842 and must be capitalised for invested‑capital calculations. The line shows the net minimum operating lease payments, a typical lease‑related adjustment.",
+    "supportingQuote": "[b1239 · p.114 · table] Net minimum operating lease payments | $1,537",
+    "blockId": "b1239"
+   },
+   "quoteVerified": false,
+   "usage": {
+    "inputTokens": 1236,
+    "outputTokens": 557,
+    "totalTokens": 1793
+   },
+   "seconds": 4,
+   "error": null
+  },
+  "0001193125-18-049729:1260:other:131": {
+   "itemId": "0001193125-18-049729:1260:other:131",
+   "label": "Pension settlement losses",
+   "at": "2026-11-22T18:32:08.312Z",
+   "model": "scaleway/gpt-oss-120b",
+   "verdict": {
+    "genuineUnusual": "yes",
+    "classificationCorrect": "yes",
+    "expectedTreatment": "add back to operating income",
+    "rationale": "Pension settlement losses are a non‑recurring charge embedded in net periodic benefit cost, which is part of operating expense. Analysts typically add back such unusual, non‑operating items when converting reported earnings to economic earnings.",
+    "supportingQuote": "[b1260 · p.118] We recognized pension settlement losses of $131 million in 2017, $202 million in 2016 and $204 million in 2015 as lump-sum benefit payments from certain U.S. and international pension plans exceeded the sum of service and interest costs for those plans and led to recognition of settlement losses.",
+    "blockId": "b1260"
+   },
+   "quoteVerified": false,
+   "usage": {
+    "inputTokens": 12492,
+    "outputTokens": 770,
+    "totalTokens": 13262
+   },
+   "seconds": 11,
+   "error": null
+  },
+  "0001193125-18-049729:1292:restructuring:65": {
+   "itemId": "0001193125-18-049729:1292:restructuring:65",
+   "label": "Severance accruals",
+   "at": "2026-11-22T18:32:19.467Z",
+   "model": "scaleway/gpt-oss-120b",
+   "verdict": {
+    "genuineUnusual": "yes",
+    "classificationCorrect": "yes",
+    "expectedTreatment": "add back to operating income",
+    "rationale": "Severance accruals are a restructuring cost that is non‑recurring and recorded as an expense within operating results. Adding it back to operating income is the appropriate adjustment when converting reported earnings to economic earnings.",
+    "supportingQuote": "Severance accruals of $65 million were recorded in 2017.",
+    "blockId": "b1292"
+   },
+   "quoteVerified": true,
+   "usage": {
+    "inputTokens": 12497,
+    "outputTokens": 666,
+    "totalTokens": 13163
+   },
+   "seconds": 6,
+   "error": null
+  },
+  "0001193125-18-049729:429:tax_item:852": {
+   "itemId": "0001193125-18-049729:429:tax_item:852",
+   "label": "Provisional tax benefit from Tax Legislation",
+   "at": "2026-11-22T18:32:25.435Z",
+   "model": "scaleway/gpt-oss-120b",
+   "verdict": {
+    "genuineUnusual": "yes",
+    "classificationCorrect": "yes",
+    "expectedTreatment": "reclassify (e.g. tax, not operating)",
+    "rationale": "The $852 million provisional tax benefit arises from the 2017 Tax Cuts and Jobs Act and is a one‑time, non‑operating tax effect. Such items are precisely the type of unusual, non‑recurring adjustments analysts should review when converting GAAP earnings to economic earnings.",
+    "supportingQuote": "Impact of U.S. tax legislation | (852) | - | - | 32.6 | - | -",
+    "blockId": "b1351 · p.130 · table"
+   },
+   "quoteVerified": true,
+   "usage": {
+    "inputTokens": 4563,
+    "outputTokens": 650,
+    "totalTokens": 5213
+   },
+   "seconds": 5,
+   "error": null
+  },
+  "0001193125-18-049729:1351:tax_item:881": {
+   "itemId": "0001193125-18-049729:1351:tax_item:881",
+   "label": "Adjustment to tax reserves",
+   "at": "2026-11-22T18:32:30.733Z",
+   "model": "scaleway/gpt-oss-120b",
+   "verdict": {
+    "genuineUnusual": "yes",
+    "classificationCorrect": "yes",
+    "expectedTreatment": "reclassify (e.g. tax, not operating)",
+    "rationale": "The line is a tax‑related adjustment that appears in the tax reconciliation table. It is not part of operating income and should be moved out of operating profit when computing NOPAT. Analysts typically adjust for such one‑off or unusual tax items.",
+    "supportingQuote": "[b1351 · p.130 · table] Adjustment to tax reserves | 881 | 55 | 42 | (33.7) | (1.0) | (0.6)",
+    "blockId": "block-1"
+   },
+   "quoteVerified": false,
+   "usage": {
+    "inputTokens": 4562,
+    "outputTokens": 803,
+    "totalTokens": 5365
+   },
+   "seconds": 7,
+   "error": null
+  },
+  "0001193125-18-049729:1355:tax_item:908": {
+   "itemId": "0001193125-18-049729:1355:tax_item:908",
+   "label": "Remeasurement of deferred taxes for change in tax law",
+   "at": "2026-11-22T18:32:37.668Z",
+   "model": "scaleway/gpt-oss-120b",
+   "verdict": {
+    "genuineUnusual": "yes",
+    "classificationCorrect": "yes",
+    "expectedTreatment": "reclassify (e.g. tax, not operating)",
+    "rationale": "The $908 million tax benefit arises from a one‑time remeasurement of U.S. deferred tax balances due to the Tax Cuts and Jobs Act, which is a non‑operating, non‑recurring tax effect that analysts typically adjust out when converting GAAP earnings to economic earnings.",
+    "supportingQuote": "The provisional amount recorded related to the remeasurement of our U.S. deferred tax balance was a tax benefit of $908 million.",
+    "blockId": "b1355 · p.130"
+   },
+   "quoteVerified": true,
+   "usage": {
+    "inputTokens": 4567,
+    "outputTokens": 596,
+    "totalTokens": 5163
+   },
+   "seconds": 5,
+   "error": null
+  },
+  "0001193125-18-049729:1357:tax_item:56": {
+   "itemId": "0001193125-18-049729:1357:tax_item:56",
+   "label": "Removal of indefinite reinvestment assertion",
+   "at": "2026-11-22T18:32:42.235Z",
+   "model": "scaleway/gpt-oss-120b",
+   "verdict": {
+    "genuineUnusual": "yes",
+    "classificationCorrect": "yes",
+    "expectedTreatment": "reclassify (e.g. tax, not operating)",
+    "rationale": "The $56 million tax expense stems from a one‑time change in tax treatment (removal of an indefinite reinvestment assertion) and is therefore a non‑operating, non‑recurring tax item that should be reviewed when converting GAAP earnings to economic earnings.",
+    "supportingQuote": "As a result of the Tax Legislation, we have removed the indefinite reinvestment assertion on one of our foreign subsidiaries and recorded a tax expense of $56 million in the fourth quarter of 2017.",
+    "blockId": "b1357 · p.131"
+   },
+   "quoteVerified": true,
+   "usage": {
+    "inputTokens": 4578,
+    "outputTokens": 872,
+    "totalTokens": 5450
+   },
+   "seconds": 6,
+   "error": null
+  },
+  "0001193125-18-049729:1358:tax_item:1277": {
+   "itemId": "0001193125-18-049729:1358:tax_item:1277",
+   "label": "Canada disposition tax benefit",
+   "at": "2026-11-22T18:32:48.075Z",
+   "model": "scaleway/gpt-oss-120b",
+   "verdict": {
+    "genuineUnusual": "yes",
+    "classificationCorrect": "yes",
+    "expectedTreatment": "reclassify (e.g. tax, not operating)",
+    "rationale": "The Canada disposition tax benefit is a one‑time tax effect related to a capital gains exclusion and is not part of core operating performance. It should be removed from operating income and treated as a non‑operating tax item.",
+    "supportingQuote": "Our effective tax rate in 2017 was favorably impacted by a tax benefit of $1,277 million related to the Canada disposition.",
+    "blockId": "b1358 · p.131"
+   },
+   "quoteVerified": true,
+   "usage": {
+    "inputTokens": 4563,
+    "outputTokens": 689,
+    "totalTokens": 5252
+   },
+   "seconds": 5,
+   "error": null
+  },
+  "0001193125-18-049729:1365:tax_item:962": {
+   "itemId": "0001193125-18-049729:1365:tax_item:962",
+   "label": "Recovery of outside basis (worthless security deduction)",
+   "at": "2026-11-22T18:32:52.783Z",
+   "model": "scaleway/gpt-oss-120b",
+   "verdict": {
+    "genuineUnusual": "yes",
+    "classificationCorrect": "yes",
+    "expectedTreatment": "reclassify (e.g. tax, not operating)",
+    "rationale": "The item is a tax benefit from a worthless security deduction, which is a non‑recurring tax effect and therefore a genuine unusual item that analysts adjust when converting reported earnings to economic earnings. The proposed classification to reclassify it as a tax (non‑operating) item matches the description in the 10‑K.",
+    "supportingQuote": "Certain operating losses in jurisdictions outside of the U.S. only yield a tax benefit in the U.S. as a worthless security deduction. For 2017, 2016 and 2015 the amount of the tax benefit was $962 million, $60 million and $491 million, respectively.",
+    "blockId": "b1365 · p.131"
+   },
+   "quoteVerified": true,
+   "usage": {
+    "inputTokens": 4596,
+    "outputTokens": 1033,
+    "totalTokens": 5629
+   },
+   "seconds": 10,
+   "error": null
+  }
+ }
+}

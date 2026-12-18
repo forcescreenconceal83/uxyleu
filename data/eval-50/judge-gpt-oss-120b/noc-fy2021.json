@@ -1,0 +1,95 @@
+{
+ "name": "noc-fy2021",
+ "judge": "scaleway/gpt-oss-120b",
+ "promptVersion": "judge.v1",
+ "records": {
+  "0001133421-22-000004:709:gain_loss_sale:1980": {
+   "itemId": "0001133421-22-000004:709:gain_loss_sale:1980",
+   "label": "Gain on sale of business",
+   "at": "2026-11-22T18:21:55.890Z",
+   "model": "scaleway/gpt-oss-120b",
+   "verdict": {
+    "genuineUnusual": "yes",
+    "classificationCorrect": "yes",
+    "expectedTreatment": "remove from operating income",
+    "rationale": "A gain on the sale of a business is a non‑recurring, non‑operating item that should be excluded from operating income when converting reported earnings to economic earnings.",
+    "supportingQuote": "[b709 · p.55 · table] Gain on sale of business | (1,980) | — | —",
+    "blockId": "b709 · p.55 · table"
+   },
+   "quoteVerified": false,
+   "usage": {
+    "inputTokens": 1819,
+    "outputTokens": 556,
+    "totalTokens": 2375
+   },
+   "seconds": 5,
+   "error": null
+  },
+  "0001133421-22-000004:709:other:2355": {
+   "itemId": "0001133421-22-000004:709:other:2355",
+   "label": "Mark-to-market pension and OPB (benefit) expense",
+   "at": "2026-11-22T18:22:00.796Z",
+   "model": "scaleway/gpt-oss-120b",
+   "verdict": {
+    "genuineUnusual": "no",
+    "classificationCorrect": "no",
+    "expectedTreatment": "add back to operating income",
+    "rationale": "Mark‑to‑market pension and OPB expense is a recurring non‑cash accounting adjustment that appears each year. It is not a one‑off gain/loss, acquisition cost, or other unusual item, so it is not a genuine unusual item for economic‑earnings adjustments. In the cash‑flow reconciliation it is subtracted from net earnings, meaning it should be added back to operating income (or to cash earnings), not removed as a gain.",
+    "supportingQuote": "[b709 · p.55 · table] Mark-to-market pension and OPB (benefit) expense | (2,355) | 1,034 | 1,800",
+    "blockId": "analysis"
+   },
+   "quoteVerified": false,
+   "usage": {
+    "inputTokens": 1837,
+    "outputTokens": 966,
+    "totalTokens": 2803
+   },
+   "seconds": 7,
+   "error": null
+  },
+  "0001133421-22-000004:x:acquisition_costs:32": {
+   "itemId": "0001133421-22-000004:x:acquisition_costs:32",
+   "label": "Transaction costs",
+   "at": "2026-11-22T18:22:08.060Z",
+   "model": "scaleway/gpt-oss-120b",
+   "verdict": {
+    "genuineUnusual": "yes",
+    "classificationCorrect": "no",
+    "expectedTreatment": "add back to operating income",
+    "rationale": "Transaction costs are acquisition‑related expenses that are non‑recurring and should be added back to operating income when converting reported earnings to economic earnings. The assistant left the item unclassified, which is incorrect.",
+    "supportingQuote": "Transaction costs | 32 | — | — | NM | —",
+    "blockId": "none"
+   },
+   "quoteVerified": false,
+   "usage": {
+    "inputTokens": 732,
+    "outputTokens": 1004,
+    "totalTokens": 1736
+   },
+   "seconds": 8,
+   "error": null
+  },
+  "0001133421-22-000004:x:other:54": {
+   "itemId": "0001133421-22-000004:x:other:54",
+   "label": "Make-whole premium",
+   "at": "2026-11-22T18:22:16.157Z",
+   "model": "scaleway/gpt-oss-120b",
+   "verdict": {
+    "genuineUnusual": "unsure",
+    "classificationCorrect": "no",
+    "expectedTreatment": "no adjustment",
+    "rationale": "The quote provided is a single table row with a make‑whole premium of $54 million. Without the surrounding context it is unclear whether this amount represents a one‑off, non‑recurring expense (e.g., debt extinguishment cost) or a routine financing charge. Such a premium is generally a financing expense, not part of operating income, so it would not be added back to or removed from operating income. Because the assistant gave no classification, the proposal cannot be judged correct.",
+    "supportingQuote": "Make-whole premium | 54 | — | — | NM | —",
+    "blockId": "NORTHROP GRUMMAN CORP /DE_/FY2021"
+   },
+   "quoteVerified": false,
+   "usage": {
+    "inputTokens": 734,
+    "outputTokens": 899,
+    "totalTokens": 1633
+   },
+   "seconds": 8,
+   "error": null
+  }
+ }
+}

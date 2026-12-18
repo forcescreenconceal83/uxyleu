@@ -1,0 +1,499 @@
+{
+ "name": "tmo-fy2022",
+ "set": "test",
+ "attempts": 1,
+ "completed": true,
+ "failedStage": null,
+ "error": null,
+ "startedAt": "2026-11-22T16:24:31.111Z",
+ "seconds": 181,
+ "stepSeconds": {
+  "1": 0,
+  "2": 73.3,
+  "3": 90.2,
+  "6": 14.8,
+  "4-5-7": 2.4
+ },
+ "meter": {
+  "models": {
+   "scaleway/qwen3.6-35b-a3b": {
+    "calls": 8,
+    "rateLimited": 0,
+    "failed": 0,
+    "inputTokens": 75812,
+    "outputTokens": 30278
+   }
+  },
+  "sec": 81,
+  "fred": 0
+ },
+ "promptVersions": {
+  "extract": "extract.v5",
+  "classify": "classify.v2",
+  "mapline": "mapline.v2"
+ },
+ "chunks": [
+  {
+   "id": "k60-dd7507bf",
+   "status": "done",
+   "producedBy": "scaleway/qwen3.6-35b-a3b"
+  }
+ ],
+ "chunkRetries": [],
+ "classifyErrors": [],
+ "maplineErrors": [],
+ "lineProposalsAi": 0,
+ "items": [
+  {
+   "id": "0000097745-23-000008:332:inventory_writedown:27",
+   "label": "Inventory write-downs",
+   "category": "inventory_writedown",
+   "amountM": 27,
+   "located": true,
+   "verbatim": true,
+   "amountMatch": true,
+   "flags": [],
+   "model": "scaleway/qwen3.6-35b-a3b",
+   "status": "to_decide",
+   "reasons": [
+    "ambiguous_category"
+   ],
+   "disagreement": false,
+   "ruleId": null,
+   "ruleOverrode": false,
+   "recurrence": false,
+   "aiTreatment": "add back to operating income",
+   "treatment": "add back to operating income",
+   "confidence": 0.9,
+   "classifyModel": "scaleway/qwen3.6-35b-a3b"
+  },
+  {
+   "id": "0000097745-23-000008:334:gain_loss_sale:14",
+   "label": "Gain on sale of intellectual property",
+   "category": "gain_loss_sale",
+   "amountM": 14,
+   "located": true,
+   "verbatim": true,
+   "amountMatch": true,
+   "flags": [],
+   "model": "scaleway/qwen3.6-35b-a3b",
+   "status": "ai",
+   "reasons": [],
+   "disagreement": false,
+   "ruleId": null,
+   "ruleOverrode": false,
+   "recurrence": false,
+   "aiTreatment": "remove from operating income",
+   "treatment": "remove from operating income",
+   "confidence": 0.9,
+   "classifyModel": "scaleway/qwen3.6-35b-a3b"
+  },
+  {
+   "id": "0000097745-23-000008:660:gain_loss_sale:161",
+   "label": "Net losses on investments",
+   "category": "gain_loss_sale",
+   "amountM": 161,
+   "located": true,
+   "verbatim": true,
+   "amountMatch": true,
+   "flags": [],
+   "model": "scaleway/qwen3.6-35b-a3b",
+   "status": "to_decide",
+   "reasons": [
+    "disagreement",
+    "rule_override"
+   ],
+   "disagreement": true,
+   "ruleId": "below-operating-income",
+   "ruleOverrode": true,
+   "recurrence": false,
+   "aiTreatment": "reclassify (e.g. tax, not operating)",
+   "treatment": "no adjustment",
+   "confidence": 0.95,
+   "classifyModel": "scaleway/qwen3.6-35b-a3b"
+  },
+  {
+   "id": "0000097745-23-000008:660:gain_loss_sale:67",
+   "label": "Net gains on derivative instruments",
+   "category": "gain_loss_sale",
+   "amountM": 67,
+   "located": true,
+   "verbatim": true,
+   "amountMatch": true,
+   "flags": [],
+   "model": "scaleway/qwen3.6-35b-a3b",
+   "status": "to_decide",
+   "reasons": [
+    "disagreement"
+   ],
+   "disagreement": true,
+   "ruleId": null,
+   "ruleOverrode": false,
+   "recurrence": false,
+   "aiTreatment": "reclassify (e.g. tax, not operating)",
+   "treatment": "reclassify (e.g. tax, not operating)",
+   "confidence": 0.9,
+   "classifyModel": "scaleway/qwen3.6-35b-a3b"
+  },
+  {
+   "id": "0000097745-23-000008:660:gain_loss_sale:26",
+   "label": "Losses on early extinguishment of debt",
+   "category": "gain_loss_sale",
+   "amountM": 26,
+   "located": true,
+   "verbatim": true,
+   "amountMatch": true,
+   "flags": [],
+   "model": "scaleway/qwen3.6-35b-a3b",
+   "status": "to_decide",
+   "reasons": [
+    "disagreement"
+   ],
+   "disagreement": true,
+   "ruleId": null,
+   "ruleOverrode": false,
+   "recurrence": false,
+   "aiTreatment": "reclassify (e.g. tax, not operating)",
+   "treatment": "reclassify (e.g. tax, not operating)",
+   "confidence": 0.95,
+   "classifyModel": "scaleway/qwen3.6-35b-a3b"
+  },
+  {
+   "id": "0000097745-23-000008:660:gain_loss_sale:2",
+   "label": "Net settlement gains on pension plans",
+   "category": "gain_loss_sale",
+   "amountM": 2,
+   "located": true,
+   "verbatim": true,
+   "amountMatch": true,
+   "flags": [],
+   "model": "scaleway/qwen3.6-35b-a3b",
+   "status": "to_decide",
+   "reasons": [
+    "disagreement"
+   ],
+   "disagreement": true,
+   "ruleId": null,
+   "ruleOverrode": false,
+   "recurrence": false,
+   "aiTreatment": "reclassify (e.g. tax, not operating)",
+   "treatment": "reclassify (e.g. tax, not operating)",
+   "confidence": 0.9,
+   "classifyModel": "scaleway/qwen3.6-35b-a3b"
+  },
+  {
+   "id": "0000097745-23-000008:745:tax_item:208",
+   "label": "Tax audit settlement benefit",
+   "category": "tax_item",
+   "amountM": 208,
+   "located": true,
+   "verbatim": true,
+   "amountMatch": true,
+   "flags": [
+    "effect_conflict"
+   ],
+   "model": "scaleway/qwen3.6-35b-a3b",
+   "status": "to_decide",
+   "reasons": [
+    "extraction_check",
+    "several_years"
+   ],
+   "disagreement": false,
+   "ruleId": "tax-item",
+   "ruleOverrode": false,
+   "recurrence": true,
+   "aiTreatment": "reclassify (e.g. tax, not operating)",
+   "treatment": "reclassify (e.g. tax, not operating)",
+   "confidence": 0.95,
+   "classifyModel": "scaleway/qwen3.6-35b-a3b"
+  },
+  {
+   "id": "0000097745-23-000008:x:restructuring:114",
+   "label": "Restructuring and other costs",
+   "category": "restructuring",
+   "amountM": 114,
+   "located": false,
+   "verbatim": false,
+   "amountMatch": true,
+   "flags": [
+    "quote_not_found"
+   ],
+   "model": "scaleway/qwen3.6-35b-a3b",
+   "status": "to_decide",
+   "reasons": [
+    "quote_not_found"
+   ],
+   "disagreement": false,
+   "ruleId": null,
+   "ruleOverrode": false,
+   "recurrence": false,
+   "aiTreatment": null,
+   "treatment": null,
+   "confidence": null,
+   "classifyModel": null
+  },
+  {
+   "id": "0000097745-23-000008:x:tax_item:395",
+   "label": "Charge for valuation allowance on foreign tax credits",
+   "category": "tax_item",
+   "amountM": 395,
+   "located": false,
+   "verbatim": false,
+   "amountMatch": true,
+   "flags": [
+    "quote_not_found",
+    "effect_conflict"
+   ],
+   "model": "scaleway/qwen3.6-35b-a3b",
+   "status": "to_decide",
+   "reasons": [
+    "quote_not_found",
+    "extraction_check"
+   ],
+   "disagreement": false,
+   "ruleId": null,
+   "ruleOverrode": false,
+   "recurrence": false,
+   "aiTreatment": null,
+   "treatment": null,
+   "confidence": null,
+   "classifyModel": null
+  }
+ ],
+ "leaseRegime": "asc842",
+ "scenarios": [
+  {
+   "scenario": "reported",
+   "itemsApplied": 0,
+   "itemsNotApplied": [],
+   "nopatM": 7684.412769368219,
+   "noaM": 72595.3,
+   "netDebtM": 28563.3,
+   "equityM": 44032,
+   "roic": 0.10585275864096187,
+   "roicNm": null,
+   "reportedRoic": 0.10523821892134717,
+   "wacc": null,
+   "economicEarningsM": null,
+   "tieOutDifferenceM": 0,
+   "tieOutOk": true,
+   "nopatCheckM": 0,
+   "blocking": [],
+   "checks": {
+    "pass": 18,
+    "warn": 1,
+    "fail": 1,
+    "total": 20,
+    "failed": [
+     {
+      "id": "yoy.jumps",
+      "title": "Large moves (over 50%)",
+      "status": "warn",
+      "explanation": "2 lines moved more than 50% from 2021 to 2022: Cash and cash equivalents 4,477.0 → 8,524.0 M$ (+90.4%); Current portion of long-term debt 2,537.0 → 5,579.0 M$ (+119.9%). Not an error by itself: check it is a real change, not a different tag or scale."
+     },
+     {
+      "id": "return.wacc",
+      "title": "Every cost-of-capital input is set",
+      "status": "fail",
+      "explanation": "Open in step 5: Needs choice: industry. WACC and economic earnings are not computed."
+     }
+    ]
+   },
+   "roicOpen": [
+    "Needs choice: industry"
+   ],
+   "pendingLineProposals": 0,
+   "assumptions": {
+    "taxRate": 0.08972559029993618,
+    "leaseRate": 0.032,
+    "operatingCashShare": 0.02
+   }
+  },
+  {
+   "scenario": "aiOnly",
+   "itemsApplied": 8,
+   "itemsNotApplied": [
+    {
+     "label": "Gain on sale of intellectual property",
+     "reason": "location unclear"
+    }
+   ],
+   "nopatM": 8127.839644671346,
+   "noaM": 72595.3,
+   "netDebtM": 28563.3,
+   "equityM": 44032,
+   "roic": 0.1119609622754,
+   "roicNm": null,
+   "reportedRoic": 0.10523821892134717,
+   "wacc": null,
+   "economicEarningsM": null,
+   "tieOutDifferenceM": 0,
+   "tieOutOk": true,
+   "nopatCheckM": -9.094947017729282e-13,
+   "blocking": [
+    "To decide: is “Gain on sale of intellectual property” reported inside or below operating income?"
+   ],
+   "checks": {
+    "pass": 16,
+    "warn": 2,
+    "fail": 2,
+    "total": 20,
+    "failed": [
+     {
+      "id": "signs.items",
+      "title": "Adjustments go the right way",
+      "status": "warn",
+      "explanation": "Tax audit settlement benefit: the AI's direction on NOPAT differed from its adjustment (code's direction used); Charge for valuation allowance on foreign tax credits: the AI's direction on NOPAT differed from its adjustment (code's direction used)."
+     },
+     {
+      "id": "src.quotes",
+      "title": "Every accepted item has a quote or a note",
+      "status": "fail",
+      "explanation": "2 accepted items have no quote found in the filing and no analyst note: Restructuring and other costs; Charge for valuation allowance on foreign tax credits."
+     },
+     {
+      "id": "yoy.jumps",
+      "title": "Large moves (over 50%)",
+      "status": "warn",
+      "explanation": "2 lines moved more than 50% from 2021 to 2022: Cash and cash equivalents 4,477.0 → 8,524.0 M$ (+90.4%); Current portion of long-term debt 2,537.0 → 5,579.0 M$ (+119.9%). Not an error by itself: check it is a real change, not a different tag or scale."
+     },
+     {
+      "id": "return.wacc",
+      "title": "Every cost-of-capital input is set",
+      "status": "fail",
+      "explanation": "Open in step 5: Needs choice: industry. WACC and economic earnings are not computed."
+     }
+    ]
+   },
+   "roicOpen": [
+    "Needs choice: industry"
+   ],
+   "pendingLineProposals": 0,
+   "assumptions": {
+    "taxRate": 0.0658583280153159,
+    "leaseRate": 0.032,
+    "operatingCashShare": 0.02
+   }
+  },
+  {
+   "scenario": "rulesAll",
+   "itemsApplied": 6,
+   "itemsNotApplied": [
+    {
+     "label": "Gain on sale of intellectual property",
+     "reason": "location unclear"
+    }
+   ],
+   "nopatM": 7446.162391320995,
+   "noaM": 72595.3,
+   "netDebtM": 28563.3,
+   "equityM": 44032,
+   "roic": 0.10257086052845012,
+   "roicNm": null,
+   "reportedRoic": 0.10523821892134717,
+   "wacc": null,
+   "economicEarningsM": null,
+   "tieOutDifferenceM": 0,
+   "tieOutOk": true,
+   "nopatCheckM": 0,
+   "blocking": [
+    "To decide: is “Gain on sale of intellectual property” reported inside or below operating income?"
+   ],
+   "checks": {
+    "pass": 17,
+    "warn": 2,
+    "fail": 1,
+    "total": 20,
+    "failed": [
+     {
+      "id": "signs.items",
+      "title": "Adjustments go the right way",
+      "status": "warn",
+      "explanation": "Tax audit settlement benefit: the AI's direction on NOPAT differed from its adjustment (code's direction used)."
+     },
+     {
+      "id": "yoy.jumps",
+      "title": "Large moves (over 50%)",
+      "status": "warn",
+      "explanation": "2 lines moved more than 50% from 2021 to 2022: Cash and cash equivalents 4,477.0 → 8,524.0 M$ (+90.4%); Current portion of long-term debt 2,537.0 → 5,579.0 M$ (+119.9%). Not an error by itself: check it is a real change, not a different tag or scale."
+     },
+     {
+      "id": "return.wacc",
+      "title": "Every cost-of-capital input is set",
+      "status": "fail",
+      "explanation": "Open in step 5: Needs choice: industry. WACC and economic earnings are not computed."
+     }
+    ]
+   },
+   "roicOpen": [
+    "Needs choice: industry"
+   ],
+   "pendingLineProposals": 0,
+   "assumptions": {
+    "taxRate": 0.11627313337587747,
+    "leaseRate": 0.032,
+    "operatingCashShare": 0.02
+   }
+  },
+  {
+   "scenario": "rulesQueueOut",
+   "itemsApplied": 0,
+   "itemsNotApplied": [
+    {
+     "label": "Gain on sale of intellectual property",
+     "reason": "location unclear"
+    }
+   ],
+   "nopatM": 7684.412769368219,
+   "noaM": 72595.3,
+   "netDebtM": 28563.3,
+   "equityM": 44032,
+   "roic": 0.10585275864096187,
+   "roicNm": null,
+   "reportedRoic": 0.10523821892134717,
+   "wacc": null,
+   "economicEarningsM": null,
+   "tieOutDifferenceM": 0,
+   "tieOutOk": true,
+   "nopatCheckM": 0,
+   "blocking": [
+    "To decide: is “Gain on sale of intellectual property” reported inside or below operating income?"
+   ],
+   "checks": {
+    "pass": 18,
+    "warn": 1,
+    "fail": 1,
+    "total": 20,
+    "failed": [
+     {
+      "id": "yoy.jumps",
+      "title": "Large moves (over 50%)",
+      "status": "warn",
+      "explanation": "2 lines moved more than 50% from 2021 to 2022: Cash and cash equivalents 4,477.0 → 8,524.0 M$ (+90.4%); Current portion of long-term debt 2,537.0 → 5,579.0 M$ (+119.9%). Not an error by itself: check it is a real change, not a different tag or scale."
+     },
+     {
+      "id": "return.wacc",
+      "title": "Every cost-of-capital input is set",
+      "status": "fail",
+      "explanation": "Open in step 5: Needs choice: industry. WACC and economic earnings are not computed."
+     }
+    ]
+   },
+   "roicOpen": [
+    "Needs choice: industry"
+   ],
+   "pendingLineProposals": 0,
+   "assumptions": {
+    "taxRate": 0.08972559029993618,
+    "leaseRate": 0.032,
+    "operatingCashShare": 0.02
+   }
+  }
+ ],
+ "peers": {
+  "status": "ok",
+  "proposed": 5,
+  "figures": 5,
+  "medianRoic": 0.09888819326952678
+ }
+}

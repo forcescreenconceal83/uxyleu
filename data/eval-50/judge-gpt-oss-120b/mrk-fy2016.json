@@ -1,0 +1,337 @@
+{
+ "name": "mrk-fy2016",
+ "judge": "scaleway/gpt-oss-120b",
+ "promptVersion": "judge.v1",
+ "records": {
+  "0000310158-17-000010:466:restructuring:651": {
+   "itemId": "0000310158-17-000010:466:restructuring:651",
+   "label": "Restructuring costs",
+   "at": "2026-11-22T18:25:14.466Z",
+   "model": "scaleway/gpt-oss-120b",
+   "verdict": {
+    "genuineUnusual": "yes",
+    "classificationCorrect": "no",
+    "expectedTreatment": "add back to operating income",
+    "rationale": "Restructuring costs are explicitly listed as a non‑recurring, unusual expense that management excludes from non‑GAAP measures, indicating they should be added back when converting GAAP operating income to economic earnings.",
+    "supportingQuote": "[b480 · p.46] Restructuring costs, primarily representing separation and other related costs associated with these restructuring activities, were $651 million, $619 million and $1.0 billion in 2016, 2015 and 2014, respectively.",
+    "blockId": "b480 · p.46"
+   },
+   "quoteVerified": false,
+   "usage": {
+    "inputTokens": 6539,
+    "outputTokens": 707,
+    "totalTokens": 7246
+   },
+   "seconds": 5,
+   "error": null
+  },
+  "0000310158-17-000010:499:acquisition_costs:7312": {
+   "itemId": "0000310158-17-000010:499:acquisition_costs:7312",
+   "label": "Acquisition and divestiture-related costs",
+   "at": "2026-11-22T18:25:19.823Z",
+   "model": "scaleway/gpt-oss-120b",
+   "verdict": {
+    "genuineUnusual": "yes",
+    "classificationCorrect": "no",
+    "expectedTreatment": "add back to operating income",
+    "rationale": "Acquisition and divestiture-related costs are specifically excluded from non‑GAAP earnings because they are not part of core, recurring operations. They consist of integration, transaction, severance and other one‑off items related to M&A activity, which analysts typically add back when converting GAAP earnings to economic earnings.",
+    "supportingQuote": "[b495 · p.47] Non-GAAP income and non-GAAP EPS exclude the impact of certain amounts recorded in connection with business acquisitions and divestitures. These amounts include the amortization of intangible assets and amortization of purchase accounting adjustments to inventories, as well as intangible asset impairment charges and expense or income related to changes in the estimated fair value measurement of contingent consideration. Also excluded are integration, transaction, and certain other costs associated with business acquisitions, including severance costs which are not part of the Company’s formal restructuring programs, as well as transaction and certain other costs associated with divestitures of businesses.",
+    "blockId": "b495 · p.47"
+   },
+   "quoteVerified": false,
+   "usage": {
+    "inputTokens": 6546,
+    "outputTokens": 941,
+    "totalTokens": 7487
+   },
+   "seconds": 9,
+   "error": null
+  },
+  "0000310158-17-000010:499:other:67": {
+   "itemId": "0000310158-17-000010:499:other:67",
+   "label": "Other",
+   "at": "2026-11-22T18:25:28.775Z",
+   "model": "scaleway/gpt-oss-120b",
+   "verdict": {
+    "genuineUnusual": "unsure",
+    "classificationCorrect": "no",
+    "expectedTreatment": "add back to operating income",
+    "rationale": "The line \"Other | (67) | (34) | (9)\" appears in the reconciliation of GAAP to non‑GAAP earnings and is grouped under “Other items” that the company states are evaluated individually because they are unusual or not indicative of future results. This suggests the amount is a non‑operating, non‑recurring expense that should be excluded from operating income, meaning it should be added back, not removed.",
+    "supportingQuote": "[b499 · p.48 · table] Other | (67) | (34) | (9)",
+    "blockId": "b499·p.48·table"
+   },
+   "quoteVerified": false,
+   "usage": {
+    "inputTokens": 6532,
+    "outputTokens": 1323,
+    "totalTokens": 7855
+   },
+   "seconds": 13,
+   "error": null
+  },
+  "0000310158-17-000010:716:impairment:3948": {
+   "itemId": "0000310158-17-000010:716:impairment:3948",
+   "label": "Intangible asset impairment charges",
+   "at": "2026-11-22T18:25:42.184Z",
+   "model": "scaleway/gpt-oss-120b",
+   "verdict": {
+    "genuineUnusual": "yes",
+    "classificationCorrect": "no",
+    "expectedTreatment": "add back to operating income",
+    "rationale": "Intangible asset impairment charges are non‑recurring, non‑core expenses that should be added back when converting reported earnings to economic earnings. The assistant’s classification as “operating / recurring / no adjustment” is incorrect.",
+    "supportingQuote": "[b716 · p.72 · table] Intangible asset impairment charges | 3,948 | 162 | 1,222",
+    "blockId": "b716 · p.72 · table"
+   },
+   "quoteVerified": false,
+   "usage": {
+    "inputTokens": 2278,
+    "outputTokens": 837,
+    "totalTokens": 3115
+   },
+   "seconds": 6,
+   "error": null
+  },
+  "0000310158-17-000010:801:restructuring:1100": {
+   "itemId": "0000310158-17-000010:801:restructuring:1100",
+   "label": "Restructuring costs",
+   "at": "2026-11-22T18:25:48.570Z",
+   "model": "scaleway/gpt-oss-120b",
+   "verdict": {
+    "genuineUnusual": "yes",
+    "classificationCorrect": "no",
+    "expectedTreatment": "add back to operating income",
+    "rationale": "Restructuring costs are a classic non‑recurring, non‑core expense that analysts typically add back when converting GAAP earnings to economic earnings.",
+    "supportingQuote": "The Company recorded total pretax costs of $1.1 billion in 2016, $1.1 billion in 2015 and $2.0 billion in 2014 related to restructuring program activities.",
+    "blockId": "b801 · p.84"
+   },
+   "quoteVerified": true,
+   "usage": {
+    "inputTokens": 2317,
+    "outputTokens": 693,
+    "totalTokens": 3010
+   },
+   "seconds": 5,
+   "error": null
+  },
+  "0000310158-17-000010:875:impairment:47": {
+   "itemId": "0000310158-17-000010:875:impairment:47",
+   "label": "Goodwill impairment",
+   "at": "2026-11-22T18:25:53.470Z",
+   "model": "scaleway/gpt-oss-120b",
+   "verdict": {
+    "genuineUnusual": "yes",
+    "classificationCorrect": "yes",
+    "expectedTreatment": "add back to operating income",
+    "rationale": "Goodwill impairment is a non‑recurring, non‑cash charge that appears within operating income and is commonly added back when converting reported earnings to economic earnings.",
+    "supportingQuote": "[b875 · p.93 · table] Impairments | — | (47) | (47)",
+    "blockId": "b875 · p.93 · table"
+   },
+   "quoteVerified": false,
+   "usage": {
+    "inputTokens": 3154,
+    "outputTokens": 614,
+    "totalTokens": 3768
+   },
+   "seconds": 5,
+   "error": null
+  },
+  "0000310158-17-000010:882:impairment:347": {
+   "itemId": "0000310158-17-000010:882:impairment:347",
+   "label": "Impairment charges related to marketed products and other intangibles",
+   "at": "2026-11-22T18:25:58.058Z",
+   "model": "scaleway/gpt-oss-120b",
+   "verdict": {
+    "genuineUnusual": "yes",
+    "classificationCorrect": "yes",
+    "expectedTreatment": "add back to operating income",
+    "rationale": "The impairment charges are non‑recurring, recorded within Material and production costs (an operating expense line), so they should be added back when converting reported earnings to economic earnings.",
+    "supportingQuote": "[b882 · p.94] During 2016, 2015 and 2014, the Company recorded impairment charges related to marketed products and other intangibles of $347 million, $45 million and $1.1 billion, respectively, within Material and production costs.",
+    "blockId": "b882·p.94"
+   },
+   "quoteVerified": false,
+   "usage": {
+    "inputTokens": 3201,
+    "outputTokens": 654,
+    "totalTokens": 3855
+   },
+   "seconds": 5,
+   "error": null
+  },
+  "0000310158-17-000010:884:impairment:3600": {
+   "itemId": "0000310158-17-000010:884:impairment:3600",
+   "label": "IPR&D impairment charges",
+   "at": "2026-11-22T18:26:02.904Z",
+   "model": "scaleway/gpt-oss-120b",
+   "verdict": {
+    "genuineUnusual": "yes",
+    "classificationCorrect": "yes",
+    "expectedTreatment": "add back to operating income",
+    "rationale": "The quote explicitly states that the $3.6 billion IPR&D impairment charge was recorded within Research and development expenses, indicating it is a non‑recurring operating charge that should be added back when converting reported earnings to economic earnings.",
+    "supportingQuote": "During 2016, the Company recorded $3.6 billion of IPR&D impairment charges within Research and development expenses.",
+    "blockId": "b884 · p.94"
+   },
+   "quoteVerified": true,
+   "usage": {
+    "inputTokens": 3170,
+    "outputTokens": 558,
+    "totalTokens": 3728
+   },
+   "seconds": 4,
+   "error": null
+  },
+  "0000310158-17-000010:899:gain_loss_sale:89": {
+   "itemId": "0000310158-17-000010:899:gain_loss_sale:89",
+   "label": "Net gain on termination of SPMSD joint venture",
+   "at": "2026-11-22T18:26:07.030Z",
+   "model": "scaleway/gpt-oss-120b",
+   "verdict": {
+    "genuineUnusual": "yes",
+    "classificationCorrect": "yes",
+    "expectedTreatment": "remove from operating income",
+    "rationale": "The $89 million net gain arises from the one‑time termination of a joint venture and is recorded in Other (income) expense, net, indicating it is non‑operating and non‑recurring.",
+    "supportingQuote": "[b899 · p.96 · table] Net gain on termination of SPMSD joint venture (2) | $89",
+    "blockId": "b899 · p.96 · table"
+   },
+   "quoteVerified": false,
+   "usage": {
+    "inputTokens": 3094,
+    "outputTokens": 679,
+    "totalTokens": 3773
+   },
+   "seconds": 6,
+   "error": null
+  },
+  "0000310158-17-000010:905:acquisition_costs:24": {
+   "itemId": "0000310158-17-000010:905:acquisition_costs:24",
+   "label": "Transaction costs related to the termination of SPMSD joint venture",
+   "at": "2026-11-22T18:26:13.355Z",
+   "model": "scaleway/gpt-oss-120b",
+   "verdict": {
+    "genuineUnusual": "yes",
+    "classificationCorrect": "yes",
+    "expectedTreatment": "add back to operating income",
+    "rationale": "The $24 million transaction cost is a one‑time expense associated with terminating a joint venture and is recorded within Marketing and administrative expenses, i.e., operating expense. As a non‑recurring, non‑operating charge, it should be added back to operating income when normalising earnings.",
+    "supportingQuote": "The Company incurred $24 million of transaction costs related to the termination of SPMSD included in Marketing and administrative expenses in 2016.",
+    "blockId": "b905 · p.96"
+   },
+   "quoteVerified": true,
+   "usage": {
+    "inputTokens": 3109,
+    "outputTokens": 714,
+    "totalTokens": 3823
+   },
+   "seconds": 5,
+   "error": null
+  },
+  "0000310158-17-000010:931:operating_leases:754": {
+   "itemId": "0000310158-17-000010:931:operating_leases:754",
+   "label": "Minimum aggregate rental commitments under noncancellable leases",
+   "at": "2026-11-22T18:26:18.016Z",
+   "model": "scaleway/gpt-oss-120b",
+   "verdict": {
+    "genuineUnusual": "yes",
+    "classificationCorrect": "yes",
+    "expectedTreatment": "capitalise as asset and debt (pre-ASC 842)",
+    "rationale": "The line describes future minimum rental commitments under non‑cancellable operating leases, which are off‑balance‑sheet obligations that analysts typically adjust for when converting reported earnings to economic earnings. The appropriate adjustment is to capitalize the lease liability (and corresponding right‑of‑use asset) as would be required under ASC 842 (pre‑implementation treatment).",
+    "supportingQuote": "[b931 · p.99] Rental expense under operating leases, net of sublease income, was $292 million in 2016, $303 million in 2015 and $350 million in 2014. The minimum aggregate rental commitments under noncancellable leases are as follows: 2017, $200 million; 2018, $141 million; 2019, $122 million; 2020, $88 million; 2021, $63 million and thereafter, $140 million.",
+    "blockId": "b931 · p.99"
+   },
+   "quoteVerified": false,
+   "usage": {
+    "inputTokens": 2624,
+    "outputTokens": 1220,
+    "totalTokens": 3844
+   },
+   "seconds": 6,
+   "error": null
+  },
+  "0000310158-17-000010:499:litigation:625": {
+   "itemId": "0000310158-17-000010:499:litigation:625",
+   "label": "Charge related to the settlement of worldwide Keytruda patent litigation",
+   "at": "2026-11-22T18:26:23.551Z",
+   "model": "scaleway/gpt-oss-120b",
+   "verdict": {
+    "genuineUnusual": "yes",
+    "classificationCorrect": "yes",
+    "expectedTreatment": "add back to operating income",
+    "rationale": "The $625 million settlement payment for Keytruda patent litigation is a one‑time, non‑recurring expense recorded in 2016 results. Such litigation settlements are classic unusual items that analysts adjust when converting reported earnings to economic earnings. The assistant’s proposal to treat it as an operating, non‑recurring charge and add it back to operating income matches the typical treatment for a non‑recurring expense.",
+    "supportingQuote": "[b716 · p.72 · table] Charge related to the settlement of worldwide Keytruda patent litigation | 625 | — | —",
+    "blockId": "merck-2016-keytruda-settlement"
+   },
+   "quoteVerified": false,
+   "usage": {
+    "inputTokens": 12013,
+    "outputTokens": 711,
+    "totalTokens": 12724
+   },
+   "seconds": 6,
+   "error": null
+  },
+  "0000310158-17-000010:1107:gain_loss_sale:100": {
+   "itemId": "0000310158-17-000010:1107:gain_loss_sale:100",
+   "label": "Gains from milestone payments for out-licensed migraine clinical development programs",
+   "at": "2026-11-22T18:26:29.731Z",
+   "model": "scaleway/gpt-oss-120b",
+   "verdict": {
+    "genuineUnusual": "yes",
+    "classificationCorrect": "yes",
+    "expectedTreatment": "remove from operating income",
+    "rationale": "The $100 million milestone payment gain is a non‑recurring, non‑operating item that should be excluded from operating income when calculating economic earnings.",
+    "supportingQuote": "[b1107 · p.117] Other, net (as presented in the table above) in 2016 includes a charge of $625 million to settle worldwide patent litigation related to Keytruda (see Note 10), a gain of $117 million related to the settlement of other patent litigation (see Note 10), gains of $100 million resulting from the receipt of milestone payments for out-licensed migraine clinical development programs (see Note 3) and $98 million of income related to AstraZeneca’s option exercise (see Note 8).",
+    "blockId": "b1107 · p.117"
+   },
+   "quoteVerified": false,
+   "usage": {
+    "inputTokens": 1870,
+    "outputTokens": 1271,
+    "totalTokens": 3141
+   },
+   "seconds": 9,
+   "error": null
+  },
+  "0000310158-17-000010:1107:gain_loss_sale:98": {
+   "itemId": "0000310158-17-000010:1107:gain_loss_sale:98",
+   "label": "Income related to AstraZeneca's option exercise",
+   "at": "2026-11-22T18:26:38.502Z",
+   "model": "scaleway/gpt-oss-120b",
+   "verdict": {
+    "genuineUnusual": "yes",
+    "classificationCorrect": "yes",
+    "expectedTreatment": "no adjustment",
+    "rationale": "The $98 million income from AstraZeneca’s option exercise is a non‑operating, non‑recurring gain reported in the “Other (Income) Expense, Net” line, i.e., below operating income. Analysts typically adjust out such items when moving from reported earnings to economic earnings, but because it is already excluded from operating income, no further adjustment is needed.",
+    "supportingQuote": "[b1107 · p.117] Other, net (as presented in the table above) in 2016 includes a charge of $625 million to settle worldwide patent litigation related to Keytruda (see Note 10), a gain of $117 million related to the settlement of other patent litigation (see Note 10), gains of $100 million resulting from the receipt of milestone payments for out-licensed migraine clinical development programs (see Note 3) and $98 million of income related to AstraZeneca’s option exercise (see Note 8).",
+    "blockId": "b1107"
+   },
+   "quoteVerified": false,
+   "usage": {
+    "inputTokens": 1857,
+    "outputTokens": 779,
+    "totalTokens": 2636
+   },
+   "seconds": 8,
+   "error": null
+  },
+  "0000310158-17-000010:1107:litigation:117": {
+   "itemId": "0000310158-17-000010:1107:litigation:117",
+   "label": "Gain related to the settlement of other patent litigation",
+   "at": "2026-11-22T18:26:46.551Z",
+   "model": "scaleway/gpt-oss-120b",
+   "verdict": {
+    "genuineUnusual": "yes",
+    "classificationCorrect": "yes",
+    "expectedTreatment": "remove from operating income",
+    "rationale": "The $117 million gain from settlement of other patent litigation is a non‑recurring, non‑operating item that should be excluded from operating income when computing economic earnings.",
+    "supportingQuote": "[b1107 · p.117] Other, net (as presented in the table above) in 2016 includes a charge of $625 million to settle worldwide patent litigation related to Keytruda (see Note 10), a gain of $117 million related to the settlement of other patent litigation (see Note 10), gains of $100 million resulting from the receipt of milestone payments for out‑licensed migraine clinical development programs (see Note 3) and $98 million of income related to AstraZeneca’s option exercise (see Note 8).",
+    "blockId": "b1107 · p.117"
+   },
+   "quoteVerified": false,
+   "usage": {
+    "inputTokens": 1865,
+    "outputTokens": 896,
+    "totalTokens": 2761
+   },
+   "seconds": 6,
+   "error": null
+  }
+ }
+}

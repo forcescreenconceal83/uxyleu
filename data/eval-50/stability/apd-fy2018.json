@@ -1,0 +1,688 @@
+{
+ "name": "apd-fy2018",
+ "set": "test",
+ "seconds": 199,
+ "meter": {
+  "models": {
+   "scaleway/qwen3.6-35b-a3b": {
+    "calls": 8,
+    "rateLimited": 0,
+    "failed": 0,
+    "inputTokens": 149102,
+    "outputTokens": 33734
+   }
+  },
+  "sec": 0,
+  "fred": 0
+ },
+ "strict": {
+  "first": 6,
+  "second": 9,
+  "both": 3,
+  "union": 12,
+  "share": 0.25
+ },
+ "loose": {
+  "first": 6,
+  "second": 9,
+  "both": 4,
+  "union": 11,
+  "share": 0.36363636363636365
+ },
+ "classification": {
+  "compared": 6,
+  "same": 5,
+  "sameAi": 5,
+  "sameTreatment": 5,
+  "changes": [
+   {
+    "label": "Gain on sale of assets and investments",
+    "first": "non-operating / non-recurring / remove from operating income",
+    "second": "non-operating / recurring / reclassify (e.g. tax, not operating)",
+    "firstAi": "non-operating / non-recurring / remove from operating income",
+    "secondAi": "non-operating / recurring / reclassify (e.g. tax, not operating)"
+   }
+  ]
+ },
+ "classifyErrors": [],
+ "chunks": [
+  {
+   "id": "k60-79fde29e",
+   "status": "done",
+   "producedBy": "scaleway/qwen3.6-35b-a3b"
+  },
+  {
+   "id": "k60-8c701de5",
+   "status": "done",
+   "producedBy": "scaleway/qwen3.6-35b-a3b"
+  }
+ ],
+ "chunkRetries": [],
+ "second": [
+  {
+   "id": "0000002969-18-000044:375:tax_item:448.6",
+   "label": "Tax reform repatriation",
+   "category": "tax_item",
+   "amountAsPrinted": "(448.6)",
+   "unit": "millions",
+   "amountM": 448.6,
+   "negative": true,
+   "conversion": "448.6 M$",
+   "sourceType": "table-row",
+   "quote": "Tax reform repatriation | — | —% | 28.5 | (448.6) | 477.1 | 2.16",
+   "blockIndex": 375,
+   "sectionId": "item-7",
+   "sectionTitle": "MANAGEMENT’S DISCUSSION AND ANALYSIS OF FINANCIAL CONDITION AND RESULTS",
+   "page": "34",
+   "confidence": 1,
+   "rationale": "One-time tax charge from the Tax Act that distorts the effective tax rate and net income.",
+   "summary": "Provisional one-time tax charge for deemed repatriation of accumulated unremitted foreign earnings and future repatriation cost adjustments under the U.S. Tax Cuts and Jobs Act.",
+   "proposedAdjustment": "reclassify out of income tax",
+   "effectOnNopat": "unclear",
+   "effectOnInvestedCapital": "none",
+   "modelEffects": {
+    "nopat": "increase",
+    "investedCapital": "none"
+   },
+   "status": "ai",
+   "flags": [
+    "effect_conflict"
+   ],
+   "alsoFound": [
+    {
+     "page": "28",
+     "sectionId": "item-7"
+    },
+    {
+     "page": "39",
+     "sectionId": "item-7"
+    }
+   ],
+   "provider": "scaleway",
+   "model": "qwen3.6-35b-a3b",
+   "promptVersion": "extract.v5",
+   "chunkTokens": 60000
+  },
+  {
+   "id": "0000002969-18-000044:375:tax_item:56.2",
+   "label": "Tax reform benefit related to deemed foreign dividends",
+   "category": "tax_item",
+   "amountAsPrinted": "56.2",
+   "unit": "millions",
+   "amountM": 56.2,
+   "negative": false,
+   "conversion": "56.2 M$",
+   "sourceType": "table-row",
+   "quote": "Tax reform benefit related to deemed foreign dividends | — | —% | — | 56.2 | (56.2) | (.25)",
+   "blockIndex": 375,
+   "sectionId": "item-7",
+   "sectionTitle": "MANAGEMENT’S DISCUSSION AND ANALYSIS OF FINANCIAL CONDITION AND RESULTS",
+   "page": "34",
+   "confidence": 1,
+   "rationale": "One-time tax benefit from the Tax Act that distorts the effective tax rate and net income.",
+   "summary": "One-time tax benefit from U.S. taxation of deemed foreign dividends under the Tax Cuts and Jobs Act.",
+   "proposedAdjustment": "reclassify out of income tax",
+   "effectOnNopat": "unclear",
+   "effectOnInvestedCapital": "none",
+   "modelEffects": {
+    "nopat": "increase",
+    "investedCapital": "none"
+   },
+   "status": "ai",
+   "flags": [
+    "effect_conflict"
+   ],
+   "alsoFound": [
+    {
+     "page": "39",
+     "sectionId": "item-7"
+    }
+   ],
+   "provider": "scaleway",
+   "model": "qwen3.6-35b-a3b",
+   "promptVersion": "extract.v5",
+   "chunkTokens": 60000
+  },
+  {
+   "id": "0000002969-18-000044:444:operating_leases:334",
+   "label": "Operating leases",
+   "modelLabel": "Operating leases",
+   "category": "operating_leases",
+   "amountAsPrinted": "334",
+   "unit": "millions",
+   "amountM": 334,
+   "negative": false,
+   "conversion": "334 M$",
+   "sourceType": "table-row",
+   "quote": "Operating leases | 334 | 66 | 50 | 41 | 31 | 23 | 123",
+   "blockIndex": 444,
+   "sectionId": "item-7",
+   "sectionTitle": "MANAGEMENT’S DISCUSSION AND ANALYSIS OF FINANCIAL CONDITION AND RESULTS",
+   "page": "43",
+   "confidence": 1,
+   "rationale": "Off-balance sheet operating lease commitments that should be capitalized to reflect true leverage and assets.",
+   "summary": "Total future minimum payments under non-cancelable operating leases as of September 30, 2018.",
+   "proposedAdjustment": "capitalise as asset and debt",
+   "effectOnNopat": "increase",
+   "effectOnInvestedCapital": "increase",
+   "status": "ai",
+   "flags": [
+    "label_missing"
+   ],
+   "alsoFound": [],
+   "provider": "scaleway",
+   "model": "qwen3.6-35b-a3b",
+   "promptVersion": "extract.v5",
+   "chunkTokens": 60000
+  },
+  {
+   "id": "0000002969-18-000044:815:other:24.1",
+   "label": "Change in inventory valuation method",
+   "category": "other",
+   "amountAsPrinted": "24.1",
+   "unit": "millions",
+   "amountM": 24.1,
+   "negative": false,
+   "conversion": "24.1 M$",
+   "sourceType": "sentence",
+   "quote": "This change increased inventories by $24.1 at 1 July 2018 and increased pre-tax income from continuing operations by $24.1 for the quarter and fiscal year ended 30 September 2018.",
+   "blockIndex": 815,
+   "sectionId": "note-7",
+   "sectionTitle": "INVENTORIES",
+   "page": "79",
+   "confidence": 1,
+   "rationale": "Non-recurring accounting change that artificially boosted pre-tax income by $24.1 million.",
+   "summary": "Cumulative effect adjustment from changing U.S. industrial gases inventory accounting from LIFO to FIFO in Q4 2018.",
+   "proposedAdjustment": "remove from operating income",
+   "effectOnNopat": "decrease",
+   "effectOnInvestedCapital": "none",
+   "status": "ai",
+   "flags": [],
+   "alsoFound": [
+    {
+     "page": "34",
+     "sectionId": "item-7"
+    },
+    {
+     "page": "36",
+     "sectionId": "item-7"
+    },
+    {
+     "page": "38",
+     "sectionId": "item-7"
+    },
+    {
+     "page": "39",
+     "sectionId": "item-7"
+    },
+    {
+     "page": "121",
+     "sectionId": "note-25"
+    }
+   ],
+   "provider": "scaleway",
+   "model": "qwen3.6-35b-a3b",
+   "promptVersion": "extract.v5",
+   "chunkTokens": 60000
+  },
+  {
+   "id": "0000002969-18-000044:962:other:43.7",
+   "label": "Pension settlement loss",
+   "category": "other",
+   "amountAsPrinted": "43.7",
+   "unit": "millions",
+   "amountM": 43.7,
+   "negative": false,
+   "conversion": "43.7 M$",
+   "sourceType": "sentence",
+   "quote": "During the fourth quarter of fiscal year 2018, we recognized a pension settlement loss of $43.7 primarily resulting from the transfer of certain pension payment obligations for our U.S. salaried and hourly plans to an insurer through the purchase of an irrevocable, nonparticipating group annuity contract with plan assets on 17 September 2018.",
+   "blockIndex": 962,
+   "sectionId": "note-16",
+   "sectionTitle": "RETIREMENT BENEFITS",
+   "page": "94",
+   "confidence": 0.9,
+   "rationale": "One-time pension settlement charge from annuity purchase is not part of normal recurring operations and overstates operating expenses.",
+   "summary": "Non-recurring charge from purchasing an annuity contract to settle U.S. pension obligations, distorting operating earnings.",
+   "proposedAdjustment": "add back to operating income",
+   "effectOnNopat": "increase",
+   "effectOnInvestedCapital": "none",
+   "status": "ai",
+   "flags": [],
+   "alsoFound": [
+    {
+     "page": "39",
+     "sectionId": "item-7"
+    },
+    {
+     "page": "27",
+     "sectionId": "item-7"
+    }
+   ],
+   "provider": "scaleway",
+   "model": "qwen3.6-35b-a3b",
+   "promptVersion": "extract.v5",
+   "chunkTokens": 60000
+  },
+  {
+   "id": "0000002969-18-000044:375:tax_item:211.8",
+   "label": "Tax reform rate change and other",
+   "category": "tax_item",
+   "amountAsPrinted": "211.8",
+   "unit": "millions",
+   "amountM": 211.8,
+   "negative": false,
+   "conversion": "211.8 M$",
+   "sourceType": "sentence",
+   "quote": "This cost is partially offset by a $211.8 benefit primarily from the re-measurement of our net U.S. deferred tax liabilities at the lower corporate tax rate.",
+   "blockIndex": 1121,
+   "sectionId": "note-22",
+   "sectionTitle": "INCOME TAXES",
+   "page": "110",
+   "confidence": 1,
+   "rationale": "One-time tax benefit from deferred tax liability remeasurement due to the Tax Act.",
+   "summary": "Benefit from re-measurement of net U.S. deferred tax liabilities at the lower 21% corporate tax rate.",
+   "proposedAdjustment": "reclassify out of income tax",
+   "effectOnNopat": "unclear",
+   "effectOnInvestedCapital": "none",
+   "modelEffects": {
+    "nopat": "increase",
+    "investedCapital": "none"
+   },
+   "status": "ai",
+   "flags": [
+    "effect_conflict"
+   ],
+   "alsoFound": [
+    {
+     "page": "34",
+     "sectionId": "item-7"
+    },
+    {
+     "page": "28",
+     "sectionId": "item-7"
+    },
+    {
+     "page": "39",
+     "sectionId": "item-7"
+    },
+    {
+     "page": "110",
+     "sectionId": "note-22"
+    }
+   ],
+   "provider": "scaleway",
+   "model": "qwen3.6-35b-a3b",
+   "promptVersion": "extract.v5",
+   "chunkTokens": 60000,
+   "sourceNote": "Note preferred: the same figure is also disclosed in MD&A p.34",
+   "modelSource": {
+    "quote": "Tax reform rate change and other | — | —% | — | 211.8 | (211.8) | (.96)",
+    "page": "34",
+    "sectionId": "item-7"
+   }
+  },
+  {
+   "id": "0000002969-18-000044:1121:tax_item:180.6",
+   "label": "Tax reform net expense",
+   "category": "tax_item",
+   "amountAsPrinted": "180.6",
+   "unit": "millions",
+   "amountM": 180.6,
+   "negative": false,
+   "conversion": "180.6 M$",
+   "sourceType": "sentence",
+   "quote": "Our consolidated income statements for the twelve months ended 30 September 2018 reflect a discrete net tax expense of $180.6 and a $28.5 reduction in equity affiliate income for the impacts of the Tax Act. The $180.6 includes a $392.4 cost comprised of $322.1 for the deemed repatriation tax and $70.3 primarily for additional foreign taxes on the repatriation of foreign earnings. This cost is partially offset by a $211.8 benefit primarily from the re-measurement of our net U.S. deferred tax liabilities at the lower corporate tax rate.",
+   "blockIndex": 1121,
+   "sectionId": "note-22",
+   "sectionTitle": "INCOME TAXES",
+   "page": "110",
+   "confidence": 0.9,
+   "rationale": "Discrete tax expense from tax law change is a non-recurring item that distorts the effective tax rate and net income.",
+   "summary": "One-time net tax expense from U.S. Tax Cuts and Jobs Act enactment, including deemed repatriation tax and deferred tax remeasurement.",
+   "proposedAdjustment": "reclassify out of income tax",
+   "effectOnNopat": "unclear",
+   "effectOnInvestedCapital": "none",
+   "status": "ai",
+   "flags": [],
+   "alsoFound": [
+    {
+     "page": "28",
+     "sectionId": "item-7"
+    },
+    {
+     "page": "53",
+     "sectionId": "item-7"
+    }
+   ],
+   "provider": "scaleway",
+   "model": "qwen3.6-35b-a3b",
+   "promptVersion": "extract.v5",
+   "chunkTokens": 60000
+  },
+  {
+   "id": "0000002969-18-000044:1137:tax_item:35.7",
+   "label": "Tax benefit from foreign subsidiary restructuring",
+   "category": "tax_item",
+   "amountAsPrinted": "35.7",
+   "unit": "millions",
+   "amountM": 35.7,
+   "negative": false,
+   "conversion": "35.7 M$",
+   "sourceType": "sentence",
+   "quote": "In fiscal year 2018, we recognized a tax benefit of $35.7, net of reserves for uncertain tax positions, and a corresponding decrease in net deferred tax liabilities resulting from the restructuring of several foreign subsidiaries.",
+   "blockIndex": 1137,
+   "sectionId": "note-22",
+   "sectionTitle": "INCOME TAXES",
+   "page": "112",
+   "confidence": 0.9,
+   "rationale": "Non-recurring tax benefit from corporate restructuring distorts the reported effective tax rate.",
+   "summary": "One-time tax benefit recognized from restructuring foreign subsidiaries and releasing related tax reserves.",
+   "proposedAdjustment": "reclassify out of income tax",
+   "effectOnNopat": "unclear",
+   "effectOnInvestedCapital": "none",
+   "status": "ai",
+   "flags": [],
+   "alsoFound": [
+    {
+     "page": "34",
+     "sectionId": "item-7"
+    },
+    {
+     "page": "39",
+     "sectionId": "item-7"
+    }
+   ],
+   "provider": "scaleway",
+   "model": "qwen3.6-35b-a3b",
+   "promptVersion": "extract.v5",
+   "chunkTokens": 60000
+  },
+  {
+   "id": "0000002969-18-000044:395:tax_item:28.5",
+   "label": "Tax reform impact on equity affiliates",
+   "category": "tax_item",
+   "amountAsPrinted": "(28.5)",
+   "unit": "millions",
+   "amountM": 28.5,
+   "negative": true,
+   "conversion": "28.5 M$",
+   "sourceType": "table-row",
+   "quote": "Tax reform repatriation - equity method investment | (28.5) | — | —",
+   "blockIndex": 1219,
+   "sectionId": "note-25",
+   "sectionTitle": "BUSINESS SEGMENT AND GEOGRAPHIC INFORMATION",
+   "page": "121",
+   "confidence": 1,
+   "rationale": "One-time tax impact from the Tax Act recorded within equity method income.",
+   "summary": "Proportionate share of the U.S. Tax Cuts and Jobs Act impact recorded in equity affiliates' income.",
+   "proposedAdjustment": "reclassify out of income tax",
+   "effectOnNopat": "unclear",
+   "effectOnInvestedCapital": "none",
+   "modelEffects": {
+    "nopat": "increase",
+    "investedCapital": "none"
+   },
+   "status": "ai",
+   "flags": [
+    "effect_conflict"
+   ],
+   "alsoFound": [
+    {
+     "page": "39",
+     "sectionId": "item-7"
+    },
+    {
+     "page": "34",
+     "sectionId": "item-7"
+    },
+    {
+     "page": "36",
+     "sectionId": "item-7"
+    }
+   ],
+   "provider": "scaleway",
+   "model": "qwen3.6-35b-a3b",
+   "promptVersion": "extract.v5",
+   "chunkTokens": 60000,
+   "sourceNote": "Note preferred: the same figure is also disclosed in MD&A p.39",
+   "modelSource": {
+    "quote": "Tax reform repatriation - equity method investment | (28.5) | — | —",
+    "page": "39",
+    "sectionId": "item-7"
+   }
+  }
+ ],
+ "secondClassifications": {
+  "0000002969-18-000044:444:operating_leases:334": {
+   "itemId": "0000002969-18-000044:444:operating_leases:334",
+   "operating": "operating",
+   "recurring": "recurring",
+   "treatment": "capitalise as asset and debt (pre-ASC 842)",
+   "ai": {
+    "operating": "operating",
+    "recurring": "recurring",
+    "treatment": "capitalise as asset and debt (pre-ASC 842)"
+   },
+   "rule": {
+    "id": "lease-asc840",
+    "reason": "Lease rule: Pre-ASC 842 (year from 2017-10-01); no lease assets on the balance sheet. Operating leases are off the balance sheet, so the commitments are capitalised.",
+    "overrode": false
+   },
+   "recurrence": null,
+   "effectOnNopat": "increase",
+   "effectOnInvestedCapital": "increase",
+   "confidence": 0.9,
+   "rationale": "The item represents future payments for routine operating leases listed in the contractual obligations table, which were off-balance sheet commitments during the FY2018 reporting period prior to ASC 842 adoption.",
+   "supportingQuote": "Operating leases | 334 | 66 | 50 | 41 | 31 | 23 | 123",
+   "quoteVerified": true,
+   "blockIndex": 444,
+   "page": "43",
+   "sectionId": "item-7",
+   "flags": [],
+   "amountM": 334,
+   "provider": "scaleway",
+   "model": "qwen3.6-35b-a3b",
+   "promptVersion": "classify.v2",
+   "usage": {
+    "inputTokens": 2554,
+    "outputTokens": 1846,
+    "totalTokens": 4400
+   },
+   "contextTokens": 1608,
+   "computedAt": "2026-11-22T17:35:21.043Z"
+  },
+  "0000002969-18-000044:962:other:43.7": {
+   "itemId": "0000002969-18-000044:962:other:43.7",
+   "operating": "non-operating",
+   "recurring": "non-recurring",
+   "treatment": "reclassify (e.g. tax, not operating)",
+   "ai": {
+    "operating": "non-operating",
+    "recurring": "non-recurring",
+    "treatment": "reclassify (e.g. tax, not operating)"
+   },
+   "rule": null,
+   "recurrence": null,
+   "effectOnNopat": "decrease",
+   "effectOnInvestedCapital": "none",
+   "confidence": 0.95,
+   "rationale": "The filing explicitly states that pension settlement losses are presented outside operating income within \"Other non-operating income (expense), net,\" making it a non-operating item that must be reclassified out of operating income.",
+   "supportingQuote": "The non-service related costs, including pension settlement losses, are presented outside operating income within \"Other non-operating income (expense), net.\"",
+   "quoteVerified": true,
+   "blockIndex": 961,
+   "page": "94",
+   "sectionId": "note-16",
+   "flags": [
+    "block_id_corrected"
+   ],
+   "amountM": 43.7,
+   "provider": "scaleway",
+   "model": "qwen3.6-35b-a3b",
+   "promptVersion": "classify.v2",
+   "usage": {
+    "inputTokens": 9563,
+    "outputTokens": 3697,
+    "totalTokens": 13260
+   },
+   "contextTokens": 6440,
+   "computedAt": "2026-11-22T17:35:37.663Z"
+  },
+  "0000002969-18-000044:305:tax_item:180.6": {
+   "itemId": "0000002969-18-000044:305:tax_item:180.6",
+   "operating": "non-operating",
+   "recurring": "non-recurring",
+   "treatment": "reclassify (e.g. tax, not operating)",
+   "ai": {
+    "operating": "non-operating",
+    "recurring": "non-recurring",
+    "treatment": "reclassify (e.g. tax, not operating)"
+   },
+   "rule": {
+    "id": "tax-item",
+    "reason": "Tax rule: an income tax item is not part of operating income (nor operating litigation); it is kept out of NOPAT's operating items.",
+    "overrode": false
+   },
+   "recurrence": null,
+   "effectOnNopat": "increase",
+   "effectOnInvestedCapital": "none",
+   "confidence": 0.95,
+   "rationale": "The item is a discrete tax expense arising from the enactment of the U.S. Tax Cuts and Jobs Act, making it a non-recurring tax item that must be reclassified out of operating income for NOPAT calculation.",
+   "supportingQuote": "Our consolidated income statements for the twelve months ended 30 September 2018 reflect a discrete net tax expense of $180.6 and a $28.5 reduction in equity affiliate income for the impacts of the Tax Act.",
+   "quoteVerified": true,
+   "blockIndex": 1121,
+   "page": "110",
+   "sectionId": "note-22",
+   "flags": [
+    "line_tag_removed",
+    "block_id_corrected"
+   ],
+   "amountM": 180.6,
+   "provider": "scaleway",
+   "model": "qwen3.6-35b-a3b",
+   "promptVersion": "classify.v2",
+   "usage": {
+    "inputTokens": 7313,
+    "outputTokens": 2490,
+    "totalTokens": 9803
+   },
+   "contextTokens": 5106,
+   "computedAt": "2026-11-22T17:35:49.718Z"
+  },
+  "0000002969-18-000044:1137:tax_item:35.7": {
+   "itemId": "0000002969-18-000044:1137:tax_item:35.7",
+   "operating": "non-operating",
+   "recurring": "non-recurring",
+   "treatment": "reclassify (e.g. tax, not operating)",
+   "ai": {
+    "operating": "non-operating",
+    "recurring": "non-recurring",
+    "treatment": "reclassify (e.g. tax, not operating)"
+   },
+   "rule": {
+    "id": "tax-item",
+    "reason": "Tax rule: an income tax item is not part of operating income (nor operating litigation); it is kept out of NOPAT's operating items.",
+    "overrode": false
+   },
+   "recurrence": null,
+   "effectOnNopat": "decrease",
+   "effectOnInvestedCapital": "none",
+   "confidence": 0.95,
+   "rationale": "The item is explicitly identified as a tax benefit resulting from the restructuring of foreign subsidiaries, making it a non-recurring income tax adjustment that falls outside the company's core operating activities.",
+   "supportingQuote": "In fiscal year 2018, we recognized a tax benefit of $35.7, net of reserves for uncertain tax positions, and a corresponding decrease in net deferred tax liabilities resulting from the restructuring of several foreign subsidiaries.",
+   "quoteVerified": true,
+   "blockIndex": 1137,
+   "page": "112",
+   "sectionId": "note-22",
+   "flags": [
+    "block_id_corrected"
+   ],
+   "amountM": 35.7,
+   "provider": "scaleway",
+   "model": "qwen3.6-35b-a3b",
+   "promptVersion": "classify.v2",
+   "usage": {
+    "inputTokens": 7310,
+    "outputTokens": 1719,
+    "totalTokens": 9029
+   },
+   "contextTokens": 5106,
+   "computedAt": "2026-11-22T17:36:00.259Z"
+  },
+  "0000002969-18-000044:1159:tax_item:9.1": {
+   "itemId": "0000002969-18-000044:1159:tax_item:9.1",
+   "operating": "non-operating",
+   "recurring": "non-recurring",
+   "treatment": "reclassify (e.g. tax, not operating)",
+   "ai": {
+    "operating": "non-operating",
+    "recurring": "non-recurring",
+    "treatment": "reclassify (e.g. tax, not operating)"
+   },
+   "rule": {
+    "id": "tax-item",
+    "reason": "Tax rule: an income tax item is not part of operating income (nor operating litigation); it is kept out of NOPAT's operating items.",
+    "overrode": false
+   },
+   "recurrence": null,
+   "effectOnNopat": "decrease",
+   "effectOnInvestedCapital": "none",
+   "confidence": 0.95,
+   "rationale": "The $9.1 million benefit is an income tax item arising from a specific audit settlement, so it must be reclassified out of operating income to calculate NOPAT.",
+   "supportingQuote": "The settlement also resulted in an income tax benefit of approximately $9.1, including interest, in continuing operations for the release of tax reserves on other matters.",
+   "quoteVerified": true,
+   "blockIndex": 1159,
+   "page": "114",
+   "sectionId": "note-22",
+   "flags": [
+    "block_id_corrected"
+   ],
+   "amountM": 9.1,
+   "provider": "scaleway",
+   "model": "qwen3.6-35b-a3b",
+   "promptVersion": "classify.v2",
+   "usage": {
+    "inputTokens": 7292,
+    "outputTokens": 1692,
+    "totalTokens": 8984
+   },
+   "contextTokens": 5106,
+   "computedAt": "2026-11-22T17:36:09.760Z"
+  },
+  "0000002969-18-000044:1168:gain_loss_sale:6.9": {
+   "itemId": "0000002969-18-000044:1168:gain_loss_sale:6.9",
+   "operating": "non-operating",
+   "recurring": "recurring",
+   "treatment": "reclassify (e.g. tax, not operating)",
+   "ai": {
+    "operating": "non-operating",
+    "recurring": "recurring",
+    "treatment": "reclassify (e.g. tax, not operating)"
+   },
+   "rule": null,
+   "recurrence": null,
+   "effectOnNopat": "decrease",
+   "effectOnInvestedCapital": "none",
+   "confidence": 0.85,
+   "rationale": "The item is listed in the \"Other Income (Expense), Net\" table and reported across three fiscal years, indicating it is a recurring non-operating gain that falls outside the core business.",
+   "supportingQuote": "Sale of assets and investments(C) | 6.9 | 24.3 | 8.8",
+   "quoteVerified": true,
+   "blockIndex": 1168,
+   "page": "116",
+   "sectionId": "note-23",
+   "flags": [
+    "line_tag_removed"
+   ],
+   "amountM": 6.9,
+   "provider": "scaleway",
+   "model": "qwen3.6-35b-a3b",
+   "promptVersion": "classify.v2",
+   "usage": {
+    "inputTokens": 5477,
+    "outputTokens": 4587,
+    "totalTokens": 10064
+   },
+   "contextTokens": 2650,
+   "computedAt": "2026-11-22T17:36:47.504Z"
+  }
+ }
+}

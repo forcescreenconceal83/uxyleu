@@ -1,0 +1,73 @@
+{
+ "name": "omc-fy2017",
+ "judge": "scaleway/gpt-oss-120b",
+ "promptVersion": "judge.v1",
+ "records": {
+  "0000029989-18-000004:284:operating_leases:1805.1": {
+   "itemId": "0000029989-18-000004:284:operating_leases:1805.1",
+   "label": "Lease obligations",
+   "at": "2026-11-22T18:38:21.616Z",
+   "model": "scaleway/gpt-oss-120b",
+   "verdict": {
+    "genuineUnusual": "yes",
+    "classificationCorrect": "yes",
+    "expectedTreatment": "capitalise as asset and debt (pre-ASC 842)",
+    "rationale": "Lease obligations are off‑balance‑sheet operating lease commitments in FY2017 (pre‑ASC 842). Analysts typically adjust for these when moving from reported earnings to economic earnings, adding them to invested capital as a capitalised asset and corresponding liability.",
+    "supportingQuote": "[b284 · p.26 · table] Lease obligations | 1,805.1 | 347.3 | 498.1 | 332.6 | 627.1",
+    "blockId": "b284 · p.26 · table"
+   },
+   "quoteVerified": false,
+   "usage": {
+    "inputTokens": 1779,
+    "outputTokens": 669,
+    "totalTokens": 2448
+   },
+   "seconds": 4,
+   "error": null
+  },
+  "0000029989-18-000004:394:tax_item:20.8": {
+   "itemId": "0000029989-18-000004:394:tax_item:20.8",
+   "label": "Excess tax benefit from share-based compensation",
+   "at": "2026-11-22T18:38:26.086Z",
+   "model": "scaleway/gpt-oss-120b",
+   "verdict": {
+    "genuineUnusual": "yes",
+    "classificationCorrect": "yes",
+    "expectedTreatment": "reclassify (e.g. tax, not operating)",
+    "rationale": "The excess tax benefit from share‑based compensation is a tax effect recorded in results of operations, not part of core operating performance, and therefore should be removed from operating income for NOPAT calculations.",
+    "supportingQuote": "In 2017 we recognized an excess tax benefit of $20.8 million.",
+    "blockId": "b394 · p.F-9"
+   },
+   "quoteVerified": true,
+   "usage": {
+    "inputTokens": 1495,
+    "outputTokens": 848,
+    "totalTokens": 2343
+   },
+   "seconds": 7,
+   "error": null
+  },
+  "0000029989-18-000004:529:tax_item:106.3": {
+   "itemId": "0000029989-18-000004:529:tax_item:106.3",
+   "label": "Effect of Tax Act",
+   "at": "2026-11-22T18:38:32.919Z",
+   "model": "scaleway/gpt-oss-120b",
+   "verdict": {
+    "genuineUnusual": "yes",
+    "classificationCorrect": "yes",
+    "expectedTreatment": "reclassify (e.g. tax, not operating)",
+    "rationale": "The Tax Act effect is a one‑time, provisional tax expense adjustment arising from a change in U.S. tax law. It is not part of recurring operating performance and should be excluded from operating income (NOPAT). The assistant’s proposal to treat it as a non‑operating, non‑recurring tax reclassification is appropriate.",
+    "supportingQuote": "Accordingly, at December 31, 2017, we have estimated the effect of the Tax Act and recorded a net increase to income tax expense of $106.3 million.",
+    "blockId": "b529"
+   },
+   "quoteVerified": true,
+   "usage": {
+    "inputTokens": 4739,
+    "outputTokens": 855,
+    "totalTokens": 5594
+   },
+   "seconds": 6,
+   "error": null
+  }
+ }
+}

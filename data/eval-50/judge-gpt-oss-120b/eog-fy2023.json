@@ -1,0 +1,95 @@
+{
+ "name": "eog-fy2023",
+ "judge": "scaleway/gpt-oss-120b",
+ "promptVersion": "judge.v1",
+ "records": {
+  "0000821189-24-000011:659:gain_loss_sale:95": {
+   "itemId": "0000821189-24-000011:659:gain_loss_sale:95",
+   "label": "Gains on asset dispositions",
+   "at": "2026-11-22T18:33:24.726Z",
+   "model": "scaleway/gpt-oss-120b",
+   "verdict": {
+    "genuineUnusual": "yes",
+    "classificationCorrect": "yes",
+    "expectedTreatment": "remove from operating income",
+    "rationale": "Gains on asset dispositions are a non‑operating, non‑recurring item that is included in the segment‑level operating income calculation and therefore should be removed when normalizing earnings.",
+    "supportingQuote": "[b815 · p.F-27 · table] Gains on Asset Dispositions, Net | 53 | 42 | — | 95",
+    "blockId": "b815 · p.F-27 · table"
+   },
+   "quoteVerified": false,
+   "usage": {
+    "inputTokens": 4510,
+    "outputTokens": 765,
+    "totalTokens": 5275
+   },
+   "seconds": 6,
+   "error": null
+  },
+  "0000821189-24-000011:659:other:818": {
+   "itemId": "0000821189-24-000011:659:other:818",
+   "label": "Net gains on mark-to-market financial commodity derivative contracts",
+   "at": "2026-11-22T18:33:31.144Z",
+   "model": "scaleway/gpt-oss-120b",
+   "verdict": {
+    "genuineUnusual": "yes",
+    "classificationCorrect": "no",
+    "expectedTreatment": "remove from operating income",
+    "rationale": "The gain on mark‑to‑market financial commodity derivative contracts is reported as a separate line item within operating revenues, but it is a financial (non‑core) item that can be volatile and is not part of the recurring operating performance of an oil‑and‑gas producer. For NOPAT calculations analysts typically exclude such gains, i.e., remove them from operating income.",
+    "supportingQuote": "[b815 · p.F-27 · table] Gains on Mark-to-Market Financial Commodity Derivative Contracts, Net | 818 | — | — | 818",
+    "blockId": "b815 · p.F-27 · table"
+   },
+   "quoteVerified": false,
+   "usage": {
+    "inputTokens": 4452,
+    "outputTokens": 1143,
+    "totalTokens": 5595
+   },
+   "seconds": 6,
+   "error": null
+  },
+  "0000821189-24-000011:886:operating_leases:1126": {
+   "itemId": "0000821189-24-000011:886:operating_leases:1126",
+   "label": "Future minimum lease payments under non-cancellable operating leases",
+   "at": "2026-11-22T18:33:36.702Z",
+   "model": "scaleway/gpt-oss-120b",
+   "verdict": {
+    "genuineUnusual": "no",
+    "classificationCorrect": "no",
+    "expectedTreatment": "already on balance sheet – no adjustment",
+    "rationale": "Future minimum lease payments are a standard operating‑lease commitment disclosed under ASC 842. They are not a one‑off gain or loss and are already reflected (in discounted form) as lease liabilities on the balance sheet. The extracted amount (1,126 million) is the undiscounted total of future payments, not the liability amount, so it should not be added back to or removed from operating income. The correct approach is to rely on the lease liability already presented (the discounted $1,001 million), i.e., no adjustment to operating income and no separate addition to invested capital.",
+    "supportingQuote": "[b886 · p.F-36 · table] Total Lease Payments | 1,126 | 197",
+    "blockId": "b886 · p.F-36 · table"
+   },
+   "quoteVerified": false,
+   "usage": {
+    "inputTokens": 23563,
+    "outputTokens": 956,
+    "totalTokens": 24519
+   },
+   "seconds": 8,
+   "error": null
+  },
+  "0000821189-24-000011:991:impairment:202": {
+   "itemId": "0000821189-24-000011:991:impairment:202",
+   "label": "Impairments",
+   "at": "2026-11-22T18:33:45.041Z",
+   "model": "scaleway/gpt-oss-120b",
+   "verdict": {
+    "genuineUnusual": "yes",
+    "classificationCorrect": "no",
+    "expectedTreatment": "add back to operating income",
+    "rationale": "Impairments are non‑cash, non‑recurring write‑downs of oil‑ and‑gas assets that are typically added back to operating income when converting reported earnings to economic earnings.",
+    "supportingQuote": "[b991 · p.F-51 · table] Impairments | 184 | — | 18 | 202",
+    "blockId": "EOG_RESOURCES_INC_2023_IMPAIRMENTS"
+   },
+   "quoteVerified": false,
+   "usage": {
+    "inputTokens": 24271,
+    "outputTokens": 679,
+    "totalTokens": 24950
+   },
+   "seconds": 7,
+   "error": null
+  }
+ }
+}

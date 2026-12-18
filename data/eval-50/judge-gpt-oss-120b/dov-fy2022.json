@@ -1,0 +1,95 @@
+{
+ "name": "dov-fy2022",
+ "judge": "scaleway/gpt-oss-120b",
+ "promptVersion": "judge.v1",
+ "records": {
+  "0000029905-23-000008:764:operating_leases:245.519": {
+   "itemId": "0000029905-23-000008:764:operating_leases:245.519",
+   "label": "Total lease payments",
+   "at": "2026-11-22T18:22:23.844Z",
+   "model": "scaleway/gpt-oss-120b",
+   "verdict": {
+    "genuineUnusual": "no",
+    "classificationCorrect": "no",
+    "expectedTreatment": "no adjustment",
+    "rationale": "The quoted line shows a schedule of future lease cash‑flows (Total lease payments) which is a recurring operating commitment, not a one‑off or unusual item such as an impairment or gain. It is not an expense line in the income statement, and while lease liabilities appear on the balance sheet, the total lease payment amount itself is not reported on the balance sheet. Therefore it is not an unusual item to adjust, and the proposal that it is “already on balance sheet – no adjustment” does not match the text; the correct approach is to make no adjustment to operating income for this cash‑flow figure.",
+    "supportingQuote": "[b764 · p.80 · table] Total lease payments | 245,519 | 9,552",
+    "blockId": "lease‑payments‑2022"
+   },
+   "quoteVerified": false,
+   "usage": {
+    "inputTokens": 2165,
+    "outputTokens": 1226,
+    "totalTokens": 3391
+   },
+   "seconds": 9,
+   "error": null
+  },
+  "0000029905-23-000008:374:restructuring:38.99": {
+   "itemId": "0000029905-23-000008:374:restructuring:38.99",
+   "label": "Restructuring and other costs",
+   "at": "2026-11-22T18:22:32.839Z",
+   "model": "scaleway/gpt-oss-120b",
+   "verdict": {
+    "genuineUnusual": "yes",
+    "classificationCorrect": "yes",
+    "expectedTreatment": "add back to operating income",
+    "rationale": "Restructuring and other costs are explicitly described as costs related to headcount reductions, facility consolidations, site closures, exit costs and other asset charges – a classic non‑recurring, non‑operating expense that analysts typically add back when converting reported earnings to economic earnings.",
+    "supportingQuote": "[b1056 · p.105 · table] Restructuring and other costs | $38,990 | $38,436 | $51,472",
+    "blockId": "b1056"
+   },
+   "quoteVerified": false,
+   "usage": {
+    "inputTokens": 4319,
+    "outputTokens": 581,
+    "totalTokens": 4900
+   },
+   "seconds": 6,
+   "error": null
+  },
+  "0000029905-23-000008:1050:gain_loss_sale:0.194": {
+   "itemId": "0000029905-23-000008:1050:gain_loss_sale:0.194",
+   "label": "Loss (gain) on dispositions",
+   "at": "2026-11-22T18:22:38.984Z",
+   "model": "scaleway/gpt-oss-120b",
+   "verdict": {
+    "genuineUnusual": "yes",
+    "classificationCorrect": "no",
+    "expectedTreatment": "add back to operating income",
+    "rationale": "Loss (gain) on dispositions is a non‑recurring gain/loss on asset sales, which analysts normally adjust when moving from reported earnings to economic earnings. The 10‑K shows the amount as a separate line (194 k) and notes it includes working‑capital adjustments related to dispositions, indicating it is not part of core operating profit. The assistant’s proposal to “remove from operating income” would treat the loss as a gain, which is the opposite of the appropriate adjustment; the loss should be added back to operating income.",
+    "supportingQuote": "[b1050 · p.104 · table] Loss (gain) on dispositions (3) | 194 | (206,338) | (5,213)",
+    "blockId": "b1050"
+   },
+   "quoteVerified": false,
+   "usage": {
+    "inputTokens": 4319,
+    "outputTokens": 1183,
+    "totalTokens": 5502
+   },
+   "seconds": 8,
+   "error": null
+  },
+  "0000029905-23-000008:1050:other:181.103": {
+   "itemId": "0000029905-23-000008:1050:other:181.103",
+   "label": "Purchase accounting expenses",
+   "at": "2026-11-22T18:22:47.280Z",
+   "model": "scaleway/gpt-oss-120b",
+   "verdict": {
+    "genuineUnusual": "yes",
+    "classificationCorrect": "yes",
+    "expectedTreatment": "add back to operating income",
+    "rationale": "Purchase accounting expenses are acquisition‑related amortization and fair‑value step‑up charges, which are non‑recurring (or at least non‑core) items that analysts typically add back to operating profit when converting reported earnings to economic earnings.",
+    "supportingQuote": "[b1050 · p.104 · table] Purchase accounting expenses (1) | 181,103 | 141,980 | 138,515",
+    "blockId": "b1050"
+   },
+   "quoteVerified": false,
+   "usage": {
+    "inputTokens": 4313,
+    "outputTokens": 1027,
+    "totalTokens": 5340
+   },
+   "seconds": 9,
+   "error": null
+  }
+ }
+}

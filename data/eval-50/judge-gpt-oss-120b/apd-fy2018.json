@@ -1,0 +1,139 @@
+{
+ "name": "apd-fy2018",
+ "judge": "scaleway/gpt-oss-120b",
+ "promptVersion": "judge.v1",
+ "records": {
+  "0000002969-18-000044:444:operating_leases:334": {
+   "itemId": "0000002969-18-000044:444:operating_leases:334",
+   "label": "Operating lease commitments",
+   "at": "2026-11-22T18:34:38.246Z",
+   "model": "scaleway/gpt-oss-120b",
+   "verdict": {
+    "genuineUnusual": "yes",
+    "classificationCorrect": "yes",
+    "expectedTreatment": "capitalise as asset and debt (pre-ASC 842)",
+    "rationale": "Operating lease commitments are a typical non‑recurring adjustment when converting GAAP earnings to economic earnings because they represent off‑balance‑sheet obligations that should be added to invested capital under pre‑ASC 842 accounting. The MD&A table explicitly lists the operating lease commitment of $334 million.",
+    "supportingQuote": "[b444 · p.43 · table] Operating leases | 334 | 66 | 50 | 41 | 31 | 23 | 123",
+    "blockId": "b444 · p.43 · table"
+   },
+   "quoteVerified": false,
+   "usage": {
+    "inputTokens": 2184,
+    "outputTokens": 1040,
+    "totalTokens": 3224
+   },
+   "seconds": 10,
+   "error": null
+  },
+  "0000002969-18-000044:962:other:43.7": {
+   "itemId": "0000002969-18-000044:962:other:43.7",
+   "label": "Pension settlement loss",
+   "at": "2026-11-22T18:34:48.627Z",
+   "model": "scaleway/gpt-oss-120b",
+   "verdict": {
+    "genuineUnusual": "yes",
+    "classificationCorrect": "yes",
+    "expectedTreatment": "no adjustment",
+    "rationale": "The pension settlement loss is a one‑time, non‑recurring charge arising from the transfer of pension obligations to an insurer. The 10‑K explicitly states that such settlement losses are presented outside operating income in “Other non‑operating income (expense), net,” meaning they are already treated as non‑operating and no further adjustment to operating income is required.",
+    "supportingQuote": "[b961 · p.94] The non‑service related costs, including pension settlement losses, are presented outside operating income within \"Other non‑operating income (expense), net.\"",
+    "blockId": "b961 · p.94"
+   },
+   "quoteVerified": false,
+   "usage": {
+    "inputTokens": 8166,
+    "outputTokens": 935,
+    "totalTokens": 9101
+   },
+   "seconds": 8,
+   "error": null
+  },
+  "0000002969-18-000044:305:tax_item:180.6": {
+   "itemId": "0000002969-18-000044:305:tax_item:180.6",
+   "label": "Tax reform impacts",
+   "at": "2026-11-22T18:34:56.174Z",
+   "model": "scaleway/gpt-oss-120b",
+   "verdict": {
+    "genuineUnusual": "yes",
+    "classificationCorrect": "yes",
+    "expectedTreatment": "reclassify (e.g. tax, not operating)",
+    "rationale": "The $180.6 million is described as a discrete, non‑recurring net tax expense arising from the Tax Cuts and Jobs Act. Tax‑related items of this nature are typical adjustments analysts make when converting reported earnings to economic earnings, and they belong outside operating income.",
+    "supportingQuote": "Our consolidated income statements for the twelve months ended 30 September 2018 reflect a discrete net tax expense of $180.6 and a $28.5 reduction in equity affiliate income for the impacts of the Tax Act.",
+    "blockId": "b1121 · p.110"
+   },
+   "quoteVerified": true,
+   "usage": {
+    "inputTokens": 6179,
+    "outputTokens": 884,
+    "totalTokens": 7063
+   },
+   "seconds": 7,
+   "error": null
+  },
+  "0000002969-18-000044:1137:tax_item:35.7": {
+   "itemId": "0000002969-18-000044:1137:tax_item:35.7",
+   "label": "Restructuring tax benefit",
+   "at": "2026-11-22T18:35:03.239Z",
+   "model": "scaleway/gpt-oss-120b",
+   "verdict": {
+    "genuineUnusual": "yes",
+    "classificationCorrect": "yes",
+    "expectedTreatment": "reclassify (e.g. tax, not operating)",
+    "rationale": "The $35.7 million tax benefit arises from the restructuring of foreign subsidiaries and is disclosed separately in the income‑tax note. Tax benefits of this nature are non‑operating, non‑recurring items that analysts typically adjust out when converting GAAP earnings to economic earnings.",
+    "supportingQuote": "[b1137 · p.112] In fiscal year 2018, we recognized a tax benefit of $35.7, net of reserves for uncertain tax positions, and a corresponding decrease in net deferred tax liabilities resulting from the restructuring of several foreign subsidiaries.",
+    "blockId": "b1137"
+   },
+   "quoteVerified": false,
+   "usage": {
+    "inputTokens": 6180,
+    "outputTokens": 702,
+    "totalTokens": 6882
+   },
+   "seconds": 6,
+   "error": null
+  },
+  "0000002969-18-000044:1159:tax_item:9.1": {
+   "itemId": "0000002969-18-000044:1159:tax_item:9.1",
+   "label": "Tax settlement benefit",
+   "at": "2026-11-22T18:35:09.010Z",
+   "model": "scaleway/gpt-oss-120b",
+   "verdict": {
+    "genuineUnusual": "yes",
+    "classificationCorrect": "yes",
+    "expectedTreatment": "reclassify (e.g. tax, not operating)",
+    "rationale": "The $9.1 million tax settlement benefit is a one‑time, non‑recurring tax item that does not arise from core operating activities. It should be removed from operating income (re‑classified out of operating earnings) when calculating economic earnings.",
+    "supportingQuote": "On 17 April 2018, we received a final audit settlement agreement that resolved uncertainties related to unrecognized tax benefits of $43.1, including interest. This settlement primarily related to tax positions taken in conjunction with the disposition of our Homecare business in 2012. As a result, we recorded an income tax benefit of $25.6, including interest, in income from discontinued operations during 2018. The settlement also resulted in an income tax benefit of approximately $9.1, including interest, in continuing operations for the release of tax reserves on other matters.",
+    "blockId": "b1159 · p.114"
+   },
+   "quoteVerified": true,
+   "usage": {
+    "inputTokens": 6166,
+    "outputTokens": 885,
+    "totalTokens": 7051
+   },
+   "seconds": 5,
+   "error": null
+  },
+  "0000002969-18-000044:1168:gain_loss_sale:6.9": {
+   "itemId": "0000002969-18-000044:1168:gain_loss_sale:6.9",
+   "label": "Gain on sale of assets and investments",
+   "at": "2026-11-22T18:35:13.884Z",
+   "model": "scaleway/gpt-oss-120b",
+   "verdict": {
+    "genuineUnusual": "yes",
+    "classificationCorrect": "yes",
+    "expectedTreatment": "remove from operating income",
+    "rationale": "The item is a gain on sale of assets and investments, listed under Other Income (Expense), Net, and appears as a negative adjustment in the cash‑flow reconciliation, indicating it is a non‑operating, non‑recurring gain that should be removed from operating income when computing economic earnings.",
+    "supportingQuote": "[b1168 · p.116 · table] Sale of assets and investments(C) | 6.9 | 24.3 | 8.8",
+    "blockId": "b1168"
+   },
+   "quoteVerified": false,
+   "usage": {
+    "inputTokens": 4465,
+    "outputTokens": 640,
+    "totalTokens": 5105
+   },
+   "seconds": 5,
+   "error": null
+  }
+ }
+}

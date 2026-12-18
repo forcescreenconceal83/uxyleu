@@ -1,0 +1,73 @@
+{
+ "name": "now-fy2022",
+ "judge": "scaleway/gpt-oss-120b",
+ "promptVersion": "judge.v1",
+ "records": {
+  "0001373715-23-000035:626:other:76": {
+   "itemId": "0001373715-23-000035:626:other:76",
+   "label": "Change in accounting estimate for data center equipment useful life",
+   "at": "2026-11-22T18:09:17.914Z",
+   "model": "scaleway/gpt-oss-120b",
+   "verdict": {
+    "genuineUnusual": "yes",
+    "classificationCorrect": "no",
+    "expectedTreatment": "add back to operating income",
+    "rationale": "The change in accounting estimate for data‑center equipment useful life altered depreciation expense, a non‑recurring accounting adjustment that materially affected operating income. Analysts should adjust for this to obtain economic earnings. The proposal of “no adjustment” is incorrect; the proper treatment is to add back the depreciation reduction (i.e., treat it as an add‑back to operating income).",
+    "supportingQuote": "Based on the carrying amount of data center equipment included in property and equipment, net as of December 31, 2021, the effect of this change in estimate for the year ended December 31, 2022, was a reduction in depreciation expense of $81 million and an increase in net income of $76 million, or $0.38 per share basic and $0.37 per share diluted.",
+    "blockId": "b626 · p.52"
+   },
+   "quoteVerified": true,
+   "usage": {
+    "inputTokens": 6183,
+    "outputTokens": 1087,
+    "totalTokens": 7270
+   },
+   "seconds": 10,
+   "error": null
+  },
+  "0001373715-23-000035:830:tax_item:100": {
+   "itemId": "0001373715-23-000035:830:tax_item:100",
+   "label": "Valuation allowance",
+   "at": "2026-11-22T18:09:27.736Z",
+   "model": "scaleway/gpt-oss-120b",
+   "verdict": {
+    "genuineUnusual": "yes",
+    "classificationCorrect": "yes",
+    "expectedTreatment": "reclassify (e.g. tax, not operating)",
+    "rationale": "The valuation allowance is a component of income tax expense that reflects the portion of deferred tax assets deemed unrealizable. It is not part of core operating performance and can cause significant swings in reported earnings, so analysts should review it when converting GAAP earnings to economic earnings. The proposed classification as a non‑operating, recurring tax item to be reclassified out of operating income matches the nature of the item.",
+    "supportingQuote": "[b830 · p.72 · table] Valuation allowance | (100) | 169 | 184",
+    "blockId": "block-1"
+   },
+   "quoteVerified": false,
+   "usage": {
+    "inputTokens": 3216,
+    "outputTokens": 817,
+    "totalTokens": 4033
+   },
+   "seconds": 12,
+   "error": null
+  },
+  "0001373715-23-000035:849:operating_leases:895": {
+   "itemId": "0001373715-23-000035:849:operating_leases:895",
+   "label": "Total operating lease payments",
+   "at": "2026-11-22T18:09:39.304Z",
+   "model": "scaleway/gpt-oss-120b",
+   "verdict": {
+    "genuineUnusual": "no",
+    "classificationCorrect": "no",
+    "expectedTreatment": "no adjustment",
+    "rationale": "The disclosed total operating lease payments of $895 million is a routine cash‑flow disclosure for recurring operating leases. It is not a one‑off gain, loss, impairment, or other unusual item that requires special review when converting reported earnings to economic earnings. The figure represents cash outflows, not an item that is already reflected as a right‑of‑use asset or lease liability on the balance sheet, so the proposed classification of “already on balance sheet – no adjustment” is inaccurate. The appropriate treatment is to make no adjustment, as lease expense is already included in operating income.",
+    "supportingQuote": "[b849 · p.75 · table] Total operating lease payments | 895",
+    "blockId": "b849 · p.75 · table"
+   },
+   "quoteVerified": false,
+   "usage": {
+    "inputTokens": 2027,
+    "outputTokens": 917,
+    "totalTokens": 2944
+   },
+   "seconds": 14,
+   "error": null
+  }
+ }
+}

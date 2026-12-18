@@ -1,0 +1,971 @@
+{
+ "source": "Aswath Damodaran, Betas by Sector (US), NYU Stern",
+ "url": "https://pages.stern.nyu.edu/~adamodar/New_Home_Page/datafile/Betas.html",
+ "file": "https://pages.stern.nyu.edu/~adamodar/pc/archives/betas14.xls",
+ "dataDate": "2015-01-05",
+ "label": "January 2015 data",
+ "retrieved": "2026-10-27",
+ "note": "Unlevered beta corrected for cash = unlevered beta / (1 \u2212 cash / firm value); D/E includes lease debt.",
+ "industries": [
+  {
+   "industry": "Advertising",
+   "firms": 52,
+   "beta": 1.1812692307692307,
+   "deRatio": 0.506219160882558,
+   "taxRate": 0.041255844108818475,
+   "unleveredBeta": 0.7952882679665441,
+   "cashFirmValue": 0.03769717428664829,
+   "unleveredBetaCash": 0.8264428272638602
+  },
+  {
+   "industry": "Aerospace/Defense",
+   "firms": 93,
+   "beta": 1.159851835664336,
+   "deRatio": 0.18955176493588402,
+   "taxRate": 0.14868524506481648,
+   "unleveredBeta": 0.9986943170728299,
+   "cashFirmValue": 0.05605360469844785,
+   "unleveredBetaCash": 1.057998973293169
+  },
+  {
+   "industry": "Air Transport",
+   "firms": 22,
+   "beta": 0.9785618131868132,
+   "deRatio": 0.8150636595408306,
+   "taxRate": 0.18707532442494418,
+   "unleveredBeta": 0.5885783888985684,
+   "cashFirmValue": 0.03630498114655553,
+   "unleveredBetaCash": 0.6107517185248391
+  },
+  {
+   "industry": "Apparel",
+   "firms": 64,
+   "beta": 0.9926627867746286,
+   "deRatio": 0.20727861048866622,
+   "taxRate": 0.11157533165757168,
+   "unleveredBeta": 0.8382904086199054,
+   "cashFirmValue": 0.02521369475357369,
+   "unleveredBetaCash": 0.8599735184092326
+  },
+  {
+   "industry": "Auto & Truck",
+   "firms": 22,
+   "beta": 1.0949983974358972,
+   "deRatio": 1.059458683595338,
+   "taxRate": 0.04452580196923329,
+   "unleveredBeta": 0.5441565981725743,
+   "cashFirmValue": 0.0778264868953455,
+   "unleveredBetaCash": 0.5900804896689976
+  },
+  {
+   "industry": "Auto Parts",
+   "firms": 75,
+   "beta": 1.3481678571428568,
+   "deRatio": 0.2864361890220902,
+   "taxRate": 0.11052868620618322,
+   "unleveredBeta": 1.0744284447700134,
+   "cashFirmValue": 0.06057608839518223,
+   "unleveredBetaCash": 1.1437099178522798
+  },
+  {
+   "industry": "Bank (Money Center)",
+   "firms": 13,
+   "beta": 0.8068164335664335,
+   "deRatio": 2.186606333311679,
+   "taxRate": 0.26426462013873053,
+   "unleveredBeta": 0.3092715724836775,
+   "cashFirmValue": 0.08407821195356233,
+   "unleveredBetaCash": 0.33766155202325776
+  },
+  {
+   "industry": "Banks (Regional)",
+   "firms": 676,
+   "beta": 0.5260889462941701,
+   "deRatio": 0.776914039518752,
+   "taxRate": 0.20659546709235022,
+   "unleveredBeta": 0.32546809499818213,
+   "cashFirmValue": 0.12562410014355338,
+   "unleveredBetaCash": 0.372229032217856
+  },
+  {
+   "industry": "Beverage (Alcoholic)",
+   "firms": 22,
+   "beta": 1.0555260180995474,
+   "deRatio": 0.2187764286241821,
+   "taxRate": 0.0853795310171216,
+   "unleveredBeta": 0.8795336264530366,
+   "cashFirmValue": 0.016615970820821495,
+   "unleveredBetaCash": 0.8943948654394713
+  },
+  {
+   "industry": "Beverage (Soft)",
+   "firms": 46,
+   "beta": 1.1375291060291057,
+   "deRatio": 0.23042746371432818,
+   "taxRate": 0.0555286109770673,
+   "unleveredBeta": 0.9342140884586879,
+   "cashFirmValue": 0.04230887022008407,
+   "unleveredBetaCash": 0.9754857901559314
+  },
+  {
+   "industry": "Broadcasting",
+   "firms": 28,
+   "beta": 1.2961563545150503,
+   "deRatio": 0.7105941910440672,
+   "taxRate": 0.18336237544029496,
+   "unleveredBeta": 0.8201974524553999,
+   "cashFirmValue": 0.015794522340651932,
+   "unleveredBetaCash": 0.8333599752015255
+  },
+  {
+   "industry": "Brokerage & Investment Banking",
+   "firms": 46,
+   "beta": 1.1594610912343468,
+   "deRatio": 3.0353782862674303,
+   "taxRate": 0.13990534017442258,
+   "unleveredBeta": 0.32111696558493014,
+   "cashFirmValue": 0.2194716074333256,
+   "unleveredBetaCash": 0.41140971762599865
+  },
+  {
+   "industry": "Building Materials",
+   "firms": 39,
+   "beta": 1.1158788461538465,
+   "deRatio": 0.3223296361981848,
+   "taxRate": 0.1745357076608612,
+   "unleveredBeta": 0.881371039132365,
+   "cashFirmValue": 0.05001493908427431,
+   "unleveredBetaCash": 0.9277735781263539
+  },
+  {
+   "industry": "Business & Consumer Services",
+   "firms": 177,
+   "beta": 1.193846462031558,
+   "deRatio": 0.3040826265862479,
+   "taxRate": 0.13297234373415506,
+   "unleveredBeta": 0.9447618463288331,
+   "cashFirmValue": 0.05169343529173006,
+   "unleveredBetaCash": 0.9962620543700156
+  },
+  {
+   "industry": "Cable TV",
+   "firms": 18,
+   "beta": 0.9130128205128206,
+   "deRatio": 0.44802461577619396,
+   "taxRate": 0.21177261623957128,
+   "unleveredBeta": 0.6747337778480955,
+   "cashFirmValue": 0.02984162995059087,
+   "unleveredBetaCash": 0.695488281788191
+  },
+  {
+   "industry": "Chemical (Basic)",
+   "firms": 46,
+   "beta": 0.9350560897435896,
+   "deRatio": 0.4030827650081738,
+   "taxRate": 0.10880941090725084,
+   "unleveredBeta": 0.6879339886259106,
+   "cashFirmValue": 0.08611623179600279,
+   "unleveredBetaCash": 0.7527587342730327
+  },
+  {
+   "industry": "Chemical (Diversified)",
+   "firms": 10,
+   "beta": 1.1727644230769234,
+   "deRatio": 0.3319500030468654,
+   "taxRate": 0.2246934586009322,
+   "unleveredBeta": 0.9327174530250748,
+   "cashFirmValue": 0.05519264695096896,
+   "unleveredBetaCash": 0.9872038463873716
+  },
+  {
+   "industry": "Chemical (Specialty)",
+   "firms": 103,
+   "beta": 1.025863888888889,
+   "deRatio": 0.21359597028357738,
+   "taxRate": 0.11163054612253184,
+   "unleveredBeta": 0.8622500925224681,
+   "cashFirmValue": 0.05539011801149284,
+   "unleveredBetaCash": 0.9128107898970285
+  },
+  {
+   "industry": "Coal & Related Energy",
+   "firms": 42,
+   "beta": 1.6422283653846155,
+   "deRatio": 1.1041408248508788,
+   "taxRate": 0.009907232939986773,
+   "unleveredBeta": 0.7845532764550351,
+   "cashFirmValue": 0.057036116245691666,
+   "unleveredBetaCash": 0.8320077682417926
+  },
+  {
+   "industry": "Computer Services",
+   "firms": 119,
+   "beta": 1.159634615384615,
+   "deRatio": 0.2756100271986303,
+   "taxRate": 0.1047817520019862,
+   "unleveredBeta": 0.9301401011807082,
+   "cashFirmValue": 0.05643294195815941,
+   "unleveredBetaCash": 0.9857700025168354
+  },
+  {
+   "industry": "Computers/Peripherals",
+   "firms": 64,
+   "beta": 1.2105978877679695,
+   "deRatio": 0.09466352388147611,
+   "taxRate": 0.07353543038606984,
+   "unleveredBeta": 1.1129863157000026,
+   "cashFirmValue": 0.050307038903425715,
+   "unleveredBetaCash": 1.1719433135682924
+  },
+  {
+   "industry": "Construction Supplies",
+   "firms": 55,
+   "beta": 1.6008167189952909,
+   "deRatio": 0.4538507433388734,
+   "taxRate": 0.16281716529248516,
+   "unleveredBeta": 1.1600490587057768,
+   "cashFirmValue": 0.04994351456576929,
+   "unleveredBetaCash": 1.2210316717911434
+  },
+  {
+   "industry": "Diversified",
+   "firms": 23,
+   "beta": 0.9982634615384619,
+   "deRatio": 0.6088683696165323,
+   "taxRate": 0.13962602999340906,
+   "unleveredBeta": 0.6550910627693977,
+   "cashFirmValue": 0.06318920597368374,
+   "unleveredBetaCash": 0.6992778765431211
+  },
+  {
+   "industry": "Drugs (Biotechnology)",
+   "firms": 400,
+   "beta": 1.1041456043956048,
+   "deRatio": 0.08480758297601161,
+   "taxRate": 0.014821044937276671,
+   "unleveredBeta": 1.0190069181300885,
+   "cashFirmValue": 0.040162730334168374,
+   "unleveredBetaCash": 1.06164550005946
+  },
+  {
+   "industry": "Drugs (Pharmaceutical)",
+   "firms": 151,
+   "beta": 1.027192307692308,
+   "deRatio": 0.13417658397656174,
+   "taxRate": 0.04583472800850447,
+   "unleveredBeta": 0.9106099751832524,
+   "cashFirmValue": 0.04077812864153815,
+   "unleveredBetaCash": 0.9493215306836523
+  },
+  {
+   "industry": "Education",
+   "firms": 42,
+   "beta": 1.127401098901099,
+   "deRatio": 0.39423211889235255,
+   "taxRate": 0.12179649065921713,
+   "unleveredBeta": 0.837459273638822,
+   "cashFirmValue": 0.11549905680811952,
+   "unleveredBetaCash": 0.94681558011312
+  },
+  {
+   "industry": "Electrical Equipment",
+   "firms": 126,
+   "beta": 1.2377211538461543,
+   "deRatio": 0.16862227608980573,
+   "taxRate": 0.059903418821178035,
+   "unleveredBeta": 1.0683629499887524,
+   "cashFirmValue": 0.06523183916726297,
+   "unleveredBetaCash": 1.1429175647542409
+  },
+  {
+   "industry": "Electronics (Consumer & Office)",
+   "firms": 28,
+   "beta": 1.3720961538461538,
+   "deRatio": 0.04432887689945072,
+   "taxRate": 0.045028614866267504,
+   "unleveredBeta": 1.3163704932176412,
+   "cashFirmValue": 0.04513288168257123,
+   "unleveredBetaCash": 1.3785902435694062
+  },
+  {
+   "industry": "Electronics (General)",
+   "firms": 189,
+   "beta": 1.027753551136364,
+   "deRatio": 0.14693507532132674,
+   "taxRate": 0.08638280866258119,
+   "unleveredBeta": 0.906114549525357,
+   "cashFirmValue": 0.10669369261427125,
+   "unleveredBetaCash": 1.0143380182516697
+  },
+  {
+   "industry": "Engineering/Construction",
+   "firms": 56,
+   "beta": 1.3072980769230773,
+   "deRatio": 0.2731117704045189,
+   "taxRate": 0.14183410154155945,
+   "unleveredBeta": 1.0590767447627025,
+   "cashFirmValue": 0.1107334891031661,
+   "unleveredBetaCash": 1.1909553905213561
+  },
+  {
+   "industry": "Entertainment",
+   "firms": 84,
+   "beta": 1.2056987179487175,
+   "deRatio": 0.2752434556037596,
+   "taxRate": 0.04113454145865853,
+   "unleveredBeta": 0.9539348551482686,
+   "cashFirmValue": 0.032625230003636464,
+   "unleveredBetaCash": 0.9861068168563613
+  },
+  {
+   "industry": "Environmental & Waste Services",
+   "firms": 103,
+   "beta": 1.2843931127012518,
+   "deRatio": 0.40576177911543737,
+   "taxRate": 0.06313926682196144,
+   "unleveredBeta": 0.9306236996639952,
+   "cashFirmValue": 0.011688255744207008,
+   "unleveredBetaCash": 0.9416297085134433
+  },
+  {
+   "industry": "Farming/Agriculture",
+   "firms": 37,
+   "beta": 0.8432538461538461,
+   "deRatio": 0.604626694548016,
+   "taxRate": 0.09356266454050698,
+   "unleveredBeta": 0.5447178472796027,
+   "cashFirmValue": 0.05936245868446049,
+   "unleveredBetaCash": 0.5790943092891883
+  },
+  {
+   "industry": "Financial Svcs. (Non-bank & Insurance)",
+   "firms": 288,
+   "beta": 0.6677037651046275,
+   "deRatio": 12.06660559348227,
+   "taxRate": 0.1849112409008851,
+   "unleveredBeta": 0.06162269634938625,
+   "cashFirmValue": 0.025070914918315097,
+   "unleveredBetaCash": 0.06320736276343952
+  },
+  {
+   "industry": "Food Processing",
+   "firms": 96,
+   "beta": 0.9938191838649159,
+   "deRatio": 0.2720836838069624,
+   "taxRate": 0.137022885476214,
+   "unleveredBeta": 0.804840929973639,
+   "cashFirmValue": 0.022839729902230828,
+   "unleveredBetaCash": 0.8236529406717601
+  },
+  {
+   "industry": "Food Wholesalers",
+   "firms": 14,
+   "beta": 1.4129631410256411,
+   "deRatio": 0.17096617928726027,
+   "taxRate": 0.13473513909346366,
+   "unleveredBeta": 1.2308780818468674,
+   "cashFirmValue": 0.021022623592768252,
+   "unleveredBetaCash": 1.257310037504739
+  },
+  {
+   "industry": "Furn/Home Furnishings",
+   "firms": 27,
+   "beta": 1.0898003846153845,
+   "deRatio": 0.26607698706520866,
+   "taxRate": 0.14483551972364445,
+   "unleveredBeta": 0.8877924548844269,
+   "cashFirmValue": 0.03653082164911855,
+   "unleveredBetaCash": 0.921453923833883
+  },
+  {
+   "industry": "Green & Renewable Energy",
+   "firms": 26,
+   "beta": 1.3196918016194332,
+   "deRatio": 1.0996156502960428,
+   "taxRate": 0.01941240236042901,
+   "unleveredBeta": 0.6349955197817787,
+   "cashFirmValue": 0.06102026192159973,
+   "unleveredBetaCash": 0.6762611524304901
+  },
+  {
+   "industry": "Healthcare Products",
+   "firms": 261,
+   "beta": 0.9892731851481844,
+   "deRatio": 0.15666019668457493,
+   "taxRate": 0.06728005771986534,
+   "unleveredBeta": 0.8631496769989229,
+   "cashFirmValue": 0.04535257573398713,
+   "unleveredBetaCash": 0.9041554557826009
+  },
+  {
+   "industry": "Healthcare Support Services",
+   "firms": 138,
+   "beta": 1.0537905888359425,
+   "deRatio": 0.2665633908357075,
+   "taxRate": 0.13270921905607624,
+   "unleveredBeta": 0.855913648693297,
+   "cashFirmValue": 0.05717006199713091,
+   "unleveredBetaCash": 0.9078133968744344
+  },
+  {
+   "industry": "Heathcare Information and Technology",
+   "firms": 127,
+   "beta": 0.949820655906593,
+   "deRatio": 0.19750709883292877,
+   "taxRate": 0.06347804831377175,
+   "unleveredBeta": 0.8015568912162494,
+   "cashFirmValue": 0.04156206143823807,
+   "unleveredBetaCash": 0.836315904208749
+  },
+  {
+   "industry": "Homebuilding",
+   "firms": 35,
+   "beta": 1.2865120192307697,
+   "deRatio": 0.6076062271743293,
+   "taxRate": 0.1810888029532504,
+   "unleveredBeta": 0.8590631874242582,
+   "cashFirmValue": 0.06661905346635161,
+   "unleveredBetaCash": 0.920377891379304
+  },
+  {
+   "industry": "Hospitals/Healthcare Facilities",
+   "firms": 56,
+   "beta": 0.9727585924713584,
+   "deRatio": 0.755797562222649,
+   "taxRate": 0.10925919110955322,
+   "unleveredBeta": 0.581369304884044,
+   "cashFirmValue": 0.012764168245084086,
+   "unleveredBetaCash": 0.5888859441523701
+  },
+  {
+   "industry": "Hotel/Gaming",
+   "firms": 80,
+   "beta": 1.1808337912087912,
+   "deRatio": 0.5463695069134409,
+   "taxRate": 0.11414772461383904,
+   "unleveredBeta": 0.7957086697774931,
+   "cashFirmValue": 0.03952120527284558,
+   "unleveredBetaCash": 0.8284500127913099
+  },
+  {
+   "industry": "Household Products",
+   "firms": 135,
+   "beta": 1.0278767834987592,
+   "deRatio": 0.1889217916189476,
+   "taxRate": 0.10460713131819747,
+   "unleveredBeta": 0.8791589387998275,
+   "cashFirmValue": 0.03397889788171091,
+   "unleveredBetaCash": 0.9100825405076656
+  },
+  {
+   "industry": "Information Services",
+   "firms": 67,
+   "beta": 1.1149769230769233,
+   "deRatio": 0.13311646744232905,
+   "taxRate": 0.1793171053163513,
+   "unleveredBeta": 1.0051661336974695,
+   "cashFirmValue": 0.03770530612073851,
+   "unleveredBetaCash": 1.044551258664206
+  },
+  {
+   "industry": "Insurance (General)",
+   "firms": 24,
+   "beta": 1.029314381270903,
+   "deRatio": 0.4303774041523735,
+   "taxRate": 0.19210714940764026,
+   "unleveredBeta": 0.7637569759534389,
+   "cashFirmValue": 0.049901583300204895,
+   "unleveredBetaCash": 0.8038714332420207
+  },
+  {
+   "industry": "Insurance (Life)",
+   "firms": 25,
+   "beta": 1.0417664262820514,
+   "deRatio": 0.7123134489160334,
+   "taxRate": 0.24302918072078902,
+   "unleveredBeta": 0.6768230842308649,
+   "cashFirmValue": 0.10211934331774802,
+   "unleveredBetaCash": 0.7538007186075105
+  },
+  {
+   "industry": "Insurance (Prop/Cas.)",
+   "firms": 52,
+   "beta": 0.8291147959183675,
+   "deRatio": 0.32902626163768883,
+   "taxRate": 0.22184993622078772,
+   "unleveredBeta": 0.6601065288648991,
+   "cashFirmValue": 0.04736075255413218,
+   "unleveredBetaCash": 0.6929239275357575
+  },
+  {
+   "industry": "Investments & Asset Management",
+   "firms": 148,
+   "beta": 1.0982291799109984,
+   "deRatio": 0.740700209846358,
+   "taxRate": 0.06837154563747468,
+   "unleveredBeta": 0.6498176839083222,
+   "cashFirmValue": 0.10822043896000225,
+   "unleveredBetaCash": 0.7286752380268746
+  },
+  {
+   "industry": "Machinery",
+   "firms": 137,
+   "beta": 1.2266199141767324,
+   "deRatio": 0.2043375357181413,
+   "taxRate": 0.15641949032630537,
+   "unleveredBeta": 1.0462691068388499,
+   "cashFirmValue": 0.059417494929898285,
+   "unleveredBetaCash": 1.112362925313895
+  },
+  {
+   "industry": "Metals & Mining",
+   "firms": 124,
+   "beta": 1.280921716255443,
+   "deRatio": 0.5068833246131729,
+   "taxRate": 0.01795498530764133,
+   "unleveredBeta": 0.8552122467236581,
+   "cashFirmValue": 0.05517852815789329,
+   "unleveredBetaCash": 0.9051575056357064
+  },
+  {
+   "industry": "Office Equipment & Services",
+   "firms": 25,
+   "beta": 1.3425819230769234,
+   "deRatio": 0.5188140998497297,
+   "taxRate": 0.1865017062987656,
+   "unleveredBeta": 0.9441143301278729,
+   "cashFirmValue": 0.055072626307137926,
+   "unleveredBetaCash": 0.9991395703123599
+  },
+  {
+   "industry": "Oil/Gas (Integrated)",
+   "firms": 8,
+   "beta": 0.8078021978021978,
+   "deRatio": 0.11058582438792146,
+   "taxRate": 0.14556941820957092,
+   "unleveredBeta": 0.7380640665123981,
+   "cashFirmValue": 0.034309067212648384,
+   "unleveredBetaCash": 0.7642860064783504
+  },
+  {
+   "industry": "Oil/Gas (Production and Exploration)",
+   "firms": 392,
+   "beta": 1.2667452628017148,
+   "deRatio": 0.48179888915651925,
+   "taxRate": 0.07041991897743836,
+   "unleveredBeta": 0.8749022313805419,
+   "cashFirmValue": 0.04297286475953091,
+   "unleveredBetaCash": 0.9141874866073761
+  },
+  {
+   "industry": "Oil/Gas Distribution",
+   "firms": 85,
+   "beta": 0.9642299679487178,
+   "deRatio": 0.4775413875367472,
+   "taxRate": 0.04677958090918901,
+   "unleveredBeta": 0.6626089260409275,
+   "cashFirmValue": 0.009551022632075436,
+   "unleveredBetaCash": 0.6689985462974398
+  },
+  {
+   "industry": "Oilfield Svcs/Equip.",
+   "firms": 161,
+   "beta": 1.5432765915119369,
+   "deRatio": 0.2762727271759657,
+   "taxRate": 0.10990257585466964,
+   "unleveredBeta": 1.238674570346626,
+   "cashFirmValue": 0.06073980857991139,
+   "unleveredBetaCash": 1.3187768220793494
+  },
+  {
+   "industry": "Packaging & Container",
+   "firms": 26,
+   "beta": 0.9472360139860142,
+   "deRatio": 0.4859721547635332,
+   "taxRate": 0.1818230768327245,
+   "unleveredBeta": 0.6777535929929982,
+   "cashFirmValue": 0.0249599249692554,
+   "unleveredBetaCash": 0.6951033196985544
+  },
+  {
+   "industry": "Paper/Forest Products",
+   "firms": 22,
+   "beta": 0.8354536713286713,
+   "deRatio": 0.5101837683524386,
+   "taxRate": 0.11544864978421247,
+   "unleveredBeta": 0.5756652869714951,
+   "cashFirmValue": 0.03249038544937936,
+   "unleveredBetaCash": 0.5949969677964125
+  },
+  {
+   "industry": "Power",
+   "firms": 82,
+   "beta": 0.8293844854469854,
+   "deRatio": 0.7573932243803351,
+   "taxRate": 0.2077435895962952,
+   "unleveredBeta": 0.5183492225230732,
+   "cashFirmValue": 0.01925467172377672,
+   "unleveredBetaCash": 0.528525813560727
+  },
+  {
+   "industry": "Precious Metals",
+   "firms": 147,
+   "beta": 1.2931659047919288,
+   "deRatio": 0.40798149478441353,
+   "taxRate": 0.01327171259928293,
+   "unleveredBeta": 0.9219994580793366,
+   "cashFirmValue": 0.1187256630676707,
+   "unleveredBetaCash": 1.0462116272315036
+  },
+  {
+   "industry": "Publshing & Newspapers",
+   "firms": 43,
+   "beta": 1.1471314102564103,
+   "deRatio": 0.4739360092276674,
+   "taxRate": 0.1493197402924443,
+   "unleveredBeta": 0.8175296216809336,
+   "cashFirmValue": 0.07410847867492068,
+   "unleveredBetaCash": 0.8829647997110236
+  },
+  {
+   "industry": "R.E.I.T.",
+   "firms": 213,
+   "beta": 0.7860043749999995,
+   "deRatio": 0.885167351223471,
+   "taxRate": 0.012426256407802854,
+   "unleveredBeta": 0.4193884221824542,
+   "cashFirmValue": 0.01689147497506612,
+   "unleveredBetaCash": 0.42659422790766416
+  },
+  {
+   "industry": "Real Estate (Development)",
+   "firms": 18,
+   "beta": 1.021596153846154,
+   "deRatio": 0.4542164463063107,
+   "taxRate": 0.07205496359564956,
+   "unleveredBeta": 0.7186808668182535,
+   "cashFirmValue": 0.12234800552966078,
+   "unleveredBetaCash": 0.8188676962467061
+  },
+  {
+   "industry": "Real Estate (General/Diversified)",
+   "firms": 11,
+   "beta": 1.8190336538461538,
+   "deRatio": 0.2756444497581626,
+   "taxRate": 0.09390706789808236,
+   "unleveredBeta": 1.4555069769426476,
+   "cashFirmValue": 0.013212568987180949,
+   "unleveredBetaCash": 1.4749954561629794
+  },
+  {
+   "industry": "Real Estate (Operations & Services)",
+   "firms": 52,
+   "beta": 1.3023136446886443,
+   "deRatio": 0.5733911069094205,
+   "taxRate": 0.08629086418069479,
+   "unleveredBeta": 0.8545854699276205,
+   "cashFirmValue": 0.0450375428274308,
+   "unleveredBetaCash": 0.8948890749672583
+  },
+  {
+   "industry": "Recreation",
+   "firms": 68,
+   "beta": 1.2118179595827903,
+   "deRatio": 0.3163655088568326,
+   "taxRate": 0.11253003893756366,
+   "unleveredBeta": 0.9461673824705312,
+   "cashFirmValue": 0.04091727758971951,
+   "unleveredBetaCash": 0.986533653836145
+  },
+  {
+   "industry": "Reinsurance",
+   "firms": 4,
+   "beta": 1.346170673076923,
+   "deRatio": 0.37585014661254096,
+   "taxRate": 0.15533149911642868,
+   "unleveredBeta": 1.0217856344065332,
+   "cashFirmValue": 0.09156704077570103,
+   "unleveredBetaCash": 1.1247782503169248
+  },
+  {
+   "industry": "Restaurant/Dining",
+   "firms": 79,
+   "beta": 0.8926993778280543,
+   "deRatio": 0.27872160769055143,
+   "taxRate": 0.15137876015443102,
+   "unleveredBeta": 0.7219396575019278,
+   "cashFirmValue": 0.023461488703415738,
+   "unleveredBetaCash": 0.7392843693828145
+  },
+  {
+   "industry": "Retail (Automotive)",
+   "firms": 30,
+   "beta": 1.1753975591715977,
+   "deRatio": 0.5019292245709006,
+   "taxRate": 0.1876472068000523,
+   "unleveredBeta": 0.834951444888097,
+   "cashFirmValue": 0.013401494965141193,
+   "unleveredBetaCash": 0.8462930367592603
+  },
+  {
+   "industry": "Retail (Building Supply)",
+   "firms": 5,
+   "beta": 1.4423096153846156,
+   "deRatio": 0.19461137109809562,
+   "taxRate": 0.30637258289492636,
+   "unleveredBeta": 1.2707710491706892,
+   "cashFirmValue": 0.015236657129520766,
+   "unleveredBetaCash": 1.2904329333243947
+  },
+  {
+   "industry": "Retail (Distributors)",
+   "firms": 90,
+   "beta": 1.1151793589743593,
+   "deRatio": 0.47997270258934305,
+   "taxRate": 0.16838920057571785,
+   "unleveredBeta": 0.7970403274001115,
+   "cashFirmValue": 0.017794131635986216,
+   "unleveredBetaCash": 0.8114799076976413
+  },
+  {
+   "industry": "Retail (General)",
+   "firms": 23,
+   "beta": 1.0321220735785954,
+   "deRatio": 0.3137444337728507,
+   "taxRate": 0.2135663136806571,
+   "unleveredBeta": 0.8278572459427566,
+   "cashFirmValue": 0.026754677875126243,
+   "unleveredBetaCash": 0.8506151811090206
+  },
+  {
+   "industry": "Retail (Grocery and Food)",
+   "firms": 21,
+   "beta": 1.0482535425101216,
+   "deRatio": 0.5613720740493486,
+   "taxRate": 0.2293760893627291,
+   "unleveredBeta": 0.7317106020983996,
+   "cashFirmValue": 0.020835147833132332,
+   "unleveredBetaCash": 0.7472802975710802
+  },
+  {
+   "industry": "Retail (Online)",
+   "firms": 46,
+   "beta": 1.3952292899408283,
+   "deRatio": 0.07520382077078624,
+   "taxRate": 0.0937926888692444,
+   "unleveredBeta": 1.306210701216827,
+   "cashFirmValue": 0.06181281830667066,
+   "unleveredBetaCash": 1.3922708886932922
+  },
+  {
+   "industry": "Retail (Special Lines)",
+   "firms": 128,
+   "beta": 1.0743988697705804,
+   "deRatio": 0.41451369653223075,
+   "taxRate": 0.20438720665738258,
+   "unleveredBeta": 0.8079448113775798,
+   "cashFirmValue": 0.04495467915897427,
+   "unleveredBetaCash": 0.845975362369288
+  },
+  {
+   "industry": "Rubber& Tires",
+   "firms": 4,
+   "beta": 1.0210216346153846,
+   "deRatio": 0.8774148912795556,
+   "taxRate": 0.13582045275623947,
+   "unleveredBeta": 0.5807053131352647,
+   "cashFirmValue": 0.11237977340681611,
+   "unleveredBetaCash": 0.6542272198596653
+  },
+  {
+   "industry": "Semiconductor",
+   "firms": 100,
+   "beta": 1.2144667386185244,
+   "deRatio": 0.10754655346179082,
+   "taxRate": 0.10109642764560324,
+   "unleveredBeta": 1.107409092900187,
+   "cashFirmValue": 0.05216760889745079,
+   "unleveredBetaCash": 1.1683596206413804
+  },
+  {
+   "industry": "Semiconductor Equip",
+   "firms": 47,
+   "beta": 1.2330848662207357,
+   "deRatio": 0.17626707571966177,
+   "taxRate": 0.06881088514378911,
+   "unleveredBeta": 1.059225697517151,
+   "cashFirmValue": 0.09764761050295608,
+   "unleveredBetaCash": 1.173849274237026
+  },
+  {
+   "industry": "Shipbuilding & Marine",
+   "firms": 14,
+   "beta": 1.361826923076923,
+   "deRatio": 0.5361808383336353,
+   "taxRate": 0.06748341332771143,
+   "unleveredBeta": 0.9078861132744599,
+   "cashFirmValue": 0.034850559109749164,
+   "unleveredBetaCash": 0.9406689521956606
+  },
+  {
+   "industry": "Shoe",
+   "firms": 13,
+   "beta": 0.8425281065088759,
+   "deRatio": 0.07344863455345983,
+   "taxRate": 0.20152920986224038,
+   "unleveredBeta": 0.7958539847492277,
+   "cashFirmValue": 0.035266346243206945,
+   "unleveredBetaCash": 0.8249468458471135
+  },
+  {
+   "industry": "Software (Entertainment)",
+   "firms": 20,
+   "beta": 1.1150827991452992,
+   "deRatio": 0.17302892176156282,
+   "taxRate": 0.014614638674094054,
+   "unleveredBeta": 0.952654968340582,
+   "cashFirmValue": 0.1582882414768996,
+   "unleveredBetaCash": 1.1318066531613469
+  },
+  {
+   "industry": "Software (Internet)",
+   "firms": 327,
+   "beta": 1.2861935664335664,
+   "deRatio": 0.05587925723877346,
+   "taxRate": 0.05074921065217572,
+   "unleveredBeta": 1.2214060037424865,
+   "cashFirmValue": 0.05581387475618022,
+   "unleveredBetaCash": 1.293607235996059
+  },
+  {
+   "industry": "Software (System & Application)",
+   "firms": 259,
+   "beta": 1.1039471369437734,
+   "deRatio": 0.09698542701308328,
+   "taxRate": 0.06864316062015857,
+   "unleveredBeta": 1.0124908244727528,
+   "cashFirmValue": 0.045822275646267084,
+   "unleveredBetaCash": 1.061113457829374
+  },
+  {
+   "industry": "Steel",
+   "firms": 40,
+   "beta": 1.3129802350427353,
+   "deRatio": 0.6403429896597442,
+   "taxRate": 0.13988257638246324,
+   "unleveredBeta": 0.8466633333517538,
+   "cashFirmValue": 0.0631209453123858,
+   "unleveredBetaCash": 0.9037061177913287
+  },
+  {
+   "industry": "Telecom (Wireless)",
+   "firms": 21,
+   "beta": 1.1500682692307695,
+   "deRatio": 1.5438326465020935,
+   "taxRate": 0.05762116522691939,
+   "unleveredBeta": 0.4684833934995568,
+   "cashFirmValue": 0.07902870721276302,
+   "unleveredBetaCash": 0.5086840351795698
+  },
+  {
+   "industry": "Telecom. Equipment",
+   "firms": 126,
+   "beta": 1.2426464431586115,
+   "deRatio": 0.11717707358693351,
+   "taxRate": 0.08699116440549418,
+   "unleveredBeta": 1.122551704432495,
+   "cashFirmValue": 0.06218503176992694,
+   "unleveredBetaCash": 1.1969863378818462
+  },
+  {
+   "industry": "Telecom. Services",
+   "firms": 77,
+   "beta": 1.0684531957013572,
+   "deRatio": 0.654307658270031,
+   "taxRate": 0.11834044811727591,
+   "unleveredBeta": 0.6775756567638728,
+   "cashFirmValue": 0.019578864961756884,
+   "unleveredBetaCash": 0.6911067423464333
+  },
+  {
+   "industry": "Tobacco",
+   "firms": 20,
+   "beta": 1.0856171875000002,
+   "deRatio": 0.197453729579038,
+   "taxRate": 0.1238790397798035,
+   "unleveredBeta": 0.9255100946892855,
+   "cashFirmValue": 0.020624023338273744,
+   "unleveredBetaCash": 0.9449997924637211
+  },
+  {
+   "industry": "Transportation",
+   "firms": 21,
+   "beta": 0.8570889423076924,
+   "deRatio": 0.2103080820948808,
+   "taxRate": 0.20078919928811217,
+   "unleveredBeta": 0.7337584602610996,
+   "cashFirmValue": 0.04110401259483212,
+   "unleveredBetaCash": 0.7652117329708465
+  },
+  {
+   "industry": "Transportation (Railroads)",
+   "firms": 10,
+   "beta": 1.0476009615384616,
+   "deRatio": 0.20212203403458995,
+   "taxRate": 0.2130409265341225,
+   "unleveredBeta": 0.9038353174015075,
+   "cashFirmValue": 0.017571458481570316,
+   "unleveredBetaCash": 0.9200010781492062
+  },
+  {
+   "industry": "Trucking",
+   "firms": 30,
+   "beta": 1.3243472633136095,
+   "deRatio": 0.6666193045572891,
+   "taxRate": 0.2737691550254692,
+   "unleveredBeta": 0.8923454361845172,
+   "cashFirmValue": 0.02720792659027336,
+   "unleveredBetaCash": 0.9173033586270533
+  },
+  {
+   "industry": "Unclassified",
+   "firms": 8,
+   "beta": 0.10425576923076921,
+   "deRatio": 0.26255614220054974,
+   "taxRate": 0.039346895074946465,
+   "unleveredBeta": 0.08325639414453695,
+   "cashFirmValue": 0.3891938102197056,
+   "unleveredBetaCash": 0.1363057472853772
+  },
+  {
+   "industry": "Utility (General)",
+   "firms": 21,
+   "beta": 0.5924065934065934,
+   "deRatio": 0.6129654630144584,
+   "taxRate": 0.3058735111756289,
+   "unleveredBeta": 0.41558523212391585,
+   "cashFirmValue": 0.008353732426373904,
+   "unleveredBetaCash": 0.4190861658167439
+  },
+  {
+   "industry": "Utility (Water)",
+   "firms": 19,
+   "beta": 1.0855146761133603,
+   "deRatio": 0.5016742141875185,
+   "taxRate": 0.15097698238816376,
+   "unleveredBeta": 0.7612662798515638,
+   "cashFirmValue": 0.006603263668661607,
+   "unleveredBetaCash": 0.7663265360252305
+  },
+  {
+   "industry": "Total Market",
+   "firms": 7887,
+   "beta": 1.0641183433023695,
+   "deRatio": 0.6613747013840661,
+   "taxRate": 0.10761035558840518,
+   "unleveredBeta": 0.6691709913144523,
+   "cashFirmValue": 0.04952161768261973,
+   "unleveredBetaCash": 0.7040359925734799
+  }
+ ]
+}

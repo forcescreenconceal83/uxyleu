@@ -1,0 +1,521 @@
+{
+ "name": "lin-fy2021",
+ "set": "test",
+ "attempts": 1,
+ "completed": true,
+ "failedStage": null,
+ "error": null,
+ "startedAt": "2026-11-22T17:01:03.099Z",
+ "seconds": 174,
+ "stepSeconds": {
+  "1": 0,
+  "2": 69.5,
+  "3": 72.2,
+  "6": 20.5,
+  "4-5-7": 11.7
+ },
+ "meter": {
+  "models": {
+   "scaleway/qwen3.6-35b-a3b": {
+    "calls": 10,
+    "rateLimited": 0,
+    "failed": 0,
+    "inputTokens": 114797,
+    "outputTokens": 31109
+   }
+  },
+  "sec": 69,
+  "fred": 0
+ },
+ "promptVersions": {
+  "extract": "extract.v5",
+  "classify": "classify.v2",
+  "mapline": "mapline.v2"
+ },
+ "chunks": [
+  {
+   "id": "k60-c78c3bd2",
+   "status": "done",
+   "producedBy": "scaleway/qwen3.6-35b-a3b"
+  },
+  {
+   "id": "k60-45d50d60",
+   "status": "done",
+   "producedBy": "scaleway/qwen3.6-35b-a3b"
+  }
+ ],
+ "chunkRetries": [],
+ "classifyErrors": [],
+ "maplineErrors": [],
+ "lineProposalsAi": 1,
+ "items": [
+  {
+   "id": "0001628280-22-004180:564:gain_loss_sale:52",
+   "label": "Gain on deconsolidation of a joint venture in the APAC segment",
+   "category": "gain_loss_sale",
+   "amountM": 52,
+   "located": true,
+   "verbatim": true,
+   "amountMatch": true,
+   "flags": [],
+   "model": "scaleway/qwen3.6-35b-a3b",
+   "status": "ai",
+   "reasons": [],
+   "disagreement": false,
+   "ruleId": null,
+   "ruleOverrode": false,
+   "recurrence": false,
+   "aiTreatment": "remove from operating income",
+   "treatment": "remove from operating income",
+   "confidence": 0.95,
+   "classifyModel": "scaleway/qwen3.6-35b-a3b"
+  },
+  {
+   "id": "0001628280-22-004180:567:restructuring:273",
+   "label": "Cost reduction programs and other charges",
+   "category": "restructuring",
+   "amountM": 273,
+   "located": true,
+   "verbatim": true,
+   "amountMatch": true,
+   "flags": [],
+   "model": "scaleway/qwen3.6-35b-a3b",
+   "status": "to_decide",
+   "reasons": [
+    "several_years"
+   ],
+   "disagreement": false,
+   "ruleId": null,
+   "ruleOverrode": false,
+   "recurrence": true,
+   "aiTreatment": "add back to operating income",
+   "treatment": "add back to operating income",
+   "confidence": 0.9,
+   "classifyModel": "scaleway/qwen3.6-35b-a3b"
+  },
+  {
+   "id": "0001628280-22-004180:581:impairment:35",
+   "label": "Impairment charge related to a joint venture in the APAC segment",
+   "category": "impairment",
+   "amountM": 35,
+   "located": true,
+   "verbatim": true,
+   "amountMatch": true,
+   "flags": [
+    "effect_conflict"
+   ],
+   "model": "scaleway/qwen3.6-35b-a3b",
+   "status": "to_decide",
+   "reasons": [
+    "disagreement",
+    "extraction_check"
+   ],
+   "disagreement": true,
+   "ruleId": null,
+   "ruleOverrode": false,
+   "recurrence": false,
+   "aiTreatment": "reclassify (e.g. tax, not operating)",
+   "treatment": "reclassify (e.g. tax, not operating)",
+   "confidence": 0.9,
+   "classifyModel": "scaleway/qwen3.6-35b-a3b"
+  },
+  {
+   "id": "0001628280-22-004180:600:operating_leases:931",
+   "label": "Total future undiscounted lease payments",
+   "category": "operating_leases",
+   "amountM": 931,
+   "located": true,
+   "verbatim": true,
+   "amountMatch": true,
+   "flags": [],
+   "model": "scaleway/qwen3.6-35b-a3b",
+   "status": "ai",
+   "reasons": [],
+   "disagreement": false,
+   "ruleId": "lease-asc842",
+   "ruleOverrode": false,
+   "recurrence": false,
+   "aiTreatment": "already on balance sheet – no adjustment",
+   "treatment": "already on balance sheet – no adjustment",
+   "confidence": 1,
+   "classifyModel": "scaleway/qwen3.6-35b-a3b"
+  },
+  {
+   "id": "0001628280-22-004180:616:tax_item:83",
+   "label": "Deferred income tax charge related to a tax rate increase in the United Kingdom",
+   "category": "tax_item",
+   "amountM": 83,
+   "located": true,
+   "verbatim": true,
+   "amountMatch": true,
+   "flags": [
+    "effect_conflict"
+   ],
+   "model": "scaleway/qwen3.6-35b-a3b",
+   "status": "to_decide",
+   "reasons": [
+    "extraction_check"
+   ],
+   "disagreement": false,
+   "ruleId": "tax-item",
+   "ruleOverrode": false,
+   "recurrence": false,
+   "aiTreatment": "reclassify (e.g. tax, not operating)",
+   "treatment": "reclassify (e.g. tax, not operating)",
+   "confidence": 1,
+   "classifyModel": "scaleway/qwen3.6-35b-a3b"
+  },
+  {
+   "id": "0001628280-22-004180:289:other:4",
+   "label": "Pension settlement charges",
+   "category": "other",
+   "amountM": 4,
+   "located": true,
+   "verbatim": true,
+   "amountMatch": true,
+   "flags": [],
+   "model": "scaleway/qwen3.6-35b-a3b",
+   "status": "to_decide",
+   "reasons": [
+    "disagreement",
+    "ambiguous_category"
+   ],
+   "disagreement": true,
+   "ruleId": "tax-item",
+   "ruleOverrode": false,
+   "recurrence": false,
+   "aiTreatment": "reclassify (e.g. tax, not operating)",
+   "treatment": "reclassify (e.g. tax, not operating)",
+   "confidence": 1,
+   "classifyModel": "scaleway/qwen3.6-35b-a3b"
+  },
+  {
+   "id": "0001628280-22-004180:884:other:1919",
+   "label": "Purchase accounting impacts - Linde AG",
+   "category": "other",
+   "amountM": 1919,
+   "located": true,
+   "verbatim": true,
+   "amountMatch": true,
+   "flags": [],
+   "model": "scaleway/qwen3.6-35b-a3b",
+   "status": "to_decide",
+   "reasons": [
+    "ambiguous_category"
+   ],
+   "disagreement": false,
+   "ruleId": null,
+   "ruleOverrode": false,
+   "recurrence": false,
+   "aiTreatment": "add back to operating income",
+   "treatment": "add back to operating income",
+   "confidence": 0.9,
+   "classifyModel": "scaleway/qwen3.6-35b-a3b"
+  }
+ ],
+ "leaseRegime": "asc842",
+ "scenarios": [
+  {
+   "scenario": "reported",
+   "itemsApplied": 0,
+   "itemsNotApplied": [],
+   "nopatM": 3769.50254964699,
+   "noaM": 58449.86,
+   "netDebtM": 13008.86,
+   "equityM": 45428,
+   "roic": 0.06449121605504256,
+   "roicNm": null,
+   "reportedRoic": 0.06734693325297404,
+   "wacc": null,
+   "economicEarningsM": null,
+   "tieOutDifferenceM": 13,
+   "tieOutOk": false,
+   "nopatCheckM": 0,
+   "blocking": [
+    "Net income: 2 tags with different values",
+    "NOA and net debt + equity differ by 13.0 M$"
+   ],
+   "checks": {
+    "pass": 15,
+    "warn": 1,
+    "fail": 4,
+    "total": 20,
+    "failed": [
+     {
+      "id": "bs.tieout",
+      "title": "NOA = net debt + equity",
+      "status": "fail",
+      "explanation": "Net operating assets (58,449.9 M$) and total capital (58,436.9 M$) differ by 13.0 M$, more than 0.5 M$. The difference is shown, never plugged."
+     },
+     {
+      "id": "is.chain",
+      "title": "Operating income → pre-tax → net income",
+      "status": "fail",
+      "explanation": "pre-tax 5,099.0 − tax 1,262.0 does not give net income 3,826.0 (−11.0 M$)."
+     },
+     {
+      "id": "src.proposals",
+      "title": "Every AI line proposal confirmed",
+      "status": "fail",
+      "explanation": "1 line proposal (1 by the AI) is still to confirm: face_DeferredCreditsAndOtherLiabilities → operating."
+     },
+     {
+      "id": "yoy.jumps",
+      "title": "Large moves (over 50%)",
+      "status": "warn",
+      "explanation": "5 lines moved more than 50% from 2020 to 2021: Operating income 3,322.0 → 4,984.0 M$ (+50.0%); Net income 2,501.0 → 3,826.0 M$ (+53.0%); Short-term borrowings 3,251.0 → 1,163.0 M$ (−64.2%); Deferred revenue (current) 1,769.0 → 2,940.0 M$ (+66.2%) and 1 more. Not an error by itself: check it is a real change, not a different tag or scale."
+     },
+     {
+      "id": "return.wacc",
+      "title": "Every cost-of-capital input is set",
+      "status": "fail",
+      "explanation": "Open in step 5: Needs choice: industry. WACC and economic earnings are not computed."
+     }
+    ]
+   },
+   "roicOpen": [
+    "Needs choice: industry"
+   ],
+   "pendingLineProposals": 1,
+   "assumptions": {
+    "taxRate": 0.24749950970778584,
+    "leaseRate": 0.0291,
+    "operatingCashShare": 0.02
+   }
+  },
+  {
+   "scenario": "aiOnly",
+   "itemsApplied": 6,
+   "itemsNotApplied": [
+    {
+     "label": "Purchase accounting impacts - Linde AG",
+     "reason": "location unclear"
+    }
+   ],
+   "nopatM": 4051.9801556775838,
+   "noaM": 58449.86,
+   "netDebtM": 13008.86,
+   "equityM": 45428,
+   "roic": 0.06932403526163422,
+   "roicNm": null,
+   "reportedRoic": 0.06734693325297404,
+   "wacc": null,
+   "economicEarningsM": null,
+   "tieOutDifferenceM": 13,
+   "tieOutOk": false,
+   "nopatCheckM": 0,
+   "blocking": [
+    "Net income: 2 tags with different values",
+    "To decide: is “Purchase accounting impacts - Linde AG” reported inside or below operating income?",
+    "NOA and net debt + equity differ by 13.0 M$"
+   ],
+   "checks": {
+    "pass": 14,
+    "warn": 2,
+    "fail": 4,
+    "total": 20,
+    "failed": [
+     {
+      "id": "bs.tieout",
+      "title": "NOA = net debt + equity",
+      "status": "fail",
+      "explanation": "Net operating assets (58,449.9 M$) and total capital (58,436.9 M$) differ by 13.0 M$, more than 0.5 M$. The difference is shown, never plugged."
+     },
+     {
+      "id": "is.chain",
+      "title": "Operating income → pre-tax → net income",
+      "status": "fail",
+      "explanation": "pre-tax 5,099.0 − tax 1,262.0 does not give net income 3,826.0 (−11.0 M$)."
+     },
+     {
+      "id": "signs.items",
+      "title": "Adjustments go the right way",
+      "status": "warn",
+      "explanation": "Impairment charge related to a joint venture in the APAC segment: the AI's direction on NOPAT differed from its adjustment (code's direction used); Deferred income tax charge related to a tax rate increase in the United Kingdom: the AI's direction on NOPAT differed from its adjustment (code's direction used)."
+     },
+     {
+      "id": "src.proposals",
+      "title": "Every AI line proposal confirmed",
+      "status": "fail",
+      "explanation": "1 line proposal (1 by the AI) is still to confirm: face_DeferredCreditsAndOtherLiabilities → operating."
+     },
+     {
+      "id": "yoy.jumps",
+      "title": "Large moves (over 50%)",
+      "status": "warn",
+      "explanation": "5 lines moved more than 50% from 2020 to 2021: Operating income 3,322.0 → 4,984.0 M$ (+50.0%); Net income 2,501.0 → 3,826.0 M$ (+53.0%); Short-term borrowings 3,251.0 → 1,163.0 M$ (−64.2%); Deferred revenue (current) 1,769.0 → 2,940.0 M$ (+66.2%) and 1 more. Not an error by itself: check it is a real change, not a different tag or scale."
+     },
+     {
+      "id": "return.wacc",
+      "title": "Every cost-of-capital input is set",
+      "status": "fail",
+      "explanation": "Open in step 5: Needs choice: industry. WACC and economic earnings are not computed."
+     }
+    ]
+   },
+   "roicOpen": [
+    "Needs choice: industry"
+   ],
+   "pendingLineProposals": 1,
+   "assumptions": {
+    "taxRate": 0.2304373406550304,
+    "leaseRate": 0.0291,
+    "operatingCashShare": 0.02
+   }
+  },
+  {
+   "scenario": "rulesAll",
+   "itemsApplied": 6,
+   "itemsNotApplied": [
+    {
+     "label": "Purchase accounting impacts - Linde AG",
+     "reason": "location unclear"
+    }
+   ],
+   "nopatM": 4051.9801556775838,
+   "noaM": 58449.86,
+   "netDebtM": 13008.86,
+   "equityM": 45428,
+   "roic": 0.06932403526163422,
+   "roicNm": null,
+   "reportedRoic": 0.06734693325297404,
+   "wacc": null,
+   "economicEarningsM": null,
+   "tieOutDifferenceM": 13,
+   "tieOutOk": false,
+   "nopatCheckM": 0,
+   "blocking": [
+    "Net income: 2 tags with different values",
+    "To decide: is “Purchase accounting impacts - Linde AG” reported inside or below operating income?",
+    "NOA and net debt + equity differ by 13.0 M$"
+   ],
+   "checks": {
+    "pass": 14,
+    "warn": 2,
+    "fail": 4,
+    "total": 20,
+    "failed": [
+     {
+      "id": "bs.tieout",
+      "title": "NOA = net debt + equity",
+      "status": "fail",
+      "explanation": "Net operating assets (58,449.9 M$) and total capital (58,436.9 M$) differ by 13.0 M$, more than 0.5 M$. The difference is shown, never plugged."
+     },
+     {
+      "id": "is.chain",
+      "title": "Operating income → pre-tax → net income",
+      "status": "fail",
+      "explanation": "pre-tax 5,099.0 − tax 1,262.0 does not give net income 3,826.0 (−11.0 M$)."
+     },
+     {
+      "id": "signs.items",
+      "title": "Adjustments go the right way",
+      "status": "warn",
+      "explanation": "Impairment charge related to a joint venture in the APAC segment: the AI's direction on NOPAT differed from its adjustment (code's direction used); Deferred income tax charge related to a tax rate increase in the United Kingdom: the AI's direction on NOPAT differed from its adjustment (code's direction used)."
+     },
+     {
+      "id": "src.proposals",
+      "title": "Every AI line proposal confirmed",
+      "status": "fail",
+      "explanation": "1 line proposal (1 by the AI) is still to confirm: face_DeferredCreditsAndOtherLiabilities → operating."
+     },
+     {
+      "id": "yoy.jumps",
+      "title": "Large moves (over 50%)",
+      "status": "warn",
+      "explanation": "5 lines moved more than 50% from 2020 to 2021: Operating income 3,322.0 → 4,984.0 M$ (+50.0%); Net income 2,501.0 → 3,826.0 M$ (+53.0%); Short-term borrowings 3,251.0 → 1,163.0 M$ (−64.2%); Deferred revenue (current) 1,769.0 → 2,940.0 M$ (+66.2%) and 1 more. Not an error by itself: check it is a real change, not a different tag or scale."
+     },
+     {
+      "id": "return.wacc",
+      "title": "Every cost-of-capital input is set",
+      "status": "fail",
+      "explanation": "Open in step 5: Needs choice: industry. WACC and economic earnings are not computed."
+     }
+    ]
+   },
+   "roicOpen": [
+    "Needs choice: industry"
+   ],
+   "pendingLineProposals": 1,
+   "assumptions": {
+    "taxRate": 0.2304373406550304,
+    "leaseRate": 0.0291,
+    "operatingCashShare": 0.02
+   }
+  },
+  {
+   "scenario": "rulesQueueOut",
+   "itemsApplied": 2,
+   "itemsNotApplied": [],
+   "nopatM": 3730.3725241517946,
+   "noaM": 58449.86,
+   "netDebtM": 13008.86,
+   "equityM": 45428,
+   "roic": 0.06382175293750567,
+   "roicNm": null,
+   "reportedRoic": 0.06734693325297404,
+   "wacc": null,
+   "economicEarningsM": null,
+   "tieOutDifferenceM": 13,
+   "tieOutOk": false,
+   "nopatCheckM": 0,
+   "blocking": [
+    "Net income: 2 tags with different values",
+    "NOA and net debt + equity differ by 13.0 M$"
+   ],
+   "checks": {
+    "pass": 15,
+    "warn": 1,
+    "fail": 4,
+    "total": 20,
+    "failed": [
+     {
+      "id": "bs.tieout",
+      "title": "NOA = net debt + equity",
+      "status": "fail",
+      "explanation": "Net operating assets (58,449.9 M$) and total capital (58,436.9 M$) differ by 13.0 M$, more than 0.5 M$. The difference is shown, never plugged."
+     },
+     {
+      "id": "is.chain",
+      "title": "Operating income → pre-tax → net income",
+      "status": "fail",
+      "explanation": "pre-tax 5,099.0 − tax 1,262.0 does not give net income 3,826.0 (−11.0 M$)."
+     },
+     {
+      "id": "src.proposals",
+      "title": "Every AI line proposal confirmed",
+      "status": "fail",
+      "explanation": "1 line proposal (1 by the AI) is still to confirm: face_DeferredCreditsAndOtherLiabilities → operating."
+     },
+     {
+      "id": "yoy.jumps",
+      "title": "Large moves (over 50%)",
+      "status": "warn",
+      "explanation": "5 lines moved more than 50% from 2020 to 2021: Operating income 3,322.0 → 4,984.0 M$ (+50.0%); Net income 2,501.0 → 3,826.0 M$ (+53.0%); Short-term borrowings 3,251.0 → 1,163.0 M$ (−64.2%); Deferred revenue (current) 1,769.0 → 2,940.0 M$ (+66.2%) and 1 more. Not an error by itself: check it is a real change, not a different tag or scale."
+     },
+     {
+      "id": "return.wacc",
+      "title": "Every cost-of-capital input is set",
+      "status": "fail",
+      "explanation": "Open in step 5: Needs choice: industry. WACC and economic earnings are not computed."
+     }
+    ]
+   },
+   "roicOpen": [
+    "Needs choice: industry"
+   ],
+   "pendingLineProposals": 1,
+   "assumptions": {
+    "taxRate": 0.24749950970778584,
+    "leaseRate": 0.0291,
+    "operatingCashShare": 0.02
+   }
+  }
+ ],
+ "peers": {
+  "status": "ok",
+  "proposed": 5,
+  "figures": 5,
+  "medianRoic": 0.18044086533329895
+ }
+}

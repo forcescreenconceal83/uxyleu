@@ -1,0 +1,139 @@
+{
+ "name": "cmcsa-fy2018",
+ "judge": "scaleway/gpt-oss-120b",
+ "promptVersion": "judge.v1",
+ "records": {
+  "0001166691-19-000005:831:acquisition_costs:355": {
+   "itemId": "0001166691-19-000005:831:acquisition_costs:355",
+   "label": "Sky transaction-related costs",
+   "at": "2026-11-22T18:37:51.798Z",
+   "model": "scaleway/gpt-oss-120b",
+   "verdict": {
+    "genuineUnusual": "yes",
+    "classificationCorrect": "yes",
+    "expectedTreatment": "add back to operating income",
+    "rationale": "The line is an explicit adjustment for Sky transaction‑related costs, which are acquisition‑related, non‑recurring expenses that analysts typically add back when converting reported earnings to economic earnings.",
+    "supportingQuote": "Adjustment for Sky transaction-related costs | (355) | — | —",
+    "blockId": "b1066 · p.75 · table"
+   },
+   "quoteVerified": true,
+   "usage": {
+    "inputTokens": 3682,
+    "outputTokens": 624,
+    "totalTokens": 4306
+   },
+   "seconds": 6,
+   "error": null
+  },
+  "0001166691-19-000005:831:litigation:125": {
+   "itemId": "0001166691-19-000005:831:litigation:125",
+   "label": "Legal settlement",
+   "at": "2026-11-22T18:37:57.418Z",
+   "model": "scaleway/gpt-oss-120b",
+   "verdict": {
+    "genuineUnusual": "yes",
+    "classificationCorrect": "yes",
+    "expectedTreatment": "add back to operating income",
+    "rationale": "Legal settlements are classic one‑off litigation charges that are excluded from Adjusted EBITDA and should be added back when converting reported earnings to economic earnings.",
+    "supportingQuote": "[b1066 · p.75 · table] Adjustment for legal settlement | (125) | (250) | —",
+    "blockId": "analysis"
+   },
+   "quoteVerified": false,
+   "usage": {
+    "inputTokens": 3676,
+    "outputTokens": 635,
+    "totalTokens": 4311
+   },
+   "seconds": 4,
+   "error": null
+  },
+  "0001166691-19-000005:497:gain_loss_sale:341": {
+   "itemId": "0001166691-19-000005:497:gain_loss_sale:341",
+   "label": "Other operating gains",
+   "at": "2026-11-22T18:38:01.215Z",
+   "model": "scaleway/gpt-oss-120b",
+   "verdict": {
+    "genuineUnusual": "yes",
+    "classificationCorrect": "yes",
+    "expectedTreatment": "remove from operating income",
+    "rationale": "Other operating gains represent a non‑recurring gain (e.g., sale of assets or impairment reversal) that is included in operating income but should be excluded when calculating economic operating profit.",
+    "supportingQuote": "[b983 · p.67 · table] Other operating gains | (341) | (442) | —",
+    "blockId": "comcast-2018-other-operating-gains"
+   },
+   "quoteVerified": false,
+   "usage": {
+    "inputTokens": 4303,
+    "outputTokens": 703,
+    "totalTokens": 5006
+   },
+   "seconds": 6,
+   "error": null
+  },
+  "0001166691-19-000005:546:tax_item:244": {
+   "itemId": "0001166691-19-000005:546:tax_item:244",
+   "label": "Income tax benefit related to Sky acquisition deferred tax liability reduction",
+   "at": "2026-11-22T18:38:06.732Z",
+   "model": "scaleway/gpt-oss-120b",
+   "verdict": {
+    "genuineUnusual": "yes",
+    "classificationCorrect": "yes",
+    "expectedTreatment": "reclassify (e.g. tax, not operating)",
+    "rationale": "The $244 million reduction in deferred state tax liability is a one‑off tax benefit arising from the Sky acquisition. It is recorded in income tax expense, not in operating income, and therefore should be re‑classified out of operating results when computing economic earnings such as NOPAT.",
+    "supportingQuote": "As a result, we also recorded a $244 million net decrease in the deferred state tax liability, net of federal benefit, on our existing temporary differences, which was included in income tax expense in the fourth quarter of 2018.",
+    "blockId": "b1152 · p.—"
+   },
+   "quoteVerified": true,
+   "usage": {
+    "inputTokens": 4631,
+    "outputTokens": 871,
+    "totalTokens": 5502
+   },
+   "seconds": 6,
+   "error": null
+  },
+  "0001166691-19-000005:1359:restructuring:243": {
+   "itemId": "0001166691-19-000005:1359:restructuring:243",
+   "label": "Severance costs",
+   "at": "2026-11-22T18:38:13.191Z",
+   "model": "scaleway/gpt-oss-120b",
+   "verdict": {
+    "genuineUnusual": "yes",
+    "classificationCorrect": "no",
+    "expectedTreatment": "add back to operating income",
+    "rationale": "Severance costs are a restructuring charge that is not part of the core recurring operations and are typically adjusted out when converting reported earnings to economic earnings.",
+    "supportingQuote": "In 2018, 2017 and 2016, we recorded severance costs of $243 million, $203 million and $315 million, respectively.",
+    "blockId": "b1359 · p.99"
+   },
+   "quoteVerified": true,
+   "usage": {
+    "inputTokens": 2139,
+    "outputTokens": 651,
+    "totalTokens": 2790
+   },
+   "seconds": 4,
+   "error": null
+  },
+  "0001166691-19-000005:1405:operating_leases:5263": {
+   "itemId": "0001166691-19-000005:1405:operating_leases:5263",
+   "label": "Minimum annual rental commitments under operating leases",
+   "at": "2026-11-22T18:38:17.381Z",
+   "model": "scaleway/gpt-oss-120b",
+   "verdict": {
+    "genuineUnusual": "yes",
+    "classificationCorrect": "yes",
+    "expectedTreatment": "capitalise as asset and debt (pre-ASC 842)",
+    "rationale": "The disclosed minimum annual rental commitments under operating leases represent future lease obligations that are off‑balance‑sheet under pre‑ASC 842 accounting. Analysts typically adjust invested capital to include the present value of such commitments, treating them as a capitalised lease asset and corresponding liability. The item is therefore a genuine unusual item to consider when converting reported earnings to economic earnings, and the proposed classification to capitalise it is appropriate.",
+    "supportingQuote": "[b1405 · p.— · table] 2019 | $11,741 | $759",
+    "blockId": "b1405"
+   },
+   "quoteVerified": false,
+   "usage": {
+    "inputTokens": 2051,
+    "outputTokens": 997,
+    "totalTokens": 3048
+   },
+   "seconds": 4,
+   "error": null
+  }
+ }
+}

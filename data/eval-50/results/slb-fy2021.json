@@ -1,0 +1,375 @@
+{
+ "name": "slb-fy2021",
+ "set": "test",
+ "attempts": 1,
+ "completed": true,
+ "failedStage": null,
+ "error": null,
+ "startedAt": "2026-11-22T16:44:36.599Z",
+ "seconds": 104,
+ "stepSeconds": {
+  "1": 0,
+  "2": 33.2,
+  "3": 48.3,
+  "6": 20.6,
+  "4-5-7": 2
+ },
+ "meter": {
+  "models": {
+   "scaleway/qwen3.6-35b-a3b": {
+    "calls": 5,
+    "rateLimited": 0,
+    "failed": 0,
+    "inputTokens": 75004,
+    "outputTokens": 16233
+   }
+  },
+  "sec": 105,
+  "fred": 0
+ },
+ "promptVersions": {
+  "extract": "extract.v5",
+  "classify": "classify.v2",
+  "mapline": "mapline.v2"
+ },
+ "chunks": [
+  {
+   "id": "k60-3c881359",
+   "status": "done",
+   "producedBy": "scaleway/qwen3.6-35b-a3b"
+  }
+ ],
+ "chunkRetries": [],
+ "classifyErrors": [],
+ "maplineErrors": [],
+ "lineProposalsAi": 0,
+ "items": [
+  {
+   "id": "0001564590-22-002421:442:gain_loss_sale:47",
+   "label": "Unrealized gain on marketable securities",
+   "category": "gain_loss_sale",
+   "amountM": 47,
+   "located": true,
+   "verbatim": true,
+   "amountMatch": true,
+   "flags": [],
+   "model": "scaleway/qwen3.6-35b-a3b",
+   "status": "ai",
+   "reasons": [],
+   "disagreement": false,
+   "ruleId": null,
+   "ruleOverrode": false,
+   "recurrence": false,
+   "aiTreatment": "remove from operating income",
+   "treatment": "remove from operating income",
+   "confidence": 0.95,
+   "classifyModel": "scaleway/qwen3.6-35b-a3b"
+  },
+  {
+   "id": "0001564590-22-002421:442:gain_loss_sale:28",
+   "label": "Gain on sale of Liberty shares",
+   "category": "gain_loss_sale",
+   "amountM": 28,
+   "located": true,
+   "verbatim": true,
+   "amountMatch": true,
+   "flags": [],
+   "model": "scaleway/qwen3.6-35b-a3b",
+   "status": "to_decide",
+   "reasons": [
+    "disagreement"
+   ],
+   "disagreement": true,
+   "ruleId": null,
+   "ruleOverrode": false,
+   "recurrence": false,
+   "aiTreatment": "reclassify (e.g. tax, not operating)",
+   "treatment": "reclassify (e.g. tax, not operating)",
+   "confidence": 0.95,
+   "classifyModel": "scaleway/qwen3.6-35b-a3b"
+  },
+  {
+   "id": "0001564590-22-002421:442:gain_loss_sale:10",
+   "label": "Early repayment of bonds",
+   "category": "gain_loss_sale",
+   "amountM": 10,
+   "located": true,
+   "verbatim": true,
+   "amountMatch": true,
+   "flags": [],
+   "model": "scaleway/qwen3.6-35b-a3b",
+   "status": "to_decide",
+   "reasons": [
+    "disagreement"
+   ],
+   "disagreement": true,
+   "ruleId": null,
+   "ruleOverrode": false,
+   "recurrence": false,
+   "aiTreatment": "reclassify (e.g. tax, not operating)",
+   "treatment": "reclassify (e.g. tax, not operating)",
+   "confidence": 0.95,
+   "classifyModel": "scaleway/qwen3.6-35b-a3b"
+  },
+  {
+   "id": "0001564590-22-002421:615:operating_leases:936",
+   "label": "Future minimum payments under operating leases",
+   "category": "operating_leases",
+   "amountM": 936,
+   "located": true,
+   "verbatim": true,
+   "amountMatch": true,
+   "flags": [],
+   "model": "scaleway/qwen3.6-35b-a3b",
+   "status": "ai",
+   "reasons": [],
+   "disagreement": false,
+   "ruleId": "lease-asc842",
+   "ruleOverrode": false,
+   "recurrence": false,
+   "aiTreatment": "already on balance sheet – no adjustment",
+   "treatment": "already on balance sheet – no adjustment",
+   "confidence": 1,
+   "classifyModel": "scaleway/qwen3.6-35b-a3b"
+  }
+ ],
+ "leaseRegime": "asc842",
+ "scenarios": [
+  {
+   "scenario": "reported",
+   "itemsApplied": 0,
+   "itemsNotApplied": [],
+   "nopatM": 2732.8222409435552,
+   "noaM": 24756.58,
+   "netDebtM": 11514.58,
+   "equityM": 15286,
+   "roic": 0.11038771271894401,
+   "roicNm": null,
+   "reportedRoic": 0.09626053586390773,
+   "wacc": 0.053408942430591445,
+   "economicEarningsM": 1410.5994849452236,
+   "tieOutDifferenceM": -2044,
+   "tieOutOk": false,
+   "nopatCheckM": 0,
+   "blocking": [
+    "Non-operating lines: −485.0 M$ between operating and pre-tax income not explained by any tag",
+    "Equity-method investments: is their income inside operating income? Choose operating or financing",
+    "NOA and net debt + equity differ by −2,044.0 M$"
+   ],
+   "checks": {
+    "pass": 17,
+    "warn": 2,
+    "fail": 1,
+    "total": 20,
+    "failed": [
+     {
+      "id": "bs.tieout",
+      "title": "NOA = net debt + equity",
+      "status": "fail",
+      "explanation": "Net operating assets (24,756.6 M$) and total capital (26,800.6 M$) differ by −2,044.0 M$, more than 0.5 M$. Lines not yet classified: Equity-method investments (2,044.0 M$)."
+     },
+     {
+      "id": "yoy.jumps",
+      "title": "Large moves (over 50%)",
+      "status": "warn",
+      "explanation": "3 lines moved more than 50% from 2020 to 2021: Net income −10,486.0 → 1,928.0 M$ (+118.4%); Cash and cash equivalents 844.0 → 1,757.0 M$ (+108.2%); Postretirement Benefits 1,049.0 → 231.0 M$ (−78.0%). Not an error by itself: check it is a real change, not a different tag or scale."
+     },
+     {
+      "id": "return.identity",
+      "title": "ROE = ROIC + spread × leverage − one-off / equity",
+      "status": "warn",
+      "explanation": "The DuPont ROE (14.1%) differs from net income / equity (12.6%) by 1.5%: NOA and net debt + equity differ by −2,044.0 M$."
+     }
+    ]
+   },
+   "roicOpen": [],
+   "pendingLineProposals": 0,
+   "assumptions": {
+    "taxRate": 0.18786857624262848,
+    "leaseRate": 0.0507,
+    "operatingCashShare": 0.02
+   }
+  },
+  {
+   "scenario": "aiOnly",
+   "itemsApplied": 3,
+   "itemsNotApplied": [
+    {
+     "label": "Early repayment of bonds",
+     "reason": "direction unclear"
+    }
+   ],
+   "nopatM": 2671.912384161752,
+   "noaM": 24756.58,
+   "netDebtM": 11514.58,
+   "equityM": 15286,
+   "roic": 0.10792736250975506,
+   "roicNm": null,
+   "reportedRoic": 0.09626053586390773,
+   "wacc": 0.053408942430591445,
+   "economicEarningsM": 1349.6896281634204,
+   "tieOutDifferenceM": -2044,
+   "tieOutOk": false,
+   "nopatCheckM": -4.547473508864641e-13,
+   "blocking": [
+    "Non-operating lines: −485.0 M$ between operating and pre-tax income not explained by any tag",
+    "Equity-method investments: is their income inside operating income? Choose operating or financing",
+    "NOA and net debt + equity differ by −2,044.0 M$"
+   ],
+   "checks": {
+    "pass": 17,
+    "warn": 2,
+    "fail": 1,
+    "total": 20,
+    "failed": [
+     {
+      "id": "bs.tieout",
+      "title": "NOA = net debt + equity",
+      "status": "fail",
+      "explanation": "Net operating assets (24,756.6 M$) and total capital (26,800.6 M$) differ by −2,044.0 M$, more than 0.5 M$. Lines not yet classified: Equity-method investments (2,044.0 M$)."
+     },
+     {
+      "id": "yoy.jumps",
+      "title": "Large moves (over 50%)",
+      "status": "warn",
+      "explanation": "3 lines moved more than 50% from 2020 to 2021: Net income −10,486.0 → 1,928.0 M$ (+118.4%); Cash and cash equivalents 844.0 → 1,757.0 M$ (+108.2%); Postretirement Benefits 1,049.0 → 231.0 M$ (−78.0%). Not an error by itself: check it is a real change, not a different tag or scale."
+     },
+     {
+      "id": "return.identity",
+      "title": "ROE = ROIC + spread × leverage − one-off / equity",
+      "status": "warn",
+      "explanation": "The DuPont ROE (14.1%) differs from net income / equity (12.6%) by 1.4%: NOA and net debt + equity differ by −2,044.0 M$."
+     }
+    ]
+   },
+   "roicOpen": [],
+   "pendingLineProposals": 0,
+   "assumptions": {
+    "taxRate": 0.18786857624262848,
+    "leaseRate": 0.0507,
+    "operatingCashShare": 0.02
+   }
+  },
+  {
+   "scenario": "rulesAll",
+   "itemsApplied": 3,
+   "itemsNotApplied": [
+    {
+     "label": "Early repayment of bonds",
+     "reason": "direction unclear"
+    }
+   ],
+   "nopatM": 2671.912384161752,
+   "noaM": 24756.58,
+   "netDebtM": 11514.58,
+   "equityM": 15286,
+   "roic": 0.10792736250975506,
+   "roicNm": null,
+   "reportedRoic": 0.09626053586390773,
+   "wacc": 0.053408942430591445,
+   "economicEarningsM": 1349.6896281634204,
+   "tieOutDifferenceM": -2044,
+   "tieOutOk": false,
+   "nopatCheckM": -4.547473508864641e-13,
+   "blocking": [
+    "Non-operating lines: −485.0 M$ between operating and pre-tax income not explained by any tag",
+    "Equity-method investments: is their income inside operating income? Choose operating or financing",
+    "NOA and net debt + equity differ by −2,044.0 M$"
+   ],
+   "checks": {
+    "pass": 17,
+    "warn": 2,
+    "fail": 1,
+    "total": 20,
+    "failed": [
+     {
+      "id": "bs.tieout",
+      "title": "NOA = net debt + equity",
+      "status": "fail",
+      "explanation": "Net operating assets (24,756.6 M$) and total capital (26,800.6 M$) differ by −2,044.0 M$, more than 0.5 M$. Lines not yet classified: Equity-method investments (2,044.0 M$)."
+     },
+     {
+      "id": "yoy.jumps",
+      "title": "Large moves (over 50%)",
+      "status": "warn",
+      "explanation": "3 lines moved more than 50% from 2020 to 2021: Net income −10,486.0 → 1,928.0 M$ (+118.4%); Cash and cash equivalents 844.0 → 1,757.0 M$ (+108.2%); Postretirement Benefits 1,049.0 → 231.0 M$ (−78.0%). Not an error by itself: check it is a real change, not a different tag or scale."
+     },
+     {
+      "id": "return.identity",
+      "title": "ROE = ROIC + spread × leverage − one-off / equity",
+      "status": "warn",
+      "explanation": "The DuPont ROE (14.1%) differs from net income / equity (12.6%) by 1.4%: NOA and net debt + equity differ by −2,044.0 M$."
+     }
+    ]
+   },
+   "roicOpen": [],
+   "pendingLineProposals": 0,
+   "assumptions": {
+    "taxRate": 0.18786857624262848,
+    "leaseRate": 0.0507,
+    "operatingCashShare": 0.02
+   }
+  },
+  {
+   "scenario": "rulesQueueOut",
+   "itemsApplied": 2,
+   "itemsNotApplied": [],
+   "nopatM": 2694.6520640269587,
+   "noaM": 24756.58,
+   "netDebtM": 11514.58,
+   "equityM": 15286,
+   "roic": 0.10884589325451893,
+   "roicNm": null,
+   "reportedRoic": 0.09626053586390773,
+   "wacc": 0.053408942430591445,
+   "economicEarningsM": 1372.4293080286268,
+   "tieOutDifferenceM": -2044,
+   "tieOutOk": false,
+   "nopatCheckM": 0,
+   "blocking": [
+    "Non-operating lines: −485.0 M$ between operating and pre-tax income not explained by any tag",
+    "Equity-method investments: is their income inside operating income? Choose operating or financing",
+    "NOA and net debt + equity differ by −2,044.0 M$"
+   ],
+   "checks": {
+    "pass": 17,
+    "warn": 2,
+    "fail": 1,
+    "total": 20,
+    "failed": [
+     {
+      "id": "bs.tieout",
+      "title": "NOA = net debt + equity",
+      "status": "fail",
+      "explanation": "Net operating assets (24,756.6 M$) and total capital (26,800.6 M$) differ by −2,044.0 M$, more than 0.5 M$. Lines not yet classified: Equity-method investments (2,044.0 M$)."
+     },
+     {
+      "id": "yoy.jumps",
+      "title": "Large moves (over 50%)",
+      "status": "warn",
+      "explanation": "3 lines moved more than 50% from 2020 to 2021: Net income −10,486.0 → 1,928.0 M$ (+118.4%); Cash and cash equivalents 844.0 → 1,757.0 M$ (+108.2%); Postretirement Benefits 1,049.0 → 231.0 M$ (−78.0%). Not an error by itself: check it is a real change, not a different tag or scale."
+     },
+     {
+      "id": "return.identity",
+      "title": "ROE = ROIC + spread × leverage − one-off / equity",
+      "status": "warn",
+      "explanation": "The DuPont ROE (14.1%) differs from net income / equity (12.6%) by 1.5%: NOA and net debt + equity differ by −2,044.0 M$."
+     }
+    ]
+   },
+   "roicOpen": [],
+   "pendingLineProposals": 0,
+   "assumptions": {
+    "taxRate": 0.18786857624262848,
+    "leaseRate": 0.0507,
+    "operatingCashShare": 0.02
+   }
+  }
+ ],
+ "peers": {
+  "status": "ok",
+  "proposed": 5,
+  "figures": 5,
+  "medianRoic": 0.0039272295548744215
+ }
+}

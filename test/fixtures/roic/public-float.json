@@ -1,0 +1,101 @@
+[
+ {
+  "company": "NVIDIA",
+  "cik": 1045810,
+  "accession": "0001045810-15-000036",
+  "facts": {
+   "dei": {
+    "EntityPublicFloat": {
+     "units": {
+      "USD": [
+       {
+        "end": "2014-07-27",
+        "val": 9375465755,
+        "accn": "0001045810-15-000036",
+        "fy": 2015,
+        "fp": "FY",
+        "form": "10-K",
+        "filed": "2015-03-12"
+       }
+      ]
+     }
+    }
+   }
+  }
+ },
+ {
+  "company": "Symantec",
+  "cik": 849399,
+  "accession": "0000849399-15-000007",
+  "facts": {
+   "dei": {
+    "EntityPublicFloat": {
+     "units": {
+      "USD": [
+       {
+        "end": "2014-10-03",
+        "val": 16119850545,
+        "accn": "0000849399-15-000007",
+        "fy": 2015,
+        "fp": "FY",
+        "form": "10-K",
+        "filed": "2015-05-22",
+        "frame": "CY2014Q3I"
+       }
+      ]
+     }
+    }
+   }
+  }
+ },
+ {
+  "company": "Apple",
+  "cik": 320193,
+  "accession": "0000320193-24-000123",
+  "facts": {
+   "dei": {
+    "EntityPublicFloat": {
+     "units": {
+      "USD": [
+       {
+        "end": "2024-03-29",
+        "val": 2628553000000,
+        "accn": "0000320193-24-000123",
+        "fy": 2024,
+        "fp": "FY",
+        "form": "10-K",
+        "filed": "2024-11-01",
+        "frame": "CY2024Q1I"
+       }
+      ]
+     }
+    }
+   }
+  }
+ },
+ {
+  "company": "Starbucks",
+  "cik": 829224,
+  "accession": "0000829224-24-000057",
+  "facts": {
+   "dei": {
+    "EntityPublicFloat": {
+     "units": {
+      "USD": [
+       {
+        "end": "2024-03-31",
+        "val": 103400000000,
+        "accn": "0000829224-24-000057",
+        "fy": 2024,
+        "fp": "FY",
+        "form": "10-K",
+        "filed": "2024-11-20",
+        "frame": "CY2024Q1I"
+       }
+      ]
+     }
+    }
+   }
+  }
+ }
+]

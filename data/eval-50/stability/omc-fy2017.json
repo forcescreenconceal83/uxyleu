@@ -1,0 +1,249 @@
+{
+ "name": "omc-fy2017",
+ "set": "test",
+ "seconds": 69,
+ "meter": {
+  "models": {
+   "scaleway/qwen3.6-35b-a3b": {
+    "calls": 4,
+    "rateLimited": 0,
+    "failed": 0,
+    "inputTokens": 66934,
+    "outputTokens": 13162
+   }
+  },
+  "sec": 3,
+  "fred": 0
+ },
+ "strict": {
+  "first": 3,
+  "second": 2,
+  "both": 1,
+  "union": 4,
+  "share": 0.25
+ },
+ "loose": {
+  "first": 3,
+  "second": 2,
+  "both": 1,
+  "union": 4,
+  "share": 0.25
+ },
+ "classification": {
+  "compared": 3,
+  "same": 3,
+  "sameAi": 3,
+  "sameTreatment": 3,
+  "changes": []
+ },
+ "classifyErrors": [],
+ "chunks": [
+  {
+   "id": "k60-7507d76f",
+   "status": "done",
+   "producedBy": "scaleway/qwen3.6-35b-a3b"
+  }
+ ],
+ "chunkRetries": [],
+ "second": [
+  {
+   "id": "0000029989-18-000004:529:tax_item:106.3",
+   "label": "Impact of Tax Act",
+   "category": "tax_item",
+   "amountAsPrinted": "106.3",
+   "unit": "millions",
+   "amountM": 106.3,
+   "negative": false,
+   "conversion": "106.3 M$",
+   "sourceType": "sentence",
+   "quote": "Accordingly, at December 31, 2017, we have estimated the effect of the Tax Act and recorded a net increase to income tax expense of $106.3 million.",
+   "blockIndex": 529,
+   "sectionId": "note-10",
+   "sectionTitle": "Income Taxes",
+   "page": "F-20",
+   "confidence": 1,
+   "rationale": "One-time tax charge from the Tax Act enactment distorts reported income tax expense and net income.",
+   "summary": "A provisional net increase to income tax expense recorded due to the enactment of the Tax Cuts and Jobs Act, reflecting adjustments to deferred tax positions and taxes on accumulated foreign earnings.",
+   "proposedAdjustment": "reclassify out of income tax",
+   "effectOnNopat": "unclear",
+   "effectOnInvestedCapital": "none",
+   "status": "ai",
+   "flags": [],
+   "alsoFound": [
+    {
+     "page": "10",
+     "sectionId": "item-7"
+    },
+    {
+     "page": "14",
+     "sectionId": "item-7"
+    },
+    {
+     "page": "15",
+     "sectionId": "item-7"
+    },
+    {
+     "page": "19",
+     "sectionId": "item-7"
+    },
+    {
+     "page": "F-8",
+     "sectionId": "stmt-cash-flows"
+    }
+   ],
+   "provider": "scaleway",
+   "model": "qwen3.6-35b-a3b",
+   "promptVersion": "extract.v5",
+   "chunkTokens": 60000
+  },
+  {
+   "id": "0000029989-18-000004:626:operating_leases:1706.6",
+   "label": "Aggregate minimum lease payments under non-cancelable operating leases",
+   "category": "operating_leases",
+   "amountAsPrinted": "1,706.6",
+   "unit": "millions",
+   "amountM": 1706.6,
+   "negative": false,
+   "conversion": "1,706.6 M$",
+   "sourceType": "table-row",
+   "quote": "Total | 1,706.6 | 117.5",
+   "blockIndex": 626,
+   "sectionId": "note-14",
+   "sectionTitle": "Leases",
+   "page": "F-28",
+   "confidence": 1,
+   "rationale": "Off-balance sheet operating lease commitments represent a future economic obligation that should be capitalized to reflect the true asset and liability base.",
+   "summary": "Future contractual obligations for office and equipment operating leases, which are currently off-balance sheet and will be capitalized upon adoption of ASU 2016-02.",
+   "proposedAdjustment": "capitalise as asset and debt",
+   "effectOnNopat": "increase",
+   "effectOnInvestedCapital": "increase",
+   "status": "ai",
+   "flags": [],
+   "alsoFound": [],
+   "provider": "scaleway",
+   "model": "qwen3.6-35b-a3b",
+   "promptVersion": "extract.v5",
+   "chunkTokens": 60000
+  }
+ ],
+ "secondClassifications": {
+  "0000029989-18-000004:284:operating_leases:1805.1": {
+   "itemId": "0000029989-18-000004:284:operating_leases:1805.1",
+   "operating": "operating",
+   "recurring": "recurring",
+   "treatment": "capitalise as asset and debt (pre-ASC 842)",
+   "ai": {
+    "operating": "operating",
+    "recurring": "recurring",
+    "treatment": "capitalise as asset and debt (pre-ASC 842)"
+   },
+   "rule": {
+    "id": "lease-asc840",
+    "reason": "Lease rule: Pre-ASC 842 (year from 2017-01-01); no lease assets on the balance sheet. Operating leases are off the balance sheet, so the commitments are capitalised.",
+    "overrode": false
+   },
+   "recurrence": null,
+   "effectOnNopat": "increase",
+   "effectOnInvestedCapital": "increase",
+   "confidence": 0.95,
+   "rationale": "The contractual obligations table lists future lease payments as off-balance sheet operating leases that must be capitalized to calculate invested capital and add operating lease expense to operating income for NOPAT.",
+   "supportingQuote": "Lease obligations | 1,805.1 | 347.3 | 498.1 | 332.6 | 627.1",
+   "quoteVerified": true,
+   "blockIndex": 284,
+   "page": "26",
+   "sectionId": "item-7",
+   "flags": [],
+   "amountM": 1805.1,
+   "provider": "scaleway",
+   "model": "qwen3.6-35b-a3b",
+   "promptVersion": "classify.v2",
+   "usage": {
+    "inputTokens": 2144,
+    "outputTokens": 2295,
+    "totalTokens": 4439
+   },
+   "contextTokens": 833,
+   "computedAt": "2026-11-22T17:40:09.831Z"
+  },
+  "0000029989-18-000004:394:tax_item:20.8": {
+   "itemId": "0000029989-18-000004:394:tax_item:20.8",
+   "operating": "non-operating",
+   "recurring": "recurring",
+   "treatment": "reclassify (e.g. tax, not operating)",
+   "ai": {
+    "operating": "non-operating",
+    "recurring": "recurring",
+    "treatment": "reclassify (e.g. tax, not operating)"
+   },
+   "rule": {
+    "id": "tax-item",
+    "reason": "Tax rule: an income tax item is not part of operating income (nor operating litigation); it is kept out of NOPAT's operating items.",
+    "overrode": false
+   },
+   "recurrence": null,
+   "effectOnNopat": "decrease",
+   "effectOnInvestedCapital": "none",
+   "confidence": 0.9,
+   "rationale": "The excess tax benefit arises from the tax deduction on vesting share-based awards, a financing-related tax item that must be excluded from operating income to calculate NOPAT.",
+   "supportingQuote": "In 2017 we recognized an excess tax benefit of $20.8 million.",
+   "quoteVerified": true,
+   "blockIndex": 394,
+   "page": "F-9",
+   "sectionId": "note-1",
+   "flags": [
+    "block_id_corrected"
+   ],
+   "amountM": 20.8,
+   "provider": "scaleway",
+   "model": "qwen3.6-35b-a3b",
+   "promptVersion": "classify.v2",
+   "usage": {
+    "inputTokens": 1719,
+    "outputTokens": 2721,
+    "totalTokens": 4440
+   },
+   "contextTokens": 875,
+   "computedAt": "2026-11-22T17:40:24.556Z"
+  },
+  "0000029989-18-000004:529:tax_item:106.3": {
+   "itemId": "0000029989-18-000004:529:tax_item:106.3",
+   "operating": "non-operating",
+   "recurring": "non-recurring",
+   "treatment": "reclassify (e.g. tax, not operating)",
+   "ai": {
+    "operating": "non-operating",
+    "recurring": "non-recurring",
+    "treatment": "reclassify (e.g. tax, not operating)"
+   },
+   "rule": {
+    "id": "tax-item",
+    "reason": "Tax rule: an income tax item is not part of operating income (nor operating litigation); it is kept out of NOPAT's operating items.",
+    "overrode": false
+   },
+   "recurrence": null,
+   "effectOnNopat": "increase",
+   "effectOnInvestedCapital": "none",
+   "confidence": 0.95,
+   "rationale": "The $106.3 million charge is a one-time provisional adjustment to income tax expense caused by the December 2017 enactment of the U.S. Tax Act, making it a financing/tax item outside core operations that must be excluded from operating income for NOPAT.",
+   "supportingQuote": "Accordingly, at December 31, 2017, we have estimated the effect of the Tax Act and recorded a net increase to income tax expense of $106.3 million.",
+   "quoteVerified": true,
+   "blockIndex": 529,
+   "page": "F-20",
+   "sectionId": "note-10",
+   "flags": [
+    "block_id_corrected"
+   ],
+   "amountM": 106.3,
+   "provider": "scaleway",
+   "model": "qwen3.6-35b-a3b",
+   "promptVersion": "classify.v2",
+   "usage": {
+    "inputTokens": 5626,
+    "outputTokens": 2578,
+    "totalTokens": 8204
+   },
+   "contextTokens": 3285,
+   "computedAt": "2026-11-22T17:40:38.688Z"
+  }
+ }
+}

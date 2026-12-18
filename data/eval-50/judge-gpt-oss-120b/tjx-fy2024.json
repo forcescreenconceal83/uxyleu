@@ -1,0 +1,51 @@
+{
+ "name": "tjx-fy2024",
+ "judge": "scaleway/gpt-oss-120b",
+ "promptVersion": "judge.v1",
+ "records": {
+  "0000109198-24-000014:511:gain_loss_sale:61": {
+   "itemId": "0000109198-24-000014:511:gain_loss_sale:61",
+   "label": "Loss on property disposals and impairment charges",
+   "at": "2026-11-22T18:16:10.282Z",
+   "model": "scaleway/gpt-oss-120b",
+   "verdict": {
+    "genuineUnusual": "yes",
+    "classificationCorrect": "no",
+    "expectedTreatment": "add back to operating income",
+    "rationale": "The line represents a loss on property disposals and impairment charges, which is a non‑recurring, non‑operating, non‑cash expense that should be added back when converting reported earnings to economic earnings. Classifying it as an operating, recurring item with no adjustment is therefore incorrect.",
+    "supportingQuote": "[b511 · p.F-7 · table] Loss on property disposals and impairment charges | 61 | 23 | 9",
+    "blockId": "b511 · p.F-7 · table"
+   },
+   "quoteVerified": false,
+   "usage": {
+    "inputTokens": 1877,
+    "outputTokens": 1395,
+    "totalTokens": 3272
+   },
+   "seconds": 11,
+   "error": null
+  },
+  "0000109198-24-000014:749:operating_leases:10832": {
+   "itemId": "0000109198-24-000014:749:operating_leases:10832",
+   "label": "Total lease payments",
+   "at": "2026-11-22T18:16:21.330Z",
+   "model": "scaleway/gpt-oss-120b",
+   "verdict": {
+    "genuineUnusual": "no",
+    "classificationCorrect": "yes",
+    "expectedTreatment": "no adjustment",
+    "rationale": "The “Total lease payments” figure is a routine cash‑flow summary of operating‑lease payments, not a one‑off gain, loss, or non‑recurring charge. Lease expense is already included in operating income and the related lease liabilities are presented on the balance sheet under ASC 842, so no adjustment to operating income or invested capital is required.",
+    "supportingQuote": "[b749 · p.F-34 · table] Total lease payments(a) | 10,832",
+    "blockId": "b749"
+   },
+   "quoteVerified": false,
+   "usage": {
+    "inputTokens": 2028,
+    "outputTokens": 892,
+    "totalTokens": 2920
+   },
+   "seconds": 7,
+   "error": null
+  }
+ }
+}

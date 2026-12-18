@@ -1,0 +1,422 @@
+{
+ "name": "mnst-fy2019",
+ "set": "test",
+ "attempts": 1,
+ "completed": true,
+ "failedStage": null,
+ "error": null,
+ "startedAt": "2026-11-22T15:43:22.826Z",
+ "seconds": 113,
+ "stepSeconds": {
+  "1": 0,
+  "2": 60.4,
+  "3": 27.7,
+  "6": 22.6,
+  "4-5-7": 2
+ },
+ "meter": {
+  "models": {
+   "scaleway/qwen3.6-35b-a3b": {
+    "calls": 4,
+    "rateLimited": 0,
+    "failed": 0,
+    "inputTokens": 84690,
+    "outputTokens": 17365
+   }
+  },
+  "sec": 100,
+  "fred": 6
+ },
+ "promptVersions": {
+  "extract": "extract.v5",
+  "classify": "classify.v2",
+  "mapline": "mapline.v2"
+ },
+ "chunks": [
+  {
+   "id": "k60-87e7471e",
+   "status": "done",
+   "producedBy": "scaleway/qwen3.6-35b-a3b"
+  },
+  {
+   "id": "k60-d45c69ba",
+   "status": "done",
+   "producedBy": "scaleway/qwen3.6-35b-a3b"
+  }
+ ],
+ "chunkRetries": [],
+ "classifyErrors": [],
+ "maplineErrors": [],
+ "lineProposalsAi": 0,
+ "items": [
+  {
+   "id": "0001104659-20-027209:1175:restructuring:11.3",
+   "label": "Distributor termination costs",
+   "category": "restructuring",
+   "amountM": 11.3,
+   "located": true,
+   "verbatim": true,
+   "amountMatch": true,
+   "flags": [],
+   "model": "scaleway/qwen3.6-35b-a3b",
+   "status": "to_decide",
+   "reasons": [
+    "disagreement"
+   ],
+   "disagreement": true,
+   "ruleId": null,
+   "ruleOverrode": false,
+   "recurrence": false,
+   "aiTreatment": "no adjustment",
+   "treatment": "no adjustment",
+   "confidence": 0.9,
+   "classifyModel": "scaleway/qwen3.6-35b-a3b"
+  },
+  {
+   "id": "0001104659-20-027209:514:litigation:15.5",
+   "label": "Intellectual property claim provision",
+   "category": "litigation",
+   "amountM": 15.5,
+   "located": true,
+   "verbatim": true,
+   "amountMatch": true,
+   "flags": [],
+   "model": "scaleway/qwen3.6-35b-a3b",
+   "status": "to_decide",
+   "reasons": [
+    "ambiguous_category"
+   ],
+   "disagreement": false,
+   "ruleId": null,
+   "ruleOverrode": false,
+   "recurrence": false,
+   "aiTreatment": "add back to operating income",
+   "treatment": "add back to operating income",
+   "confidence": 0.9,
+   "classifyModel": "scaleway/qwen3.6-35b-a3b"
+  },
+  {
+   "id": "0001104659-20-027209:x:gain_loss_sale:0.252",
+   "label": "Gain on disposal of property and equipment",
+   "category": "gain_loss_sale",
+   "amountM": 0.252,
+   "located": false,
+   "verbatim": false,
+   "amountMatch": true,
+   "flags": [
+    "quote_not_found"
+   ],
+   "model": "scaleway/qwen3.6-35b-a3b",
+   "status": "to_decide",
+   "reasons": [
+    "quote_not_found"
+   ],
+   "disagreement": false,
+   "ruleId": null,
+   "ruleOverrode": false,
+   "recurrence": false,
+   "aiTreatment": null,
+   "treatment": null,
+   "confidence": null,
+   "classifyModel": null
+  },
+  {
+   "id": "0001104659-20-027209:x:operating_leases:33.814",
+   "label": "Operating Leases",
+   "category": "operating_leases",
+   "amountM": 33.814,
+   "located": false,
+   "verbatim": false,
+   "amountMatch": true,
+   "flags": [
+    "quote_not_found",
+    "label_missing"
+   ],
+   "model": "scaleway/qwen3.6-35b-a3b",
+   "status": "to_decide",
+   "reasons": [
+    "quote_not_found"
+   ],
+   "disagreement": false,
+   "ruleId": null,
+   "ruleOverrode": false,
+   "recurrence": false,
+   "aiTreatment": null,
+   "treatment": null,
+   "confidence": null,
+   "classifyModel": null
+  },
+  {
+   "id": "0001104659-20-027209:x:tax_item:3.687",
+   "label": "Valuation allowance",
+   "category": "tax_item",
+   "amountM": 3.687,
+   "located": false,
+   "verbatim": false,
+   "amountMatch": true,
+   "flags": [
+    "quote_not_found",
+    "effect_conflict"
+   ],
+   "model": "scaleway/qwen3.6-35b-a3b",
+   "status": "to_decide",
+   "reasons": [
+    "quote_not_found",
+    "extraction_check"
+   ],
+   "disagreement": false,
+   "ruleId": null,
+   "ruleOverrode": false,
+   "recurrence": false,
+   "aiTreatment": null,
+   "treatment": null,
+   "confidence": null,
+   "classifyModel": null
+  }
+ ],
+ "leaseRegime": "asc842",
+ "scenarios": [
+  {
+   "scenario": "reported",
+   "itemsApplied": 0,
+   "itemsNotApplied": [],
+   "nopatM": 1098.268072454017,
+   "noaM": 2941.32038,
+   "netDebtM": -1234.2576199999999,
+   "equityM": 4171.281,
+   "roic": 0.37339287481971517,
+   "roicNm": null,
+   "reportedRoic": 0.387720382570423,
+   "wacc": 0.053488573165669885,
+   "economicEarningsM": 940.9410421047111,
+   "tieOutDifferenceM": 4.2970000000000255,
+   "tieOutOk": false,
+   "nopatCheckM": 0,
+   "blocking": [
+    "Finance lease liabilities (current) (1.5 M$) is not a line of its own: which line holds it?",
+    "Operating lease liabilities (current, ASC 842) (2.8 M$) is not a line of its own: which line holds it?",
+    "NOA and net debt + equity differ by 4.3 M$"
+   ],
+   "checks": {
+    "pass": 17,
+    "warn": 1,
+    "fail": 2,
+    "total": 20,
+    "failed": [
+     {
+      "id": "bs.tieout",
+      "title": "NOA = net debt + equity",
+      "status": "fail",
+      "explanation": "Net operating assets (2,941.3 M$) and total capital (2,937.0 M$) differ by 4.3 M$, more than 0.5 M$. Lines not yet classified: Finance lease liabilities (current) (1.5 M$); Operating lease liabilities (current, ASC 842) (2.8 M$)."
+     },
+     {
+      "id": "src.proposals",
+      "title": "Every AI line proposal confirmed",
+      "status": "fail",
+      "explanation": "1 line proposal (0 by the AI) is still to confirm: cl → operating."
+     },
+     {
+      "id": "yoy.jumps",
+      "title": "Large moves (over 50%)",
+      "status": "warn",
+      "explanation": "2 lines moved more than 50% from 2018 to 2019: Short-term investments 320.7 → 533.1 M$ (+66.2%); Other non-current assets 16.5 → 54.0 M$ (+227.9%). Not an error by itself: check it is a real change, not a different tag or scale."
+     }
+    ]
+   },
+   "roicOpen": [],
+   "pendingLineProposals": 1,
+   "assumptions": {
+    "taxRate": 0.21760965336640392,
+    "leaseRate": 0.031,
+    "operatingCashShare": 0.02
+   }
+  },
+  {
+   "scenario": "aiOnly",
+   "itemsApplied": 3,
+   "itemsNotApplied": [
+    {
+     "label": "Gain on disposal of property and equipment",
+     "reason": "location unclear"
+    },
+    {
+     "label": "Valuation allowance",
+     "reason": "direction unclear"
+    }
+   ],
+   "nopatM": 1110.395122826838,
+   "noaM": 2941.32038,
+   "netDebtM": -1234.2576199999999,
+   "equityM": 4171.281,
+   "roic": 0.3775158702116081,
+   "roicNm": null,
+   "reportedRoic": 0.387720382570423,
+   "wacc": 0.053488573165669885,
+   "economicEarningsM": 953.0680924775319,
+   "tieOutDifferenceM": 4.2970000000000255,
+   "tieOutOk": false,
+   "nopatCheckM": 0,
+   "blocking": [
+    "Finance lease liabilities (current) (1.5 M$) is not a line of its own: which line holds it?",
+    "Operating lease liabilities (current, ASC 842) (2.8 M$) is not a line of its own: which line holds it?",
+    "To decide: is “Gain on disposal of property and equipment” reported inside or below operating income?",
+    "NOA and net debt + equity differ by 4.3 M$"
+   ],
+   "checks": {
+    "pass": 16,
+    "warn": 1,
+    "fail": 3,
+    "total": 20,
+    "failed": [
+     {
+      "id": "bs.tieout",
+      "title": "NOA = net debt + equity",
+      "status": "fail",
+      "explanation": "Net operating assets (2,941.3 M$) and total capital (2,937.0 M$) differ by 4.3 M$, more than 0.5 M$. Lines not yet classified: Finance lease liabilities (current) (1.5 M$); Operating lease liabilities (current, ASC 842) (2.8 M$)."
+     },
+     {
+      "id": "src.quotes",
+      "title": "Every accepted item has a quote or a note",
+      "status": "fail",
+      "explanation": "3 accepted items have no quote found in the filing and no analyst note: Gain on disposal of property and equipment; Operating Leases; Valuation allowance."
+     },
+     {
+      "id": "src.proposals",
+      "title": "Every AI line proposal confirmed",
+      "status": "fail",
+      "explanation": "1 line proposal (0 by the AI) is still to confirm: cl → operating."
+     },
+     {
+      "id": "yoy.jumps",
+      "title": "Large moves (over 50%)",
+      "status": "warn",
+      "explanation": "2 lines moved more than 50% from 2018 to 2019: Short-term investments 320.7 → 533.1 M$ (+66.2%); Other non-current assets 16.5 → 54.0 M$ (+227.9%). Not an error by itself: check it is a real change, not a different tag or scale."
+     }
+    ]
+   },
+   "roicOpen": [],
+   "pendingLineProposals": 1,
+   "assumptions": {
+    "taxRate": 0.21760965336640392,
+    "leaseRate": 0.031,
+    "operatingCashShare": 0.02
+   }
+  },
+  {
+   "scenario": "rulesAll",
+   "itemsApplied": 2,
+   "itemsNotApplied": [],
+   "nopatM": 1110.395122826838,
+   "noaM": 2941.32038,
+   "netDebtM": -1234.2576199999999,
+   "equityM": 4171.281,
+   "roic": 0.3775158702116081,
+   "roicNm": null,
+   "reportedRoic": 0.387720382570423,
+   "wacc": 0.053488573165669885,
+   "economicEarningsM": 953.0680924775319,
+   "tieOutDifferenceM": 4.2970000000000255,
+   "tieOutOk": false,
+   "nopatCheckM": 0,
+   "blocking": [
+    "Finance lease liabilities (current) (1.5 M$) is not a line of its own: which line holds it?",
+    "Operating lease liabilities (current, ASC 842) (2.8 M$) is not a line of its own: which line holds it?",
+    "NOA and net debt + equity differ by 4.3 M$"
+   ],
+   "checks": {
+    "pass": 17,
+    "warn": 1,
+    "fail": 2,
+    "total": 20,
+    "failed": [
+     {
+      "id": "bs.tieout",
+      "title": "NOA = net debt + equity",
+      "status": "fail",
+      "explanation": "Net operating assets (2,941.3 M$) and total capital (2,937.0 M$) differ by 4.3 M$, more than 0.5 M$. Lines not yet classified: Finance lease liabilities (current) (1.5 M$); Operating lease liabilities (current, ASC 842) (2.8 M$)."
+     },
+     {
+      "id": "src.proposals",
+      "title": "Every AI line proposal confirmed",
+      "status": "fail",
+      "explanation": "1 line proposal (0 by the AI) is still to confirm: cl → operating."
+     },
+     {
+      "id": "yoy.jumps",
+      "title": "Large moves (over 50%)",
+      "status": "warn",
+      "explanation": "2 lines moved more than 50% from 2018 to 2019: Short-term investments 320.7 → 533.1 M$ (+66.2%); Other non-current assets 16.5 → 54.0 M$ (+227.9%). Not an error by itself: check it is a real change, not a different tag or scale."
+     }
+    ]
+   },
+   "roicOpen": [],
+   "pendingLineProposals": 1,
+   "assumptions": {
+    "taxRate": 0.21760965336640392,
+    "leaseRate": 0.031,
+    "operatingCashShare": 0.02
+   }
+  },
+  {
+   "scenario": "rulesQueueOut",
+   "itemsApplied": 0,
+   "itemsNotApplied": [],
+   "nopatM": 1098.268072454017,
+   "noaM": 2941.32038,
+   "netDebtM": -1234.2576199999999,
+   "equityM": 4171.281,
+   "roic": 0.37339287481971517,
+   "roicNm": null,
+   "reportedRoic": 0.387720382570423,
+   "wacc": 0.053488573165669885,
+   "economicEarningsM": 940.9410421047111,
+   "tieOutDifferenceM": 4.2970000000000255,
+   "tieOutOk": false,
+   "nopatCheckM": 0,
+   "blocking": [
+    "Finance lease liabilities (current) (1.5 M$) is not a line of its own: which line holds it?",
+    "Operating lease liabilities (current, ASC 842) (2.8 M$) is not a line of its own: which line holds it?",
+    "NOA and net debt + equity differ by 4.3 M$"
+   ],
+   "checks": {
+    "pass": 17,
+    "warn": 1,
+    "fail": 2,
+    "total": 20,
+    "failed": [
+     {
+      "id": "bs.tieout",
+      "title": "NOA = net debt + equity",
+      "status": "fail",
+      "explanation": "Net operating assets (2,941.3 M$) and total capital (2,937.0 M$) differ by 4.3 M$, more than 0.5 M$. Lines not yet classified: Finance lease liabilities (current) (1.5 M$); Operating lease liabilities (current, ASC 842) (2.8 M$)."
+     },
+     {
+      "id": "src.proposals",
+      "title": "Every AI line proposal confirmed",
+      "status": "fail",
+      "explanation": "1 line proposal (0 by the AI) is still to confirm: cl → operating."
+     },
+     {
+      "id": "yoy.jumps",
+      "title": "Large moves (over 50%)",
+      "status": "warn",
+      "explanation": "2 lines moved more than 50% from 2018 to 2019: Short-term investments 320.7 → 533.1 M$ (+66.2%); Other non-current assets 16.5 → 54.0 M$ (+227.9%). Not an error by itself: check it is a real change, not a different tag or scale."
+     }
+    ]
+   },
+   "roicOpen": [],
+   "pendingLineProposals": 1,
+   "assumptions": {
+    "taxRate": 0.21760965336640392,
+    "leaseRate": 0.031,
+    "operatingCashShare": 0.02
+   }
+  }
+ ],
+ "peers": {
+  "status": "ok",
+  "proposed": 8,
+  "figures": 8,
+  "medianRoic": 0.08715447047542696
+ }
+}

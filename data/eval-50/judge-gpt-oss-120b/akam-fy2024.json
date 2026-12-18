@@ -1,0 +1,139 @@
+{
+ "name": "akam-fy2024",
+ "judge": "scaleway/gpt-oss-120b",
+ "promptVersion": "judge.v1",
+ "records": {
+  "0001086222-25-000028:391:litigation:2.5": {
+   "itemId": "0001086222-25-000028:391:litigation:2.5",
+   "label": "Legal settlements",
+   "at": "2026-11-22T18:10:49.047Z",
+   "model": "scaleway/gpt-oss-120b",
+   "verdict": {
+    "genuineUnusual": "yes",
+    "classificationCorrect": "yes",
+    "expectedTreatment": "add back to operating income",
+    "rationale": "Legal settlements are listed as a separate line item in the GAAP‑to‑non‑GAAP reconciliation, indicating they are a non‑recurring expense that management excludes from non‑GAAP operating results. This matches the typical treatment of litigation costs as a non‑operating, non‑recurring charge that should be added back when normalizing earnings.",
+    "supportingQuote": "[b391 · p.38 · table] Legal settlements | 2,500 | — | —",
+    "blockId": "b391 · p.38 · table"
+   },
+   "quoteVerified": false,
+   "usage": {
+    "inputTokens": 4900,
+    "outputTokens": 632,
+    "totalTokens": 5532
+   },
+   "seconds": 7,
+   "error": null
+  },
+  "0001086222-25-000028:393:gain_loss_sale:5.066": {
+   "itemId": "0001086222-25-000028:393:gain_loss_sale:5.066",
+   "label": "Loss (gain) on cost method investments",
+   "at": "2026-11-22T18:10:55.899Z",
+   "model": "scaleway/gpt-oss-120b",
+   "verdict": {
+    "genuineUnusual": "yes",
+    "classificationCorrect": "no",
+    "expectedTreatment": "add back to operating income",
+    "rationale": "The loss on cost‑method investments is a non‑operating, non‑recurring item that should be removed from operating income when converting GAAP earnings to economic earnings.",
+    "supportingQuote": "[b393 · p.38 · table] Loss (gain) on cost method investments | 5,066 | (311) | 8,260",
+    "blockId": "b393 · p.38 · table"
+   },
+   "quoteVerified": false,
+   "usage": {
+    "inputTokens": 5803,
+    "outputTokens": 706,
+    "totalTokens": 6509
+   },
+   "seconds": 6,
+   "error": null
+  },
+  "0001086222-25-000028:430:operating_leases:1231.6": {
+   "itemId": "0001086222-25-000028:430:operating_leases:1231.6",
+   "label": "Operating lease obligations",
+   "at": "2026-11-22T18:11:02.357Z",
+   "model": "scaleway/gpt-oss-120b",
+   "verdict": {
+    "genuineUnusual": "no",
+    "classificationCorrect": "yes",
+    "expectedTreatment": "already on balance sheet – no adjustment",
+    "rationale": "Operating lease obligations are a recurring balance‑sheet liability that is already reflected under ASC 842. They are not a one‑off gain or loss, nor a non‑operating item, so they are not a genuine unusual item for adjusting reported earnings to economic earnings. The MD&A quote explicitly states the total lease obligation, confirming the amount is already recognized on the balance sheet, so the proposed classification of “already on balance sheet – no adjustment” is appropriate.",
+    "supportingQuote": "[b430 · p.43] As of December 31, 2024 the total obligation under these agreements was $1,231.6 million, of which $263.1 million is payable in the next 12 months.",
+    "blockId": "AKAMAI-2024-OperatingLeaseObligations"
+   },
+   "quoteVerified": false,
+   "usage": {
+    "inputTokens": 3558,
+    "outputTokens": 793,
+    "totalTokens": 4351
+   },
+   "seconds": 8,
+   "error": null
+  },
+  "0001086222-25-000028:705:restructuring:95.441": {
+   "itemId": "0001086222-25-000028:705:restructuring:95.441",
+   "label": "Restructuring charge",
+   "at": "2026-11-22T18:11:10.752Z",
+   "model": "scaleway/gpt-oss-120b",
+   "verdict": {
+    "genuineUnusual": "yes",
+    "classificationCorrect": "yes",
+    "expectedTreatment": "add back to operating income",
+    "rationale": "Restructuring charges are non‑recurring items that are presented within operating expenses, so they should be added back when converting reported operating income to economic operating income (NOPAT).",
+    "supportingQuote": "[b705 · p.73 · table] Total restructuring charge | $95,441 | $56,643 | $13,529",
+    "blockId": "AKAMAI-2024-Restructuring"
+   },
+   "quoteVerified": false,
+   "usage": {
+    "inputTokens": 2660,
+    "outputTokens": 587,
+    "totalTokens": 3247
+   },
+   "seconds": 10,
+   "error": null
+  },
+  "0001086222-25-000028:826:tax_item:4.089": {
+   "itemId": "0001086222-25-000028:826:tax_item:4.089",
+   "label": "Change in valuation allowance",
+   "at": "2026-11-22T18:11:20.984Z",
+   "model": "scaleway/gpt-oss-120b",
+   "verdict": {
+    "genuineUnusual": "yes",
+    "classificationCorrect": "yes",
+    "expectedTreatment": "reclassify (e.g. tax, not operating)",
+    "rationale": "The line is a component of the income tax provision and not part of operating income. Analysts typically remove tax‑related items such as changes in valuation allowances when converting GAAP earnings to economic earnings. The proposed treatment to reclassify it out of operating income matches the description in the 10‑K.",
+    "supportingQuote": "[b826 · p.85 · table] Change in valuation allowance | (4,089) | 4,454 | 4,107",
+    "blockId": "1"
+   },
+   "quoteVerified": false,
+   "usage": {
+    "inputTokens": 3575,
+    "outputTokens": 1158,
+    "totalTokens": 4733
+   },
+   "seconds": 18,
+   "error": null
+  },
+  "0001086222-25-000028:346:acquisition_costs:7.502": {
+   "itemId": "0001086222-25-000028:346:acquisition_costs:7.502",
+   "label": "Acquisition-related costs",
+   "at": "2026-11-22T18:11:38.612Z",
+   "model": "scaleway/gpt-oss-120b",
+   "verdict": {
+    "genuineUnusual": "yes",
+    "classificationCorrect": "yes",
+    "expectedTreatment": "add back to operating income",
+    "rationale": "Acquisition-related costs are listed as a separate expense line in the segment table, decreasing from prior years, indicating they are non‑recurring acquisition expenses that should be added back when normalizing operating earnings.",
+    "supportingQuote": "[b851 · p.89 · table] Acquisition-related costs | 7,502 | 13,345 | 29,049",
+    "blockId": "b851·p.89·table"
+   },
+   "quoteVerified": false,
+   "usage": {
+    "inputTokens": 1815,
+    "outputTokens": 689,
+    "totalTokens": 2504
+   },
+   "seconds": 6,
+   "error": null
+  }
+ }
+}

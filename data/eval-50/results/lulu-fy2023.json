@@ -1,0 +1,398 @@
+{
+ "name": "lulu-fy2023",
+ "set": "test",
+ "attempts": 1,
+ "completed": true,
+ "failedStage": null,
+ "error": null,
+ "startedAt": "2026-11-22T15:40:01.170Z",
+ "seconds": 133,
+ "stepSeconds": {
+  "1": 0,
+  "2": 50.8,
+  "3": 65.4,
+  "6": 14.7,
+  "4-5-7": 2
+ },
+ "meter": {
+  "models": {
+   "scaleway/qwen3.6-35b-a3b": {
+    "calls": 6,
+    "rateLimited": 0,
+    "failed": 0,
+    "inputTokens": 63691,
+    "outputTokens": 18944
+   }
+  },
+  "sec": 77,
+  "fred": 2
+ },
+ "promptVersions": {
+  "extract": "extract.v5",
+  "classify": "classify.v2",
+  "mapline": "mapline.v2"
+ },
+ "chunks": [
+  {
+   "id": "k60-03d8e4e9",
+   "status": "done",
+   "producedBy": "scaleway/qwen3.6-35b-a3b"
+  }
+ ],
+ "chunkRetries": [],
+ "classifyErrors": [],
+ "maplineErrors": [],
+ "lineProposalsAi": 0,
+ "items": [
+  {
+   "id": "0001397187-23-000012:385:impairment:407.913",
+   "label": "Impairment of goodwill and other assets",
+   "category": "impairment",
+   "amountM": 407.913,
+   "located": true,
+   "verbatim": true,
+   "amountMatch": true,
+   "flags": [],
+   "model": "scaleway/qwen3.6-35b-a3b",
+   "status": "ai",
+   "reasons": [],
+   "disagreement": false,
+   "ruleId": null,
+   "ruleOverrode": false,
+   "recurrence": false,
+   "aiTreatment": "add back to operating income",
+   "treatment": "add back to operating income",
+   "confidence": 0.95,
+   "classifyModel": "scaleway/qwen3.6-35b-a3b"
+  },
+  {
+   "id": "0001397187-23-000012:430:inventory_writedown:62.928",
+   "label": "lululemon Studio obsolescence provision",
+   "category": "inventory_writedown",
+   "amountM": 62.928,
+   "located": true,
+   "verbatim": true,
+   "amountMatch": true,
+   "flags": [],
+   "model": "scaleway/qwen3.6-35b-a3b",
+   "status": "to_decide",
+   "reasons": [
+    "ambiguous_category"
+   ],
+   "disagreement": false,
+   "ruleId": null,
+   "ruleOverrode": false,
+   "recurrence": false,
+   "aiTreatment": "add back to operating income",
+   "treatment": "add back to operating income",
+   "confidence": 0.95,
+   "classifyModel": "scaleway/qwen3.6-35b-a3b"
+  },
+  {
+   "id": "0001397187-23-000012:499:operating_leases:1174.024",
+   "label": "Operating leases (minimum rent)",
+   "category": "operating_leases",
+   "amountM": 1174.024,
+   "located": true,
+   "verbatim": true,
+   "amountMatch": true,
+   "flags": [],
+   "model": "scaleway/qwen3.6-35b-a3b",
+   "status": "to_decide",
+   "reasons": [
+    "disagreement"
+   ],
+   "disagreement": true,
+   "ruleId": "lease-asc842",
+   "ruleOverrode": false,
+   "recurrence": false,
+   "aiTreatment": "already on balance sheet – no adjustment",
+   "treatment": "already on balance sheet – no adjustment",
+   "confidence": 0.95,
+   "classifyModel": "scaleway/qwen3.6-35b-a3b"
+  },
+  {
+   "id": "0001397187-23-000012:845:tax_item:28.171",
+   "label": "Impairment of goodwill and other assets (tax effect)",
+   "category": "tax_item",
+   "amountM": 28.171,
+   "located": true,
+   "verbatim": true,
+   "amountMatch": true,
+   "flags": [
+    "effect_conflict"
+   ],
+   "model": "scaleway/qwen3.6-35b-a3b",
+   "status": "to_decide",
+   "reasons": [
+    "extraction_check"
+   ],
+   "disagreement": false,
+   "ruleId": "tax-item",
+   "ruleOverrode": false,
+   "recurrence": false,
+   "aiTreatment": "reclassify (e.g. tax, not operating)",
+   "treatment": "reclassify (e.g. tax, not operating)",
+   "confidence": 0.95,
+   "classifyModel": "scaleway/qwen3.6-35b-a3b"
+  },
+  {
+   "id": "0001397187-23-000012:426:gain_loss_sale:10.18",
+   "label": "Gain on disposal of assets",
+   "category": "gain_loss_sale",
+   "amountM": 10.18,
+   "located": true,
+   "verbatim": true,
+   "amountMatch": true,
+   "flags": [],
+   "model": "scaleway/qwen3.6-35b-a3b",
+   "status": "ai",
+   "reasons": [],
+   "disagreement": false,
+   "ruleId": null,
+   "ruleOverrode": false,
+   "recurrence": false,
+   "aiTreatment": "remove from operating income",
+   "treatment": "remove from operating income",
+   "confidence": 0.95,
+   "classifyModel": "scaleway/qwen3.6-35b-a3b"
+  }
+ ],
+ "leaseRegime": "asc842",
+ "scenarios": [
+  {
+   "scenario": "reported",
+   "itemsApplied": 0,
+   "itemsNotApplied": [],
+   "nopatM": 871.5316872935098,
+   "noaM": 3477.9543599999993,
+   "netDebtM": 77.67736000000014,
+   "equityM": 3148.799,
+   "roic": 0.2505874422381753,
+   "roicNm": null,
+   "reportedRoic": 0.25780036094463266,
+   "wacc": 0.08186537040511302,
+   "economicEarningsM": 586.807665360032,
+   "tieOutDifferenceM": 251.47799999999916,
+   "tieOutOk": false,
+   "nopatCheckM": -2.2737367544323206e-13,
+   "blocking": [
+    "Unredeemed gift card liability (251.5 M$, the company's own element lulu:UnredeemedGiftCardLiability): operating or financing?",
+    "NOA and net debt + equity differ by 251.5 M$"
+   ],
+   "checks": {
+    "pass": 17,
+    "warn": 2,
+    "fail": 1,
+    "total": 20,
+    "failed": [
+     {
+      "id": "bs.tieout",
+      "title": "NOA = net debt + equity",
+      "status": "fail",
+      "explanation": "Net operating assets (3,478.0 M$) and total capital (3,226.5 M$) differ by 251.5 M$, more than 0.5 M$. Lines not yet classified: Unredeemed gift card liability (251.5 M$)."
+     },
+     {
+      "id": "yoy.jumps",
+      "title": "Large moves (over 50%)",
+      "status": "warn",
+      "explanation": "4 lines moved more than 50% from 2022 to 2023: Accounts receivable, net 77.0 → 132.9 M$ (+72.6%); Prepaid and receivable income taxes 118.9 → 185.6 M$ (+56.1%); Goodwill 386.9 → 24.1 M$ (−93.8%); Intangible assets 71.3 → 22.0 M$ (−69.2%). Not an error by itself: check it is a real change, not a different tag or scale."
+     },
+     {
+      "id": "return.identity",
+      "title": "ROE = ROIC + spread × leverage − one-off / equity",
+      "status": "warn",
+      "explanation": "The DuPont ROE (25.1%) differs from net income / equity (27.1%) by −2.0%: NOA and net debt + equity differ by 251.5 M$."
+     }
+    ]
+   },
+   "roicOpen": [],
+   "pendingLineProposals": 0,
+   "assumptions": {
+    "taxRate": 0.3585332413807595,
+    "leaseRate": 0.031,
+    "operatingCashShare": 0.02
+   }
+  },
+  {
+   "scenario": "aiOnly",
+   "itemsApplied": 5,
+   "itemsNotApplied": [],
+   "nopatM": 1205.4913481833185,
+   "noaM": 3477.9543599999993,
+   "netDebtM": 77.67736000000014,
+   "equityM": 3148.799,
+   "roic": 0.3466093063346923,
+   "roicNm": null,
+   "reportedRoic": 0.25780036094463266,
+   "wacc": 0.08186537040511302,
+   "economicEarningsM": 920.7673262498406,
+   "tieOutDifferenceM": 251.47799999999916,
+   "tieOutOk": false,
+   "nopatCheckM": -2.2737367544323206e-13,
+   "blocking": [
+    "Unredeemed gift card liability (251.5 M$, the company's own element lulu:UnredeemedGiftCardLiability): operating or financing?",
+    "NOA and net debt + equity differ by 251.5 M$"
+   ],
+   "checks": {
+    "pass": 16,
+    "warn": 3,
+    "fail": 1,
+    "total": 20,
+    "failed": [
+     {
+      "id": "bs.tieout",
+      "title": "NOA = net debt + equity",
+      "status": "fail",
+      "explanation": "Net operating assets (3,478.0 M$) and total capital (3,226.5 M$) differ by 251.5 M$, more than 0.5 M$. Lines not yet classified: Unredeemed gift card liability (251.5 M$)."
+     },
+     {
+      "id": "signs.items",
+      "title": "Adjustments go the right way",
+      "status": "warn",
+      "explanation": "Impairment of goodwill and other assets (tax effect): the AI's direction on NOPAT differed from its adjustment (code's direction used)."
+     },
+     {
+      "id": "yoy.jumps",
+      "title": "Large moves (over 50%)",
+      "status": "warn",
+      "explanation": "4 lines moved more than 50% from 2022 to 2023: Accounts receivable, net 77.0 → 132.9 M$ (+72.6%); Prepaid and receivable income taxes 118.9 → 185.6 M$ (+56.1%); Goodwill 386.9 → 24.1 M$ (−93.8%); Intangible assets 71.3 → 22.0 M$ (−69.2%). Not an error by itself: check it is a real change, not a different tag or scale."
+     },
+     {
+      "id": "return.identity",
+      "title": "ROE = ROIC + spread × leverage − one-off / equity",
+      "status": "warn",
+      "explanation": "The DuPont ROE (24.4%) differs from net income / equity (27.1%) by −2.8%: NOA and net debt + equity differ by 251.5 M$."
+     }
+    ]
+   },
+   "roicOpen": [],
+   "pendingLineProposals": 0,
+   "assumptions": {
+    "taxRate": 0.3373929043930868,
+    "leaseRate": 0.031,
+    "operatingCashShare": 0.02
+   }
+  },
+  {
+   "scenario": "rulesAll",
+   "itemsApplied": 5,
+   "itemsNotApplied": [],
+   "nopatM": 1205.4913481833185,
+   "noaM": 3477.9543599999993,
+   "netDebtM": 77.67736000000014,
+   "equityM": 3148.799,
+   "roic": 0.3466093063346923,
+   "roicNm": null,
+   "reportedRoic": 0.25780036094463266,
+   "wacc": 0.08186537040511302,
+   "economicEarningsM": 920.7673262498406,
+   "tieOutDifferenceM": 251.47799999999916,
+   "tieOutOk": false,
+   "nopatCheckM": -2.2737367544323206e-13,
+   "blocking": [
+    "Unredeemed gift card liability (251.5 M$, the company's own element lulu:UnredeemedGiftCardLiability): operating or financing?",
+    "NOA and net debt + equity differ by 251.5 M$"
+   ],
+   "checks": {
+    "pass": 16,
+    "warn": 3,
+    "fail": 1,
+    "total": 20,
+    "failed": [
+     {
+      "id": "bs.tieout",
+      "title": "NOA = net debt + equity",
+      "status": "fail",
+      "explanation": "Net operating assets (3,478.0 M$) and total capital (3,226.5 M$) differ by 251.5 M$, more than 0.5 M$. Lines not yet classified: Unredeemed gift card liability (251.5 M$)."
+     },
+     {
+      "id": "signs.items",
+      "title": "Adjustments go the right way",
+      "status": "warn",
+      "explanation": "Impairment of goodwill and other assets (tax effect): the AI's direction on NOPAT differed from its adjustment (code's direction used)."
+     },
+     {
+      "id": "yoy.jumps",
+      "title": "Large moves (over 50%)",
+      "status": "warn",
+      "explanation": "4 lines moved more than 50% from 2022 to 2023: Accounts receivable, net 77.0 → 132.9 M$ (+72.6%); Prepaid and receivable income taxes 118.9 → 185.6 M$ (+56.1%); Goodwill 386.9 → 24.1 M$ (−93.8%); Intangible assets 71.3 → 22.0 M$ (−69.2%). Not an error by itself: check it is a real change, not a different tag or scale."
+     },
+     {
+      "id": "return.identity",
+      "title": "ROE = ROIC + spread × leverage − one-off / equity",
+      "status": "warn",
+      "explanation": "The DuPont ROE (24.4%) differs from net income / equity (27.1%) by −2.8%: NOA and net debt + equity differ by 251.5 M$."
+     }
+    ]
+   },
+   "roicOpen": [],
+   "pendingLineProposals": 0,
+   "assumptions": {
+    "taxRate": 0.3373929043930868,
+    "leaseRate": 0.031,
+    "operatingCashShare": 0.02
+   }
+  },
+  {
+   "scenario": "rulesQueueOut",
+   "itemsApplied": 2,
+   "itemsNotApplied": [],
+   "nopatM": 1126.6641855994162,
+   "noaM": 3477.9543599999993,
+   "netDebtM": 77.67736000000014,
+   "equityM": 3148.799,
+   "roic": 0.32394449983507445,
+   "roicNm": null,
+   "reportedRoic": 0.25780036094463266,
+   "wacc": 0.08186537040511302,
+   "economicEarningsM": 841.9401636659385,
+   "tieOutDifferenceM": 251.47799999999916,
+   "tieOutOk": false,
+   "nopatCheckM": -2.2737367544323206e-13,
+   "blocking": [
+    "Unredeemed gift card liability (251.5 M$, the company's own element lulu:UnredeemedGiftCardLiability): operating or financing?",
+    "NOA and net debt + equity differ by 251.5 M$"
+   ],
+   "checks": {
+    "pass": 17,
+    "warn": 2,
+    "fail": 1,
+    "total": 20,
+    "failed": [
+     {
+      "id": "bs.tieout",
+      "title": "NOA = net debt + equity",
+      "status": "fail",
+      "explanation": "Net operating assets (3,478.0 M$) and total capital (3,226.5 M$) differ by 251.5 M$, more than 0.5 M$. Lines not yet classified: Unredeemed gift card liability (251.5 M$)."
+     },
+     {
+      "id": "yoy.jumps",
+      "title": "Large moves (over 50%)",
+      "status": "warn",
+      "explanation": "4 lines moved more than 50% from 2022 to 2023: Accounts receivable, net 77.0 → 132.9 M$ (+72.6%); Prepaid and receivable income taxes 118.9 → 185.6 M$ (+56.1%); Goodwill 386.9 → 24.1 M$ (−93.8%); Intangible assets 71.3 → 22.0 M$ (−69.2%). Not an error by itself: check it is a real change, not a different tag or scale."
+     },
+     {
+      "id": "return.identity",
+      "title": "ROE = ROIC + spread × leverage − one-off / equity",
+      "status": "warn",
+      "explanation": "The DuPont ROE (24.6%) differs from net income / equity (27.1%) by −2.6%: NOA and net debt + equity differ by 251.5 M$."
+     }
+    ]
+   },
+   "roicOpen": [],
+   "pendingLineProposals": 0,
+   "assumptions": {
+    "taxRate": 0.3585332413807595,
+    "leaseRate": 0.031,
+    "operatingCashShare": 0.02
+   }
+  }
+ ],
+ "peers": {
+  "status": "ok",
+  "proposed": 5,
+  "figures": 5,
+  "medianRoic": 0.16416108353552722
+ }
+}

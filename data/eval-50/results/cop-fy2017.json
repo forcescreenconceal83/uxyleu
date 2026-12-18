@@ -1,0 +1,734 @@
+{
+ "name": "cop-fy2017",
+ "set": "test",
+ "attempts": 1,
+ "completed": true,
+ "failedStage": null,
+ "error": null,
+ "startedAt": "2026-11-22T16:38:37.303Z",
+ "seconds": 359,
+ "stepSeconds": {
+  "1": 0,
+  "2": 137.2,
+  "3": 188.9,
+  "6": 30.4,
+  "4-5-7": 2.7
+ },
+ "meter": {
+  "models": {
+   "scaleway/qwen3.6-35b-a3b": {
+    "calls": 20,
+    "rateLimited": 0,
+    "failed": 0,
+    "inputTokens": 249406,
+    "outputTokens": 63286
+   }
+  },
+  "sec": 91,
+  "fred": 0
+ },
+ "promptVersions": {
+  "extract": "extract.v5",
+  "classify": "classify.v2",
+  "mapline": "mapline.v2"
+ },
+ "chunks": [
+  {
+   "id": "k60-be1bd69b",
+   "status": "done",
+   "producedBy": "scaleway/qwen3.6-35b-a3b"
+  },
+  {
+   "id": "k60-3ade6f73",
+   "status": "done",
+   "producedBy": "scaleway/qwen3.6-35b-a3b"
+  }
+ ],
+ "chunkRetries": [],
+ "classifyErrors": [],
+ "maplineErrors": [],
+ "lineProposalsAi": 0,
+ "items": [
+  {
+   "id": "0001193125-18-049729:488:other:302",
+   "label": "Early debt retirement premiums",
+   "category": "other",
+   "amountM": 302,
+   "located": true,
+   "verbatim": true,
+   "amountMatch": true,
+   "flags": [],
+   "model": "scaleway/qwen3.6-35b-a3b",
+   "status": "to_decide",
+   "reasons": [
+    "disagreement",
+    "ambiguous_category"
+   ],
+   "disagreement": true,
+   "ruleId": "tax-item",
+   "ruleOverrode": false,
+   "recurrence": false,
+   "aiTreatment": "reclassify (e.g. tax, not operating)",
+   "treatment": "reclassify (e.g. tax, not operating)",
+   "confidence": 0.9,
+   "classifyModel": "scaleway/qwen3.6-35b-a3b"
+  },
+  {
+   "id": "0001193125-18-049729:987:gain_loss_sale:2100",
+   "label": "Gain on dispositions",
+   "category": "gain_loss_sale",
+   "amountM": 2100,
+   "located": true,
+   "verbatim": true,
+   "amountMatch": true,
+   "flags": [],
+   "model": "scaleway/qwen3.6-35b-a3b",
+   "status": "ai",
+   "reasons": [],
+   "disagreement": false,
+   "ruleId": null,
+   "ruleOverrode": false,
+   "recurrence": false,
+   "aiTreatment": "remove from operating income",
+   "treatment": "remove from operating income",
+   "confidence": 0.95,
+   "classifyModel": "scaleway/qwen3.6-35b-a3b"
+  },
+  {
+   "id": "0001193125-18-049729:1056:impairment:6601",
+   "label": "Impairments",
+   "category": "impairment",
+   "amountM": 6601,
+   "located": true,
+   "verbatim": true,
+   "amountMatch": true,
+   "flags": [],
+   "model": "scaleway/qwen3.6-35b-a3b",
+   "status": "ai",
+   "reasons": [],
+   "disagreement": false,
+   "ruleId": null,
+   "ruleOverrode": false,
+   "recurrence": false,
+   "aiTreatment": "add back to operating income",
+   "treatment": "add back to operating income",
+   "confidence": 0.95,
+   "classifyModel": "scaleway/qwen3.6-35b-a3b"
+  },
+  {
+   "id": "0001193125-18-049729:477:litigation:337",
+   "label": "Ecuador arbitration settlement",
+   "category": "litigation",
+   "amountM": 337,
+   "located": true,
+   "verbatim": true,
+   "amountMatch": true,
+   "flags": [],
+   "model": "scaleway/qwen3.6-35b-a3b",
+   "status": "to_decide",
+   "reasons": [
+    "ambiguous_category"
+   ],
+   "disagreement": false,
+   "ruleId": null,
+   "ruleOverrode": false,
+   "recurrence": false,
+   "aiTreatment": "remove from operating income",
+   "treatment": "remove from operating income",
+   "confidence": 0.95,
+   "classifyModel": "scaleway/qwen3.6-35b-a3b"
+  },
+  {
+   "id": "0001193125-18-049729:1152:litigation:75",
+   "label": "Litigation settlement recovery (Ecuador)",
+   "category": "litigation",
+   "amountM": 75,
+   "located": true,
+   "verbatim": true,
+   "amountMatch": true,
+   "flags": [],
+   "model": "scaleway/qwen3.6-35b-a3b",
+   "status": "to_decide",
+   "reasons": [
+    "ambiguous_category"
+   ],
+   "disagreement": false,
+   "ruleId": null,
+   "ruleOverrode": false,
+   "recurrence": false,
+   "aiTreatment": "remove from operating income",
+   "treatment": "remove from operating income",
+   "confidence": 0.95,
+   "classifyModel": "scaleway/qwen3.6-35b-a3b"
+  },
+  {
+   "id": "0001193125-18-049729:1207:impairment:3882",
+   "label": "Impairment of long-lived assets held for sale",
+   "category": "impairment",
+   "amountM": 3882,
+   "located": true,
+   "verbatim": false,
+   "amountMatch": true,
+   "flags": [
+    "effect_conflict"
+   ],
+   "model": "scaleway/qwen3.6-35b-a3b",
+   "status": "to_decide",
+   "reasons": [
+    "extraction_check"
+   ],
+   "disagreement": false,
+   "ruleId": null,
+   "ruleOverrode": false,
+   "recurrence": false,
+   "aiTreatment": "add back to operating income",
+   "treatment": "add back to operating income",
+   "confidence": 0.9,
+   "classifyModel": "scaleway/qwen3.6-35b-a3b"
+  },
+  {
+   "id": "0001193125-18-049729:1207:impairment:154",
+   "label": "Impairment of long-lived assets held for use",
+   "category": "impairment",
+   "amountM": 154,
+   "located": true,
+   "verbatim": false,
+   "amountMatch": true,
+   "flags": [
+    "effect_conflict"
+   ],
+   "model": "scaleway/qwen3.6-35b-a3b",
+   "status": "to_decide",
+   "reasons": [
+    "extraction_check"
+   ],
+   "disagreement": false,
+   "ruleId": null,
+   "ruleOverrode": false,
+   "recurrence": false,
+   "aiTreatment": "add back to operating income",
+   "treatment": "add back to operating income",
+   "confidence": 0.95,
+   "classifyModel": "scaleway/qwen3.6-35b-a3b"
+  },
+  {
+   "id": "0001193125-18-049729:1213:impairment:2384",
+   "label": "Impairment of equity method investments (APLNG)",
+   "category": "impairment",
+   "amountM": 2384,
+   "located": true,
+   "verbatim": true,
+   "amountMatch": true,
+   "flags": [
+    "block_id_corrected",
+    "effect_conflict"
+   ],
+   "model": "scaleway/qwen3.6-35b-a3b",
+   "status": "to_decide",
+   "reasons": [
+    "extraction_check"
+   ],
+   "disagreement": false,
+   "ruleId": null,
+   "ruleOverrode": false,
+   "recurrence": false,
+   "aiTreatment": "add back to operating income",
+   "treatment": "add back to operating income",
+   "confidence": 0.9,
+   "classifyModel": "scaleway/qwen3.6-35b-a3b"
+  },
+  {
+   "id": "0001193125-18-049729:701:operating_leases:1548",
+   "label": "Operating lease obligations",
+   "category": "operating_leases",
+   "amountM": 1548,
+   "located": true,
+   "verbatim": true,
+   "amountMatch": true,
+   "flags": [],
+   "model": "scaleway/qwen3.6-35b-a3b",
+   "status": "ai",
+   "reasons": [],
+   "disagreement": false,
+   "ruleId": "lease-asc840",
+   "ruleOverrode": false,
+   "recurrence": false,
+   "aiTreatment": "capitalise as asset and debt (pre-ASC 842)",
+   "treatment": "capitalise as asset and debt (pre-ASC 842)",
+   "confidence": 1,
+   "classifyModel": "scaleway/qwen3.6-35b-a3b"
+  },
+  {
+   "id": "0001193125-18-049729:1239:operating_leases:1537",
+   "label": "Net minimum operating lease payments",
+   "category": "operating_leases",
+   "amountM": 1537,
+   "located": true,
+   "verbatim": true,
+   "amountMatch": true,
+   "flags": [],
+   "model": "scaleway/qwen3.6-35b-a3b",
+   "status": "ai",
+   "reasons": [],
+   "disagreement": false,
+   "ruleId": "lease-asc840",
+   "ruleOverrode": false,
+   "recurrence": false,
+   "aiTreatment": "capitalise as asset and debt (pre-ASC 842)",
+   "treatment": "capitalise as asset and debt (pre-ASC 842)",
+   "confidence": 0.95,
+   "classifyModel": "scaleway/qwen3.6-35b-a3b"
+  },
+  {
+   "id": "0001193125-18-049729:1260:other:131",
+   "label": "Pension settlement losses",
+   "category": "other",
+   "amountM": 131,
+   "located": true,
+   "verbatim": true,
+   "amountMatch": true,
+   "flags": [],
+   "model": "scaleway/qwen3.6-35b-a3b",
+   "status": "to_decide",
+   "reasons": [
+    "ambiguous_category"
+   ],
+   "disagreement": false,
+   "ruleId": null,
+   "ruleOverrode": false,
+   "recurrence": false,
+   "aiTreatment": "add back to operating income",
+   "treatment": "add back to operating income",
+   "confidence": 0.9,
+   "classifyModel": "scaleway/qwen3.6-35b-a3b"
+  },
+  {
+   "id": "0001193125-18-049729:1292:restructuring:65",
+   "label": "Severance accruals",
+   "category": "restructuring",
+   "amountM": 65,
+   "located": true,
+   "verbatim": true,
+   "amountMatch": true,
+   "flags": [],
+   "model": "scaleway/qwen3.6-35b-a3b",
+   "status": "ai",
+   "reasons": [],
+   "disagreement": false,
+   "ruleId": null,
+   "ruleOverrode": false,
+   "recurrence": false,
+   "aiTreatment": "add back to operating income",
+   "treatment": "add back to operating income",
+   "confidence": 0.95,
+   "classifyModel": "scaleway/qwen3.6-35b-a3b"
+  },
+  {
+   "id": "0001193125-18-049729:429:tax_item:852",
+   "label": "Provisional tax benefit from Tax Legislation",
+   "category": "tax_item",
+   "amountM": 852,
+   "located": true,
+   "verbatim": true,
+   "amountMatch": true,
+   "flags": [],
+   "model": "scaleway/qwen3.6-35b-a3b",
+   "status": "ai",
+   "reasons": [],
+   "disagreement": false,
+   "ruleId": "tax-item",
+   "ruleOverrode": false,
+   "recurrence": false,
+   "aiTreatment": "reclassify (e.g. tax, not operating)",
+   "treatment": "reclassify (e.g. tax, not operating)",
+   "confidence": 1,
+   "classifyModel": "scaleway/qwen3.6-35b-a3b"
+  },
+  {
+   "id": "0001193125-18-049729:1351:tax_item:881",
+   "label": "Adjustment to tax reserves",
+   "category": "tax_item",
+   "amountM": 881,
+   "located": true,
+   "verbatim": true,
+   "amountMatch": true,
+   "flags": [],
+   "model": "scaleway/qwen3.6-35b-a3b",
+   "status": "ai",
+   "reasons": [],
+   "disagreement": false,
+   "ruleId": "tax-item",
+   "ruleOverrode": false,
+   "recurrence": false,
+   "aiTreatment": "reclassify (e.g. tax, not operating)",
+   "treatment": "reclassify (e.g. tax, not operating)",
+   "confidence": 0.95,
+   "classifyModel": "scaleway/qwen3.6-35b-a3b"
+  },
+  {
+   "id": "0001193125-18-049729:1355:tax_item:908",
+   "label": "Remeasurement of deferred taxes for change in tax law",
+   "category": "tax_item",
+   "amountM": 908,
+   "located": true,
+   "verbatim": true,
+   "amountMatch": true,
+   "flags": [],
+   "model": "scaleway/qwen3.6-35b-a3b",
+   "status": "ai",
+   "reasons": [],
+   "disagreement": false,
+   "ruleId": "tax-item",
+   "ruleOverrode": false,
+   "recurrence": false,
+   "aiTreatment": "reclassify (e.g. tax, not operating)",
+   "treatment": "reclassify (e.g. tax, not operating)",
+   "confidence": 0.95,
+   "classifyModel": "scaleway/qwen3.6-35b-a3b"
+  },
+  {
+   "id": "0001193125-18-049729:1357:tax_item:56",
+   "label": "Removal of indefinite reinvestment assertion",
+   "category": "tax_item",
+   "amountM": 56,
+   "located": true,
+   "verbatim": true,
+   "amountMatch": true,
+   "flags": [],
+   "model": "scaleway/qwen3.6-35b-a3b",
+   "status": "ai",
+   "reasons": [],
+   "disagreement": false,
+   "ruleId": "tax-item",
+   "ruleOverrode": false,
+   "recurrence": false,
+   "aiTreatment": "reclassify (e.g. tax, not operating)",
+   "treatment": "reclassify (e.g. tax, not operating)",
+   "confidence": 0.95,
+   "classifyModel": "scaleway/qwen3.6-35b-a3b"
+  },
+  {
+   "id": "0001193125-18-049729:1358:tax_item:1277",
+   "label": "Canada disposition tax benefit",
+   "category": "tax_item",
+   "amountM": 1277,
+   "located": true,
+   "verbatim": true,
+   "amountMatch": true,
+   "flags": [],
+   "model": "scaleway/qwen3.6-35b-a3b",
+   "status": "ai",
+   "reasons": [],
+   "disagreement": false,
+   "ruleId": "tax-item",
+   "ruleOverrode": false,
+   "recurrence": false,
+   "aiTreatment": "reclassify (e.g. tax, not operating)",
+   "treatment": "reclassify (e.g. tax, not operating)",
+   "confidence": 0.95,
+   "classifyModel": "scaleway/qwen3.6-35b-a3b"
+  },
+  {
+   "id": "0001193125-18-049729:1365:tax_item:962",
+   "label": "Recovery of outside basis (worthless security deduction)",
+   "category": "tax_item",
+   "amountM": 962,
+   "located": true,
+   "verbatim": true,
+   "amountMatch": true,
+   "flags": [],
+   "model": "scaleway/qwen3.6-35b-a3b",
+   "status": "ai",
+   "reasons": [],
+   "disagreement": false,
+   "ruleId": "tax-item",
+   "ruleOverrode": false,
+   "recurrence": false,
+   "aiTreatment": "reclassify (e.g. tax, not operating)",
+   "treatment": "reclassify (e.g. tax, not operating)",
+   "confidence": 0.9,
+   "classifyModel": "scaleway/qwen3.6-35b-a3b"
+  }
+ ],
+ "leaseRegime": "asc840",
+ "scenarios": [
+  {
+   "scenario": "reported",
+   "itemsApplied": 0,
+   "itemsNotApplied": [],
+   "nopatM": -654.4145315487572,
+   "noaM": 43720.68,
+   "netDebtM": 10257.68,
+   "equityM": 30801,
+   "roic": -0.014968077613357276,
+   "roicNm": null,
+   "reportedRoic": -0.01146985137060736,
+   "wacc": 0.040045119965384623,
+   "economicEarningsM": -2405.2144071169496,
+   "tieOutDifferenceM": 2662,
+   "tieOutOk": false,
+   "nopatCheckM": 0,
+   "blocking": [
+    "Revenue: 2 tags with different values",
+    "Operating income: no tag found (OperatingIncomeLoss)",
+    "Loans and advances-related parties (461.0 M$, us-gaap:DueFromRelatedPartiesNoncurrent): operating or financing?",
+    "Employee benefit obligations (1,854.0 M$, us-gaap:PensionAndOtherPostretirementDefinedBenefitPlansLiabilitiesNoncurrent): operating or financing?",
+    "Other liabilities and deferred credits (1,269.0 M$, us-gaap:DeferredCreditsAndOtherLiabilities): operating or financing?",
+    "NOA and net debt + equity differ by 2,662.0 M$"
+   ],
+   "checks": {
+    "pass": 17,
+    "warn": 2,
+    "fail": 1,
+    "total": 20,
+    "failed": [
+     {
+      "id": "bs.tieout",
+      "title": "NOA = net debt + equity",
+      "status": "fail",
+      "explanation": "Net operating assets (43,720.7 M$) and total capital (41,058.7 M$) differ by 2,662.0 M$, more than 0.5 M$. Lines not yet classified: Loans and advances-related parties (461.0 M$); Employee benefit obligations (1,854.0 M$); Other liabilities and deferred credits (1,269.0 M$)."
+     },
+     {
+      "id": "yoy.jumps",
+      "title": "Large moves (over 50%)",
+      "status": "warn",
+      "explanation": "8 lines moved more than 50% from 2016 to 2017: Operating income −4,597.0 → −2,158.0 M$ (+53.1%); Net income −3,559.0 → −793.0 M$ (+77.7%); Cash and cash equivalents 3,610.0 → 6,325.0 M$ (+75.2%); Short-term investments 50.0 → 1,873.0 M$ (+3646.0%) and 4 more. Not an error by itself: check it is a real change, not a different tag or scale."
+     },
+     {
+      "id": "return.identity",
+      "title": "ROE = ROIC + spread × leverage − one-off / equity",
+      "status": "warn",
+      "explanation": "The DuPont ROE (−2.4%) differs from net income / equity (−2.6%) by 0.1%: NOA and net debt + equity differ by 2,662.0 M$."
+     }
+    ]
+   },
+   "roicOpen": [],
+   "pendingLineProposals": 0,
+   "assumptions": {
+    "taxRate": 0.6967495219885277,
+    "leaseRate": 0.0507,
+    "operatingCashShare": 0.02
+   }
+  },
+  {
+   "scenario": "aiOnly",
+   "itemsApplied": 17,
+   "itemsNotApplied": [
+    {
+     "label": "Adjustment to tax reserves",
+     "reason": "direction unclear"
+    }
+   ],
+   "nopatM": 8445.294970543933,
+   "noaM": 44140.44526298645,
+   "netDebtM": 10677.445262986454,
+   "equityM": 30801,
+   "roic": 0.19132781557202946,
+   "roicNm": null,
+   "reportedRoic": -0.01146985137060736,
+   "wacc": 0.040048638419022245,
+   "economicEarningsM": 6677.530238551945,
+   "tieOutDifferenceM": 2662,
+   "tieOutOk": false,
+   "nopatCheckM": 0,
+   "blocking": [
+    "Revenue: 2 tags with different values",
+    "Operating income: no tag found (OperatingIncomeLoss)",
+    "Loans and advances-related parties (461.0 M$, us-gaap:DueFromRelatedPartiesNoncurrent): operating or financing?",
+    "Employee benefit obligations (1,854.0 M$, us-gaap:PensionAndOtherPostretirementDefinedBenefitPlansLiabilitiesNoncurrent): operating or financing?",
+    "Other liabilities and deferred credits (1,269.0 M$, us-gaap:DeferredCreditsAndOtherLiabilities): operating or financing?",
+    "NOA and net debt + equity differ by 2,662.0 M$"
+   ],
+   "checks": {
+    "pass": 16,
+    "warn": 3,
+    "fail": 1,
+    "total": 20,
+    "failed": [
+     {
+      "id": "bs.tieout",
+      "title": "NOA = net debt + equity",
+      "status": "fail",
+      "explanation": "Net operating assets (44,140.4 M$) and total capital (41,478.4 M$) differ by 2,662.0 M$, more than 0.5 M$. Lines not yet classified: Loans and advances-related parties (461.0 M$); Employee benefit obligations (1,854.0 M$); Other liabilities and deferred credits (1,269.0 M$)."
+     },
+     {
+      "id": "signs.items",
+      "title": "Adjustments go the right way",
+      "status": "warn",
+      "explanation": "Impairment of long-lived assets held for sale: the AI's direction on NOPAT differed from its adjustment (code's direction used); Impairment of long-lived assets held for use: the AI's direction on NOPAT differed from its adjustment (code's direction used); Impairment of equity method investments (APLNG): the AI's direction on NOPAT differed from its adjustment (code's direction used)."
+     },
+     {
+      "id": "yoy.jumps",
+      "title": "Large moves (over 50%)",
+      "status": "warn",
+      "explanation": "8 lines moved more than 50% from 2016 to 2017: Operating income −4,597.0 → −2,158.0 M$ (+53.1%); Net income −3,559.0 → −793.0 M$ (+77.7%); Cash and cash equivalents 3,610.0 → 6,325.0 M$ (+75.2%); Short-term investments 50.0 → 1,873.0 M$ (+3646.0%) and 4 more. Not an error by itself: check it is a real change, not a different tag or scale."
+     },
+     {
+      "id": "return.identity",
+      "title": "ROE = ROIC + spread × leverage − one-off / equity",
+      "status": "warn",
+      "explanation": "The DuPont ROE (−4.2%) differs from net income / equity (−2.6%) by −1.7%: NOA and net debt + equity differ by 2,662.0 M$."
+     }
+    ]
+   },
+   "roicOpen": [],
+   "pendingLineProposals": 0,
+   "assumptions": {
+    "taxRate": 0.040152963671128104,
+    "leaseRate": 0.5993449781659389,
+    "operatingCashShare": 0.02
+   }
+  },
+  {
+   "scenario": "rulesAll",
+   "itemsApplied": 17,
+   "itemsNotApplied": [
+    {
+     "label": "Adjustment to tax reserves",
+     "reason": "direction unclear"
+    }
+   ],
+   "nopatM": 8445.294970543933,
+   "noaM": 44140.44526298645,
+   "netDebtM": 10677.445262986454,
+   "equityM": 30801,
+   "roic": 0.19132781557202946,
+   "roicNm": null,
+   "reportedRoic": -0.01146985137060736,
+   "wacc": 0.040048638419022245,
+   "economicEarningsM": 6677.530238551945,
+   "tieOutDifferenceM": 2662,
+   "tieOutOk": false,
+   "nopatCheckM": 0,
+   "blocking": [
+    "Revenue: 2 tags with different values",
+    "Operating income: no tag found (OperatingIncomeLoss)",
+    "Loans and advances-related parties (461.0 M$, us-gaap:DueFromRelatedPartiesNoncurrent): operating or financing?",
+    "Employee benefit obligations (1,854.0 M$, us-gaap:PensionAndOtherPostretirementDefinedBenefitPlansLiabilitiesNoncurrent): operating or financing?",
+    "Other liabilities and deferred credits (1,269.0 M$, us-gaap:DeferredCreditsAndOtherLiabilities): operating or financing?",
+    "NOA and net debt + equity differ by 2,662.0 M$"
+   ],
+   "checks": {
+    "pass": 16,
+    "warn": 3,
+    "fail": 1,
+    "total": 20,
+    "failed": [
+     {
+      "id": "bs.tieout",
+      "title": "NOA = net debt + equity",
+      "status": "fail",
+      "explanation": "Net operating assets (44,140.4 M$) and total capital (41,478.4 M$) differ by 2,662.0 M$, more than 0.5 M$. Lines not yet classified: Loans and advances-related parties (461.0 M$); Employee benefit obligations (1,854.0 M$); Other liabilities and deferred credits (1,269.0 M$)."
+     },
+     {
+      "id": "signs.items",
+      "title": "Adjustments go the right way",
+      "status": "warn",
+      "explanation": "Impairment of long-lived assets held for sale: the AI's direction on NOPAT differed from its adjustment (code's direction used); Impairment of long-lived assets held for use: the AI's direction on NOPAT differed from its adjustment (code's direction used); Impairment of equity method investments (APLNG): the AI's direction on NOPAT differed from its adjustment (code's direction used)."
+     },
+     {
+      "id": "yoy.jumps",
+      "title": "Large moves (over 50%)",
+      "status": "warn",
+      "explanation": "8 lines moved more than 50% from 2016 to 2017: Operating income −4,597.0 → −2,158.0 M$ (+53.1%); Net income −3,559.0 → −793.0 M$ (+77.7%); Cash and cash equivalents 3,610.0 → 6,325.0 M$ (+75.2%); Short-term investments 50.0 → 1,873.0 M$ (+3646.0%) and 4 more. Not an error by itself: check it is a real change, not a different tag or scale."
+     },
+     {
+      "id": "return.identity",
+      "title": "ROE = ROIC + spread × leverage − one-off / equity",
+      "status": "warn",
+      "explanation": "The DuPont ROE (−4.2%) differs from net income / equity (−2.6%) by −1.7%: NOA and net debt + equity differ by 2,662.0 M$."
+     }
+    ]
+   },
+   "roicOpen": [],
+   "pendingLineProposals": 0,
+   "assumptions": {
+    "taxRate": 0.040152963671128104,
+    "leaseRate": 0.5993449781659389,
+    "operatingCashShare": 0.02
+   }
+  },
+  {
+   "scenario": "rulesQueueOut",
+   "itemsApplied": 10,
+   "itemsNotApplied": [
+    {
+     "label": "Adjustment to tax reserves",
+     "reason": "direction unclear"
+    }
+   ],
+   "nopatM": 1728.7297315466333,
+   "noaM": 44140.44526298645,
+   "netDebtM": 10677.445262986454,
+   "equityM": 30801,
+   "roic": 0.039164302064624686,
+   "roicNm": null,
+   "reportedRoic": -0.0035315424086930255,
+   "wacc": 0.040048638419022245,
+   "economicEarningsM": -39.035000445354456,
+   "tieOutDifferenceM": 2662,
+   "tieOutOk": false,
+   "nopatCheckM": -2.2737367544323206e-13,
+   "blocking": [
+    "Revenue: 2 tags with different values",
+    "Operating income: no tag found (OperatingIncomeLoss)",
+    "Loans and advances-related parties (461.0 M$, us-gaap:DueFromRelatedPartiesNoncurrent): operating or financing?",
+    "Employee benefit obligations (1,854.0 M$, us-gaap:PensionAndOtherPostretirementDefinedBenefitPlansLiabilitiesNoncurrent): operating or financing?",
+    "Other liabilities and deferred credits (1,269.0 M$, us-gaap:DeferredCreditsAndOtherLiabilities): operating or financing?",
+    "NOA and net debt + equity differ by 2,662.0 M$",
+    "Needs review: unusual tax rate"
+   ],
+   "checks": {
+    "pass": 15,
+    "warn": 3,
+    "fail": 2,
+    "total": 20,
+    "failed": [
+     {
+      "id": "bs.tieout",
+      "title": "NOA = net debt + equity",
+      "status": "fail",
+      "explanation": "Net operating assets (44,140.4 M$) and total capital (41,478.4 M$) differ by 2,662.0 M$, more than 0.5 M$. Lines not yet classified: Loans and advances-related parties (461.0 M$); Employee benefit obligations (1,854.0 M$); Other liabilities and deferred credits (1,269.0 M$)."
+     },
+     {
+      "id": "yoy.jumps",
+      "title": "Large moves (over 50%)",
+      "status": "warn",
+      "explanation": "8 lines moved more than 50% from 2016 to 2017: Operating income −4,597.0 → −2,158.0 M$ (+53.1%); Net income −3,559.0 → −793.0 M$ (+77.7%); Cash and cash equivalents 3,610.0 → 6,325.0 M$ (+75.2%); Short-term investments 50.0 → 1,873.0 M$ (+3646.0%) and 4 more. Not an error by itself: check it is a real change, not a different tag or scale."
+     },
+     {
+      "id": "tax.sanity",
+      "title": "Effective tax rate is plausible (0–50%)",
+      "status": "warn",
+      "explanation": "The company reports a tax charge of 197.0 on a pre-tax loss of −2,615.0, because of a one-off tax item in the 10-K. Operating income is taxed at the statutory rate (35.0%) until the one-off item is taken out of tax."
+     },
+     {
+      "id": "tax.provisional",
+      "title": "Provisional tax line",
+      "status": "fail",
+      "explanation": "A provisional line of 1,112.3 M$ ((−1,822.0 − −2,019.0) − 35% × −2,615.0 = 1,112.3) is in use but not accepted: identify the one-off tax item or accept the line."
+     },
+     {
+      "id": "return.identity",
+      "title": "ROE = ROIC + spread × leverage − one-off / equity",
+      "status": "warn",
+      "explanation": "The DuPont ROE (−2.9%) differs from net income / equity (−2.6%) by −0.3%: NOA and net debt + equity differ by 2,662.0 M$."
+     }
+    ]
+   },
+   "roicOpen": [],
+   "pendingLineProposals": 0,
+   "assumptions": {
+    "taxRate": 0.35,
+    "leaseRate": 0.5993449781659389,
+    "operatingCashShare": 0.02
+   }
+  }
+ ],
+ "peers": {
+  "status": "ok",
+  "proposed": 8,
+  "figures": 8,
+  "medianRoic": 0.08832666041786355
+ }
+}

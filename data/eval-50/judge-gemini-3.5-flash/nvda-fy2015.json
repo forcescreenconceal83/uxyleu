@@ -1,0 +1,111 @@
+{
+ "name": "nvda-fy2015",
+ "promptVersion": "judge.v1",
+ "records": {
+  "0001045810-15-000036:359:inventory_writedown:59.4": {
+   "itemId": "0001045810-15-000036:359:inventory_writedown:59.4",
+   "label": "Charges to cost of sales for inventory provisions",
+   "at": "2026-11-22T17:43:18.354Z",
+   "model": "gemini/gemini-3.5-flash",
+   "verdict": {
+    "genuineUnusual": "no",
+    "classificationCorrect": "yes",
+    "expectedTreatment": "no adjustment",
+    "rationale": "Charges for inventory provisions are recurring operational expenses occurring continuously across fiscal years 2013 to 2015 as part of normal business operations.",
+    "supportingQuote": "Charges to cost of sales for inventory provisions totaled $59.4 million, $50.1 million and $89.9 million for fiscal years 2015, 2014 and 2013, unfavorably impacting our gross margin by 1.3%, 1.2% and 2.1%, respectively.",
+    "blockId": "b359"
+   },
+   "quoteVerified": true,
+   "usage": {
+    "inputTokens": 5564,
+    "outputTokens": 165,
+    "totalTokens": 5729
+   },
+   "error": null
+  },
+  "0001045810-15-000036:359:inventory_recovery:32.4": {
+   "itemId": "0001045810-15-000036:359:inventory_recovery:32.4",
+   "label": "Sales of inventory that was previously written-off or written-down",
+   "at": "2026-11-22T17:43:21.889Z",
+   "model": "gemini/gemini-3.5-flash",
+   "verdict": {
+    "genuineUnusual": "yes",
+    "classificationCorrect": "no",
+    "expectedTreatment": "remove from operating income",
+    "rationale": "Sales of previously written-down inventory favorably impacted gross margin by 0.7% ($32.4 million) in fiscal year 2015 and should be removed from operating income to reflect core operating earnings.",
+    "supportingQuote": "Sales of inventory that was previously written-off or written-down totaled $32.4 million, $43.4 million and $53.7 million for fiscal years 2015, 2014 and 2013, favorably impacting our gross margin by 0.7%, 1.1% and 1.3%, respectively.",
+    "blockId": "b359"
+   },
+   "quoteVerified": true,
+   "usage": {
+    "inputTokens": 5571,
+    "outputTokens": 1531,
+    "totalTokens": 7102
+   },
+   "error": null
+  },
+  "0001045810-15-000036:556:gain_loss_sale:16.549": {
+   "itemId": "0001045810-15-000036:556:gain_loss_sale:16.549",
+   "label": "Net gain on sale and disposal of long-lived assets and investments",
+   "at": "2026-11-22T17:43:31.509Z",
+   "model": "gemini/gemini-3.5-flash",
+   "verdict": {
+    "genuineUnusual": "yes",
+    "classificationCorrect": "yes",
+    "expectedTreatment": "remove from operating income",
+    "rationale": "The net gain on sale and disposal of long-lived assets and investments of $16,549 thousand is a non-recurring/non-operating item that should be removed from operating income to reflect core economic earnings.",
+    "supportingQuote": "Net gain on sale and disposal of long-lived assets and investments | (16,549) | (8,140) | —",
+    "blockId": "b556"
+   },
+   "quoteVerified": true,
+   "usage": {
+    "inputTokens": 2908,
+    "outputTokens": 412,
+    "totalTokens": 3320
+   },
+   "error": null
+  },
+  "0001045810-15-000036:460:operating_leases:241.311": {
+   "itemId": "0001045810-15-000036:460:operating_leases:241.311",
+   "label": "Operating leases",
+   "at": "2026-11-22T17:43:34.826Z",
+   "model": "gemini/gemini-3.5-flash",
+   "verdict": {
+    "genuineUnusual": "yes",
+    "classificationCorrect": "yes",
+    "expectedTreatment": "capitalise as asset and debt (pre-ASC 842)",
+    "rationale": "The reported figure represents total future minimum operating lease commitments under non-cancelable leases, which should be capitalised as an asset and debt to adjust invested capital and operating income under pre-ASC 842 accounting.",
+    "supportingQuote": "Total | $241,311",
+    "blockId": "b849 · p.76 · table"
+   },
+   "quoteVerified": true,
+   "usage": {
+    "inputTokens": 3778,
+    "outputTokens": 420,
+    "totalTokens": 4198
+   },
+   "error": null
+  },
+  "0001045810-15-000036:935:acquisition_costs:37.355": {
+   "itemId": "0001045810-15-000036:935:acquisition_costs:37.355",
+   "label": "Acquisition-related costs, net",
+   "at": "2026-11-22T17:43:39.075Z",
+   "model": "gemini/gemini-3.5-flash",
+   "verdict": {
+    "genuineUnusual": "yes",
+    "classificationCorrect": "no",
+    "expectedTreatment": "add back to operating income",
+    "rationale": "Acquisition-related costs are non-recurring operating charges that should be added back to operating income to calculate NOPAT, rather than leaving them unadjusted.",
+    "supportingQuote": "Acquisition-related costs, net | (37,355) | (31,652) | (36,138)",
+    "blockId": "b935"
+   },
+   "quoteVerified": true,
+   "usage": {
+    "inputTokens": 3638,
+    "outputTokens": 127,
+    "totalTokens": 3765
+   },
+   "error": null
+  }
+ }
+}

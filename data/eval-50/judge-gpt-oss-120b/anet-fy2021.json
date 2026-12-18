@@ -1,0 +1,73 @@
+{
+ "name": "anet-fy2021",
+ "judge": "scaleway/gpt-oss-120b",
+ "promptVersion": "judge.v1",
+ "records": {
+  "0001596532-22-000026:844:inventory_writedown:61.8": {
+   "itemId": "0001596532-22-000026:844:inventory_writedown:61.8",
+   "label": "inventory write-downs",
+   "at": "2026-11-22T18:09:53.245Z",
+   "model": "scaleway/gpt-oss-120b",
+   "verdict": {
+    "genuineUnusual": "yes",
+    "classificationCorrect": "yes",
+    "expectedTreatment": "no adjustment",
+    "rationale": "The quoted policy states that the inventory write‑down amounts are recorded as charges within cost of product revenue, i.e., they are treated as operating expenses. The assistant’s classification of the item as operating, recurring and therefore requiring no adjustment matches the description in the filing.",
+    "supportingQuote": "For the years ended December 31, 2021, 2020 and 2019, we recorded charges of $61.8 million, $50.5 million and $41.2 million, respectively, within cost of product revenue for inventory write-downs.",
+    "blockId": "b844 · p.75"
+   },
+   "quoteVerified": true,
+   "usage": {
+    "inputTokens": 9034,
+    "outputTokens": 1381,
+    "totalTokens": 10415
+   },
+   "seconds": 19,
+   "error": null
+  },
+  "0001596532-22-000026:1008:operating_leases:87.003": {
+   "itemId": "0001596532-22-000026:1008:operating_leases:87.003",
+   "label": "Total undiscounted operating lease payments (excluding non-lease components)",
+   "at": "2026-11-22T18:10:12.588Z",
+   "model": "scaleway/gpt-oss-120b",
+   "verdict": {
+    "genuineUnusual": "no",
+    "classificationCorrect": "no",
+    "expectedTreatment": "no adjustment",
+    "rationale": "The disclosed total undiscounted operating lease payments are a regular commitment figure, not a one‑off gain or loss, and therefore not a genuine unusual item that requires adjustment when converting reported earnings to economic earnings. The proposed classification says the item is “already on balance sheet – no adjustment,” but the undiscounted payment amount is presented only in a footnote commitment table, not on the balance sheet; the correct approach is simply to make no adjustment to operating income.",
+    "supportingQuote": "[b1008 · p.91 · table] Total undiscounted operating lease payments (excluding non-lease components) | 87,003",
+    "blockId": "b1008 · p.91 · table"
+   },
+   "quoteVerified": false,
+   "usage": {
+    "inputTokens": 2778,
+    "outputTokens": 1044,
+    "totalTokens": 3822
+   },
+   "seconds": 8,
+   "error": null
+  },
+  "0001596532-22-000026:1076:tax_item:27.4": {
+   "itemId": "0001596532-22-000026:1076:tax_item:27.4",
+   "label": "increase of our valuation allowance on our deferred tax assets",
+   "at": "2026-11-22T18:10:20.778Z",
+   "model": "scaleway/gpt-oss-120b",
+   "verdict": {
+    "genuineUnusual": "yes",
+    "classificationCorrect": "yes",
+    "expectedTreatment": "reclassify (e.g. tax, not operating)",
+    "rationale": "The increase in valuation allowance is a tax‑related adjustment that affects the provision for income taxes but is not part of core operating performance. It should be re‑classified out of operating income when moving from GAAP earnings to economic earnings.",
+    "supportingQuote": "In 2021, we increased our R&D tax credit carryforwards and capitalization in California and Canada, and increased our NOL carryforward in the U.K., which resulted in an increase of our valuation allowance on our deferred tax assets by $27.4 million.",
+    "blockId": "b1076 · p.99"
+   },
+   "quoteVerified": true,
+   "usage": {
+    "inputTokens": 3667,
+    "outputTokens": 1055,
+    "totalTokens": 4722
+   },
+   "seconds": 10,
+   "error": null
+  }
+ }
+}

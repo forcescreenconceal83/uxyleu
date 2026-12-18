@@ -1,0 +1,378 @@
+{
+ "schema": "footnote.run.v1",
+ "exportedAt": "2026-10-27T17:26:46.199Z",
+ "filing": {
+  "ticker": "ABNB",
+  "cik": "1559720",
+  "accession": "0001559720-24-000006",
+  "doc": "abnb-20231231.htm",
+  "company": "Airbnb, Inc.",
+  "fiscalYear": "FY2023"
+ },
+ "run": {
+  "chunkTokens": 60000,
+  "chunks": [
+   {
+    "id": "k60-93e83060",
+    "ranges": [
+     {
+      "start": 707,
+      "end": 858
+     },
+     {
+      "start": 921,
+      "end": 926
+     },
+     {
+      "start": 927,
+      "end": 929
+     },
+     {
+      "start": 929,
+      "end": 1068
+     },
+     {
+      "start": 1068,
+      "end": 1088
+     },
+     {
+      "start": 1088,
+      "end": 1111
+     },
+     {
+      "start": 1111,
+      "end": 1119
+     },
+     {
+      "start": 1119,
+      "end": 1148
+     },
+     {
+      "start": 1148,
+      "end": 1160
+     },
+     {
+      "start": 1160,
+      "end": 1165
+     },
+     {
+      "start": 1165,
+      "end": 1177
+     },
+     {
+      "start": 1177,
+      "end": 1198
+     },
+     {
+      "start": 1198,
+      "end": 1211
+     },
+     {
+      "start": 1211,
+      "end": 1246
+     },
+     {
+      "start": 1246,
+      "end": 1282
+     },
+     {
+      "start": 1282,
+      "end": 1313
+     },
+     {
+      "start": 1313,
+      "end": 1321
+     },
+     {
+      "start": 1321,
+      "end": 1325
+     },
+     {
+      "start": 1325,
+      "end": 1332
+     },
+     {
+      "start": 1332,
+      "end": 1336
+     },
+     {
+      "start": 1336,
+      "end": 1344
+     }
+    ],
+    "sectionIds": [
+     "item-7",
+     "stmt-cash-flows",
+     "note-1",
+     "note-2",
+     "note-3",
+     "note-4",
+     "note-5",
+     "note-6",
+     "note-7",
+     "note-8",
+     "note-9",
+     "note-10",
+     "note-11",
+     "note-12",
+     "note-13",
+     "note-14",
+     "note-15",
+     "note-16",
+     "note-17",
+     "note-18",
+     "note-19"
+    ],
+    "estTokens": 51120,
+    "label": "item-7, stmt-cash-flows, note-1, note-2, note-3, note-4, note-5, note-6, note-7, note-8, note-9, note-10, note-11, note-12, note-13, note-14, note-15, note-16, note-17, note-18, note-19",
+    "status": "done",
+    "items": 3,
+    "usage": {
+     "inputTokens": 55142,
+     "outputTokens": 9946,
+     "totalTokens": 65088
+    },
+    "producedBy": "scaleway/qwen3.6-35b-a3b"
+   }
+  ],
+  "items": [
+   {
+    "id": "0001559720-24-000006:801:other:991",
+    "label": "Business and operational taxes charge",
+    "category": "other",
+    "amountAsPrinted": "$991 million",
+    "unit": "millions",
+    "amountM": 991,
+    "negative": false,
+    "conversion": "991 M$",
+    "sourceType": "sentence",
+    "quote": "General and administrative expense increased $1.1 billion, or 113%, in 2023, compared to 2022, primarily due to an increase of $991 million related to business and operational taxes, the majority of which is non-recurring, and a $93 million increase in payroll related expenses partially offset by a reduction in insurance expense of $18 million driven by reduced directors and officers insurance premiums.",
+    "blockIndex": 801,
+    "sectionId": "item-7",
+    "sectionTitle": "Management’s Discussion and Analysis of Financial Condition and Results of Operations",
+    "page": "59",
+    "confidence": 0.9,
+    "rationale": "Non-recurring tax-related operating expense distorts core profitability; should be added back to normalize operating earnings.",
+    "summary": "Non-recurring charge primarily for historic Host withholding tax obligations and lodging tax disputes.",
+    "proposedAdjustment": "add back to operating income",
+    "effectOnNopat": "increase",
+    "effectOnInvestedCapital": "none",
+    "status": "ai",
+    "flags": [],
+    "alsoFound": [
+     {
+      "page": "52",
+      "sectionId": "item-7"
+     }
+    ],
+    "provider": "scaleway",
+    "model": "qwen3.6-35b-a3b",
+    "promptVersion": "extract.v5",
+    "chunkTokens": 60000
+   },
+   {
+    "id": "0001559720-24-000006:827:operating_leases:313",
+    "label": "Operating lease liabilities",
+    "category": "operating_leases",
+    "amountAsPrinted": "$313 million",
+    "unit": "millions",
+    "amountM": 313,
+    "negative": false,
+    "conversion": "313 M$",
+    "sourceType": "table-row",
+    "quote": "Present value of lease liabilities | 313",
+    "blockIndex": 1176,
+    "sectionId": "note-9",
+    "sectionTitle": "Leases",
+    "page": "89",
+    "confidence": 1,
+    "rationale": "Operating leases are already capitalized on the balance sheet per ASC 842, so no off-balance sheet adjustment is needed.",
+    "summary": "Present value of future minimum payments under non-cancelable operating leases for office space and other facilities.",
+    "proposedAdjustment": "already on balance sheet – no adjustment",
+    "effectOnNopat": "none",
+    "effectOnInvestedCapital": "none",
+    "status": "ai",
+    "flags": [],
+    "alsoFound": [
+     {
+      "page": "60",
+      "sectionId": "item-7"
+     }
+    ],
+    "provider": "scaleway",
+    "model": "qwen3.6-35b-a3b",
+    "promptVersion": "extract.v5",
+    "chunkTokens": 60000,
+    "sourceNote": "Note preferred: the same figure is also disclosed in MD&A p.60",
+    "modelSource": {
+     "quote": "As of December 31, 2023, our total minimum lease payments were $313 million, of which $81 million is due in the succeeding 12 months.",
+     "page": "60",
+     "sectionId": "item-7"
+    }
+   },
+   {
+    "id": "0001559720-24-000006:1293:tax_item:2900",
+    "label": "Release of valuation allowance on deferred tax assets",
+    "category": "tax_item",
+    "amountAsPrinted": "$2.9 billion",
+    "unit": "billions",
+    "amountM": 2900,
+    "negative": false,
+    "conversion": "2.9 billion $ → 2,900.0 M$",
+    "sourceType": "table-row",
+    "quote": "For the year ended December 31, 2023, the difference in the Company’s effective tax rate and the U.S. federal statutory tax rate was primarily due to the release of $2.9 billion of the Company’s valuation allowance related to its U.S. deferred tax assets, excess tax benefits related to stock-based compensation, and research and development tax credits.",
+    "blockIndex": 1293,
+    "sectionId": "note-14",
+    "sectionTitle": "Income Taxes",
+    "page": "97",
+    "confidence": 1,
+    "rationale": "One-off tax benefit distorts effective tax rate and net income; requires reclassification to isolate core tax expense.",
+    "summary": "One-time release of a $2.9 billion valuation allowance on U.S. deferred tax assets driven by sustained profitability.",
+    "proposedAdjustment": "reclassify out of income tax",
+    "effectOnNopat": "unclear",
+    "effectOnInvestedCapital": "none",
+    "status": "ai",
+    "flags": [],
+    "alsoFound": [
+     {
+      "page": "96",
+      "sectionId": "note-14"
+     }
+    ],
+    "provider": "scaleway",
+    "model": "qwen3.6-35b-a3b",
+    "promptVersion": "extract.v5",
+    "chunkTokens": 60000
+   }
+  ],
+  "journal": [],
+  "usage": {
+   "inputTokens": 55142,
+   "outputTokens": 9946,
+   "totalTokens": 65088
+  },
+  "promptVersion": "extract.v5",
+  "classifications": {
+   "0001559720-24-000006:801:other:991": {
+    "itemId": "0001559720-24-000006:801:other:991",
+    "operating": "operating",
+    "recurring": "non-recurring",
+    "treatment": "add back to operating income",
+    "ai": {
+     "operating": "operating",
+     "recurring": "non-recurring",
+     "treatment": "add back to operating income"
+    },
+    "rule": null,
+    "effectOnNopat": "increase",
+    "effectOnInvestedCapital": "none",
+    "confidence": 0.95,
+    "rationale": "The $991 million charge is recorded within general and administrative expenses and is explicitly described by management as non-recurring, requiring an add-back to operating income.",
+    "supportingQuote": "General and administrative expense increased $1.1 billion, or 113%, in 2023, compared to 2022, primarily due to an increase of $991 million related to business and operational taxes, the majority of which is non-recurring, and a $93 million increase in payroll related expenses partially offset by a reduction in insurance expense of $18 million driven by reduced directors and officers insurance premiums.",
+    "quoteVerified": true,
+    "blockIndex": 801,
+    "page": "59",
+    "sectionId": "item-7",
+    "flags": [
+     "block_id_corrected"
+    ],
+    "amountM": 991,
+    "provider": "scaleway",
+    "model": "qwen3.6-35b-a3b",
+    "promptVersion": "classify.v1",
+    "usage": {
+     "inputTokens": 2863,
+     "outputTokens": 1850,
+     "totalTokens": 4713
+    },
+    "contextTokens": 2045,
+    "computedAt": "2026-10-27T17:27:04.245Z"
+   },
+   "0001559720-24-000006:827:operating_leases:313": {
+    "itemId": "0001559720-24-000006:827:operating_leases:313",
+    "operating": "operating",
+    "recurring": "recurring",
+    "treatment": "already on balance sheet – no adjustment",
+    "ai": {
+     "operating": "operating",
+     "recurring": "recurring",
+     "treatment": "already on balance sheet – no adjustment"
+    },
+    "rule": {
+     "id": "lease-asc842",
+     "reason": "Lease rule: ASC 842 (year from 2023-01-01); confirmed by balance-sheet line \"Operating lease liabilities, noncurrent | 295 | 252\". Right-of-use assets and lease liabilities are already on the balance sheet; capitalising again would double count.",
+     "overrode": false
+    },
+    "effectOnNopat": "none",
+    "effectOnInvestedCapital": "none",
+    "confidence": 1,
+    "rationale": "The $313 million represents the present value of operating lease liabilities for office space, which are already recognized on the balance sheet under ASC 842, requiring no adjustment to operating income or invested capital.",
+    "supportingQuote": "Present value of lease liabilities | 313",
+    "quoteVerified": true,
+    "blockIndex": 1176,
+    "page": "89",
+    "sectionId": "note-9",
+    "flags": [
+     "block_id_corrected"
+    ],
+    "amountM": 313,
+    "provider": "scaleway",
+    "model": "qwen3.6-35b-a3b",
+    "promptVersion": "classify.v1",
+    "usage": {
+     "inputTokens": 1607,
+     "outputTokens": 1604,
+     "totalTokens": 3211
+    },
+    "contextTokens": 585,
+    "computedAt": "2026-10-27T17:27:19.080Z"
+   },
+   "0001559720-24-000006:1293:tax_item:2900": {
+    "itemId": "0001559720-24-000006:1293:tax_item:2900",
+    "operating": "non-operating",
+    "recurring": "non-recurring",
+    "treatment": "reclassify (e.g. tax, not operating)",
+    "ai": {
+     "operating": "non-operating",
+     "recurring": "non-recurring",
+     "treatment": "reclassify (e.g. tax, not operating)"
+    },
+    "rule": {
+     "id": "tax-item",
+     "reason": "Tax rule: an income tax item is not part of operating income (nor operating litigation); it is kept out of NOPAT's operating items.",
+     "overrode": false
+    },
+    "effectOnNopat": "decrease",
+    "effectOnInvestedCapital": "none",
+    "confidence": 0.9,
+    "rationale": "The release of a valuation allowance on deferred tax assets is a discrete tax adjustment that impacts the effective tax rate rather than core operating results.",
+    "supportingQuote": "For the year ended December 31, 2023, the difference in the Company’s effective tax rate and the U.S. federal statutory tax rate was primarily due to the release of $2.9 billion of the Company’s valuation allowance related to its U.S. deferred tax assets, excess tax benefits related to stock-based compensation, and research and development tax credits.",
+    "quoteVerified": true,
+    "blockIndex": 1293,
+    "page": "97",
+    "sectionId": "note-14",
+    "flags": [
+     "block_id_corrected"
+    ],
+    "amountM": 2900,
+    "provider": "scaleway",
+    "model": "qwen3.6-35b-a3b",
+    "promptVersion": "classify.v1",
+    "usage": {
+     "inputTokens": 5268,
+     "outputTokens": 2975,
+     "totalTokens": 8243
+    },
+    "contextTokens": 3910,
+    "computedAt": "2026-10-27T17:27:44.252Z"
+   }
+  },
+  "explanations": {},
+  "newSinceLastRun": [
+   "0001559720-24-000006:801:other:991",
+   "0001559720-24-000006:827:operating_leases:313",
+   "0001559720-24-000006:1293:tax_item:2900"
+  ],
+  "dropped": []
+ }
+}

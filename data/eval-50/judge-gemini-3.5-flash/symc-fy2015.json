@@ -1,0 +1,90 @@
+{
+ "name": "symc-fy2015",
+ "promptVersion": "judge.v1",
+ "records": {
+  "0000849399-15-000007:769:restructuring:252": {
+   "itemId": "0000849399-15-000007:769:restructuring:252",
+   "label": "Restructuring, separation, and transition costs",
+   "at": "2026-11-22T17:43:41.614Z",
+   "model": "gemini/gemini-3.5-flash",
+   "verdict": {
+    "genuineUnusual": "yes",
+    "classificationCorrect": "yes",
+    "expectedTreatment": "add back to operating income",
+    "rationale": "The $252 million restructuring, separation, and transition costs are non-recurring operating expense charges that should be added back to operating income when calculating economic earnings.",
+    "supportingQuote": "Total restructuring, separation, and transition costs | $252",
+    "blockId": "b769"
+   },
+   "quoteVerified": true,
+   "usage": {
+    "inputTokens": 2841,
+    "outputTokens": 235,
+    "totalTokens": 3076
+   },
+   "error": null
+  },
+  "0000849399-15-000007:775:operating_leases:442": {
+   "itemId": "0000849399-15-000007:775:operating_leases:442",
+   "label": "Total minimum future lease payments",
+   "at": "2026-11-22T17:43:44.495Z",
+   "model": "gemini/gemini-3.5-flash",
+   "verdict": {
+    "genuineUnusual": "yes",
+    "classificationCorrect": "yes",
+    "expectedTreatment": "capitalise as asset and debt (pre-ASC 842)",
+    "rationale": "The company discloses total minimum future operating lease payments of $442 million, which represents off-balance sheet operating lease commitments that analysts capitalise as asset and debt under pre-ASC 842 standards.",
+    "supportingQuote": "Total minimum future lease payments | $442",
+    "blockId": "b775 · p.63 · table"
+   },
+   "quoteVerified": true,
+   "usage": {
+    "inputTokens": 3056,
+    "outputTokens": 368,
+    "totalTokens": 3424
+   },
+   "error": null
+  },
+  "0000849399-15-000007:863:tax_item:59": {
+   "itemId": "0000849399-15-000007:863:tax_item:59",
+   "label": "Tax benefit from IRS audit settlement",
+   "at": "2026-11-22T17:44:02.683Z",
+   "model": "gemini/gemini-3.5-flash",
+   "verdict": {
+    "genuineUnusual": "yes",
+    "classificationCorrect": "yes",
+    "expectedTreatment": "reclassify (e.g. tax, not operating)",
+    "rationale": "The $59 million benefit to tax expense from the IRS audit settlement for fiscal years 2009 through 2013 is a non-recurring income tax item and is properly classified to be reclassified.",
+    "supportingQuote": "The settlement and effective settlement resulted in a benefit to tax expense in fiscal year 2015 of $59 million.",
+    "blockId": "b863"
+   },
+   "quoteVerified": true,
+   "usage": {
+    "inputTokens": 4424,
+    "outputTokens": 138,
+    "totalTokens": 4562
+   },
+   "error": null
+  },
+  "0000849399-15-000007:872:litigation:30": {
+   "itemId": "0000849399-15-000007:872:litigation:30",
+   "label": "Litigation settlement",
+   "at": "2026-11-22T17:45:02.201Z",
+   "model": "gemini/gemini-3.5-flash",
+   "verdict": {
+    "genuineUnusual": "yes",
+    "classificationCorrect": "yes",
+    "expectedTreatment": "add back to operating income",
+    "rationale": "The $30 million litigation settlement is a non-recurring legal cost recorded as an offset to revenue in fiscal 2015, which distorts operating income and should be added back.",
+    "supportingQuote": "In April 2015, we reached agreement in principle with the plaintiffs under which the Company will pay the plaintiffs $30 million. As we consider this settlement amount now estimable and probable, we have recorded it as an offset to revenue during the year ended April 3, 2015.",
+    "blockId": "b872"
+   },
+   "quoteVerified": true,
+   "usage": {
+    "inputTokens": 975,
+    "outputTokens": 164,
+    "totalTokens": 1139
+   },
+   "error": null
+  }
+ }
+}

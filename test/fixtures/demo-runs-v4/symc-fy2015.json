@@ -1,0 +1,796 @@
+{
+ "schema": "footnote.run.v1",
+ "exportedAt": "2026-10-25T13:08:22.993Z",
+ "filing": {
+  "ticker": "GEN",
+  "cik": "849399",
+  "accession": "0000849399-15-000007",
+  "doc": "symc4315-10k.htm",
+  "company": "SYMANTEC CORP",
+  "fiscalYear": "FY2015"
+ },
+ "run": {
+  "chunkTokens": 60000,
+  "chunks": [
+   {
+    "id": "k60-bbb8c8fb",
+    "ranges": [
+     {
+      "start": 370,
+      "end": 557
+     },
+     {
+      "start": 635,
+      "end": 639
+     },
+     {
+      "start": 640,
+      "end": 715
+     },
+     {
+      "start": 715,
+      "end": 727
+     },
+     {
+      "start": 727,
+      "end": 739
+     },
+     {
+      "start": 739,
+      "end": 747
+     },
+     {
+      "start": 747,
+      "end": 761
+     },
+     {
+      "start": 761,
+      "end": 771
+     },
+     {
+      "start": 771,
+      "end": 793
+     },
+     {
+      "start": 793,
+      "end": 797
+     },
+     {
+      "start": 797,
+      "end": 819
+     },
+     {
+      "start": 819,
+      "end": 843
+     },
+     {
+      "start": 843,
+      "end": 867
+     },
+     {
+      "start": 867,
+      "end": 871
+     },
+     {
+      "start": 871,
+      "end": 873
+     }
+    ],
+    "sectionIds": [
+     "item-7",
+     "stmt-cash-flows",
+     "note-1",
+     "note-2",
+     "note-3",
+     "note-4",
+     "note-5",
+     "note-6",
+     "note-7",
+     "note-8",
+     "note-9",
+     "note-10",
+     "note-11",
+     "note-12",
+     "note-13"
+    ],
+    "estTokens": 42257,
+    "label": "MD&A, Cash flows … Note 13 (15 sections)",
+    "status": "cached",
+    "attempt": 1,
+    "items": 3,
+    "usage": {
+     "inputTokens": 45120,
+     "outputTokens": 5488,
+     "totalTokens": 50608
+    },
+    "producedBy": "scaleway/qwen3.6-35b-a3b"
+   }
+  ],
+  "items": [
+   {
+    "id": "0000849399-15-000007:481:restructuring:252",
+    "label": "Restructuring, separation, and transition",
+    "category": "restructuring",
+    "amountAsPrinted": "252",
+    "unit": "millions",
+    "amountM": 252,
+    "negative": false,
+    "conversion": "252 M$",
+    "sourceType": "table-row",
+    "quote": "Total restructuring, separation, and transition costs | $252",
+    "blockIndex": 769,
+    "sectionId": "note-6",
+    "sectionTitle": "Restructuring, Separation, and Transition",
+    "page": "62",
+    "confidence": 1,
+    "rationale": "Non-recurring restructuring and separation charges distort core operating profitability.",
+    "summary": "Symantec incurred $252 million in costs for severance, facilities, separation, and transition activities related to its planned spin-off of the information management business and organizational restructuring.",
+    "proposedAdjustment": "add back to operating income",
+    "effectOnNopat": "increase",
+    "effectOnInvestedCapital": "none",
+    "status": "ai",
+    "flags": [],
+    "alsoFound": [
+     {
+      "page": "36",
+      "sectionId": "item-7"
+     },
+     {
+      "page": "28",
+      "sectionId": "item-7"
+     },
+     {
+      "page": "66",
+      "sectionId": "note-9"
+     }
+    ],
+    "provider": "scaleway",
+    "model": "qwen3.6-35b-a3b",
+    "promptVersion": "extract.v4",
+    "chunkTokens": 60000,
+    "sourceNote": "Note preferred: the same figure is also disclosed in MD&A p.36",
+    "modelSource": {
+     "quote": "Restructuring, separation, and transition | 252 | 264 | 77 | (5)% | 243%",
+     "page": "36",
+     "sectionId": "item-7"
+    }
+   },
+   {
+    "id": "0000849399-15-000007:775:operating_leases:442",
+    "label": "Operating lease commitments",
+    "category": "operating_leases",
+    "amountAsPrinted": "442",
+    "unit": "millions",
+    "amountM": 442,
+    "negative": false,
+    "conversion": "442 M$",
+    "sourceType": "table-row",
+    "quote": "Total minimum future lease payments | $442",
+    "blockIndex": 775,
+    "sectionId": "note-7",
+    "sectionTitle": "Commitments and Contingencies",
+    "page": "63",
+    "confidence": 1,
+    "rationale": "Off-balance sheet operating lease obligations represent economic commitments that should be capitalized to reflect the company's true leverage and asset base.",
+    "summary": "Symantec has $442 million in future minimum payments required under non-cancelable operating leases for facilities and equipment.",
+    "proposedAdjustment": "capitalise as asset and debt",
+    "effectOnNopat": "increase",
+    "effectOnInvestedCapital": "increase",
+    "status": "ai",
+    "flags": [],
+    "alsoFound": [
+     {
+      "page": "40",
+      "sectionId": "item-7"
+     }
+    ],
+    "provider": "scaleway",
+    "model": "qwen3.6-35b-a3b",
+    "promptVersion": "extract.v4",
+    "chunkTokens": 60000
+   },
+   {
+    "id": "0000849399-15-000007:787:litigation:25",
+    "label": "Litigation accrual",
+    "category": "litigation",
+    "amountAsPrinted": "25",
+    "unit": "millions",
+    "amountM": 25,
+    "negative": false,
+    "conversion": "25 M$",
+    "sourceType": "sentence",
+    "quote": "Our current estimate of the low end of the range of the probable estimated loss from this matter is $25 million, which we have accrued.",
+    "blockIndex": 787,
+    "sectionId": "note-7",
+    "sectionTitle": "Commitments and Contingencies",
+    "page": "64",
+    "confidence": 0.9,
+    "rationale": "Non-recurring legal accruals for litigation settlements distort operating earnings.",
+    "summary": "Symantec accrued a $25 million estimated loss for potential liabilities related to a Department of Justice investigation and False Claims Act litigation concerning its GSA contract.",
+    "proposedAdjustment": "add back to operating income",
+    "effectOnNopat": "increase",
+    "effectOnInvestedCapital": "none",
+    "status": "ai",
+    "flags": [],
+    "alsoFound": [
+     {
+      "page": "67",
+      "sectionId": "note-10"
+     }
+    ],
+    "provider": "scaleway",
+    "model": "qwen3.6-35b-a3b",
+    "promptVersion": "extract.v4",
+    "chunkTokens": 60000
+   }
+  ],
+  "journal": [
+   {
+    "id": "2026-10-21T19:25:47.820Z:0000849399-15-000007:481:restructuring:252:explain",
+    "at": "2026-10-21T19:25:47.820Z",
+    "tool": "2-extract",
+    "itemId": "0000849399-15-000007:481:restructuring:252",
+    "itemLabel": "Restructuring, separation, and transition",
+    "aiProposal": {
+     "amountAsPrinted": "252",
+     "unit": "millions",
+     "amountM": 252,
+     "quote": "Total restructuring, separation, and transition costs | $252",
+     "page": "62",
+     "sectionId": "note-6",
+     "status": "ai",
+     "confidence": 1,
+     "flags": []
+    },
+    "decision": "explain",
+    "provider": "scaleway",
+    "model": "qwen3.6-35b-a3b",
+    "promptVersion": "extract.v4",
+    "chunkTokens": 60000,
+    "reason": null,
+    "newAmountM": null,
+    "explanation": {
+     "promptVersion": "explain.v2",
+     "status": "verified",
+     "verificationRate": 1,
+     "unsupported": [],
+     "cached": true,
+     "provider": "scaleway",
+     "model": "qwen3.6-35b-a3b"
+    }
+   },
+   {
+    "id": "2026-10-21T19:25:49.470Z:0000849399-15-000007:787:litigation:25:explain",
+    "at": "2026-10-21T19:25:49.470Z",
+    "tool": "2-extract",
+    "itemId": "0000849399-15-000007:787:litigation:25",
+    "itemLabel": "Litigation accrual",
+    "aiProposal": {
+     "amountAsPrinted": "25",
+     "unit": "millions",
+     "amountM": 25,
+     "quote": "Our current estimate of the low end of the range of the probable estimated loss from this matter is $25 million, which we have accrued.",
+     "page": "64",
+     "sectionId": "note-7",
+     "status": "ai",
+     "confidence": 0.9,
+     "flags": []
+    },
+    "decision": "explain",
+    "provider": "scaleway",
+    "model": "qwen3.6-35b-a3b",
+    "promptVersion": "extract.v4",
+    "chunkTokens": 60000,
+    "reason": null,
+    "newAmountM": null,
+    "explanation": {
+     "promptVersion": "explain.v2",
+     "status": "verified",
+     "verificationRate": 1,
+     "unsupported": [],
+     "cached": true,
+     "provider": "scaleway",
+     "model": "qwen3.6-35b-a3b"
+    }
+   },
+   {
+    "id": "2026-10-21T19:26:16.689Z:0000849399-15-000007:775:operating_leases:442:explain",
+    "at": "2026-10-21T19:26:16.689Z",
+    "tool": "2-extract",
+    "itemId": "0000849399-15-000007:775:operating_leases:442",
+    "itemLabel": "Operating lease commitments",
+    "aiProposal": {
+     "amountAsPrinted": "442",
+     "unit": "millions",
+     "amountM": 442,
+     "quote": "Total minimum future lease payments | $442",
+     "page": "63",
+     "sectionId": "note-7",
+     "status": "ai",
+     "confidence": 1,
+     "flags": []
+    },
+    "decision": "explain",
+    "provider": "scaleway",
+    "model": "qwen3.6-35b-a3b",
+    "promptVersion": "extract.v4",
+    "chunkTokens": 60000,
+    "reason": null,
+    "newAmountM": null,
+    "explanation": {
+     "promptVersion": "explain.v2",
+     "status": "verified",
+     "verificationRate": 1,
+     "unsupported": [],
+     "cached": false,
+     "provider": "scaleway",
+     "model": "qwen3.6-35b-a3b"
+    }
+   },
+   {
+    "id": "2026-10-21T21:01:00.000Z:0000849399-15-000007:481:restructuring:252:accept",
+    "at": "2026-10-21T21:01:00.000Z",
+    "tool": "2-extract",
+    "itemId": "0000849399-15-000007:481:restructuring:252",
+    "itemLabel": "Restructuring, separation, and transition",
+    "aiProposal": {
+     "amountAsPrinted": "252",
+     "unit": "millions",
+     "amountM": 252,
+     "quote": "Total restructuring, separation, and transition costs | $252",
+     "page": "62",
+     "sectionId": "note-6",
+     "status": "ai",
+     "confidence": 1,
+     "flags": []
+    },
+    "decision": "accept",
+    "provider": "scaleway",
+    "model": "qwen3.6-35b-a3b",
+    "promptVersion": "extract.v4",
+    "chunkTokens": 60000,
+    "reason": "Demo decision: matches the group's hand-checked reference set (lib/reference). Prepared for the presentation; review before relying on it.",
+    "newAmountM": null,
+    "previousStatus": "ai"
+   },
+   {
+    "id": "2026-10-21T21:02:00.000Z:0000849399-15-000007:775:operating_leases:442:accept",
+    "at": "2026-10-21T21:02:00.000Z",
+    "tool": "2-extract",
+    "itemId": "0000849399-15-000007:775:operating_leases:442",
+    "itemLabel": "Operating lease commitments",
+    "aiProposal": {
+     "amountAsPrinted": "442",
+     "unit": "millions",
+     "amountM": 442,
+     "quote": "Total minimum future lease payments | $442",
+     "page": "63",
+     "sectionId": "note-7",
+     "status": "ai",
+     "confidence": 1,
+     "flags": []
+    },
+    "decision": "accept",
+    "provider": "scaleway",
+    "model": "qwen3.6-35b-a3b",
+    "promptVersion": "extract.v4",
+    "chunkTokens": 60000,
+    "reason": "Demo decision: matches the group's hand-checked reference set (lib/reference). Prepared for the presentation; review before relying on it.",
+    "newAmountM": null,
+    "previousStatus": "ai"
+   },
+   {
+    "id": "2026-10-25T16:00:06.000Z:0000849399-15-000007:481:restructuring:252:3:accept",
+    "at": "2026-10-25T16:00:06.000Z",
+    "tool": "3-classify",
+    "itemId": "0000849399-15-000007:481:restructuring:252",
+    "itemLabel": "Restructuring, separation, and transition",
+    "aiProposal": {
+     "amountAsPrinted": "252",
+     "unit": "millions",
+     "amountM": 252,
+     "quote": "Total restructuring, separation, and transition costs | $252",
+     "page": "62",
+     "sectionId": "note-6",
+     "status": "validated",
+     "confidence": 1,
+     "flags": []
+    },
+    "decision": "accept",
+    "reason": "Validation decision — to be redone by the group",
+    "newAmountM": null,
+    "provider": "scaleway",
+    "model": "qwen3.6-35b-a3b",
+    "promptVersion": "classify.v1",
+    "chunkTokens": 0,
+    "classification": {
+     "proposed": {
+      "operating": "operating",
+      "recurring": "non-recurring",
+      "treatment": "add back to operating income",
+      "confidence": 0.9,
+      "rule": null,
+      "ai": {
+       "operating": "operating",
+       "recurring": "non-recurring",
+       "treatment": "add back to operating income"
+      }
+     }
+    }
+   },
+   {
+    "id": "2026-10-25T16:00:07.000Z:0000849399-15-000007:775:operating_leases:442:3:accept",
+    "at": "2026-10-25T16:00:07.000Z",
+    "tool": "3-classify",
+    "itemId": "0000849399-15-000007:775:operating_leases:442",
+    "itemLabel": "Operating lease commitments",
+    "aiProposal": {
+     "amountAsPrinted": "442",
+     "unit": "millions",
+     "amountM": 442,
+     "quote": "Total minimum future lease payments | $442",
+     "page": "63",
+     "sectionId": "note-7",
+     "status": "validated",
+     "confidence": 1,
+     "flags": []
+    },
+    "decision": "accept",
+    "reason": "Validation decision — to be redone by the group",
+    "newAmountM": null,
+    "provider": "scaleway",
+    "model": "qwen3.6-35b-a3b",
+    "promptVersion": "classify.v1",
+    "chunkTokens": 0,
+    "classification": {
+     "proposed": {
+      "operating": "operating",
+      "recurring": "recurring",
+      "treatment": "capitalise as asset and debt (pre-ASC 842)",
+      "confidence": 1,
+      "rule": null,
+      "ai": {
+       "operating": "operating",
+       "recurring": "recurring",
+       "treatment": "capitalise as asset and debt (pre-ASC 842)"
+      }
+     }
+    }
+   },
+   {
+    "id": "2026-10-25T16:00:09.000Z:assumption:operatingCashPct:4:set_assumption",
+    "at": "2026-10-25T16:00:09.000Z",
+    "tool": "4-reformulate",
+    "itemId": "assumption:operatingCashPct",
+    "itemLabel": "Operating cash, % of sales",
+    "aiProposal": null,
+    "decision": "set_assumption",
+    "reason": "Reference assumption",
+    "newAmountM": null,
+    "provider": "",
+    "model": "",
+    "promptVersion": "reformulate.v1",
+    "chunkTokens": 0,
+    "assumption": {
+     "key": "operatingCashPct",
+     "from": 0.05,
+     "to": 0.02
+    }
+   }
+  ],
+  "usage": {
+   "inputTokens": 2996,
+   "outputTokens": 4617,
+   "totalTokens": 7613
+  },
+  "promptVersion": "extract.v4",
+  "newSinceLastRun": [],
+  "dropped": [],
+  "filing": {
+   "ticker": "GEN",
+   "cik": "849399",
+   "accession": "0000849399-15-000007",
+   "doc": "symc4315-10k.htm",
+   "company": "SYMANTEC CORP",
+   "fiscalYear": "FY2015"
+  },
+  "explanations": {
+   "0000849399-15-000007:481:restructuring:252": {
+    "whatHappened": "The company announced a plan to split into two independent publicly-traded companies focused on security and information management. It initiated a restructuring to align personnel, incurring severance and facility costs. It also incurred separation costs for advisory, consulting, and disentanglement, plus transition costs for new ERP system implementation. A prior headcount reduction plan from fiscal 2013 was also substantially complete.",
+    "howReported": "Booked as a single operating expense line item on the Consolidated Statements of Income for the year ended April 3, 2015. The total expense is $252 million. It combines cash payments, accruals, and prior-period adjustments. Liabilities are recorded in accounts payable, other current liabilities, and other long-term obligations. The costs are managed at the corporate level and not allocated to reportable segments.",
+    "whyItDistorts": "These are one-off, corporate-level costs driven by a major business separation and IT system overhaul. They do not reflect the company's recurring operating performance or generate ongoing economic value. The expense reduces current operating income without creating a long-term productive asset, distorting the view of sustainable earnings power.",
+    "proposedAdjustment": "add back to operating income",
+    "effectOnNopat": "increase",
+    "effectOnInvestedCapital": "none",
+    "adjustmentReason": "The charges are non-recurring, corporate-level expenses driven by a planned business separation and ERP implementation. They do not support day-to-day operations or generate ongoing economic benefits, so they distort the view of sustainable earnings power.",
+    "analystChecks": [
+     "Verify whether any ERP transition or implementation costs were capitalized rather than expensed as period costs.",
+     "Calculate the after-tax impact of the add-back using the company's effective tax rate for the period.",
+     "Review the liability rollforward to determine the cash payment schedule and remaining accruals for FY2016."
+    ],
+    "evidence": [
+     {
+      "supports": "whatHappened",
+      "quote": "In fiscal 2015, we announced plans to separate our business into two independent publicly-traded companies: one focused on security and one focused on information management.",
+      "verified": true,
+      "blockIndex": 767,
+      "page": "62",
+      "sectionId": "note-6",
+      "corrected": true
+     },
+     {
+      "supports": "howReported",
+      "quote": "Restructuring, separation, and transition | 252",
+      "verified": true,
+      "blockIndex": 624,
+      "page": "48",
+      "sectionId": "stmt-income",
+      "corrected": true
+     },
+     {
+      "supports": "whyItDistorts",
+      "quote": "Restructuring, separation, and transition costs are managed at the corporate level and are not allocated to our reportable segments.",
+      "verified": true,
+      "blockIndex": 762,
+      "page": "62",
+      "sectionId": "note-6",
+      "corrected": true
+     }
+    ],
+    "status": "verified",
+    "unsupported": [],
+    "uncited": [
+     "proposedAdjustment",
+     "analystChecks"
+    ],
+    "ungrounded": [],
+    "verificationRate": 1,
+    "itemId": "0000849399-15-000007:481:restructuring:252",
+    "accession": "0000849399-15-000007",
+    "promptVersion": "explain.v2",
+    "provider": "scaleway",
+    "model": "qwen3.6-35b-a3b",
+    "usage": {
+     "inputTokens": 2763,
+     "outputTokens": 3441,
+     "totalTokens": 6204
+    },
+    "contextTokens": 1501,
+    "computedAt": "2026-10-21T18:40:55.084Z"
+   },
+   "0000849399-15-000007:787:litigation:25": {
+    "whatHappened": "Symantec is facing a government investigation and civil lawsuit regarding compliance with its U.S. General Services Administration (GSA) Multiple Award Schedule Contract. The investigation, initiated in Q1 FY2013, examines pricing, country of origin, accessibility, and commercial sales practices. The U.S. Department of Justice intervened in 2014, and the states of California and Florida also joined the case. The matter could trigger False Claims Act penalties.",
+    "howReported": "The $25 million is recorded as an expense and corresponding liability in the FY2015 income statement and balance sheet. It is a non-cash accrual booked in Note 7 (Commitments and Contingencies) under Litigation contingencies.",
+    "whyItDistorts": "This accrual relates to a specific, non-recurring legal dispute over government contracting compliance rather than Symantec’s core software and security operations. The potential financial exposure is highly uncertain, with possible damages ranging from one to three times actual proven damages plus penalties. Because litigation outcomes and settlement timing are unpredictable, the accrual does not reflect recurring operating performance or the economic cost of running the business.",
+    "proposedAdjustment": "add back to operating income",
+    "effectOnNopat": "increase",
+    "effectOnInvestedCapital": "none",
+    "adjustmentReason": "Litigation accruals are non-operating, discretionary, and highly uncertain. Adding them back isolates core operating profitability and avoids distorting economic earnings with legal contingencies that may never be paid in this form or timing.",
+    "analystChecks": [
+     "Confirm whether the $25 million was fully expensed in FY2015 or if a portion was accrued in prior years.",
+     "Verify if any cash settlement or payment was made during FY2015 related to this GSA matter.",
+     "Review subsequent filing sections or notes for updates on the litigation status or changes to the estimated loss range."
+    ],
+    "evidence": [
+     {
+      "supports": "whatHappened",
+      "quote": "During the first quarter of fiscal 2013, we were advised by the Commercial Litigation Branch of the Department of Justice’s Civil Division and the Civil Division of the U.S. Attorney’s Office for the District of Columbia that the government is investigating our compliance with certain provisions of our U.S. General Services Administration (“GSA”) Multiple Award Schedule Contract No. GS-35F-0240T effective January 24, 2007, including provisions relating to pricing, country of origin, accessibility, and the disclosure of commercial sales practices.",
+      "verified": true,
+      "blockIndex": 784,
+      "page": "64",
+      "sectionId": "note-7",
+      "corrected": true
+     },
+     {
+      "supports": "howReported",
+      "quote": "Our current estimate of the low end of the range of the probable estimated loss from this matter is $25 million, which we have accrued.",
+      "verified": true,
+      "blockIndex": 787,
+      "page": "64",
+      "sectionId": "note-7",
+      "corrected": true
+     },
+     {
+      "supports": "whyItDistorts",
+      "quote": "Resolution of False Claims Act investigations can ultimately result in the payment of somewhere between one and three times the actual damages proven by the government, plus civil penalties in some cases, depending upon a number of factors.",
+      "verified": true,
+      "blockIndex": 787,
+      "page": "64",
+      "sectionId": "note-7",
+      "corrected": true
+     }
+    ],
+    "status": "verified",
+    "unsupported": [],
+    "uncited": [
+     "proposedAdjustment",
+     "analystChecks"
+    ],
+    "ungrounded": [],
+    "verificationRate": 1,
+    "itemId": "0000849399-15-000007:787:litigation:25",
+    "accession": "0000849399-15-000007",
+    "promptVersion": "explain.v2",
+    "provider": "scaleway",
+    "model": "qwen3.6-35b-a3b",
+    "usage": {
+     "inputTokens": 3012,
+     "outputTokens": 4428,
+     "totalTokens": 7440
+    },
+    "contextTokens": 2436,
+    "computedAt": "2026-10-21T18:41:22.807Z"
+   },
+   "0000849399-15-000007:775:operating_leases:442": {
+    "whatHappened": "Symantec leases facilities, equipment, and co-location spaces under operating leases expiring through fiscal 2029. The company also subleases a portion of this space.",
+    "howReported": "The commitment is disclosed in Note 7 under Commitments and Contingencies. FY2015 rent expense was $128 million. The gross future minimum rentals total $442, reduced by $1 of sublease income to $441 net. These are reported as off-balance-sheet operating lease obligations.",
+    "whyItDistorts": "Operating leases keep future cash obligations and the underlying assets off the balance sheet. This understates invested capital and masks the true cost of the leased resources. Recording the full amount as rent expense mixes operating and financing costs, distorting recurring operating performance.",
+    "proposedAdjustment": "capitalise as asset and debt",
+    "effectOnNopat": "increase",
+    "effectOnInvestedCapital": "increase",
+    "adjustmentReason": "The leases are off-balance-sheet financing that conceal future cash obligations and the assets they fund. Capitalizing aligns the balance sheet with economic reality and separates operating performance from financing costs.",
+    "analystChecks": [
+     "1. Verify whether any leases contain purchase options or transfer of ownership that would require capital lease treatment under GAAP. Not stated in the filing.\n2. Confirm the discount rate used to calculate the present value of the $442 million commitment. Not stated in the filing.\n3. Check if the $1 million sublease income is netted correctly against gross payments in the table."
+    ],
+    "evidence": [
+     {
+      "supports": "whatHappened",
+      "quote": "We lease certain of our facilities, equipment, and co-locations under operating leases that expire at various dates through fiscal 2029.",
+      "verified": true,
+      "blockIndex": 773,
+      "page": "63",
+      "sectionId": "note-7",
+      "corrected": true
+     },
+     {
+      "supports": "howReported",
+      "quote": "Rent expense under operating leases was $128 million, $121 million, and $124 million for fiscal 2015, 2014, and 2013, respectively.",
+      "verified": true,
+      "blockIndex": 773,
+      "page": "63",
+      "sectionId": "note-7",
+      "corrected": true
+     },
+     {
+      "supports": "whyItDistorts",
+      "quote": "Total minimum future lease payments | $442",
+      "verified": true,
+      "blockIndex": 775,
+      "page": "63",
+      "sectionId": "note-7",
+      "corrected": true
+     }
+    ],
+    "status": "verified",
+    "unsupported": [],
+    "uncited": [
+     "proposedAdjustment",
+     "analystChecks"
+    ],
+    "ungrounded": [],
+    "verificationRate": 1,
+    "itemId": "0000849399-15-000007:775:operating_leases:442",
+    "accession": "0000849399-15-000007",
+    "promptVersion": "explain.v2",
+    "provider": "scaleway",
+    "model": "qwen3.6-35b-a3b",
+    "usage": {
+     "inputTokens": 2996,
+     "outputTokens": 4617,
+     "totalTokens": 7613
+    },
+    "contextTokens": 2436,
+    "computedAt": "2026-10-21T19:26:16.665Z"
+   }
+  },
+  "classifications": {
+   "0000849399-15-000007:481:restructuring:252": {
+    "itemId": "0000849399-15-000007:481:restructuring:252",
+    "operating": "operating",
+    "recurring": "non-recurring",
+    "treatment": "add back to operating income",
+    "ai": {
+     "operating": "operating",
+     "recurring": "non-recurring",
+     "treatment": "add back to operating income"
+    },
+    "rule": null,
+    "effectOnNopat": "increase",
+    "effectOnInvestedCapital": "none",
+    "confidence": 0.9,
+    "rationale": "The $252 million charge comprises severance, facility, and separation costs tied to announced corporate restructuring and business separation plans, making it a one-time operating expense.",
+    "supportingQuote": "Our restructuring, separation, and transition costs and liabilities consist primarily of severance, facilities, separation, transition and other related costs.",
+    "quoteVerified": true,
+    "blockIndex": 762,
+    "page": "62",
+    "sectionId": "note-6",
+    "flags": [
+     "block_id_corrected"
+    ],
+    "amountM": 252,
+    "provider": "scaleway",
+    "model": "qwen3.6-35b-a3b",
+    "promptVersion": "classify.v1",
+    "usage": {
+     "inputTokens": 2824,
+     "outputTokens": 2519,
+     "totalTokens": 5343
+    },
+    "contextTokens": 1501,
+    "computedAt": "2026-10-25T12:54:20.260Z"
+   },
+   "0000849399-15-000007:775:operating_leases:442": {
+    "itemId": "0000849399-15-000007:775:operating_leases:442",
+    "operating": "operating",
+    "recurring": "recurring",
+    "treatment": "capitalise as asset and debt (pre-ASC 842)",
+    "ai": {
+     "operating": "operating",
+     "recurring": "recurring",
+     "treatment": "capitalise as asset and debt (pre-ASC 842)"
+    },
+    "rule": {
+     "id": "lease-asc840",
+     "reason": "Lease rule: Pre-ASC 842 (year from 2014-04-04); no lease assets on the balance sheet. Operating leases are off the balance sheet, so the commitments are capitalised.",
+     "overrode": false
+    },
+    "effectOnNopat": "increase",
+    "effectOnInvestedCapital": "increase",
+    "confidence": 1,
+    "rationale": "The $442 million represents future minimum rentals for operating leases of facilities and equipment used in normal business operations, which are off-balance-sheet commitments under the applicable accounting standards.",
+    "supportingQuote": "We lease certain of our facilities, equipment, and co-locations under operating leases that expire at various dates through fiscal 2029.",
+    "quoteVerified": true,
+    "blockIndex": 773,
+    "page": "63",
+    "sectionId": "note-7",
+    "flags": [],
+    "amountM": 442,
+    "provider": "scaleway",
+    "model": "qwen3.6-35b-a3b",
+    "promptVersion": "classify.v1",
+    "usage": {
+     "inputTokens": 3058,
+     "outputTokens": 1864,
+     "totalTokens": 4922
+    },
+    "contextTokens": 2436,
+    "computedAt": "2026-10-25T12:54:46.671Z"
+   },
+   "0000849399-15-000007:787:litigation:25": {
+    "itemId": "0000849399-15-000007:787:litigation:25",
+    "operating": "non-operating",
+    "recurring": "non-recurring",
+    "treatment": "add back to operating income",
+    "ai": {
+     "operating": "non-operating",
+     "recurring": "non-recurring",
+     "treatment": "add back to operating income"
+    },
+    "rule": null,
+    "effectOnNopat": "increase",
+    "effectOnInvestedCapital": "none",
+    "confidence": 0.9,
+    "rationale": "The $25 million accrual stems from a specific government compliance investigation and False Claims Act lawsuit, making it a non-recurring, non-operating loss that should be added back to operating income.",
+    "supportingQuote": "Our current estimate of the low end of the range of the probable estimated loss from this matter is $25 million, which we have accrued.",
+    "quoteVerified": true,
+    "blockIndex": 787,
+    "page": "64",
+    "sectionId": "note-7",
+    "flags": [
+     "block_id_corrected"
+    ],
+    "amountM": 25,
+    "provider": "scaleway",
+    "model": "qwen3.6-35b-a3b",
+    "promptVersion": "classify.v1",
+    "usage": {
+     "inputTokens": 3073,
+     "outputTokens": 2431,
+     "totalTokens": 5504
+    },
+    "contextTokens": 2436,
+    "computedAt": "2026-10-25T12:54:58.694Z"
+   }
+  }
+ }
+}

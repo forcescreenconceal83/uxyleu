@@ -1,0 +1,587 @@
+{
+ "name": "khc-fy2021",
+ "set": "test",
+ "attempts": 1,
+ "completed": true,
+ "failedStage": null,
+ "error": null,
+ "startedAt": "2026-11-22T15:32:49.709Z",
+ "seconds": 316,
+ "stepSeconds": {
+  "1": 0,
+  "2": 114.5,
+  "3": 159.1,
+  "6": 18.2,
+  "4-5-7": 24.6
+ },
+ "meter": {
+  "models": {
+   "scaleway/qwen3.6-35b-a3b": {
+    "calls": 14,
+    "rateLimited": 0,
+    "failed": 0,
+    "inputTokens": 163379,
+    "outputTokens": 52547
+   }
+  },
+  "sec": 75,
+  "fred": 5
+ },
+ "promptVersions": {
+  "extract": "extract.v5",
+  "classify": "classify.v2",
+  "mapline": "mapline.v2"
+ },
+ "chunks": [
+  {
+   "id": "k60-43257f2a",
+   "status": "done",
+   "producedBy": "scaleway/qwen3.6-35b-a3b"
+  },
+  {
+   "id": "k60-3f368596",
+   "status": "done",
+   "producedBy": "scaleway/qwen3.6-35b-a3b"
+  }
+ ],
+ "chunkRetries": [],
+ "classifyErrors": [],
+ "maplineErrors": [],
+ "lineProposalsAi": 2,
+ "items": [
+  {
+   "id": "0001637459-22-000018:426:operating_leases:748",
+   "label": "Operating leases",
+   "category": "operating_leases",
+   "amountM": 748,
+   "located": true,
+   "verbatim": true,
+   "amountMatch": true,
+   "flags": [
+    "label_missing"
+   ],
+   "model": "scaleway/qwen3.6-35b-a3b",
+   "status": "ai",
+   "reasons": [],
+   "disagreement": false,
+   "ruleId": "lease-asc842",
+   "ruleOverrode": false,
+   "recurrence": false,
+   "aiTreatment": "already on balance sheet – no adjustment",
+   "treatment": "already on balance sheet – no adjustment",
+   "confidence": 0.9,
+   "classifyModel": "scaleway/qwen3.6-35b-a3b"
+  },
+  {
+   "id": "0001637459-22-000018:529:tax_item:235",
+   "label": "Certain significant discrete income tax items",
+   "category": "tax_item",
+   "amountM": 235,
+   "located": true,
+   "verbatim": true,
+   "amountMatch": true,
+   "flags": [
+    "block_id_corrected"
+   ],
+   "model": "scaleway/qwen3.6-35b-a3b",
+   "status": "ai",
+   "reasons": [],
+   "disagreement": false,
+   "ruleId": "tax-item",
+   "ruleOverrode": false,
+   "recurrence": false,
+   "aiTreatment": "reclassify (e.g. tax, not operating)",
+   "treatment": "reclassify (e.g. tax, not operating)",
+   "confidence": 0.9,
+   "classifyModel": "scaleway/qwen3.6-35b-a3b"
+  },
+  {
+   "id": "0001637459-22-000018:742:restructuring:84",
+   "label": "Restructuring activities",
+   "category": "restructuring",
+   "amountM": 84,
+   "located": true,
+   "verbatim": true,
+   "amountMatch": true,
+   "flags": [],
+   "model": "scaleway/qwen3.6-35b-a3b",
+   "status": "ai",
+   "reasons": [],
+   "disagreement": false,
+   "ruleId": null,
+   "ruleOverrode": false,
+   "recurrence": false,
+   "aiTreatment": "add back to operating income",
+   "treatment": "add back to operating income",
+   "confidence": 0.9,
+   "classifyModel": "scaleway/qwen3.6-35b-a3b"
+  },
+  {
+   "id": "0001637459-22-000018:526:litigation:62",
+   "label": "Certain non-ordinary course legal and regulatory matters",
+   "category": "litigation",
+   "amountM": 62,
+   "located": true,
+   "verbatim": true,
+   "amountMatch": true,
+   "flags": [],
+   "model": "scaleway/qwen3.6-35b-a3b",
+   "status": "to_decide",
+   "reasons": [
+    "ambiguous_category"
+   ],
+   "disagreement": false,
+   "ruleId": null,
+   "ruleOverrode": false,
+   "recurrence": false,
+   "aiTreatment": "add back to operating income",
+   "treatment": "add back to operating income",
+   "confidence": 0.95,
+   "classifyModel": "scaleway/qwen3.6-35b-a3b"
+  },
+  {
+   "id": "0001637459-22-000018:1132:other:636",
+   "label": "Loss on debt extinguishment",
+   "category": "other",
+   "amountM": 636,
+   "located": true,
+   "verbatim": true,
+   "amountMatch": true,
+   "flags": [
+    "effect_conflict"
+   ],
+   "model": "scaleway/qwen3.6-35b-a3b",
+   "status": "to_decide",
+   "reasons": [
+    "disagreement",
+    "extraction_check",
+    "ambiguous_category"
+   ],
+   "disagreement": true,
+   "ruleId": null,
+   "ruleOverrode": false,
+   "recurrence": false,
+   "aiTreatment": "reclassify (e.g. tax, not operating)",
+   "treatment": "reclassify (e.g. tax, not operating)",
+   "confidence": 0.95,
+   "classifyModel": "scaleway/qwen3.6-35b-a3b"
+  },
+  {
+   "id": "0001637459-22-000018:1185:operating_leases:696",
+   "label": "Total future undiscounted lease payments",
+   "category": "operating_leases",
+   "amountM": 696,
+   "located": true,
+   "verbatim": true,
+   "amountMatch": true,
+   "flags": [],
+   "model": "scaleway/qwen3.6-35b-a3b",
+   "status": "to_decide",
+   "reasons": [
+    "disagreement"
+   ],
+   "disagreement": true,
+   "ruleId": "lease-asc842",
+   "ruleOverrode": false,
+   "recurrence": false,
+   "aiTreatment": "already on balance sheet – no adjustment",
+   "treatment": "already on balance sheet – no adjustment",
+   "confidence": 0.95,
+   "classifyModel": "scaleway/qwen3.6-35b-a3b"
+  },
+  {
+   "id": "0001637459-22-000018:512:impairment:1634",
+   "label": "Impairment losses",
+   "category": "impairment",
+   "amountM": 1634,
+   "located": true,
+   "verbatim": true,
+   "amountMatch": true,
+   "flags": [],
+   "model": "scaleway/qwen3.6-35b-a3b",
+   "status": "ai",
+   "reasons": [],
+   "disagreement": false,
+   "ruleId": null,
+   "ruleOverrode": false,
+   "recurrence": false,
+   "aiTreatment": "add back to operating income",
+   "treatment": "add back to operating income",
+   "confidence": 0.9,
+   "classifyModel": "scaleway/qwen3.6-35b-a3b"
+  },
+  {
+   "id": "0001637459-22-000018:1203:acquisition_costs:11",
+   "label": "Deal costs",
+   "category": "acquisition_costs",
+   "amountM": 11,
+   "located": true,
+   "verbatim": true,
+   "amountMatch": true,
+   "flags": [],
+   "model": "scaleway/qwen3.6-35b-a3b",
+   "status": "to_decide",
+   "reasons": [
+    "ambiguous_category"
+   ],
+   "disagreement": false,
+   "ruleId": null,
+   "ruleOverrode": false,
+   "recurrence": false,
+   "aiTreatment": "add back to operating income",
+   "treatment": "add back to operating income",
+   "confidence": 0.9,
+   "classifyModel": "scaleway/qwen3.6-35b-a3b"
+  },
+  {
+   "id": "0001637459-22-000018:1203:other:4",
+   "label": "Divestiture-related license income",
+   "category": "other",
+   "amountM": 4,
+   "located": true,
+   "verbatim": true,
+   "amountMatch": true,
+   "flags": [],
+   "model": "scaleway/qwen3.6-35b-a3b",
+   "status": "to_decide",
+   "reasons": [
+    "ambiguous_category"
+   ],
+   "disagreement": false,
+   "ruleId": null,
+   "ruleOverrode": false,
+   "recurrence": false,
+   "aiTreatment": "remove from operating income",
+   "treatment": "remove from operating income",
+   "confidence": 0.95,
+   "classifyModel": "scaleway/qwen3.6-35b-a3b"
+  },
+  {
+   "id": "0001637459-22-000018:527:gain_loss_sale:44",
+   "label": "Losses/(gains) on sale of business",
+   "category": "gain_loss_sale",
+   "amountM": 44,
+   "located": true,
+   "verbatim": true,
+   "amountMatch": true,
+   "flags": [],
+   "model": "scaleway/qwen3.6-35b-a3b",
+   "status": "ai",
+   "reasons": [],
+   "disagreement": false,
+   "ruleId": null,
+   "ruleOverrode": false,
+   "recurrence": false,
+   "aiTreatment": "remove from operating income",
+   "treatment": "remove from operating income",
+   "confidence": 0.95,
+   "classifyModel": "scaleway/qwen3.6-35b-a3b"
+  }
+ ],
+ "leaseRegime": "asc842",
+ "scenarios": [
+  {
+   "scenario": "reported",
+   "itemsApplied": 0,
+   "itemsNotApplied": [],
+   "nopatM": 2074.3793911007024,
+   "noaM": 69355.84,
+   "netDebtM": 19158.84,
+   "equityM": 49448,
+   "roic": 0.0299092245310662,
+   "roicNm": null,
+   "reportedRoic": 0.03270489166555669,
+   "wacc": 0.05659295525009829,
+   "economicEarningsM": -1850.6725583522746,
+   "tieOutDifferenceM": 749,
+   "tieOutOk": false,
+   "nopatCheckM": 0,
+   "blocking": [
+    "Finance lease liabilities (current) (30.0 M$) is not a line of its own: which line holds it?",
+    "Operating lease liabilities (current, ASC 842) (133.0 M$) is not a line of its own: which line holds it?",
+    "Finance lease liabilities (98.0 M$) is not a line of its own: which line holds it?",
+    "Operating lease liabilities (ASC 842) (484.0 M$) is not a line of its own: which line holds it?",
+    "NOA and net debt + equity differ by 749.0 M$"
+   ],
+   "checks": {
+    "pass": 17,
+    "warn": 1,
+    "fail": 2,
+    "total": 20,
+    "failed": [
+     {
+      "id": "bs.tieout",
+      "title": "NOA = net debt + equity",
+      "status": "fail",
+      "explanation": "Net operating assets (69,355.8 M$) and total capital (68,606.8 M$) differ by 749.0 M$, more than 0.5 M$. Lines not yet classified: Finance lease liabilities (current) (30.0 M$); Operating lease liabilities (current, ASC 842) (133.0 M$); Finance lease liabilities (98.0 M$) and 1 more."
+     },
+     {
+      "id": "src.proposals",
+      "title": "Every AI line proposal confirmed",
+      "status": "fail",
+      "explanation": "4 line proposals (2 by the AI) are still to confirm: face_AssetsOfDisposalGroupIncludingDisc → operating; cl → operating; face_DeferredIncomeNoncurrent → operating and 1 more."
+     },
+     {
+      "id": "yoy.jumps",
+      "title": "Large moves (over 50%)",
+      "status": "warn",
+      "explanation": "4 lines moved more than 50% from 2020 to 2021: Operating income 2,128.0 → 3,460.0 M$ (+62.6%); Net income 361.0 → 1,024.0 M$ (+183.7%); Assets held for sale 1,863.0 → 11.0 M$ (−99.4%); Long-term deferred income 6.0 → 1,534.0 M$ (+25466.7%). Not an error by itself: check it is a real change, not a different tag or scale."
+     }
+    ]
+   },
+   "roicOpen": [],
+   "pendingLineProposals": 4,
+   "assumptions": {
+    "taxRate": 0.40046838407494145,
+    "leaseRate": 0.0507,
+    "operatingCashShare": 0.02
+   }
+  },
+  {
+   "scenario": "aiOnly",
+   "itemsApplied": 10,
+   "itemsNotApplied": [],
+   "nopatM": 4647.57,
+   "noaM": 69355.84,
+   "netDebtM": 19158.84,
+   "equityM": 49448,
+   "roic": 0.06701050697389001,
+   "roicNm": null,
+   "reportedRoic": 0.03836899832933827,
+   "wacc": 0.05659295525009829,
+   "economicEarningsM": 722.5180505470225,
+   "tieOutDifferenceM": 749,
+   "tieOutOk": false,
+   "nopatCheckM": 0,
+   "blocking": [
+    "Finance lease liabilities (current) (30.0 M$) is not a line of its own: which line holds it?",
+    "Operating lease liabilities (current, ASC 842) (133.0 M$) is not a line of its own: which line holds it?",
+    "Finance lease liabilities (98.0 M$) is not a line of its own: which line holds it?",
+    "Operating lease liabilities (ASC 842) (484.0 M$) is not a line of its own: which line holds it?",
+    "NOA and net debt + equity differ by 749.0 M$",
+    "Needs review: unusual tax rate"
+   ],
+   "checks": {
+    "pass": 13,
+    "warn": 4,
+    "fail": 3,
+    "total": 20,
+    "failed": [
+     {
+      "id": "bs.tieout",
+      "title": "NOA = net debt + equity",
+      "status": "fail",
+      "explanation": "Net operating assets (69,355.8 M$) and total capital (68,606.8 M$) differ by 749.0 M$, more than 0.5 M$. Lines not yet classified: Finance lease liabilities (current) (30.0 M$); Operating lease liabilities (current, ASC 842) (133.0 M$); Finance lease liabilities (98.0 M$) and 1 more."
+     },
+     {
+      "id": "signs.items",
+      "title": "Adjustments go the right way",
+      "status": "warn",
+      "explanation": "Loss on debt extinguishment: the AI's direction on NOPAT differed from its adjustment (code's direction used)."
+     },
+     {
+      "id": "src.proposals",
+      "title": "Every AI line proposal confirmed",
+      "status": "fail",
+      "explanation": "4 line proposals (2 by the AI) are still to confirm: face_AssetsOfDisposalGroupIncludingDisc → operating; cl → operating; face_DeferredIncomeNoncurrent → operating and 1 more."
+     },
+     {
+      "id": "yoy.jumps",
+      "title": "Large moves (over 50%)",
+      "status": "warn",
+      "explanation": "4 lines moved more than 50% from 2020 to 2021: Operating income 2,128.0 → 3,460.0 M$ (+62.6%); Net income 361.0 → 1,024.0 M$ (+183.7%); Assets held for sale 1,863.0 → 11.0 M$ (−99.4%); Long-term deferred income 6.0 → 1,534.0 M$ (+25466.7%). Not an error by itself: check it is a real change, not a different tag or scale."
+     },
+     {
+      "id": "tax.sanity",
+      "title": "Effective tax rate is plausible (0–50%)",
+      "status": "warn",
+      "explanation": "The effective rate is 53.8% because of a one-off tax item in the 10-K. Operating income is taxed at the statutory rate (21.0%) until the one-off item is taken out of tax."
+     },
+     {
+      "id": "tax.provisional",
+      "title": "Provisional tax line",
+      "status": "fail",
+      "explanation": "A provisional line of 560.3 M$ ((684.0 − −235.0) − 21% × 1,708.0 = 560.3) is in use but not accepted: identify the one-off tax item or accept the line."
+     },
+     {
+      "id": "return.identity",
+      "title": "ROE = ROIC + spread × leverage − one-off / equity",
+      "status": "warn",
+      "explanation": "The DuPont ROE (2.0%) differs from net income / equity (2.1%) by −0.1%: NOA and net debt + equity differ by 749.0 M$."
+     }
+    ]
+   },
+   "roicOpen": [],
+   "pendingLineProposals": 4,
+   "assumptions": {
+    "taxRate": 0.21,
+    "leaseRate": 0.0507,
+    "operatingCashShare": 0.02
+   }
+  },
+  {
+   "scenario": "rulesAll",
+   "itemsApplied": 10,
+   "itemsNotApplied": [],
+   "nopatM": 4647.57,
+   "noaM": 69355.84,
+   "netDebtM": 19158.84,
+   "equityM": 49448,
+   "roic": 0.06701050697389001,
+   "roicNm": null,
+   "reportedRoic": 0.03836899832933827,
+   "wacc": 0.05659295525009829,
+   "economicEarningsM": 722.5180505470225,
+   "tieOutDifferenceM": 749,
+   "tieOutOk": false,
+   "nopatCheckM": 0,
+   "blocking": [
+    "Finance lease liabilities (current) (30.0 M$) is not a line of its own: which line holds it?",
+    "Operating lease liabilities (current, ASC 842) (133.0 M$) is not a line of its own: which line holds it?",
+    "Finance lease liabilities (98.0 M$) is not a line of its own: which line holds it?",
+    "Operating lease liabilities (ASC 842) (484.0 M$) is not a line of its own: which line holds it?",
+    "NOA and net debt + equity differ by 749.0 M$",
+    "Needs review: unusual tax rate"
+   ],
+   "checks": {
+    "pass": 13,
+    "warn": 4,
+    "fail": 3,
+    "total": 20,
+    "failed": [
+     {
+      "id": "bs.tieout",
+      "title": "NOA = net debt + equity",
+      "status": "fail",
+      "explanation": "Net operating assets (69,355.8 M$) and total capital (68,606.8 M$) differ by 749.0 M$, more than 0.5 M$. Lines not yet classified: Finance lease liabilities (current) (30.0 M$); Operating lease liabilities (current, ASC 842) (133.0 M$); Finance lease liabilities (98.0 M$) and 1 more."
+     },
+     {
+      "id": "signs.items",
+      "title": "Adjustments go the right way",
+      "status": "warn",
+      "explanation": "Loss on debt extinguishment: the AI's direction on NOPAT differed from its adjustment (code's direction used)."
+     },
+     {
+      "id": "src.proposals",
+      "title": "Every AI line proposal confirmed",
+      "status": "fail",
+      "explanation": "4 line proposals (2 by the AI) are still to confirm: face_AssetsOfDisposalGroupIncludingDisc → operating; cl → operating; face_DeferredIncomeNoncurrent → operating and 1 more."
+     },
+     {
+      "id": "yoy.jumps",
+      "title": "Large moves (over 50%)",
+      "status": "warn",
+      "explanation": "4 lines moved more than 50% from 2020 to 2021: Operating income 2,128.0 → 3,460.0 M$ (+62.6%); Net income 361.0 → 1,024.0 M$ (+183.7%); Assets held for sale 1,863.0 → 11.0 M$ (−99.4%); Long-term deferred income 6.0 → 1,534.0 M$ (+25466.7%). Not an error by itself: check it is a real change, not a different tag or scale."
+     },
+     {
+      "id": "tax.sanity",
+      "title": "Effective tax rate is plausible (0–50%)",
+      "status": "warn",
+      "explanation": "The effective rate is 53.8% because of a one-off tax item in the 10-K. Operating income is taxed at the statutory rate (21.0%) until the one-off item is taken out of tax."
+     },
+     {
+      "id": "tax.provisional",
+      "title": "Provisional tax line",
+      "status": "fail",
+      "explanation": "A provisional line of 560.3 M$ ((684.0 − −235.0) − 21% × 1,708.0 = 560.3) is in use but not accepted: identify the one-off tax item or accept the line."
+     },
+     {
+      "id": "return.identity",
+      "title": "ROE = ROIC + spread × leverage − one-off / equity",
+      "status": "warn",
+      "explanation": "The DuPont ROE (2.0%) differs from net income / equity (2.1%) by −0.1%: NOA and net debt + equity differ by 749.0 M$."
+     }
+    ]
+   },
+   "roicOpen": [],
+   "pendingLineProposals": 4,
+   "assumptions": {
+    "taxRate": 0.21,
+    "leaseRate": 0.0507,
+    "operatingCashShare": 0.02
+   }
+  },
+  {
+   "scenario": "rulesQueueOut",
+   "itemsApplied": 5,
+   "itemsNotApplied": [],
+   "nopatM": 4090.62,
+   "noaM": 69355.84,
+   "netDebtM": 19158.84,
+   "equityM": 49448,
+   "roic": 0.05898018104892105,
+   "roicNm": null,
+   "reportedRoic": 0.03836899832933827,
+   "wacc": 0.05659295525009829,
+   "economicEarningsM": 165.56805054702338,
+   "tieOutDifferenceM": 749,
+   "tieOutOk": false,
+   "nopatCheckM": 0,
+   "blocking": [
+    "Finance lease liabilities (current) (30.0 M$) is not a line of its own: which line holds it?",
+    "Operating lease liabilities (current, ASC 842) (133.0 M$) is not a line of its own: which line holds it?",
+    "Finance lease liabilities (98.0 M$) is not a line of its own: which line holds it?",
+    "Operating lease liabilities (ASC 842) (484.0 M$) is not a line of its own: which line holds it?",
+    "NOA and net debt + equity differ by 749.0 M$",
+    "Needs review: unusual tax rate"
+   ],
+   "checks": {
+    "pass": 14,
+    "warn": 3,
+    "fail": 3,
+    "total": 20,
+    "failed": [
+     {
+      "id": "bs.tieout",
+      "title": "NOA = net debt + equity",
+      "status": "fail",
+      "explanation": "Net operating assets (69,355.8 M$) and total capital (68,606.8 M$) differ by 749.0 M$, more than 0.5 M$. Lines not yet classified: Finance lease liabilities (current) (30.0 M$); Operating lease liabilities (current, ASC 842) (133.0 M$); Finance lease liabilities (98.0 M$) and 1 more."
+     },
+     {
+      "id": "src.proposals",
+      "title": "Every AI line proposal confirmed",
+      "status": "fail",
+      "explanation": "4 line proposals (2 by the AI) are still to confirm: face_AssetsOfDisposalGroupIncludingDisc → operating; cl → operating; face_DeferredIncomeNoncurrent → operating and 1 more."
+     },
+     {
+      "id": "yoy.jumps",
+      "title": "Large moves (over 50%)",
+      "status": "warn",
+      "explanation": "4 lines moved more than 50% from 2020 to 2021: Operating income 2,128.0 → 3,460.0 M$ (+62.6%); Net income 361.0 → 1,024.0 M$ (+183.7%); Assets held for sale 1,863.0 → 11.0 M$ (−99.4%); Long-term deferred income 6.0 → 1,534.0 M$ (+25466.7%). Not an error by itself: check it is a real change, not a different tag or scale."
+     },
+     {
+      "id": "tax.sanity",
+      "title": "Effective tax rate is plausible (0–50%)",
+      "status": "warn",
+      "explanation": "The effective rate is 53.8% because of a one-off tax item in the 10-K. Operating income is taxed at the statutory rate (21.0%) until the one-off item is taken out of tax."
+     },
+     {
+      "id": "tax.provisional",
+      "title": "Provisional tax line",
+      "status": "fail",
+      "explanation": "A provisional line of 560.3 M$ ((684.0 − −235.0) − 21% × 1,708.0 = 560.3) is in use but not accepted: identify the one-off tax item or accept the line."
+     },
+     {
+      "id": "return.identity",
+      "title": "ROE = ROIC + spread × leverage − one-off / equity",
+      "status": "warn",
+      "explanation": "The DuPont ROE (2.0%) differs from net income / equity (2.1%) by −0.1%: NOA and net debt + equity differ by 749.0 M$."
+     }
+    ]
+   },
+   "roicOpen": [],
+   "pendingLineProposals": 4,
+   "assumptions": {
+    "taxRate": 0.21,
+    "leaseRate": 0.0507,
+    "operatingCashShare": 0.02
+   }
+  }
+ ],
+ "peers": {
+  "status": "ok",
+  "proposed": 5,
+  "figures": 5,
+  "medianRoic": 0.1317865305457105
+ }
+}

@@ -1,0 +1,29 @@
+{
+ "name": "amat-fy2023",
+ "judge": "scaleway/gpt-oss-120b",
+ "promptVersion": "judge.v1",
+ "records": {
+  "0000006951-23-000041:393:impairment:30": {
+   "itemId": "0000006951-23-000041:393:impairment:30",
+   "label": "impairment of fixed assets",
+   "at": "2026-11-22T18:09:09.482Z",
+   "model": "scaleway/gpt-oss-120b",
+   "verdict": {
+    "genuineUnusual": "yes",
+    "classificationCorrect": "yes",
+    "expectedTreatment": "add back to operating income",
+    "rationale": "The MD&A states that the $30 million impairment of fixed assets was included in RD&E expenses, which are operating expenses. An impairment of fixed assets is a non‑recurring, non‑core charge, so it should be added back to operating income when computing economic earnings.",
+    "supportingQuote": "[b393 · p.37] The increases in RD&E expenses during fiscal 2023 compared to fiscal 2022 were primarily due to additional headcount, higher depreciation expense and consumable and equipment costs associated with ongoing product development. In addition, the increases in RD&E expenses in fiscal 2023 compared to fiscal 2022 also included a $30 million impairment of fixed assets.",
+    "blockId": "b393 · p.37"
+   },
+   "quoteVerified": false,
+   "usage": {
+    "inputTokens": 2199,
+    "outputTokens": 991,
+    "totalTokens": 3190
+   },
+   "seconds": 8,
+   "error": null
+  }
+ }
+}

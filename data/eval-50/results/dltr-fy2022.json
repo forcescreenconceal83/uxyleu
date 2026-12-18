@@ -1,0 +1,312 @@
+{
+ "name": "dltr-fy2022",
+ "set": "test",
+ "attempts": 1,
+ "completed": true,
+ "failedStage": null,
+ "error": null,
+ "startedAt": "2026-11-22T15:38:06.013Z",
+ "seconds": 115,
+ "stepSeconds": {
+  "1": 0,
+  "2": 51.1,
+  "3": 47.1,
+  "6": 15.1,
+  "4-5-7": 1.8
+ },
+ "meter": {
+  "models": {
+   "scaleway/qwen3.6-35b-a3b": {
+    "calls": 5,
+    "rateLimited": 0,
+    "failed": 0,
+    "inputTokens": 57641,
+    "outputTokens": 17284
+   }
+  },
+  "sec": 61,
+  "fred": 3
+ },
+ "promptVersions": {
+  "extract": "extract.v5",
+  "classify": "classify.v2",
+  "mapline": "mapline.v2"
+ },
+ "chunks": [
+  {
+   "id": "k60-adde071c",
+   "status": "done",
+   "producedBy": "scaleway/qwen3.6-35b-a3b"
+  }
+ ],
+ "chunkRetries": [],
+ "classifyErrors": [],
+ "maplineErrors": [],
+ "lineProposalsAi": 0,
+ "items": [
+  {
+   "id": "0000935703-22-000020:389:other:33.5",
+   "label": "COVID-19-related expenses",
+   "category": "other",
+   "amountM": 33.5,
+   "located": true,
+   "verbatim": true,
+   "amountMatch": true,
+   "flags": [],
+   "model": "scaleway/qwen3.6-35b-a3b",
+   "status": "to_decide",
+   "reasons": [
+    "ambiguous_category"
+   ],
+   "disagreement": false,
+   "ruleId": null,
+   "ruleOverrode": false,
+   "recurrence": false,
+   "aiTreatment": "add back to operating income",
+   "treatment": "add back to operating income",
+   "confidence": 0.9,
+   "classifyModel": "scaleway/qwen3.6-35b-a3b"
+  },
+  {
+   "id": "0000935703-22-000020:606:tax_item:0.4",
+   "label": "State tax reserve release",
+   "category": "tax_item",
+   "amountM": 0.4,
+   "located": true,
+   "verbatim": true,
+   "amountMatch": true,
+   "flags": [],
+   "model": "scaleway/qwen3.6-35b-a3b",
+   "status": "ai",
+   "reasons": [],
+   "disagreement": false,
+   "ruleId": "tax-item",
+   "ruleOverrode": false,
+   "recurrence": false,
+   "aiTreatment": "reclassify (e.g. tax, not operating)",
+   "treatment": "reclassify (e.g. tax, not operating)",
+   "confidence": 0.95,
+   "classifyModel": "scaleway/qwen3.6-35b-a3b"
+  },
+  {
+   "id": "0000935703-22-000020:642:other:34.1",
+   "label": "Product recall charges",
+   "category": "other",
+   "amountM": 34.1,
+   "located": true,
+   "verbatim": true,
+   "amountMatch": true,
+   "flags": [],
+   "model": "scaleway/qwen3.6-35b-a3b",
+   "status": "to_decide",
+   "reasons": [
+    "ambiguous_category"
+   ],
+   "disagreement": false,
+   "ruleId": null,
+   "ruleOverrode": false,
+   "recurrence": false,
+   "aiTreatment": "add back to operating income",
+   "treatment": "add back to operating income",
+   "confidence": 0.95,
+   "classifyModel": "scaleway/qwen3.6-35b-a3b"
+  },
+  {
+   "id": "0000935703-22-000020:520:gain_loss_sale:43.8",
+   "label": "Loss on debt extinguishment",
+   "category": "gain_loss_sale",
+   "amountM": 43.8,
+   "located": true,
+   "verbatim": true,
+   "amountMatch": true,
+   "flags": [],
+   "model": "scaleway/qwen3.6-35b-a3b",
+   "status": "to_decide",
+   "reasons": [
+    "disagreement"
+   ],
+   "disagreement": true,
+   "ruleId": null,
+   "ruleOverrode": false,
+   "recurrence": false,
+   "aiTreatment": "reclassify (e.g. tax, not operating)",
+   "treatment": "reclassify (e.g. tax, not operating)",
+   "confidence": 0.95,
+   "classifyModel": "scaleway/qwen3.6-35b-a3b"
+  }
+ ],
+ "leaseRegime": "asc842",
+ "scenarios": [
+  {
+   "scenario": "reported",
+   "itemsApplied": 0,
+   "itemsNotApplied": [],
+   "nopatM": 1653.032108871462,
+   "noaM": 17176.924,
+   "netDebtM": 9458.423999999999,
+   "equityM": 7718.5,
+   "roic": 0.09623563036498631,
+   "roicNm": null,
+   "reportedRoic": 0.08849263935508929,
+   "wacc": 0.04761876388732842,
+   "economicEarningsM": 835.0882206048772,
+   "tieOutDifferenceM": 0,
+   "tieOutOk": true,
+   "nopatCheckM": 0,
+   "blocking": [],
+   "checks": {
+    "pass": 20,
+    "warn": 0,
+    "fail": 0,
+    "total": 20,
+    "failed": []
+   },
+   "roicOpen": [],
+   "pendingLineProposals": 0,
+   "assumptions": {
+    "taxRate": 0.18643548584732264,
+    "leaseRate": 0.034,
+    "operatingCashShare": 0.02
+   }
+  },
+  {
+   "scenario": "aiOnly",
+   "itemsApplied": 1,
+   "itemsNotApplied": [
+    {
+     "label": "COVID-19-related expenses",
+     "reason": "location unclear"
+    },
+    {
+     "label": "State tax reserve release",
+     "reason": "direction unclear"
+    },
+    {
+     "label": "Product recall charges",
+     "reason": "location unclear"
+    }
+   ],
+   "nopatM": 1688.6662345913492,
+   "noaM": 17176.924,
+   "netDebtM": 9458.423999999999,
+   "equityM": 7718.5,
+   "roic": 0.0983101651140419,
+   "roicNm": null,
+   "reportedRoic": 0.08849263935508929,
+   "wacc": 0.04761876388732842,
+   "economicEarningsM": 870.7223463247642,
+   "tieOutDifferenceM": 0,
+   "tieOutOk": true,
+   "nopatCheckM": 0,
+   "blocking": [
+    "To decide: is “COVID-19-related expenses” reported inside or below operating income?",
+    "To decide: is “Product recall charges” reported inside or below operating income?"
+   ],
+   "checks": {
+    "pass": 20,
+    "warn": 0,
+    "fail": 0,
+    "total": 20,
+    "failed": []
+   },
+   "roicOpen": [],
+   "pendingLineProposals": 0,
+   "assumptions": {
+    "taxRate": 0.18643548584732264,
+    "leaseRate": 0.034,
+    "operatingCashShare": 0.02
+   }
+  },
+  {
+   "scenario": "rulesAll",
+   "itemsApplied": 1,
+   "itemsNotApplied": [
+    {
+     "label": "COVID-19-related expenses",
+     "reason": "location unclear"
+    },
+    {
+     "label": "State tax reserve release",
+     "reason": "direction unclear"
+    },
+    {
+     "label": "Product recall charges",
+     "reason": "location unclear"
+    }
+   ],
+   "nopatM": 1688.6662345913492,
+   "noaM": 17176.924,
+   "netDebtM": 9458.423999999999,
+   "equityM": 7718.5,
+   "roic": 0.0983101651140419,
+   "roicNm": null,
+   "reportedRoic": 0.08849263935508929,
+   "wacc": 0.04761876388732842,
+   "economicEarningsM": 870.7223463247642,
+   "tieOutDifferenceM": 0,
+   "tieOutOk": true,
+   "nopatCheckM": 0,
+   "blocking": [
+    "To decide: is “COVID-19-related expenses” reported inside or below operating income?",
+    "To decide: is “Product recall charges” reported inside or below operating income?"
+   ],
+   "checks": {
+    "pass": 20,
+    "warn": 0,
+    "fail": 0,
+    "total": 20,
+    "failed": []
+   },
+   "roicOpen": [],
+   "pendingLineProposals": 0,
+   "assumptions": {
+    "taxRate": 0.18643548584732264,
+    "leaseRate": 0.034,
+    "operatingCashShare": 0.02
+   }
+  },
+  {
+   "scenario": "rulesQueueOut",
+   "itemsApplied": 0,
+   "itemsNotApplied": [
+    {
+     "label": "State tax reserve release",
+     "reason": "direction unclear"
+    }
+   ],
+   "nopatM": 1653.032108871462,
+   "noaM": 17176.924,
+   "netDebtM": 9458.423999999999,
+   "equityM": 7718.5,
+   "roic": 0.09623563036498631,
+   "roicNm": null,
+   "reportedRoic": 0.08849263935508929,
+   "wacc": 0.04761876388732842,
+   "economicEarningsM": 835.0882206048772,
+   "tieOutDifferenceM": 0,
+   "tieOutOk": true,
+   "nopatCheckM": 0,
+   "blocking": [],
+   "checks": {
+    "pass": 20,
+    "warn": 0,
+    "fail": 0,
+    "total": 20,
+    "failed": []
+   },
+   "roicOpen": [],
+   "pendingLineProposals": 0,
+   "assumptions": {
+    "taxRate": 0.18643548584732264,
+    "leaseRate": 0.034,
+    "operatingCashShare": 0.02
+   }
+  }
+ ],
+ "peers": {
+  "status": "ok",
+  "proposed": 5,
+  "figures": 5,
+  "medianRoic": 0.1516040770088238
+ }
+}

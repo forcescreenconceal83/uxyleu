@@ -1,0 +1,280 @@
+{
+ "name": "gd-fy2018",
+ "set": "test",
+ "attempts": 1,
+ "completed": true,
+ "failedStage": null,
+ "error": null,
+ "startedAt": "2026-11-22T15:47:04.335Z",
+ "seconds": 71,
+ "stepSeconds": {
+  "1": 0,
+  "2": 28.5,
+  "3": 24.1,
+  "6": 16.5,
+  "4-5-7": 1.7
+ },
+ "meter": {
+  "models": {
+   "scaleway/qwen3.6-35b-a3b": {
+    "calls": 4,
+    "rateLimited": 0,
+    "failed": 0,
+    "inputTokens": 40665,
+    "outputTokens": 11942
+   }
+  },
+  "sec": 67,
+  "fred": 1
+ },
+ "promptVersions": {
+  "extract": "extract.v5",
+  "classify": "classify.v2",
+  "mapline": "mapline.v2"
+ },
+ "chunks": [
+  {
+   "id": "k60-260c1c5b",
+   "status": "done",
+   "producedBy": "scaleway/qwen3.6-35b-a3b"
+  }
+ ],
+ "chunkRetries": [],
+ "classifyErrors": [],
+ "maplineErrors": [],
+ "lineProposalsAi": 0,
+ "items": [
+  {
+   "id": "0000040533-19-000010:401:acquisition_costs:45",
+   "label": "one-time transaction-related charges associated with the costs to complete the CSRA acquisition",
+   "category": "acquisition_costs",
+   "amountM": 45,
+   "located": true,
+   "verbatim": true,
+   "amountMatch": true,
+   "flags": [],
+   "model": "scaleway/qwen3.6-35b-a3b",
+   "status": "to_decide",
+   "reasons": [
+    "ambiguous_category"
+   ],
+   "disagreement": false,
+   "ruleId": null,
+   "ruleOverrode": false,
+   "recurrence": false,
+   "aiTreatment": "add back to operating income",
+   "treatment": "add back to operating income",
+   "confidence": 0.95,
+   "classifyModel": "scaleway/qwen3.6-35b-a3b"
+  },
+  {
+   "id": "0000040533-19-000010:435:tax_item:13",
+   "label": "tax expense",
+   "category": "tax_item",
+   "amountM": 13,
+   "located": true,
+   "verbatim": true,
+   "amountMatch": true,
+   "flags": [],
+   "model": "scaleway/qwen3.6-35b-a3b",
+   "status": "ai",
+   "reasons": [],
+   "disagreement": false,
+   "ruleId": "tax-item",
+   "ruleOverrode": false,
+   "recurrence": false,
+   "aiTreatment": "reclassify (e.g. tax, not operating)",
+   "treatment": "reclassify (e.g. tax, not operating)",
+   "confidence": 0.95,
+   "classifyModel": "scaleway/qwen3.6-35b-a3b"
+  },
+  {
+   "id": "0000040533-19-000010:532:operating_leases:1689",
+   "label": "Operating leases",
+   "category": "operating_leases",
+   "amountM": 1689,
+   "located": true,
+   "verbatim": true,
+   "amountMatch": true,
+   "flags": [
+    "label_missing"
+   ],
+   "model": "scaleway/qwen3.6-35b-a3b",
+   "status": "ai",
+   "reasons": [],
+   "disagreement": false,
+   "ruleId": "lease-asc840",
+   "ruleOverrode": false,
+   "recurrence": false,
+   "aiTreatment": "capitalise as asset and debt (pre-ASC 842)",
+   "treatment": "capitalise as asset and debt (pre-ASC 842)",
+   "confidence": 0.9,
+   "classifyModel": "scaleway/qwen3.6-35b-a3b"
+  }
+ ],
+ "leaseRegime": "asc840",
+ "scenarios": [
+  {
+   "scenario": "reported",
+   "itemsApplied": 0,
+   "itemsNotApplied": [],
+   "nopatM": 3663.7958384332924,
+   "noaM": 24228.86,
+   "netDebtM": 12496.86,
+   "equityM": 11732,
+   "roic": 0.15121618757272492,
+   "roicNm": null,
+   "reportedRoic": 0.15531347922796707,
+   "wacc": 0.05784270894617801,
+   "economicEarningsM": 2262.3329413555975,
+   "tieOutDifferenceM": 0,
+   "tieOutOk": true,
+   "nopatCheckM": 0,
+   "blocking": [],
+   "checks": {
+    "pass": 19,
+    "warn": 1,
+    "fail": 0,
+    "total": 20,
+    "failed": [
+     {
+      "id": "yoy.jumps",
+      "title": "Large moves (over 50%)",
+      "status": "warn",
+      "explanation": "5 lines moved more than 50% from 2017 to 2018: Cash and cash equivalents 2,983.0 → 963.0 M$ (−67.7%); Current portion of long-term debt 2.0 → 973.0 M$ (+48550.0%); Intangible assets 702.0 → 2,585.0 M$ (+268.2%); Goodwill 11,914.0 → 19,594.0 M$ (+64.5%) and 1 more. Not an error by itself: check it is a real change, not a different tag or scale."
+     }
+    ]
+   },
+   "roicOpen": [],
+   "pendingLineProposals": 0,
+   "assumptions": {
+    "taxRate": 0.17796817625458997,
+    "leaseRate": 0.0507,
+    "operatingCashShare": 0.02
+   }
+  },
+  {
+   "scenario": "aiOnly",
+   "itemsApplied": 3,
+   "itemsNotApplied": [],
+   "nopatM": 3719.0024937949593,
+   "noaM": 25706.237733535694,
+   "netDebtM": 13974.237733535692,
+   "equityM": 11732,
+   "roic": 0.1446731541326736,
+   "roicNm": null,
+   "reportedRoic": 0.15531347922796707,
+   "wacc": 0.057606861685190344,
+   "economicEarningsM": 2238.1468122325477,
+   "tieOutDifferenceM": 0,
+   "tieOutOk": true,
+   "nopatCheckM": 0,
+   "blocking": [],
+   "checks": {
+    "pass": 19,
+    "warn": 1,
+    "fail": 0,
+    "total": 20,
+    "failed": [
+     {
+      "id": "yoy.jumps",
+      "title": "Large moves (over 50%)",
+      "status": "warn",
+      "explanation": "5 lines moved more than 50% from 2017 to 2018: Cash and cash equivalents 2,983.0 → 963.0 M$ (−67.7%); Current portion of long-term debt 2.0 → 973.0 M$ (+48550.0%); Intangible assets 702.0 → 2,585.0 M$ (+268.2%); Goodwill 11,914.0 → 19,594.0 M$ (+64.5%) and 1 more. Not an error by itself: check it is a real change, not a different tag or scale."
+     }
+    ]
+   },
+   "roicOpen": [],
+   "pendingLineProposals": 0,
+   "assumptions": {
+    "taxRate": 0.18115055079559364,
+    "leaseRate": 0.0269,
+    "operatingCashShare": 0.02
+   }
+  },
+  {
+   "scenario": "rulesAll",
+   "itemsApplied": 3,
+   "itemsNotApplied": [],
+   "nopatM": 3719.0024937949593,
+   "noaM": 25706.237733535694,
+   "netDebtM": 13974.237733535692,
+   "equityM": 11732,
+   "roic": 0.1446731541326736,
+   "roicNm": null,
+   "reportedRoic": 0.15531347922796707,
+   "wacc": 0.057606861685190344,
+   "economicEarningsM": 2238.1468122325477,
+   "tieOutDifferenceM": 0,
+   "tieOutOk": true,
+   "nopatCheckM": 0,
+   "blocking": [],
+   "checks": {
+    "pass": 19,
+    "warn": 1,
+    "fail": 0,
+    "total": 20,
+    "failed": [
+     {
+      "id": "yoy.jumps",
+      "title": "Large moves (over 50%)",
+      "status": "warn",
+      "explanation": "5 lines moved more than 50% from 2017 to 2018: Cash and cash equivalents 2,983.0 → 963.0 M$ (−67.7%); Current portion of long-term debt 2.0 → 973.0 M$ (+48550.0%); Intangible assets 702.0 → 2,585.0 M$ (+268.2%); Goodwill 11,914.0 → 19,594.0 M$ (+64.5%) and 1 more. Not an error by itself: check it is a real change, not a different tag or scale."
+     }
+    ]
+   },
+   "roicOpen": [],
+   "pendingLineProposals": 0,
+   "assumptions": {
+    "taxRate": 0.18115055079559364,
+    "leaseRate": 0.0269,
+    "operatingCashShare": 0.02
+   }
+  },
+  {
+   "scenario": "rulesQueueOut",
+   "itemsApplied": 2,
+   "itemsNotApplied": [],
+   "nopatM": 3682.154268580761,
+   "noaM": 25706.237733535694,
+   "netDebtM": 13974.237733535692,
+   "equityM": 11732,
+   "roic": 0.14323971896428536,
+   "roicNm": null,
+   "reportedRoic": 0.15531347922796707,
+   "wacc": 0.057606861685190344,
+   "economicEarningsM": 2201.2985870183493,
+   "tieOutDifferenceM": 0,
+   "tieOutOk": true,
+   "nopatCheckM": 0,
+   "blocking": [],
+   "checks": {
+    "pass": 19,
+    "warn": 1,
+    "fail": 0,
+    "total": 20,
+    "failed": [
+     {
+      "id": "yoy.jumps",
+      "title": "Large moves (over 50%)",
+      "status": "warn",
+      "explanation": "5 lines moved more than 50% from 2017 to 2018: Cash and cash equivalents 2,983.0 → 963.0 M$ (−67.7%); Current portion of long-term debt 2.0 → 973.0 M$ (+48550.0%); Intangible assets 702.0 → 2,585.0 M$ (+268.2%); Goodwill 11,914.0 → 19,594.0 M$ (+64.5%) and 1 more. Not an error by itself: check it is a real change, not a different tag or scale."
+     }
+    ]
+   },
+   "roicOpen": [],
+   "pendingLineProposals": 0,
+   "assumptions": {
+    "taxRate": 0.18115055079559364,
+    "leaseRate": 0.0269,
+    "operatingCashShare": 0.02
+   }
+  }
+ ],
+ "peers": {
+  "status": "ok",
+  "proposed": 5,
+  "figures": 5,
+  "medianRoic": 0.1915817106633693
+ }
+}

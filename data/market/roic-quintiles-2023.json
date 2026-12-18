@@ -1,0 +1,65 @@
+{
+ "source": "SEC EDGAR XBRL frames API (us-gaap), companies' own 10-K data",
+ "url": "https://data.sec.gov/api/xbrl/frames/",
+ "frame": "CY2023",
+ "year": 2023,
+ "retrieved": "2026-11-01",
+ "method": "Reported-basis ROIC = OperatingIncomeLoss (CY2023) × (1 − 21%) ÷ invested capital at CY2023Q4I, invested capital = StockholdersEquity + debt + operating lease liabilities − cash − current marketable securities, kept when > 10 M$. US companies (frames location US-…), SIC from EDGAR submissions; banks, insurers (6000–6499), real estate and REITs (6500–6799), blank checks (6770) and companies without a SIC excluded. Cut-offs: 20th/40th/60th/80th percentiles, linear interpolation; no winsorising (percentiles do not move with the tails). Balances are at the calendar year-end while operating income is each company's fiscal year: an approximation for fiscal years not ending in December.",
+ "taxRate": 0.21,
+ "tags": {
+  "operatingIncome": [
+   "OperatingIncomeLoss"
+  ],
+  "equity": [
+   "StockholdersEquity"
+  ],
+  "longTermDebt": [
+   "LongTermDebt"
+  ],
+  "longTermDebtParts": [
+   "LongTermDebtNoncurrent",
+   "LongTermDebtCurrent"
+  ],
+  "shortTermDebt": [
+   "ShortTermBorrowings",
+   "CommercialPaper"
+  ],
+  "cash": [
+   "CashAndCashEquivalentsAtCarryingValue",
+   "CashCashEquivalentsRestrictedCashAndRestrictedCashEquivalents"
+  ],
+  "securities": [
+   "MarketableSecuritiesCurrent",
+   "ShortTermInvestments"
+  ],
+  "leases": [
+   "OperatingLeaseLiability"
+  ],
+  "leaseParts": [
+   "OperatingLeaseLiabilityCurrent",
+   "OperatingLeaseLiabilityNoncurrent"
+  ]
+ },
+ "universe": {
+  "candidates": 5351,
+  "kept": 2353
+ },
+ "exclusions": {
+  "nonUS": 867,
+  "missingData": 401,
+  "icNonPositive": 1018,
+  "icBelowFloor": 424,
+  "nonFinite": 0,
+  "financial": 131,
+  "spac": 0,
+  "realEstate": 154,
+  "noSic": 3
+ },
+ "extremeAbs100": 240,
+ "cutoffs": [
+  -0.29378028092959646,
+  0.0018545665144262115,
+  0.07118343588067212,
+  0.1579063231482866
+ ]
+}

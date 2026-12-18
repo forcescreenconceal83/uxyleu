@@ -1,0 +1,95 @@
+{
+ "name": "klac-fy2017",
+ "judge": "scaleway/gpt-oss-120b",
+ "promptVersion": "judge.v1",
+ "records": {
+  "0000319201-17-000034:562:impairment:0.358": {
+   "itemId": "0000319201-17-000034:562:impairment:0.358",
+   "label": "Asset impairment charges",
+   "at": "2026-11-22T18:08:05.214Z",
+   "model": "scaleway/gpt-oss-120b",
+   "verdict": {
+    "genuineUnusual": "yes",
+    "classificationCorrect": "no",
+    "expectedTreatment": "add back to operating income",
+    "rationale": "Asset impairment charges are a non‑recurring, non‑cash expense that is disclosed in the cash‑flow reconciliation. Analysts typically add back such charges when converting reported earnings to economic earnings.",
+    "supportingQuote": "[b562 · p.63 · table] Asset impairment charges | 358 | 1,396 | 2,126",
+    "blockId": "KLA_TENCOR_2017_AssetImpairment"
+   },
+   "quoteVerified": false,
+   "usage": {
+    "inputTokens": 2308,
+    "outputTokens": 445,
+    "totalTokens": 2753
+   },
+   "seconds": 3,
+   "error": null
+  },
+  "0000319201-17-000034:562:gain_loss_sale:1.207": {
+   "itemId": "0000319201-17-000034:562:gain_loss_sale:1.207",
+   "label": "Net gain on sales of marketable securities and other investments",
+   "at": "2026-11-22T18:08:08.135Z",
+   "model": "scaleway/gpt-oss-120b",
+   "verdict": {
+    "genuineUnusual": "yes",
+    "classificationCorrect": "yes",
+    "expectedTreatment": "remove from operating income",
+    "rationale": "The line reports a gain on the sale of marketable securities, which is a non‑operating item that should be subtracted from operating income when converting reported earnings to economic earnings.",
+    "supportingQuote": "Net gain on sales of marketable securities and other investments | (1,207) | (5,887) | (2,119)",
+    "blockId": "b562 · p.63 · table"
+   },
+   "quoteVerified": true,
+   "usage": {
+    "inputTokens": 3742,
+    "outputTokens": 633,
+    "totalTokens": 4375
+   },
+   "seconds": 5,
+   "error": null
+  },
+  "0000319201-17-000034:627:tax_item:6.6": {
+   "itemId": "0000319201-17-000034:627:tax_item:6.6",
+   "label": "Discrete tax benefit from stock-based compensation",
+   "at": "2026-11-22T18:08:13.045Z",
+   "model": "scaleway/gpt-oss-120b",
+   "verdict": {
+    "genuineUnusual": "yes",
+    "classificationCorrect": "yes",
+    "expectedTreatment": "reclassify (e.g. tax, not operating)",
+    "rationale": "The item is a discrete tax benefit arising from the new accounting treatment of excess tax benefits on stock‑based compensation. Such tax effects are non‑operating and non‑recurring, so analysts should adjust them when converting GAAP earnings to economic earnings.",
+    "supportingQuote": "For the fiscal year ended June 30, 2017, the Company recognized a discrete tax benefit of $6.6 million related to net excess tax benefits mainly from stock-based compensation and dividend equivalents.",
+    "blockId": "b627 · p.70"
+   },
+   "quoteVerified": true,
+   "usage": {
+    "inputTokens": 9954,
+    "outputTokens": 856,
+    "totalTokens": 10810
+   },
+   "seconds": 8,
+   "error": null
+  },
+  "0000319201-17-000034:503:operating_leases:25.515": {
+   "itemId": "0000319201-17-000034:503:operating_leases:25.515",
+   "label": "Future minimum operating lease payments",
+   "at": "2026-11-22T18:08:21.494Z",
+   "model": "scaleway/gpt-oss-120b",
+   "verdict": {
+    "genuineUnusual": "yes",
+    "classificationCorrect": "yes",
+    "expectedTreatment": "capitalise as asset and debt (pre-ASC 842)",
+    "rationale": "Operating lease commitments are a classic adjustment when converting reported earnings to economic earnings, as they affect invested capital under ASC 842. The item is an operating, recurring lease obligation that, under pre‑ASC 842 accounting, should be added to both assets (right‑of‑use asset) and liabilities (lease liability).",
+    "supportingQuote": "[b836 · p.94 · table] Total minimum lease payments | $25,515",
+    "blockId": "b836"
+   },
+   "quoteVerified": false,
+   "usage": {
+    "inputTokens": 2781,
+    "outputTokens": 804,
+    "totalTokens": 3585
+   },
+   "seconds": 6,
+   "error": null
+  }
+ }
+}

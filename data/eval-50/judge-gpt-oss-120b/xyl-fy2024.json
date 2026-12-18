@@ -1,0 +1,183 @@
+{
+ "name": "xyl-fy2024",
+ "judge": "scaleway/gpt-oss-120b",
+ "promptVersion": "judge.v1",
+ "records": {
+  "0001524472-25-000013:338:gain_loss_sale:152": {
+   "itemId": "0001524472-25-000013:338:gain_loss_sale:152",
+   "label": "Gain on remeasurement of previously held equity interest",
+   "at": "2026-11-22T18:23:15.736Z",
+   "model": "scaleway/gpt-oss-120b",
+   "verdict": {
+    "genuineUnusual": "yes",
+    "classificationCorrect": "no",
+    "expectedTreatment": "remove from operating income",
+    "rationale": "The gain on remeasurement of previously held equity interest is a non‑operating, one‑time gain that is reported as a separate line item in the cash‑flow reconciliation. It should be removed from operating income when calculating economic earnings.",
+    "supportingQuote": "[b622 · p.73 · table] Gain on remeasurement of previously held equity interest | (152) | — | —",
+    "blockId": "Xylem-2024-GainRemeasurement"
+   },
+   "quoteVerified": false,
+   "usage": {
+    "inputTokens": 6824,
+    "outputTokens": 775,
+    "totalTokens": 7599
+   },
+   "seconds": 7,
+   "error": null
+  },
+  "0001524472-25-000013:338:acquisition_costs:57": {
+   "itemId": "0001524472-25-000013:338:acquisition_costs:57",
+   "label": "Special charges",
+   "at": "2026-11-22T18:23:22.304Z",
+   "model": "scaleway/gpt-oss-120b",
+   "verdict": {
+    "genuineUnusual": "yes",
+    "classificationCorrect": "yes",
+    "expectedTreatment": "add back to operating income",
+    "rationale": "Acquisition transaction costs are a non‑recurring expense recorded in SG&A, not part of core operating performance, and are therefore a genuine unusual item that should be added back when normalizing operating income.",
+    "supportingQuote": "Acquisition costs for the year ended December 31, 2023 of $57 million have been recorded within Selling, general and administrative expense in our Consolidated Income Statements.",
+    "blockId": "b767 · p.86"
+   },
+   "quoteVerified": true,
+   "usage": {
+    "inputTokens": 5513,
+    "outputTokens": 539,
+    "totalTokens": 6052
+   },
+   "seconds": 6,
+   "error": null
+  },
+  "0001524472-25-000013:338:restructuring:91": {
+   "itemId": "0001524472-25-000013:338:restructuring:91",
+   "label": "Restructuring and realignment",
+   "at": "2026-11-22T18:23:28.548Z",
+   "model": "scaleway/gpt-oss-120b",
+   "verdict": {
+    "genuineUnusual": "no",
+    "classificationCorrect": "no",
+    "expectedTreatment": "no adjustment",
+    "rationale": "The quoted passage reports the cash proceeds from a divestiture that was sold at fair value (price equal to fair value less costs to sell). No gain or loss is disclosed, so the $91 million is not a charge or gain that appears in operating income. Therefore it is not a genuine unusual earnings item that requires adjustment, and the proposed classification to 'remove from operating income' is incorrect. The appropriate treatment is no adjustment to operating income.",
+    "supportingQuote": "[b796 · p.89] On June 15, 2023, Xylem sold the former Evoqua carbon reactivation and slurry operations to Desotec US LLC, a subsidiary of Desotec N.V., for approximately $91 million, a price equal to the fair value less costs to sell the business.",
+    "blockId": "Xylem_2024_RestructuringAndRealignment"
+   },
+   "quoteVerified": false,
+   "usage": {
+    "inputTokens": 5538,
+    "outputTokens": 832,
+    "totalTokens": 6370
+   },
+   "seconds": 8,
+   "error": null
+  },
+  "0001524472-25-000013:899:operating_leases:355": {
+   "itemId": "0001524472-25-000013:899:operating_leases:355",
+   "label": "Operating lease commitments",
+   "at": "2026-11-22T18:23:37.032Z",
+   "model": "scaleway/gpt-oss-120b",
+   "verdict": {
+    "genuineUnusual": "no",
+    "classificationCorrect": "yes",
+    "expectedTreatment": "already on balance sheet – no adjustment",
+    "rationale": "Operating lease commitments are a recurring, standard component of the balance sheet under ASC 842 and are already reflected in accrued liabilities and ROU assets. They are not a one‑off or non‑recurring item that requires adjustment when moving from GAAP earnings to economic earnings.",
+    "supportingQuote": "[b899 · p.102 · table] Total lease payments | 355",
+    "blockId": "b899 · p.102 · table"
+   },
+   "quoteVerified": false,
+   "usage": {
+    "inputTokens": 2323,
+    "outputTokens": 631,
+    "totalTokens": 2954
+   },
+   "seconds": 6,
+   "error": null
+  },
+  "0001524472-25-000013:338:tax_item:19": {
+   "itemId": "0001524472-25-000013:338:tax_item:19",
+   "label": "Tax-related special items",
+   "at": "2026-11-22T18:23:43.086Z",
+   "model": "scaleway/gpt-oss-120b",
+   "verdict": {
+    "genuineUnusual": "no",
+    "classificationCorrect": "no",
+    "expectedTreatment": "no adjustment",
+    "rationale": "The quoted text describes the notional amounts of foreign‑currency forward contracts ($19 million and $10 million). It is not a tax‑related charge or gain, nor does it represent a gain, loss, expense, or other item that impacts operating income. Consequently it is not a genuine unusual item that requires adjustment when converting reported earnings to economic earnings, and the proposed classification as a tax‑related reclassification is incorrect.",
+    "supportingQuote": "[b927 · p.104] The purchased notional amounts associated with these currency derivatives are $258 million, $169 million, $90 million, $42 million, $40 million, $34 million, and $24 million, respectively. As of December 31, 2023, our most significant foreign currency derivatives included contracts to purchase U.S. Dollar and sell Chinese Yuan and purchase Canadian Dollar and sell U.S. Dollar. The purchased notional amounts associated with these currency derivatives are $19 million and $10 million, respectively.",
+    "blockId": "b927 · p.104"
+   },
+   "quoteVerified": false,
+   "usage": {
+    "inputTokens": 2561,
+    "outputTokens": 805,
+    "totalTokens": 3366
+   },
+   "seconds": 7,
+   "error": null
+  },
+  "0001524472-25-000013:338:gain_loss_sale:46": {
+   "itemId": "0001524472-25-000013:338:gain_loss_sale:46",
+   "label": "Loss from sale of business",
+   "at": "2026-11-22T18:23:50.329Z",
+   "model": "scaleway/gpt-oss-120b",
+   "verdict": {
+    "genuineUnusual": "yes",
+    "classificationCorrect": "yes",
+    "expectedTreatment": "reclassify (e.g. tax, not operating)",
+    "rationale": "The loss on sale of businesses is a non‑operating, non‑recurring item that should be excluded from operating income when calculating economic earnings.",
+    "supportingQuote": "[b1108 · p.126 · table] Loss on sale of businesses | (46)",
+    "blockId": "b1108·p.126·table"
+   },
+   "quoteVerified": false,
+   "usage": {
+    "inputTokens": 4655,
+    "outputTokens": 677,
+    "totalTokens": 5332
+   },
+   "seconds": 6,
+   "error": null
+  },
+  "0001524472-25-000013:1125:restructuring:19": {
+   "itemId": "0001524472-25-000013:1125:restructuring:19",
+   "label": "Restructuring charges",
+   "at": "2026-11-22T18:23:55.906Z",
+   "model": "scaleway/gpt-oss-120b",
+   "verdict": {
+    "genuineUnusual": "yes",
+    "classificationCorrect": "yes",
+    "expectedTreatment": "add back to operating income",
+    "rationale": "Restructuring charges are a classic non‑recurring, operating‑level expense that analysts typically add back when converting reported earnings to economic earnings.",
+    "supportingQuote": "As a result of this restructuring, the Company currently expects to incur pre-tax charges of approximately $95 million to $115 million primarily during 2025, with some charges expected in 2026, and inclusive of approximately $19 million in the fourth quarter of 2024.",
+    "blockId": "b1125 · p.129"
+   },
+   "quoteVerified": true,
+   "usage": {
+    "inputTokens": 1007,
+    "outputTokens": 642,
+    "totalTokens": 1649
+   },
+   "seconds": 5,
+   "error": null
+  },
+  "0001524472-25-000013:x:impairment:7": {
+   "itemId": "0001524472-25-000013:x:impairment:7",
+   "label": "Asset impairment",
+   "at": "2026-11-22T18:24:01.020Z",
+   "model": "scaleway/gpt-oss-120b",
+   "verdict": {
+    "genuineUnusual": "unsure",
+    "classificationCorrect": "unsure",
+    "expectedTreatment": "add back to operating income",
+    "rationale": "The item is labeled as an asset impairment, which is typically a non‑recurring charge that should be added back to operating income when converting reported earnings to economic earnings. However, the provided excerpt does not contain a tagged line from the 10‑K, so we cannot verify that the amount appears in the filing or assess the proposed classification (which is missing).",
+    "supportingQuote": "",
+    "blockId": "none"
+   },
+   "quoteVerified": false,
+   "usage": {
+    "inputTokens": 722,
+    "outputTokens": 571,
+    "totalTokens": 1293
+   },
+   "seconds": 5,
+   "error": null
+  }
+ }
+}

@@ -1,0 +1,117 @@
+{
+ "name": "csx-fy2016",
+ "judge": "scaleway/gpt-oss-120b",
+ "promptVersion": "judge.v1",
+ "records": {
+  "0000277948-17-000009:553:operating_leases:217": {
+   "itemId": "0000277948-17-000009:553:operating_leases:217",
+   "label": "Operating Leases - Net (See Note 7) (b)",
+   "at": "2026-11-22T18:20:02.736Z",
+   "model": "scaleway/gpt-oss-120b",
+   "verdict": {
+    "genuineUnusual": "yes",
+    "classificationCorrect": "yes",
+    "expectedTreatment": "capitalise as asset and debt (pre-ASC 842)",
+    "rationale": "Operating lease commitments are a classic off‑balance‑sheet item that analysts adjust when converting GAAP earnings to economic earnings. The proposal to treat the net operating‑lease commitment as a capitalised asset and liability (pre‑ASC 842) matches the description in the 10‑K.",
+    "supportingQuote": "[b553 · p.— · table] Operating Leases - Net (See Note 7) (b) | 48 | 36 | 32 | 19 | 10 | 72 | 217",
+    "blockId": "b553"
+   },
+   "quoteVerified": false,
+   "usage": {
+    "inputTokens": 2382,
+    "outputTokens": 1107,
+    "totalTokens": 3489
+   },
+   "seconds": 8,
+   "error": null
+  },
+  "0000277948-17-000009:574:other:28": {
+   "itemId": "0000277948-17-000009:574:other:28",
+   "label": "Personal injury reserve reduction",
+   "at": "2026-11-22T18:20:11.123Z",
+   "model": "scaleway/gpt-oss-120b",
+   "verdict": {
+    "genuineUnusual": "yes",
+    "classificationCorrect": "no",
+    "expectedTreatment": "add back to operating income",
+    "rationale": "The $28 million reduction in personal‑injury reserves is a change‑in‑estimate (a reserve release) that lowered operating expenses. Such reserve adjustments are non‑recurring and should be added back to operating income when converting reported earnings to economic earnings.",
+    "supportingQuote": "During 2016, the Company reduced casualty reserves, primarily personal injury reserves, by $28 million, resulting in an after-tax effect on earnings from continuing operations and net earnings of $18 million and an after-tax effect on earnings per share of $0.02.",
+    "blockId": "b945 · p.—"
+   },
+   "quoteVerified": true,
+   "usage": {
+    "inputTokens": 3512,
+    "outputTokens": 1063,
+    "totalTokens": 4575
+   },
+   "seconds": 8,
+   "error": null
+  },
+  "0000277948-17-000009:1024:gain_loss_sale:115": {
+   "itemId": "0000277948-17-000009:1024:gain_loss_sale:115",
+   "label": "Gain on sale of operating property",
+   "at": "2026-11-22T18:20:19.218Z",
+   "model": "scaleway/gpt-oss-120b",
+   "verdict": {
+    "genuineUnusual": "yes",
+    "classificationCorrect": "yes",
+    "expectedTreatment": "remove from operating income",
+    "rationale": "The item is a gain on the sale of an operating property, reported in the income statement line “materials, supplies and other,” which is not part of core recurring operations. Such gains are non‑recurring and should be removed from operating income when calculating NOPAT.",
+    "supportingQuote": "During 2016, the Company recognized $115 million of earnings related to a $110 million gain on the sale of an operating property and a $5 million reimbursement of environmental costs related to the sale, which is recognized in materials, supplies and other on the consolidated statements of income.",
+    "blockId": "b1024 · p.—"
+   },
+   "quoteVerified": true,
+   "usage": {
+    "inputTokens": 5327,
+    "outputTokens": 954,
+    "totalTokens": 6281
+   },
+   "seconds": 8,
+   "error": null
+  },
+  "0000277948-17-000009:1185:other:115": {
+   "itemId": "0000277948-17-000009:1185:other:115",
+   "label": "Debt repurchase expense",
+   "at": "2026-11-22T18:20:26.992Z",
+   "model": "scaleway/gpt-oss-120b",
+   "verdict": {
+    "genuineUnusual": "yes",
+    "classificationCorrect": "yes",
+    "expectedTreatment": "reclassify (e.g. tax, not operating)",
+    "rationale": "Debt repurchase expense arises from the extinguishment of debt, a non‑operating and typically one‑time financial charge. Analysts normally exclude such items from operating earnings when converting reported earnings to economic earnings. The 10‑K text explicitly identifies a $115 million expense, confirming its presence and non‑operating nature.",
+    "supportingQuote": "The transactions noted above were determined to be an extinguishment of the existing debt, resulting in recognition of $115 million of debt repurchase expense in 2016 related to $1.4 billion of note repayments.",
+    "blockId": "b1185 · p.—"
+   },
+   "quoteVerified": true,
+   "usage": {
+    "inputTokens": 2999,
+    "outputTokens": 1007,
+    "totalTokens": 4006
+   },
+   "seconds": 9,
+   "error": null
+  },
+  "0000277948-17-000009:1215:tax_item:10": {
+   "itemId": "0000277948-17-000009:1215:tax_item:10",
+   "label": "State income tax apportionment adjustment",
+   "at": "2026-11-22T18:20:36.341Z",
+   "model": "scaleway/gpt-oss-120b",
+   "verdict": {
+    "genuineUnusual": "yes",
+    "classificationCorrect": "yes",
+    "expectedTreatment": "reclassify (e.g. tax, not operating)",
+    "rationale": "The $10 million adjustment is a one‑off income‑tax item arising from a change in state apportionment and deferred‑tax valuation. Such tax adjustments are non‑operating and should be removed from operating income when calculating NOPAT.",
+    "supportingQuote": "Income tax expense reconciled to the tax computed at statutory rates is presented in the table below. In 2016, the Company recorded an income tax expense adjustment of $10 million as a result of a change in the apportionment of state income taxes and the related impact on the valuation of deferred taxes.",
+    "blockId": "b1215"
+   },
+   "quoteVerified": true,
+   "usage": {
+    "inputTokens": 2557,
+    "outputTokens": 1089,
+    "totalTokens": 3646
+   },
+   "seconds": 9,
+   "error": null
+  }
+ }
+}

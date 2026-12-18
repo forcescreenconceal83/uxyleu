@@ -1,0 +1,95 @@
+{
+ "name": "dltr-fy2022",
+ "judge": "scaleway/gpt-oss-120b",
+ "promptVersion": "judge.v1",
+ "records": {
+  "0000935703-22-000020:389:other:33.5": {
+   "itemId": "0000935703-22-000020:389:other:33.5",
+   "label": "COVID-19-related expenses",
+   "at": "2026-11-22T18:15:23.377Z",
+   "model": "scaleway/gpt-oss-120b",
+   "verdict": {
+    "genuineUnusual": "yes",
+    "classificationCorrect": "yes",
+    "expectedTreatment": "add back to operating income",
+    "rationale": "The quote explicitly states that operating income included a $33.5 million COVID‑19‑related expense, which is a non‑recurring pandemic‑related charge that analysts typically add back when normalizing earnings.",
+    "supportingQuote": "Operating income in fiscal 2021 included $33.5 million of COVID-19-related expenses.",
+    "blockId": "b389 · p.32"
+   },
+   "quoteVerified": true,
+   "usage": {
+    "inputTokens": 2884,
+    "outputTokens": 660,
+    "totalTokens": 3544
+   },
+   "seconds": 3,
+   "error": null
+  },
+  "0000935703-22-000020:606:tax_item:0.4": {
+   "itemId": "0000935703-22-000020:606:tax_item:0.4",
+   "label": "State tax reserve release",
+   "at": "2026-11-22T18:15:26.570Z",
+   "model": "scaleway/gpt-oss-120b",
+   "verdict": {
+    "genuineUnusual": "yes",
+    "classificationCorrect": "yes",
+    "expectedTreatment": "reclassify (e.g. tax, not operating)",
+    "rationale": "The item is a one‑off reversal of a state tax reserve, which is a tax‑related adjustment and not part of core operating performance. Analysts should review such tax reserve releases when converting reported earnings to economic earnings.",
+    "supportingQuote": "[b606 · p.52 · table] State tax reserve release | (0.4) | (0.5) | —",
+    "blockId": "b606"
+   },
+   "quoteVerified": false,
+   "usage": {
+    "inputTokens": 3070,
+    "outputTokens": 1059,
+    "totalTokens": 4129
+   },
+   "seconds": 5,
+   "error": null
+  },
+  "0000935703-22-000020:642:other:34.1": {
+   "itemId": "0000935703-22-000020:642:other:34.1",
+   "label": "Product recall charges",
+   "at": "2026-11-22T18:15:31.526Z",
+   "model": "scaleway/gpt-oss-120b",
+   "verdict": {
+    "genuineUnusual": "yes",
+    "classificationCorrect": "yes",
+    "expectedTreatment": "add back to operating income",
+    "rationale": "The $34.1 million recall charge is a non‑recurring inventory markdown and related cost, which is an unusual operating expense that should be added back when converting reported earnings to economic earnings.",
+    "supportingQuote": "We recorded total charges of approximately $34.1 million in the fourth quarter of our 2021 fiscal year in connection with the Recall, primarily attributable to inventory markdowns and related costs.",
+    "blockId": "b642 · p.55"
+   },
+   "quoteVerified": true,
+   "usage": {
+    "inputTokens": 3684,
+    "outputTokens": 544,
+    "totalTokens": 4228
+   },
+   "seconds": 4,
+   "error": null
+  },
+  "0000935703-22-000020:520:gain_loss_sale:43.8": {
+   "itemId": "0000935703-22-000020:520:gain_loss_sale:43.8",
+   "label": "Loss on debt extinguishment",
+   "at": "2026-11-22T18:15:35.045Z",
+   "model": "scaleway/gpt-oss-120b",
+   "verdict": {
+    "genuineUnusual": "yes",
+    "classificationCorrect": "yes",
+    "expectedTreatment": "add back to operating income",
+    "rationale": "Loss on debt extinguishment is a non‑recurring, non‑operating charge that reduces reported operating income and should be added back when computing economic earnings.",
+    "supportingQuote": "[b687 · p.59] In the fourth quarter of 2021, we used the proceeds from the offering of the New Notes discussed above to redeem the $1.0 billion 2023 Notes. We incurred a redemption premium of $43.8 million in connection with the early redemption of the 2023 Notes and accelerated the expensing of $2.7 million of amortizable non-cash deferred financing and original issue discount costs, which are reflected in “Interest expense, net” within the accompanying consolidated income statements for the year ended January 29, 2022.",
+    "blockId": "analysis"
+   },
+   "quoteVerified": false,
+   "usage": {
+    "inputTokens": 5132,
+    "outputTokens": 965,
+    "totalTokens": 6097
+   },
+   "seconds": 6,
+   "error": null
+  }
+ }
+}

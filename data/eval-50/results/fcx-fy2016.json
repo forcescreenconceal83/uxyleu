@@ -1,0 +1,643 @@
+{
+ "name": "fcx-fy2016",
+ "set": "test",
+ "attempts": 1,
+ "completed": true,
+ "failedStage": null,
+ "error": null,
+ "startedAt": "2026-11-22T16:55:15.574Z",
+ "seconds": 348,
+ "stepSeconds": {
+  "1": 0,
+  "2": 122,
+  "3": 152.1,
+  "6": 31.4,
+  "4-5-7": 42.1
+ },
+ "meter": {
+  "models": {
+   "scaleway/qwen3.6-35b-a3b": {
+    "calls": 19,
+    "rateLimited": 0,
+    "failed": 0,
+    "inputTokens": 246605,
+    "outputTokens": 60171
+   }
+  },
+  "sec": 82,
+  "fred": 0
+ },
+ "promptVersions": {
+  "extract": "extract.v5",
+  "classify": "classify.v2",
+  "mapline": "mapline.v2"
+ },
+ "chunks": [
+  {
+   "id": "k60-d21bfcae",
+   "status": "done",
+   "producedBy": "scaleway/qwen3.6-35b-a3b"
+  },
+  {
+   "id": "k60-a7fbfbd2",
+   "status": "done",
+   "producedBy": "scaleway/qwen3.6-35b-a3b"
+  }
+ ],
+ "chunkRetries": [],
+ "classifyErrors": [],
+ "maplineErrors": [],
+ "lineProposalsAi": 5,
+ "items": [
+  {
+   "id": "0000831259-17-000012:1164:restructuring:134",
+   "label": "Other asset impairments, oil and gas inventory adjustments, and restructuring",
+   "category": "restructuring",
+   "amountM": 134,
+   "located": true,
+   "verbatim": true,
+   "amountMatch": true,
+   "flags": [],
+   "model": "scaleway/qwen3.6-35b-a3b",
+   "status": "ai",
+   "reasons": [],
+   "disagreement": false,
+   "ruleId": null,
+   "ruleOverrode": false,
+   "recurrence": false,
+   "aiTreatment": "add back to operating income",
+   "treatment": "add back to operating income",
+   "confidence": 0.9,
+   "classifyModel": "scaleway/qwen3.6-35b-a3b"
+  },
+  {
+   "id": "0000831259-17-000012:1234:gain_loss_sale:161",
+   "label": "Gain on redemption and preferred dividends attributable to redeemable noncontrolling interest",
+   "category": "gain_loss_sale",
+   "amountM": 161,
+   "located": true,
+   "verbatim": true,
+   "amountMatch": true,
+   "flags": [],
+   "model": "scaleway/qwen3.6-35b-a3b",
+   "status": "to_decide",
+   "reasons": [
+    "disagreement"
+   ],
+   "disagreement": true,
+   "ruleId": null,
+   "ruleOverrode": false,
+   "recurrence": false,
+   "aiTreatment": "reclassify (e.g. tax, not operating)",
+   "treatment": "reclassify (e.g. tax, not operating)",
+   "confidence": 0.95,
+   "classifyModel": "scaleway/qwen3.6-35b-a3b"
+  },
+  {
+   "id": "0000831259-17-000012:1164:gain_loss_sale:198",
+   "label": "Loss on disposal of discontinued operations",
+   "category": "gain_loss_sale",
+   "amountM": 198,
+   "located": true,
+   "verbatim": true,
+   "amountMatch": true,
+   "flags": [],
+   "model": "scaleway/qwen3.6-35b-a3b",
+   "status": "to_decide",
+   "reasons": [
+    "disagreement",
+    "supporting_quote_not_found"
+   ],
+   "disagreement": true,
+   "ruleId": null,
+   "ruleOverrode": false,
+   "recurrence": false,
+   "aiTreatment": "reclassify (e.g. tax, not operating)",
+   "treatment": "reclassify (e.g. tax, not operating)",
+   "confidence": 0.9,
+   "classifyModel": "scaleway/qwen3.6-35b-a3b"
+  },
+  {
+   "id": "0000831259-17-000012:1164:gain_loss_sale:26",
+   "label": "Net gain on exchanges and early extinguishment of debt",
+   "category": "gain_loss_sale",
+   "amountM": 26,
+   "located": true,
+   "verbatim": true,
+   "amountMatch": true,
+   "flags": [],
+   "model": "scaleway/qwen3.6-35b-a3b",
+   "status": "to_decide",
+   "reasons": [
+    "disagreement"
+   ],
+   "disagreement": true,
+   "ruleId": null,
+   "ruleOverrode": false,
+   "recurrence": false,
+   "aiTreatment": "reclassify (e.g. tax, not operating)",
+   "treatment": "reclassify (e.g. tax, not operating)",
+   "confidence": 0.9,
+   "classifyModel": "scaleway/qwen3.6-35b-a3b"
+  },
+  {
+   "id": "0000831259-17-000012:1164:inventory_writedown:36",
+   "label": "Metals inventory adjustments",
+   "category": "inventory_writedown",
+   "amountM": 36,
+   "located": true,
+   "verbatim": true,
+   "amountMatch": true,
+   "flags": [],
+   "model": "scaleway/qwen3.6-35b-a3b",
+   "status": "to_decide",
+   "reasons": [
+    "disagreement",
+    "ambiguous_category"
+   ],
+   "disagreement": true,
+   "ruleId": null,
+   "ruleOverrode": false,
+   "recurrence": false,
+   "aiTreatment": "no adjustment",
+   "treatment": "no adjustment",
+   "confidence": 0.9,
+   "classifyModel": "scaleway/qwen3.6-35b-a3b"
+  },
+  {
+   "id": "0000831259-17-000012:1448:tax_item:1680",
+   "label": "Valuation allowance, net",
+   "category": "tax_item",
+   "amountM": 1680,
+   "located": true,
+   "verbatim": true,
+   "amountMatch": true,
+   "flags": [],
+   "model": "scaleway/qwen3.6-35b-a3b",
+   "status": "ai",
+   "reasons": [],
+   "disagreement": false,
+   "ruleId": "tax-item",
+   "ruleOverrode": false,
+   "recurrence": false,
+   "aiTreatment": "reclassify (e.g. tax, not operating)",
+   "treatment": "reclassify (e.g. tax, not operating)",
+   "confidence": 0.95,
+   "classifyModel": "scaleway/qwen3.6-35b-a3b"
+  },
+  {
+   "id": "0000831259-17-000012:1539:operating_leases:251",
+   "label": "Future minimum rentals under non-cancelable operating leases",
+   "category": "operating_leases",
+   "amountM": 251,
+   "located": true,
+   "verbatim": true,
+   "amountMatch": false,
+   "flags": [
+    "amount_not_in_quote"
+   ],
+   "model": "scaleway/qwen3.6-35b-a3b",
+   "status": "to_decide",
+   "reasons": [
+    "extraction_check"
+   ],
+   "disagreement": false,
+   "ruleId": "lease-asc840",
+   "ruleOverrode": false,
+   "recurrence": false,
+   "aiTreatment": "capitalise as asset and debt (pre-ASC 842)",
+   "treatment": "capitalise as asset and debt (pre-ASC 842)",
+   "confidence": 0.95,
+   "classifyModel": "scaleway/qwen3.6-35b-a3b"
+  },
+  {
+   "id": "0000831259-17-000012:1164:impairment:4317",
+   "label": "Impairment of oil and gas properties and goodwill",
+   "category": "impairment",
+   "amountM": 4317,
+   "located": true,
+   "verbatim": true,
+   "amountMatch": true,
+   "flags": [],
+   "model": "scaleway/qwen3.6-35b-a3b",
+   "status": "ai",
+   "reasons": [],
+   "disagreement": false,
+   "ruleId": null,
+   "ruleOverrode": false,
+   "recurrence": false,
+   "aiTreatment": "add back to operating income",
+   "treatment": "add back to operating income",
+   "confidence": 0.95,
+   "classifyModel": "scaleway/qwen3.6-35b-a3b"
+  },
+  {
+   "id": "0000831259-17-000012:1164:gain_loss_sale:649",
+   "label": "Net gain on sales of assets",
+   "category": "gain_loss_sale",
+   "amountM": 649,
+   "located": true,
+   "verbatim": true,
+   "amountMatch": true,
+   "flags": [],
+   "model": "scaleway/qwen3.6-35b-a3b",
+   "status": "ai",
+   "reasons": [],
+   "disagreement": false,
+   "ruleId": null,
+   "ruleOverrode": false,
+   "recurrence": false,
+   "aiTreatment": "remove from operating income",
+   "treatment": "remove from operating income",
+   "confidence": 0.9,
+   "classifyModel": "scaleway/qwen3.6-35b-a3b"
+  },
+  {
+   "id": "0000831259-17-000012:1652:restructuring:85",
+   "label": "Restructuring charges",
+   "category": "restructuring",
+   "amountM": 85,
+   "located": true,
+   "verbatim": true,
+   "amountMatch": true,
+   "flags": [],
+   "model": "scaleway/qwen3.6-35b-a3b",
+   "status": "ai",
+   "reasons": [],
+   "disagreement": false,
+   "ruleId": null,
+   "ruleOverrode": false,
+   "recurrence": false,
+   "aiTreatment": "add back to operating income",
+   "treatment": "add back to operating income",
+   "confidence": 0.9,
+   "classifyModel": "scaleway/qwen3.6-35b-a3b"
+  },
+  {
+   "id": "0000831259-17-000012:1164:other:689",
+   "label": "Non-cash oil and gas drillship settlements",
+   "category": "other",
+   "amountM": 689,
+   "located": true,
+   "verbatim": true,
+   "amountMatch": true,
+   "flags": [],
+   "model": "scaleway/qwen3.6-35b-a3b",
+   "status": "to_decide",
+   "reasons": [
+    "ambiguous_category"
+   ],
+   "disagreement": false,
+   "ruleId": null,
+   "ruleOverrode": false,
+   "recurrence": false,
+   "aiTreatment": "add back to operating income",
+   "treatment": "add back to operating income",
+   "confidence": 0.9,
+   "classifyModel": "scaleway/qwen3.6-35b-a3b"
+  },
+  {
+   "id": "0000831259-17-000012:1707:litigation:92",
+   "label": "Gain from litigation settlement proceeds",
+   "category": "litigation",
+   "amountM": 92,
+   "located": true,
+   "verbatim": true,
+   "amountMatch": true,
+   "flags": [
+    "block_id_corrected"
+   ],
+   "model": "scaleway/qwen3.6-35b-a3b",
+   "status": "to_decide",
+   "reasons": [
+    "ambiguous_category"
+   ],
+   "disagreement": false,
+   "ruleId": null,
+   "ruleOverrode": false,
+   "recurrence": false,
+   "aiTreatment": "remove from operating income",
+   "treatment": "remove from operating income",
+   "confidence": 0.9,
+   "classifyModel": "scaleway/qwen3.6-35b-a3b"
+  }
+ ],
+ "leaseRegime": "asc840",
+ "scenarios": [
+  {
+   "scenario": "reported",
+   "itemsApplied": 0,
+   "itemsNotApplied": [],
+   "nopatM": -1814.8000000000002,
+   "noaM": 21335.6,
+   "netDebtM": 12078.6,
+   "equityM": 9257,
+   "roic": -0.08505971240555692,
+   "roicNm": null,
+   "reportedRoic": -0.15933504444127572,
+   "wacc": 0.06371099546379563,
+   "economicEarningsM": -3174.112314817358,
+   "tieOutDifferenceM": 0,
+   "tieOutOk": true,
+   "nopatCheckM": 0,
+   "blocking": [
+    "Needs review: unusual tax rate"
+   ],
+   "checks": {
+    "pass": 14,
+    "warn": 3,
+    "fail": 3,
+    "total": 20,
+    "failed": [
+     {
+      "id": "bs.tieout",
+      "title": "NOA = net debt + equity",
+      "status": "warn",
+      "explanation": "2016 ties out (difference 0.0 M$); the prior year, shown for comparison, differs by −7,431.0 M$ because Assets held for sale (920.0 M$); Current portion of environmental and asset retirement obligations (272.0 M$); Liabilities held for sale (131.0 M$) and 5 more is not classified."
+     },
+     {
+      "id": "is.chain",
+      "title": "Operating income → pre-tax → net income",
+      "status": "fail",
+      "explanation": "pre-tax −3,472.0 − tax 371.0 does not give net income −4,025.0 (−182.0 M$)."
+     },
+     {
+      "id": "src.proposals",
+      "title": "Every AI line proposal confirmed",
+      "status": "fail",
+      "explanation": "5 line proposals (5 by the AI) are still to confirm: face_AssetsOfDisposalGroupIncludingDisc → operating; face_EnvironmentalAndAssetRetirementObl → operating; face_LiabilitiesOfDisposalGroupIncludin → operating and 2 more."
+     },
+     {
+      "id": "yoy.jumps",
+      "title": "Large moves (over 50%)",
+      "status": "warn",
+      "explanation": "7 lines moved more than 50% from 2015 to 2016: Operating income −13,512.0 → −2,792.0 M$ (+79.3%); Net income −12,089.0 → −4,025.0 M$ (+66.7%); Cash and cash equivalents 177.0 → 4,245.0 M$ (+2298.3%); Accounts receivable 645.0 → 1,126.0 M$ (+74.6%) and 3 more. Not an error by itself: check it is a real change, not a different tag or scale."
+     },
+     {
+      "id": "tax.sanity",
+      "title": "Effective tax rate is plausible (0–50%)",
+      "status": "warn",
+      "explanation": "The company reports a tax charge of 371.0 on a pre-tax loss of −3,472.0, because of a one-off tax item in the 10-K. Operating income is taxed at the statutory rate (35.0%) until the one-off item is taken out of tax."
+     },
+     {
+      "id": "tax.provisional",
+      "title": "Provisional tax line",
+      "status": "fail",
+      "explanation": "A provisional line of 1,586.2 M$ (371.0 − 35% × −3,472.0 = 1,586.2) is in use but not accepted: identify the one-off tax item or accept the line."
+     }
+    ]
+   },
+   "roicOpen": [],
+   "pendingLineProposals": 5,
+   "assumptions": {
+    "taxRate": 0.35,
+    "leaseRate": 0.0507,
+    "operatingCashShare": 0.02
+   }
+  },
+  {
+   "scenario": "aiOnly",
+   "itemsApplied": 10,
+   "itemsNotApplied": [
+    {
+     "label": "Valuation allowance, net",
+     "reason": "direction unclear"
+    },
+    {
+     "label": "Non-cash oil and gas drillship settlements",
+     "reason": "location unclear"
+    }
+   ],
+   "nopatM": 662.6429482273629,
+   "noaM": 21558.077125737072,
+   "netDebtM": 12301.07712573707,
+   "equityM": 9257,
+   "roic": 0.03073757201825147,
+   "roicNm": null,
+   "reportedRoic": -0.15933504444127572,
+   "wacc": 0.06361714680463128,
+   "economicEarningsM": -708.8204091062158,
+   "tieOutDifferenceM": 0,
+   "tieOutOk": true,
+   "nopatCheckM": 4.547473508864641e-13,
+   "blocking": [
+    "To decide: is “Non-cash oil and gas drillship settlements” reported inside or below operating income?",
+    "Needs review: unusual tax rate"
+   ],
+   "checks": {
+    "pass": 14,
+    "warn": 3,
+    "fail": 3,
+    "total": 20,
+    "failed": [
+     {
+      "id": "bs.tieout",
+      "title": "NOA = net debt + equity",
+      "status": "warn",
+      "explanation": "2016 ties out (difference 0.0 M$); the prior year, shown for comparison, differs by −7,431.0 M$ because Assets held for sale (920.0 M$); Current portion of environmental and asset retirement obligations (272.0 M$); Liabilities held for sale (131.0 M$) and 5 more is not classified."
+     },
+     {
+      "id": "is.chain",
+      "title": "Operating income → pre-tax → net income",
+      "status": "fail",
+      "explanation": "pre-tax −3,472.0 − tax 371.0 does not give net income −4,025.0 (−182.0 M$)."
+     },
+     {
+      "id": "src.proposals",
+      "title": "Every AI line proposal confirmed",
+      "status": "fail",
+      "explanation": "5 line proposals (5 by the AI) are still to confirm: face_AssetsOfDisposalGroupIncludingDisc → operating; face_EnvironmentalAndAssetRetirementObl → operating; face_LiabilitiesOfDisposalGroupIncludin → operating and 2 more."
+     },
+     {
+      "id": "yoy.jumps",
+      "title": "Large moves (over 50%)",
+      "status": "warn",
+      "explanation": "7 lines moved more than 50% from 2015 to 2016: Operating income −13,512.0 → −2,792.0 M$ (+79.3%); Net income −12,089.0 → −4,025.0 M$ (+66.7%); Cash and cash equivalents 177.0 → 4,245.0 M$ (+2298.3%); Accounts receivable 645.0 → 1,126.0 M$ (+74.6%) and 3 more. Not an error by itself: check it is a real change, not a different tag or scale."
+     },
+     {
+      "id": "tax.sanity",
+      "title": "Effective tax rate is plausible (0–50%)",
+      "status": "warn",
+      "explanation": "The company reports a tax charge of 371.0 on a pre-tax loss of −3,472.0, because of a one-off tax item in the 10-K. Operating income is taxed at the statutory rate (35.0%) until the one-off item is taken out of tax."
+     },
+     {
+      "id": "tax.provisional",
+      "title": "Provisional tax line",
+      "status": "fail",
+      "explanation": "A provisional line of 1,586.2 M$ (371.0 − 35% × −3,472.0 = 1,586.2) is in use but not accepted: identify the one-off tax item or accept the line."
+     }
+    ]
+   },
+   "roicOpen": [],
+   "pendingLineProposals": 5,
+   "assumptions": {
+    "taxRate": 0.35,
+    "leaseRate": 0.0245,
+    "operatingCashShare": 0.02
+   }
+  },
+  {
+   "scenario": "rulesAll",
+   "itemsApplied": 10,
+   "itemsNotApplied": [
+    {
+     "label": "Valuation allowance, net",
+     "reason": "direction unclear"
+    },
+    {
+     "label": "Non-cash oil and gas drillship settlements",
+     "reason": "location unclear"
+    }
+   ],
+   "nopatM": 662.6429482273629,
+   "noaM": 21558.077125737072,
+   "netDebtM": 12301.07712573707,
+   "equityM": 9257,
+   "roic": 0.03073757201825147,
+   "roicNm": null,
+   "reportedRoic": -0.15933504444127572,
+   "wacc": 0.06361714680463128,
+   "economicEarningsM": -708.8204091062158,
+   "tieOutDifferenceM": 0,
+   "tieOutOk": true,
+   "nopatCheckM": 4.547473508864641e-13,
+   "blocking": [
+    "To decide: is “Non-cash oil and gas drillship settlements” reported inside or below operating income?",
+    "Needs review: unusual tax rate"
+   ],
+   "checks": {
+    "pass": 14,
+    "warn": 3,
+    "fail": 3,
+    "total": 20,
+    "failed": [
+     {
+      "id": "bs.tieout",
+      "title": "NOA = net debt + equity",
+      "status": "warn",
+      "explanation": "2016 ties out (difference 0.0 M$); the prior year, shown for comparison, differs by −7,431.0 M$ because Assets held for sale (920.0 M$); Current portion of environmental and asset retirement obligations (272.0 M$); Liabilities held for sale (131.0 M$) and 5 more is not classified."
+     },
+     {
+      "id": "is.chain",
+      "title": "Operating income → pre-tax → net income",
+      "status": "fail",
+      "explanation": "pre-tax −3,472.0 − tax 371.0 does not give net income −4,025.0 (−182.0 M$)."
+     },
+     {
+      "id": "src.proposals",
+      "title": "Every AI line proposal confirmed",
+      "status": "fail",
+      "explanation": "5 line proposals (5 by the AI) are still to confirm: face_AssetsOfDisposalGroupIncludingDisc → operating; face_EnvironmentalAndAssetRetirementObl → operating; face_LiabilitiesOfDisposalGroupIncludin → operating and 2 more."
+     },
+     {
+      "id": "yoy.jumps",
+      "title": "Large moves (over 50%)",
+      "status": "warn",
+      "explanation": "7 lines moved more than 50% from 2015 to 2016: Operating income −13,512.0 → −2,792.0 M$ (+79.3%); Net income −12,089.0 → −4,025.0 M$ (+66.7%); Cash and cash equivalents 177.0 → 4,245.0 M$ (+2298.3%); Accounts receivable 645.0 → 1,126.0 M$ (+74.6%) and 3 more. Not an error by itself: check it is a real change, not a different tag or scale."
+     },
+     {
+      "id": "tax.sanity",
+      "title": "Effective tax rate is plausible (0–50%)",
+      "status": "warn",
+      "explanation": "The company reports a tax charge of 371.0 on a pre-tax loss of −3,472.0, because of a one-off tax item in the 10-K. Operating income is taxed at the statutory rate (35.0%) until the one-off item is taken out of tax."
+     },
+     {
+      "id": "tax.provisional",
+      "title": "Provisional tax line",
+      "status": "fail",
+      "explanation": "A provisional line of 1,586.2 M$ (371.0 − 35% × −3,472.0 = 1,586.2) is in use but not accepted: identify the one-off tax item or accept the line."
+     }
+    ]
+   },
+   "roicOpen": [],
+   "pendingLineProposals": 5,
+   "assumptions": {
+    "taxRate": 0.35,
+    "leaseRate": 0.0245,
+    "operatingCashShare": 0.02
+   }
+  },
+  {
+   "scenario": "rulesQueueOut",
+   "itemsApplied": 4,
+   "itemsNotApplied": [
+    {
+     "label": "Valuation allowance, net",
+     "reason": "direction unclear"
+    }
+   ],
+   "nopatM": 711.75,
+   "noaM": 21335.6,
+   "netDebtM": 12078.6,
+   "equityM": 9257,
+   "roic": 0.033359736777967344,
+   "roicNm": null,
+   "reportedRoic": -0.15933504444127572,
+   "wacc": 0.06371099546379563,
+   "economicEarningsM": -647.562314817358,
+   "tieOutDifferenceM": 0,
+   "tieOutOk": true,
+   "nopatCheckM": 0,
+   "blocking": [
+    "Needs review: unusual tax rate"
+   ],
+   "checks": {
+    "pass": 14,
+    "warn": 3,
+    "fail": 3,
+    "total": 20,
+    "failed": [
+     {
+      "id": "bs.tieout",
+      "title": "NOA = net debt + equity",
+      "status": "warn",
+      "explanation": "2016 ties out (difference 0.0 M$); the prior year, shown for comparison, differs by −7,431.0 M$ because Assets held for sale (920.0 M$); Current portion of environmental and asset retirement obligations (272.0 M$); Liabilities held for sale (131.0 M$) and 5 more is not classified."
+     },
+     {
+      "id": "is.chain",
+      "title": "Operating income → pre-tax → net income",
+      "status": "fail",
+      "explanation": "pre-tax −3,472.0 − tax 371.0 does not give net income −4,025.0 (−182.0 M$)."
+     },
+     {
+      "id": "src.proposals",
+      "title": "Every AI line proposal confirmed",
+      "status": "fail",
+      "explanation": "5 line proposals (5 by the AI) are still to confirm: face_AssetsOfDisposalGroupIncludingDisc → operating; face_EnvironmentalAndAssetRetirementObl → operating; face_LiabilitiesOfDisposalGroupIncludin → operating and 2 more."
+     },
+     {
+      "id": "yoy.jumps",
+      "title": "Large moves (over 50%)",
+      "status": "warn",
+      "explanation": "7 lines moved more than 50% from 2015 to 2016: Operating income −13,512.0 → −2,792.0 M$ (+79.3%); Net income −12,089.0 → −4,025.0 M$ (+66.7%); Cash and cash equivalents 177.0 → 4,245.0 M$ (+2298.3%); Accounts receivable 645.0 → 1,126.0 M$ (+74.6%) and 3 more. Not an error by itself: check it is a real change, not a different tag or scale."
+     },
+     {
+      "id": "tax.sanity",
+      "title": "Effective tax rate is plausible (0–50%)",
+      "status": "warn",
+      "explanation": "The company reports a tax charge of 371.0 on a pre-tax loss of −3,472.0, because of a one-off tax item in the 10-K. Operating income is taxed at the statutory rate (35.0%) until the one-off item is taken out of tax."
+     },
+     {
+      "id": "tax.provisional",
+      "title": "Provisional tax line",
+      "status": "fail",
+      "explanation": "A provisional line of 1,586.2 M$ (371.0 − 35% × −3,472.0 = 1,586.2) is in use but not accepted: identify the one-off tax item or accept the line."
+     }
+    ]
+   },
+   "roicOpen": [],
+   "pendingLineProposals": 5,
+   "assumptions": {
+    "taxRate": 0.35,
+    "leaseRate": 0.0507,
+    "operatingCashShare": 0.02
+   }
+  }
+ ],
+ "peers": {
+  "status": "ok",
+  "proposed": 5,
+  "figures": 5,
+  "medianRoic": 0.08297860781910855
+ }
+}

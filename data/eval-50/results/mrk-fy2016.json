@@ -1,0 +1,595 @@
+{
+ "name": "mrk-fy2016",
+ "set": "test",
+ "attempts": 1,
+ "completed": true,
+ "failedStage": null,
+ "error": null,
+ "startedAt": "2026-11-22T16:13:16.283Z",
+ "seconds": 357,
+ "stepSeconds": {
+  "1": 0,
+  "2": 127.3,
+  "3": 208.1,
+  "6": 18.2,
+  "4-5-7": 3.7
+ },
+ "meter": {
+  "models": {
+   "scaleway/qwen3.6-35b-a3b": {
+    "calls": 17,
+    "rateLimited": 0,
+    "failed": 0,
+    "inputTokens": 183576,
+    "outputTokens": 66484
+   }
+  },
+  "sec": 80,
+  "fred": 0
+ },
+ "promptVersions": {
+  "extract": "extract.v5",
+  "classify": "classify.v2",
+  "mapline": "mapline.v2"
+ },
+ "chunks": [
+  {
+   "id": "k60-5bf3aed3",
+   "status": "done",
+   "producedBy": "scaleway/qwen3.6-35b-a3b"
+  },
+  {
+   "id": "k60-7d1bc8b4",
+   "status": "done",
+   "producedBy": "scaleway/qwen3.6-35b-a3b"
+  }
+ ],
+ "chunkRetries": [],
+ "classifyErrors": [],
+ "maplineErrors": [],
+ "lineProposalsAi": 0,
+ "items": [
+  {
+   "id": "0000310158-17-000010:466:restructuring:651",
+   "label": "Restructuring costs",
+   "category": "restructuring",
+   "amountM": 651,
+   "located": true,
+   "verbatim": true,
+   "amountMatch": true,
+   "flags": [],
+   "model": "scaleway/qwen3.6-35b-a3b",
+   "status": "to_decide",
+   "reasons": [
+    "disagreement"
+   ],
+   "disagreement": true,
+   "ruleId": null,
+   "ruleOverrode": false,
+   "recurrence": false,
+   "aiTreatment": "no adjustment",
+   "treatment": "no adjustment",
+   "confidence": 0.9,
+   "classifyModel": "scaleway/qwen3.6-35b-a3b"
+  },
+  {
+   "id": "0000310158-17-000010:499:acquisition_costs:7312",
+   "label": "Acquisition and divestiture-related costs",
+   "category": "acquisition_costs",
+   "amountM": 7312,
+   "located": true,
+   "verbatim": true,
+   "amountMatch": true,
+   "flags": [],
+   "model": "scaleway/qwen3.6-35b-a3b",
+   "status": "to_decide",
+   "reasons": [
+    "disagreement",
+    "ambiguous_category"
+   ],
+   "disagreement": true,
+   "ruleId": null,
+   "ruleOverrode": false,
+   "recurrence": false,
+   "aiTreatment": "no adjustment",
+   "treatment": "no adjustment",
+   "confidence": 0.9,
+   "classifyModel": "scaleway/qwen3.6-35b-a3b"
+  },
+  {
+   "id": "0000310158-17-000010:499:other:67",
+   "label": "Other",
+   "category": "other",
+   "amountM": 67,
+   "located": true,
+   "verbatim": true,
+   "amountMatch": true,
+   "flags": [
+    "label_missing"
+   ],
+   "model": "scaleway/qwen3.6-35b-a3b",
+   "status": "to_decide",
+   "reasons": [
+    "ambiguous_category",
+    "classification_low_confidence"
+   ],
+   "disagreement": false,
+   "ruleId": null,
+   "ruleOverrode": false,
+   "recurrence": false,
+   "aiTreatment": "remove from operating income",
+   "treatment": "remove from operating income",
+   "confidence": 0.6,
+   "classifyModel": "scaleway/qwen3.6-35b-a3b"
+  },
+  {
+   "id": "0000310158-17-000010:716:impairment:3948",
+   "label": "Intangible asset impairment charges",
+   "category": "impairment",
+   "amountM": 3948,
+   "located": true,
+   "verbatim": true,
+   "amountMatch": true,
+   "flags": [],
+   "model": "scaleway/qwen3.6-35b-a3b",
+   "status": "to_decide",
+   "reasons": [
+    "disagreement"
+   ],
+   "disagreement": true,
+   "ruleId": null,
+   "ruleOverrode": false,
+   "recurrence": false,
+   "aiTreatment": "no adjustment",
+   "treatment": "no adjustment",
+   "confidence": 0.8,
+   "classifyModel": "scaleway/qwen3.6-35b-a3b"
+  },
+  {
+   "id": "0000310158-17-000010:801:restructuring:1100",
+   "label": "Restructuring costs",
+   "category": "restructuring",
+   "amountM": 1100,
+   "located": true,
+   "verbatim": true,
+   "amountMatch": true,
+   "flags": [],
+   "model": "scaleway/qwen3.6-35b-a3b",
+   "status": "to_decide",
+   "reasons": [
+    "disagreement"
+   ],
+   "disagreement": true,
+   "ruleId": null,
+   "ruleOverrode": false,
+   "recurrence": false,
+   "aiTreatment": "no adjustment",
+   "treatment": "no adjustment",
+   "confidence": 0.9,
+   "classifyModel": "scaleway/qwen3.6-35b-a3b"
+  },
+  {
+   "id": "0000310158-17-000010:875:impairment:47",
+   "label": "Goodwill impairment",
+   "category": "impairment",
+   "amountM": 47,
+   "located": true,
+   "verbatim": true,
+   "amountMatch": true,
+   "flags": [
+    "effect_conflict"
+   ],
+   "model": "scaleway/qwen3.6-35b-a3b",
+   "status": "to_decide",
+   "reasons": [
+    "extraction_check"
+   ],
+   "disagreement": false,
+   "ruleId": null,
+   "ruleOverrode": false,
+   "recurrence": false,
+   "aiTreatment": "add back to operating income",
+   "treatment": "add back to operating income",
+   "confidence": 0.9,
+   "classifyModel": "scaleway/qwen3.6-35b-a3b"
+  },
+  {
+   "id": "0000310158-17-000010:882:impairment:347",
+   "label": "Impairment charges related to marketed products and other intangibles",
+   "category": "impairment",
+   "amountM": 347,
+   "located": true,
+   "verbatim": true,
+   "amountMatch": true,
+   "flags": [
+    "effect_conflict"
+   ],
+   "model": "scaleway/qwen3.6-35b-a3b",
+   "status": "to_decide",
+   "reasons": [
+    "extraction_check",
+    "several_years"
+   ],
+   "disagreement": false,
+   "ruleId": null,
+   "ruleOverrode": false,
+   "recurrence": true,
+   "aiTreatment": "add back to operating income",
+   "treatment": "add back to operating income",
+   "confidence": 0.9,
+   "classifyModel": "scaleway/qwen3.6-35b-a3b"
+  },
+  {
+   "id": "0000310158-17-000010:884:impairment:3600",
+   "label": "IPR&D impairment charges",
+   "category": "impairment",
+   "amountM": 3600,
+   "located": true,
+   "verbatim": true,
+   "amountMatch": true,
+   "flags": [
+    "effect_conflict"
+   ],
+   "model": "scaleway/qwen3.6-35b-a3b",
+   "status": "to_decide",
+   "reasons": [
+    "extraction_check"
+   ],
+   "disagreement": false,
+   "ruleId": null,
+   "ruleOverrode": false,
+   "recurrence": false,
+   "aiTreatment": "add back to operating income",
+   "treatment": "add back to operating income",
+   "confidence": 0.95,
+   "classifyModel": "scaleway/qwen3.6-35b-a3b"
+  },
+  {
+   "id": "0000310158-17-000010:899:gain_loss_sale:89",
+   "label": "Net gain on termination of SPMSD joint venture",
+   "category": "gain_loss_sale",
+   "amountM": 89,
+   "located": true,
+   "verbatim": true,
+   "amountMatch": true,
+   "flags": [],
+   "model": "scaleway/qwen3.6-35b-a3b",
+   "status": "ai",
+   "reasons": [],
+   "disagreement": false,
+   "ruleId": null,
+   "ruleOverrode": false,
+   "recurrence": false,
+   "aiTreatment": "remove from operating income",
+   "treatment": "remove from operating income",
+   "confidence": 0.9,
+   "classifyModel": "scaleway/qwen3.6-35b-a3b"
+  },
+  {
+   "id": "0000310158-17-000010:905:acquisition_costs:24",
+   "label": "Transaction costs related to the termination of SPMSD joint venture",
+   "category": "acquisition_costs",
+   "amountM": 24,
+   "located": true,
+   "verbatim": true,
+   "amountMatch": true,
+   "flags": [],
+   "model": "scaleway/qwen3.6-35b-a3b",
+   "status": "to_decide",
+   "reasons": [
+    "ambiguous_category"
+   ],
+   "disagreement": false,
+   "ruleId": null,
+   "ruleOverrode": false,
+   "recurrence": false,
+   "aiTreatment": "add back to operating income",
+   "treatment": "add back to operating income",
+   "confidence": 0.95,
+   "classifyModel": "scaleway/qwen3.6-35b-a3b"
+  },
+  {
+   "id": "0000310158-17-000010:931:operating_leases:754",
+   "label": "Minimum aggregate rental commitments under noncancellable leases",
+   "category": "operating_leases",
+   "amountM": 754,
+   "located": true,
+   "verbatim": true,
+   "amountMatch": false,
+   "flags": [
+    "amount_not_in_quote"
+   ],
+   "model": "scaleway/qwen3.6-35b-a3b",
+   "status": "to_decide",
+   "reasons": [
+    "extraction_check"
+   ],
+   "disagreement": false,
+   "ruleId": "lease-asc840",
+   "ruleOverrode": false,
+   "recurrence": false,
+   "aiTreatment": "capitalise as asset and debt (pre-ASC 842)",
+   "treatment": "capitalise as asset and debt (pre-ASC 842)",
+   "confidence": 1,
+   "classifyModel": "scaleway/qwen3.6-35b-a3b"
+  },
+  {
+   "id": "0000310158-17-000010:499:litigation:625",
+   "label": "Charge related to the settlement of worldwide Keytruda patent litigation",
+   "category": "litigation",
+   "amountM": 625,
+   "located": true,
+   "verbatim": true,
+   "amountMatch": true,
+   "flags": [],
+   "model": "scaleway/qwen3.6-35b-a3b",
+   "status": "to_decide",
+   "reasons": [
+    "ambiguous_category"
+   ],
+   "disagreement": false,
+   "ruleId": null,
+   "ruleOverrode": false,
+   "recurrence": false,
+   "aiTreatment": "add back to operating income",
+   "treatment": "add back to operating income",
+   "confidence": 0.9,
+   "classifyModel": "scaleway/qwen3.6-35b-a3b"
+  },
+  {
+   "id": "0000310158-17-000010:1107:gain_loss_sale:100",
+   "label": "Gains from milestone payments for out-licensed migraine clinical development programs",
+   "category": "gain_loss_sale",
+   "amountM": 100,
+   "located": true,
+   "verbatim": true,
+   "amountMatch": true,
+   "flags": [],
+   "model": "scaleway/qwen3.6-35b-a3b",
+   "status": "to_decide",
+   "reasons": [
+    "disagreement"
+   ],
+   "disagreement": true,
+   "ruleId": null,
+   "ruleOverrode": false,
+   "recurrence": false,
+   "aiTreatment": "reclassify (e.g. tax, not operating)",
+   "treatment": "reclassify (e.g. tax, not operating)",
+   "confidence": 0.9,
+   "classifyModel": "scaleway/qwen3.6-35b-a3b"
+  },
+  {
+   "id": "0000310158-17-000010:1107:gain_loss_sale:98",
+   "label": "Income related to AstraZeneca's option exercise",
+   "category": "gain_loss_sale",
+   "amountM": 98,
+   "located": true,
+   "verbatim": true,
+   "amountMatch": true,
+   "flags": [],
+   "model": "scaleway/qwen3.6-35b-a3b",
+   "status": "to_decide",
+   "reasons": [
+    "disagreement"
+   ],
+   "disagreement": true,
+   "ruleId": null,
+   "ruleOverrode": false,
+   "recurrence": false,
+   "aiTreatment": "no adjustment",
+   "treatment": "no adjustment",
+   "confidence": 0.95,
+   "classifyModel": "scaleway/qwen3.6-35b-a3b"
+  },
+  {
+   "id": "0000310158-17-000010:1107:litigation:117",
+   "label": "Gain related to the settlement of other patent litigation",
+   "category": "litigation",
+   "amountM": 117,
+   "located": true,
+   "verbatim": true,
+   "amountMatch": true,
+   "flags": [],
+   "model": "scaleway/qwen3.6-35b-a3b",
+   "status": "to_decide",
+   "reasons": [
+    "disagreement",
+    "ambiguous_category"
+   ],
+   "disagreement": true,
+   "ruleId": null,
+   "ruleOverrode": false,
+   "recurrence": false,
+   "aiTreatment": "reclassify (e.g. tax, not operating)",
+   "treatment": "reclassify (e.g. tax, not operating)",
+   "confidence": 0.9,
+   "classifyModel": "scaleway/qwen3.6-35b-a3b"
+  }
+ ],
+ "leaseRegime": "asc840",
+ "scenarios": [
+  {
+   "scenario": "reported",
+   "itemsApplied": 0,
+   "itemsNotApplied": [],
+   "nopatM": 4858.790298347285,
+   "noaM": 40189.14,
+   "netDebtM": -118.86000000000058,
+   "equityM": 40308,
+   "roic": 0.12089809083616333,
+   "roicNm": null,
+   "reportedRoic": 0.10788083496311737,
+   "wacc": 0.0783192685946218,
+   "economicEarningsM": 1711.2062481004266,
+   "tieOutDifferenceM": 0,
+   "tieOutOk": true,
+   "nopatCheckM": 0,
+   "blocking": [
+    "Operating income: no tag found (OperatingIncomeLoss)"
+   ],
+   "checks": {
+    "pass": 19,
+    "warn": 1,
+    "fail": 0,
+    "total": 20,
+    "failed": [
+     {
+      "id": "yoy.jumps",
+      "title": "Large moves (over 50%)",
+      "status": "warn",
+      "explanation": "2 lines moved more than 50% from 2015 to 2016: Short-term investments 4,903.0 → 7,826.0 M$ (+59.6%); Current portion of long-term debt 2,583.0 → 568.0 M$ (−78.0%). Not an error by itself: check it is a real change, not a different tag or scale."
+     }
+    ]
+   },
+   "roicOpen": [],
+   "pendingLineProposals": 0,
+   "assumptions": {
+    "taxRate": 0.15411032410388495,
+    "leaseRate": 0.0507,
+    "operatingCashShare": 0.02
+   }
+  },
+  {
+   "scenario": "aiOnly",
+   "itemsApplied": 15,
+   "itemsNotApplied": [],
+   "nopatM": 8486.555015758146,
+   "noaM": 40880.560116479064,
+   "netDebtM": 572.5601164790678,
+   "equityM": 40308,
+   "roic": 0.20759390261722938,
+   "roicNm": null,
+   "reportedRoic": 0.10788083496311737,
+   "wacc": 0.07823176074256094,
+   "economicEarningsM": 5288.396817703877,
+   "tieOutDifferenceM": -7.275957614183426e-12,
+   "tieOutOk": true,
+   "nopatCheckM": 0,
+   "blocking": [
+    "Operating income: no tag found (OperatingIncomeLoss)"
+   ],
+   "checks": {
+    "pass": 18,
+    "warn": 2,
+    "fail": 0,
+    "total": 20,
+    "failed": [
+     {
+      "id": "signs.items",
+      "title": "Adjustments go the right way",
+      "status": "warn",
+      "explanation": "Goodwill impairment: the AI's direction on NOPAT differed from its adjustment (code's direction used); Impairment charges related to marketed products and other intangibles: the AI's direction on NOPAT differed from its adjustment (code's direction used); IPR&D impairment charges: the AI's direction on NOPAT differed from its adjustment (code's direction used)."
+     },
+     {
+      "id": "yoy.jumps",
+      "title": "Large moves (over 50%)",
+      "status": "warn",
+      "explanation": "2 lines moved more than 50% from 2015 to 2016: Short-term investments 4,903.0 → 7,826.0 M$ (+59.6%); Current portion of long-term debt 2,583.0 → 568.0 M$ (−78.0%). Not an error by itself: check it is a real change, not a different tag or scale."
+     }
+    ]
+   },
+   "roicOpen": [],
+   "pendingLineProposals": 0,
+   "assumptions": {
+    "taxRate": 0.15411032410388495,
+    "leaseRate": 0.0270417918601475,
+    "operatingCashShare": 0.02
+   }
+  },
+  {
+   "scenario": "rulesAll",
+   "itemsApplied": 15,
+   "itemsNotApplied": [],
+   "nopatM": 8486.555015758146,
+   "noaM": 40880.560116479064,
+   "netDebtM": 572.5601164790678,
+   "equityM": 40308,
+   "roic": 0.20759390261722938,
+   "roicNm": null,
+   "reportedRoic": 0.10788083496311737,
+   "wacc": 0.07823176074256094,
+   "economicEarningsM": 5288.396817703877,
+   "tieOutDifferenceM": -7.275957614183426e-12,
+   "tieOutOk": true,
+   "nopatCheckM": 0,
+   "blocking": [
+    "Operating income: no tag found (OperatingIncomeLoss)"
+   ],
+   "checks": {
+    "pass": 18,
+    "warn": 2,
+    "fail": 0,
+    "total": 20,
+    "failed": [
+     {
+      "id": "signs.items",
+      "title": "Adjustments go the right way",
+      "status": "warn",
+      "explanation": "Goodwill impairment: the AI's direction on NOPAT differed from its adjustment (code's direction used); Impairment charges related to marketed products and other intangibles: the AI's direction on NOPAT differed from its adjustment (code's direction used); IPR&D impairment charges: the AI's direction on NOPAT differed from its adjustment (code's direction used)."
+     },
+     {
+      "id": "yoy.jumps",
+      "title": "Large moves (over 50%)",
+      "status": "warn",
+      "explanation": "2 lines moved more than 50% from 2015 to 2016: Short-term investments 4,903.0 → 7,826.0 M$ (+59.6%); Current portion of long-term debt 2,583.0 → 568.0 M$ (−78.0%). Not an error by itself: check it is a real change, not a different tag or scale."
+     }
+    ]
+   },
+   "roicOpen": [],
+   "pendingLineProposals": 0,
+   "assumptions": {
+    "taxRate": 0.15411032410388495,
+    "leaseRate": 0.0270417918601475,
+    "operatingCashShare": 0.02
+   }
+  },
+  {
+   "scenario": "rulesQueueOut",
+   "itemsApplied": 1,
+   "itemsNotApplied": [],
+   "nopatM": 4783.506117192531,
+   "noaM": 40189.14,
+   "netDebtM": -118.86000000000058,
+   "equityM": 40308,
+   "roic": 0.11902484395517124,
+   "roicNm": null,
+   "reportedRoic": 0.10788083496311737,
+   "wacc": 0.0783192685946218,
+   "economicEarningsM": 1635.9220669456722,
+   "tieOutDifferenceM": 0,
+   "tieOutOk": true,
+   "nopatCheckM": 0,
+   "blocking": [
+    "Operating income: no tag found (OperatingIncomeLoss)"
+   ],
+   "checks": {
+    "pass": 19,
+    "warn": 1,
+    "fail": 0,
+    "total": 20,
+    "failed": [
+     {
+      "id": "yoy.jumps",
+      "title": "Large moves (over 50%)",
+      "status": "warn",
+      "explanation": "2 lines moved more than 50% from 2015 to 2016: Short-term investments 4,903.0 → 7,826.0 M$ (+59.6%); Current portion of long-term debt 2,583.0 → 568.0 M$ (−78.0%). Not an error by itself: check it is a real change, not a different tag or scale."
+     }
+    ]
+   },
+   "roicOpen": [],
+   "pendingLineProposals": 0,
+   "assumptions": {
+    "taxRate": 0.15411032410388495,
+    "leaseRate": 0.0507,
+    "operatingCashShare": 0.02
+   }
+  }
+ ],
+ "peers": {
+  "status": "ok",
+  "proposed": 8,
+  "figures": 8,
+  "medianRoic": 0.24871206698563636
+ }
+}

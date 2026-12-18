@@ -1,0 +1,117 @@
+{
+ "name": "mnst-fy2019",
+ "judge": "scaleway/gpt-oss-120b",
+ "promptVersion": "judge.v1",
+ "records": {
+  "0001104659-20-027209:1175:restructuring:11.3": {
+   "itemId": "0001104659-20-027209:1175:restructuring:11.3",
+   "label": "Distributor termination costs",
+   "at": "2026-11-22T18:16:28.309Z",
+   "model": "scaleway/gpt-oss-120b",
+   "verdict": {
+    "genuineUnusual": "yes",
+    "classificationCorrect": "no",
+    "expectedTreatment": "add back to operating income",
+    "rationale": "Distributor termination costs are one‑time restructuring expenses that are charged to operating expenses but are not part of the core recurring operations. An analyst should add them back when normalizing earnings.",
+    "supportingQuote": "As a result, the Company incurred termination costs of $11.3 million, $26.6 million and $35.4 million for the years ended December 31, 2019, 2018 and 2017, respectively. Such termination costs have been expensed in full and are included in operating expenses for the years ended December 31, 2019, 2018 and 2017.",
+    "blockId": "b1175 · p.101"
+   },
+   "quoteVerified": true,
+   "usage": {
+    "inputTokens": 1069,
+    "outputTokens": 865,
+    "totalTokens": 1934
+   },
+   "seconds": 8,
+   "error": null
+  },
+  "0001104659-20-027209:514:litigation:15.5": {
+   "itemId": "0001104659-20-027209:514:litigation:15.5",
+   "label": "Intellectual property claim provision",
+   "at": "2026-11-22T18:16:35.847Z",
+   "model": "scaleway/gpt-oss-120b",
+   "verdict": {
+    "genuineUnusual": "yes",
+    "classificationCorrect": "no",
+    "expectedTreatment": "add back to operating income",
+    "rationale": "The note discloses an accrued loss contingency for litigation, a non‑recurring charge that analysts typically adjust for when converting reported earnings to economic earnings. The amount appears in the quoted line. While the assistant correctly suggests adding it back, labeling it as “non‑operating” is inaccurate because litigation expenses are part of operating SG&A, not non‑operating items.",
+    "supportingQuote": "As of December 31, 2019, the Company’s consolidated balance sheet includes accrued loss contingencies of approximately $15.5 million.",
+    "blockId": "b1201 · p.103"
+   },
+   "quoteVerified": true,
+   "usage": {
+    "inputTokens": 1941,
+    "outputTokens": 939,
+    "totalTokens": 2880
+   },
+   "seconds": 8,
+   "error": null
+  },
+  "0001104659-20-027209:x:gain_loss_sale:0.252": {
+   "itemId": "0001104659-20-027209:x:gain_loss_sale:0.252",
+   "label": "Gain on disposal of property and equipment",
+   "at": "2026-11-22T18:16:43.830Z",
+   "model": "scaleway/gpt-oss-120b",
+   "verdict": {
+    "genuineUnusual": "yes",
+    "classificationCorrect": "no",
+    "expectedTreatment": "remove from operating income",
+    "rationale": "A gain on disposal of property and equipment is a non‑recurring gain that should be subtracted from operating income when converting reported earnings to economic earnings.",
+    "supportingQuote": "Gain on disposal of property and equipment |  | (252) |  | (783) |  | (1,161)",
+    "blockId": "none"
+   },
+   "quoteVerified": false,
+   "usage": {
+    "inputTokens": 745,
+    "outputTokens": 733,
+    "totalTokens": 1478
+   },
+   "seconds": 6,
+   "error": null
+  },
+  "0001104659-20-027209:x:operating_leases:33.814": {
+   "itemId": "0001104659-20-027209:x:operating_leases:33.814",
+   "label": "Operating Leases",
+   "at": "2026-11-22T18:16:50.010Z",
+   "model": "scaleway/gpt-oss-120b",
+   "verdict": {
+    "genuineUnusual": "unsure",
+    "classificationCorrect": "no",
+    "expectedTreatment": "capitalise as asset and debt (pre-ASC 842)",
+    "rationale": "Operating lease commitments are typically an adjustment when converting reported earnings to economic earnings, but the provided excerpt does not contain a tagged line from the 10‑K to confirm the amount or context. Without a verifiable source, we cannot be certain the item is unusual in this filing. The assistant did not assign any classification, so the proposed classification cannot be judged correct. The appropriate treatment for operating lease commitments (pre‑ASC 842) would be to capitalize them as an asset and a corresponding lease liability for invested‑capital calculations.",
+    "supportingQuote": "Operating Leases |  | 33,814 |  | 3,661 |  | 6,203 |  | 5,762 |  | 18,188",
+    "blockId": "monster-beverage-2019-operating-leases"
+   },
+   "quoteVerified": false,
+   "usage": {
+    "inputTokens": 754,
+    "outputTokens": 970,
+    "totalTokens": 1724
+   },
+   "seconds": 7,
+   "error": null
+  },
+  "0001104659-20-027209:x:tax_item:3.687": {
+   "itemId": "0001104659-20-027209:x:tax_item:3.687",
+   "label": "Valuation allowance",
+   "at": "2026-11-22T18:16:57.480Z",
+   "model": "scaleway/gpt-oss-120b",
+   "verdict": {
+    "genuineUnusual": "unsure",
+    "classificationCorrect": "no",
+    "expectedTreatment": "reclassify (e.g. tax, not operating)",
+    "rationale": "The item is a valuation allowance, a tax‑balance‑sheet adjustment that affects income tax expense rather than operating performance. It should be re‑classified out of operating income when calculating NOPAT. The assistant left it unadjusted, which is not appropriate. However, the provided excerpts do not contain the quoted line, so we cannot verify the amount or context, leading to an \"unsure\" rating for genuine unusualness.",
+    "supportingQuote": "",
+    "blockId": "none"
+   },
+   "quoteVerified": false,
+   "usage": {
+    "inputTokens": 739,
+    "outputTokens": 1110,
+    "totalTokens": 1849
+   },
+   "seconds": 9,
+   "error": null
+  }
+ }
+}

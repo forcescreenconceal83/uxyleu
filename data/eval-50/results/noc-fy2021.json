@@ -1,0 +1,395 @@
+{
+ "name": "noc-fy2021",
+ "set": "test",
+ "attempts": 1,
+ "completed": true,
+ "failedStage": null,
+ "error": null,
+ "startedAt": "2026-11-22T15:56:30.340Z",
+ "seconds": 109,
+ "stepSeconds": {
+  "1": 0,
+  "2": 47.1,
+  "3": 25.5,
+  "6": 15.2,
+  "4-5-7": 21.7
+ },
+ "meter": {
+  "models": {
+   "scaleway/qwen3.6-35b-a3b": {
+    "calls": 5,
+    "rateLimited": 0,
+    "failed": 0,
+    "inputTokens": 81738,
+    "outputTokens": 17427
+   }
+  },
+  "sec": 74,
+  "fred": 2
+ },
+ "promptVersions": {
+  "extract": "extract.v5",
+  "classify": "classify.v2",
+  "mapline": "mapline.v2"
+ },
+ "chunks": [
+  {
+   "id": "k60-e5047c6e",
+   "status": "done",
+   "producedBy": "scaleway/qwen3.6-35b-a3b"
+  }
+ ],
+ "chunkRetries": [],
+ "classifyErrors": [],
+ "maplineErrors": [],
+ "lineProposalsAi": 2,
+ "items": [
+  {
+   "id": "0001133421-22-000004:709:gain_loss_sale:1980",
+   "label": "Gain on sale of business",
+   "category": "gain_loss_sale",
+   "amountM": 1980,
+   "located": true,
+   "verbatim": true,
+   "amountMatch": true,
+   "flags": [],
+   "model": "scaleway/qwen3.6-35b-a3b",
+   "status": "ai",
+   "reasons": [],
+   "disagreement": false,
+   "ruleId": null,
+   "ruleOverrode": false,
+   "recurrence": false,
+   "aiTreatment": "remove from operating income",
+   "treatment": "remove from operating income",
+   "confidence": 0.95,
+   "classifyModel": "scaleway/qwen3.6-35b-a3b"
+  },
+  {
+   "id": "0001133421-22-000004:709:other:2355",
+   "label": "Mark-to-market pension and OPB (benefit) expense",
+   "category": "other",
+   "amountM": 2355,
+   "located": true,
+   "verbatim": true,
+   "amountMatch": true,
+   "flags": [],
+   "model": "scaleway/qwen3.6-35b-a3b",
+   "status": "to_decide",
+   "reasons": [
+    "ambiguous_category"
+   ],
+   "disagreement": false,
+   "ruleId": null,
+   "ruleOverrode": false,
+   "recurrence": false,
+   "aiTreatment": "remove from operating income",
+   "treatment": "remove from operating income",
+   "confidence": 0.9,
+   "classifyModel": "scaleway/qwen3.6-35b-a3b"
+  },
+  {
+   "id": "0001133421-22-000004:x:acquisition_costs:32",
+   "label": "Transaction costs",
+   "category": "acquisition_costs",
+   "amountM": 32,
+   "located": false,
+   "verbatim": false,
+   "amountMatch": true,
+   "flags": [
+    "quote_not_found"
+   ],
+   "model": "scaleway/qwen3.6-35b-a3b",
+   "status": "to_decide",
+   "reasons": [
+    "quote_not_found",
+    "ambiguous_category"
+   ],
+   "disagreement": false,
+   "ruleId": null,
+   "ruleOverrode": false,
+   "recurrence": false,
+   "aiTreatment": null,
+   "treatment": null,
+   "confidence": null,
+   "classifyModel": null
+  },
+  {
+   "id": "0001133421-22-000004:x:other:54",
+   "label": "Make-whole premium",
+   "category": "other",
+   "amountM": 54,
+   "located": false,
+   "verbatim": false,
+   "amountMatch": true,
+   "flags": [
+    "quote_not_found"
+   ],
+   "model": "scaleway/qwen3.6-35b-a3b",
+   "status": "to_decide",
+   "reasons": [
+    "quote_not_found",
+    "ambiguous_category"
+   ],
+   "disagreement": false,
+   "ruleId": null,
+   "ruleOverrode": false,
+   "recurrence": false,
+   "aiTreatment": null,
+   "treatment": null,
+   "confidence": null,
+   "classifyModel": null
+  }
+ ],
+ "leaseRegime": "asc842",
+ "scenarios": [
+  {
+   "scenario": "reported",
+   "itemsApplied": 0,
+   "itemsNotApplied": [],
+   "nopatM": 4484.956740851422,
+   "noaM": 24760.34,
+   "netDebtM": 11834.34,
+   "equityM": 12926,
+   "roic": 0.18113469931557571,
+   "roicNm": null,
+   "reportedRoic": 0.30942550848364264,
+   "wacc": null,
+   "economicEarningsM": null,
+   "tieOutDifferenceM": 0,
+   "tieOutOk": true,
+   "nopatCheckM": 0,
+   "blocking": [],
+   "checks": {
+    "pass": 16,
+    "warn": 2,
+    "fail": 2,
+    "total": 20,
+    "failed": [
+     {
+      "id": "bs.tieout",
+      "title": "NOA = net debt + equity",
+      "status": "warn",
+      "explanation": "2021 ties out (difference 0.0 M$); the prior year, shown for comparison, differs by 5,121.0 M$ because Assets of disposal group held for sale (1,635.0 M$); Liabilities of disposal group held for sale (258.0 M$); Pension and other postretirement benefit plan liabilities (6,498.0 M$) is not classified."
+     },
+     {
+      "id": "src.proposals",
+      "title": "Every AI line proposal confirmed",
+      "status": "fail",
+      "explanation": "2 line proposals (2 by the AI) are still to confirm: face_PensionAndOtherPostretirementDefin → operating; face_OtherLiabilitiesNoncurrent → operating."
+     },
+     {
+      "id": "yoy.jumps",
+      "title": "Large moves (over 50%)",
+      "status": "warn",
+      "explanation": "2 lines moved more than 50% from 2020 to 2021: Net income 3,189.0 → 7,005.0 M$ (+119.7%); Other long-term liabilities 2,208.0 → 490.0 M$ (−77.8%). Not an error by itself: check it is a real change, not a different tag or scale."
+     },
+     {
+      "id": "return.wacc",
+      "title": "Every cost-of-capital input is set",
+      "status": "fail",
+      "explanation": "Open in step 5: Needs choice: industry. WACC and economic earnings are not computed."
+     }
+    ]
+   },
+   "roicOpen": [
+    "Needs choice: industry"
+   ],
+   "pendingLineProposals": 2,
+   "assumptions": {
+    "taxRate": 0.21626762139181024,
+    "leaseRate": 0.04112730231526,
+    "operatingCashShare": 0.02
+   }
+  },
+  {
+   "scenario": "aiOnly",
+   "itemsApplied": 4,
+   "itemsNotApplied": [],
+   "nopatM": 2958.246067322668,
+   "noaM": 24760.34,
+   "netDebtM": 11834.34,
+   "equityM": 12926,
+   "roic": 0.11947517955418495,
+   "roicNm": null,
+   "reportedRoic": 0.30942550848364264,
+   "wacc": null,
+   "economicEarningsM": null,
+   "tieOutDifferenceM": 0,
+   "tieOutOk": true,
+   "nopatCheckM": -4.547473508864641e-13,
+   "blocking": [],
+   "checks": {
+    "pass": 15,
+    "warn": 2,
+    "fail": 3,
+    "total": 20,
+    "failed": [
+     {
+      "id": "bs.tieout",
+      "title": "NOA = net debt + equity",
+      "status": "warn",
+      "explanation": "2021 ties out (difference 0.0 M$); the prior year, shown for comparison, differs by 5,121.0 M$ because Assets of disposal group held for sale (1,635.0 M$); Liabilities of disposal group held for sale (258.0 M$); Pension and other postretirement benefit plan liabilities (6,498.0 M$) is not classified."
+     },
+     {
+      "id": "src.quotes",
+      "title": "Every accepted item has a quote or a note",
+      "status": "fail",
+      "explanation": "2 accepted items have no quote found in the filing and no analyst note: Transaction costs; Make-whole premium."
+     },
+     {
+      "id": "src.proposals",
+      "title": "Every AI line proposal confirmed",
+      "status": "fail",
+      "explanation": "2 line proposals (2 by the AI) are still to confirm: face_PensionAndOtherPostretirementDefin → operating; face_OtherLiabilitiesNoncurrent → operating."
+     },
+     {
+      "id": "yoy.jumps",
+      "title": "Large moves (over 50%)",
+      "status": "warn",
+      "explanation": "2 lines moved more than 50% from 2020 to 2021: Net income 3,189.0 → 7,005.0 M$ (+119.7%); Other long-term liabilities 2,208.0 → 490.0 M$ (−77.8%). Not an error by itself: check it is a real change, not a different tag or scale."
+     },
+     {
+      "id": "return.wacc",
+      "title": "Every cost-of-capital input is set",
+      "status": "fail",
+      "explanation": "Open in step 5: Needs choice: industry. WACC and economic earnings are not computed."
+     }
+    ]
+   },
+   "roicOpen": [
+    "Needs choice: industry"
+   ],
+   "pendingLineProposals": 2,
+   "assumptions": {
+    "taxRate": 0.21626762139181024,
+    "leaseRate": 0.04112730231526,
+    "operatingCashShare": 0.02
+   }
+  },
+  {
+   "scenario": "rulesAll",
+   "itemsApplied": 2,
+   "itemsNotApplied": [],
+   "nopatM": 2933.1666312072057,
+   "noaM": 24760.34,
+   "netDebtM": 11834.34,
+   "equityM": 12926,
+   "roic": 0.11846229216590748,
+   "roicNm": null,
+   "reportedRoic": 0.30942550848364264,
+   "wacc": null,
+   "economicEarningsM": null,
+   "tieOutDifferenceM": 0,
+   "tieOutOk": true,
+   "nopatCheckM": -4.547473508864641e-13,
+   "blocking": [],
+   "checks": {
+    "pass": 16,
+    "warn": 2,
+    "fail": 2,
+    "total": 20,
+    "failed": [
+     {
+      "id": "bs.tieout",
+      "title": "NOA = net debt + equity",
+      "status": "warn",
+      "explanation": "2021 ties out (difference 0.0 M$); the prior year, shown for comparison, differs by 5,121.0 M$ because Assets of disposal group held for sale (1,635.0 M$); Liabilities of disposal group held for sale (258.0 M$); Pension and other postretirement benefit plan liabilities (6,498.0 M$) is not classified."
+     },
+     {
+      "id": "src.proposals",
+      "title": "Every AI line proposal confirmed",
+      "status": "fail",
+      "explanation": "2 line proposals (2 by the AI) are still to confirm: face_PensionAndOtherPostretirementDefin → operating; face_OtherLiabilitiesNoncurrent → operating."
+     },
+     {
+      "id": "yoy.jumps",
+      "title": "Large moves (over 50%)",
+      "status": "warn",
+      "explanation": "2 lines moved more than 50% from 2020 to 2021: Net income 3,189.0 → 7,005.0 M$ (+119.7%); Other long-term liabilities 2,208.0 → 490.0 M$ (−77.8%). Not an error by itself: check it is a real change, not a different tag or scale."
+     },
+     {
+      "id": "return.wacc",
+      "title": "Every cost-of-capital input is set",
+      "status": "fail",
+      "explanation": "Open in step 5: Needs choice: industry. WACC and economic earnings are not computed."
+     }
+    ]
+   },
+   "roicOpen": [
+    "Needs choice: industry"
+   ],
+   "pendingLineProposals": 2,
+   "assumptions": {
+    "taxRate": 0.21626762139181024,
+    "leaseRate": 0.04112730231526,
+    "operatingCashShare": 0.02
+   }
+  },
+  {
+   "scenario": "rulesQueueOut",
+   "itemsApplied": 1,
+   "itemsNotApplied": [],
+   "nopatM": 2933.1666312072057,
+   "noaM": 24760.34,
+   "netDebtM": 11834.34,
+   "equityM": 12926,
+   "roic": 0.11846229216590748,
+   "roicNm": null,
+   "reportedRoic": 0.30942550848364264,
+   "wacc": null,
+   "economicEarningsM": null,
+   "tieOutDifferenceM": 0,
+   "tieOutOk": true,
+   "nopatCheckM": -4.547473508864641e-13,
+   "blocking": [],
+   "checks": {
+    "pass": 16,
+    "warn": 2,
+    "fail": 2,
+    "total": 20,
+    "failed": [
+     {
+      "id": "bs.tieout",
+      "title": "NOA = net debt + equity",
+      "status": "warn",
+      "explanation": "2021 ties out (difference 0.0 M$); the prior year, shown for comparison, differs by 5,121.0 M$ because Assets of disposal group held for sale (1,635.0 M$); Liabilities of disposal group held for sale (258.0 M$); Pension and other postretirement benefit plan liabilities (6,498.0 M$) is not classified."
+     },
+     {
+      "id": "src.proposals",
+      "title": "Every AI line proposal confirmed",
+      "status": "fail",
+      "explanation": "2 line proposals (2 by the AI) are still to confirm: face_PensionAndOtherPostretirementDefin → operating; face_OtherLiabilitiesNoncurrent → operating."
+     },
+     {
+      "id": "yoy.jumps",
+      "title": "Large moves (over 50%)",
+      "status": "warn",
+      "explanation": "2 lines moved more than 50% from 2020 to 2021: Net income 3,189.0 → 7,005.0 M$ (+119.7%); Other long-term liabilities 2,208.0 → 490.0 M$ (−77.8%). Not an error by itself: check it is a real change, not a different tag or scale."
+     },
+     {
+      "id": "return.wacc",
+      "title": "Every cost-of-capital input is set",
+      "status": "fail",
+      "explanation": "Open in step 5: Needs choice: industry. WACC and economic earnings are not computed."
+     }
+    ]
+   },
+   "roicOpen": [
+    "Needs choice: industry"
+   ],
+   "pendingLineProposals": 2,
+   "assumptions": {
+    "taxRate": 0.21626762139181024,
+    "leaseRate": 0.04112730231526,
+    "operatingCashShare": 0.02
+   }
+  }
+ ],
+ "peers": {
+  "status": "ok",
+  "proposed": 5,
+  "figures": 5,
+  "medianRoic": 0.195623300168606
+ }
+}

@@ -1,0 +1,51 @@
+{
+  "name": "footnote",
+  "version": "0.1.0",
+  "private": true,
+  "scripts": {
+    "dev": "next dev",
+    "build": "next build",
+    "start": "next start",
+    "lint": "eslint",
+    "test": "vitest run",
+    "benchmark:mapping": "vitest run --config scripts/vitest.config.mts scripts/mapping-benchmark.script.ts",
+    "fixture:xbrl": "vitest run --config scripts/vitest.config.mts scripts/xbrl-fixture.script.ts",
+    "fixture:statements": "vitest run --config scripts/vitest.config.mts scripts/statements-fixture.script.ts",
+    "demo:run": "vitest run --config scripts/vitest.config.mts scripts/demo-run.script.ts",
+    "demo:decide": "vitest run --config scripts/vitest.config.mts scripts/decide-run.script.ts",
+    "eval:extract": "vitest run --config scripts/vitest.config.mts scripts/extract-eval.script.ts",
+    "eval:rule": "vitest run --config scripts/vitest.config.mts scripts/rule-eval.script.ts --silent=false",
+    "eval:classify": "vitest run --config scripts/vitest.config.mts scripts/classify-eval.script.ts --silent=false",
+    "demo:nopat": "vitest run --config scripts/vitest.config.mts scripts/nopat.script.ts",
+    "demo:roic": "vitest run --config scripts/vitest.config.mts scripts/roic.script.ts --silent=false",
+    "fixture:face": "vitest run --config scripts/vitest.config.mts scripts/face-fixture.script.ts",
+    "fixture:peers": "vitest run --config scripts/vitest.config.mts scripts/peers-fixture.script.ts --silent=false",
+    "demo:regen": "vitest run --config scripts/vitest.config.mts scripts/regen-demo.script.ts",
+    "data:quintiles": "vitest run --config scripts/vitest.config.mts scripts/roic-quintiles.script.ts --silent=false",
+    "fixture:eps": "vitest run --config scripts/vitest.config.mts scripts/eps-fixture.script.ts --silent=false",
+    "data:sic-lists": "vitest run --config scripts/vitest.config.mts scripts/sic-lists.script.ts --silent=false",
+    "data:sic-lists-bulk": "python -I scripts/sic-lists-bulk.py",
+    "eval:50": "vitest run --config scripts/vitest.config.mts scripts/eval50.script.ts --silent=false"
+  },
+  "dependencies": {
+    "htmlparser2": "10.0.0",
+    "motion": "^12.23.12",
+    "next": "16.4.5",
+    "react": "19.3.0",
+    "react-dom": "19.3.0",
+    "server-only": "^0.0.1",
+    "zod": "^4.6.7"
+  },
+  "devDependencies": {
+    "@tailwindcss/turbopack": "^4",
+    "@types/node": "^24.19.2",
+    "@types/react": "^19",
+    "@types/react-dom": "^19",
+    "eslint": "^9",
+    "eslint-config-next": "16.4.5",
+    "exceljs": "^4.4.0",
+    "tailwindcss": "^4",
+    "typescript": "^5",
+    "vitest": "^5.0.5"
+  }
+}

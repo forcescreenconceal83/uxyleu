@@ -1,0 +1,373 @@
+{
+ "name": "symc-fy2015",
+ "set": "development",
+ "seconds": 91,
+ "meter": {
+  "models": {
+   "scaleway/qwen3.6-35b-a3b": {
+    "calls": 5,
+    "rateLimited": 0,
+    "failed": 0,
+    "inputTokens": 57106,
+    "outputTokens": 17510
+   }
+  },
+  "sec": 0,
+  "fred": 0
+ },
+ "strict": {
+  "first": 4,
+  "second": 4,
+  "both": 3,
+  "union": 5,
+  "share": 0.6
+ },
+ "loose": {
+  "first": 4,
+  "second": 4,
+  "both": 4,
+  "union": 4,
+  "share": 1
+ },
+ "classification": {
+  "compared": 4,
+  "same": 2,
+  "sameAi": 2,
+  "sameTreatment": 3,
+  "changes": [
+   {
+    "label": "Restructuring, separation, and transition costs",
+    "first": "non-operating / non-recurring / add back to operating income",
+    "second": "operating / non-recurring / add back to operating income",
+    "firstAi": "non-operating / non-recurring / add back to operating income",
+    "secondAi": "operating / non-recurring / add back to operating income"
+   },
+   {
+    "label": "Litigation settlement",
+    "first": "non-operating / non-recurring / add back to operating income",
+    "second": "non-operating / non-recurring / remove from operating income",
+    "firstAi": "non-operating / non-recurring / add back to operating income",
+    "secondAi": "non-operating / non-recurring / remove from operating income"
+   }
+  ]
+ },
+ "classifyErrors": [],
+ "chunks": [
+  {
+   "id": "k60-bbb8c8fb",
+   "status": "done",
+   "producedBy": "scaleway/qwen3.6-35b-a3b"
+  }
+ ],
+ "chunkRetries": [],
+ "second": [
+  {
+   "id": "0000849399-15-000007:504:tax_item:59",
+   "label": "Tax benefit from IRS audit settlement",
+   "category": "tax_item",
+   "amountAsPrinted": "$59 million",
+   "unit": "millions",
+   "amountM": 59,
+   "negative": false,
+   "conversion": "59 M$",
+   "sourceType": "sentence",
+   "quote": "As of April 3, 2015 and March 28, 2014, we had reserves for rebates of $59 million and $68 million, respectively.",
+   "blockIndex": 667,
+   "sectionId": "note-1",
+   "sectionTitle": "Summary of Significant Accounting Policies",
+   "page": "54",
+   "confidence": 1,
+   "rationale": "One-off tax settlement benefit distorts the effective tax rate and should be reclassified out of income taxes.",
+   "summary": "One-time tax benefit from the settlement of the 2009-2013 IRS audit.",
+   "proposedAdjustment": "reclassify out of income tax",
+   "effectOnNopat": "unclear",
+   "effectOnInvestedCapital": "none",
+   "status": "ai",
+   "flags": [],
+   "alsoFound": [
+    {
+     "page": "37",
+     "sectionId": "item-7"
+    },
+    {
+     "page": "38",
+     "sectionId": "item-7"
+    },
+    {
+     "page": "71",
+     "sectionId": "note-11"
+    }
+   ],
+   "provider": "scaleway",
+   "model": "qwen3.6-35b-a3b",
+   "promptVersion": "extract.v5",
+   "chunkTokens": 60000,
+   "sourceNote": "Note preferred: the same figure is also disclosed in MD&A p.37",
+   "modelSource": {
+    "quote": "The tax expense in fiscal 2015 was reduced by the following benefits: (1) $59 million for tax benefits related to the settlement of the Symantec 2009 through 2013 Internal Revenue Service (“IRS”) audit, (2) $21 million in tax benefits resulting from tax settlements and lapses of statutes of limitations, (3) $14 million in tax benefits related to certain foreign operations, and (4) $14 million in tax benefits resulting from deductible separation costs.",
+    "page": "37",
+    "sectionId": "item-7"
+   }
+  },
+  {
+   "id": "0000849399-15-000007:769:restructuring:252",
+   "label": "Restructuring, separation, and transition costs",
+   "category": "restructuring",
+   "amountAsPrinted": "$252",
+   "unit": "millions",
+   "amountM": 252,
+   "negative": false,
+   "conversion": "252 M$",
+   "sourceType": "table-row",
+   "quote": "Total restructuring, separation, and transition costs | $252",
+   "blockIndex": 769,
+   "sectionId": "note-6",
+   "sectionTitle": "Restructuring, Separation, and Transition",
+   "page": "62",
+   "confidence": 1,
+   "rationale": "Non-recurring corporate restructuring and separation costs distort operating earnings.",
+   "summary": "Costs incurred for the planned separation of the information management business from the security business, including severance, facilities, advisory, and transition expenses.",
+   "proposedAdjustment": "add back to operating income",
+   "effectOnNopat": "increase",
+   "effectOnInvestedCapital": "none",
+   "status": "ai",
+   "flags": [],
+   "alsoFound": [
+    {
+     "page": "28",
+     "sectionId": "item-7"
+    },
+    {
+     "page": "36",
+     "sectionId": "item-7"
+    },
+    {
+     "page": "66",
+     "sectionId": "note-9"
+    }
+   ],
+   "provider": "scaleway",
+   "model": "qwen3.6-35b-a3b",
+   "promptVersion": "extract.v5",
+   "chunkTokens": 60000
+  },
+  {
+   "id": "0000849399-15-000007:775:operating_leases:442",
+   "label": "Operating lease commitments",
+   "category": "operating_leases",
+   "amountAsPrinted": "$442",
+   "unit": "millions",
+   "amountM": 442,
+   "negative": false,
+   "conversion": "442 M$",
+   "sourceType": "table-row",
+   "quote": "Total minimum future lease payments | $442",
+   "blockIndex": 775,
+   "sectionId": "note-7",
+   "sectionTitle": "Commitments and Contingencies",
+   "page": "63",
+   "confidence": 1,
+   "rationale": "Off-balance-sheet operating lease commitments should be capitalized to reflect true economic leverage and asset base.",
+   "summary": "Total future minimum payments under non-cancelable operating leases as of April 3, 2015.",
+   "proposedAdjustment": "capitalise as asset and debt",
+   "effectOnNopat": "increase",
+   "effectOnInvestedCapital": "increase",
+   "status": "ai",
+   "flags": [],
+   "alsoFound": [
+    {
+     "page": "40",
+     "sectionId": "item-7"
+    }
+   ],
+   "provider": "scaleway",
+   "model": "qwen3.6-35b-a3b",
+   "promptVersion": "extract.v5",
+   "chunkTokens": 60000
+  },
+  {
+   "id": "0000849399-15-000007:872:litigation:30",
+   "label": "Litigation settlement",
+   "category": "litigation",
+   "amountAsPrinted": "$30 million",
+   "unit": "millions",
+   "amountM": 30,
+   "negative": false,
+   "conversion": "30 M$",
+   "sourceType": "sentence",
+   "quote": "In April 2015, we reached agreement in principle with the plaintiffs under which the Company will pay the plaintiffs $30 million. As we consider this settlement amount now estimable and probable, we have recorded it as an offset to revenue during the year ended April 3, 2015.",
+   "blockIndex": 872,
+   "sectionId": "note-13",
+   "sectionTitle": "Subsequent Event",
+   "page": "72",
+   "confidence": 1,
+   "rationale": "One-off litigation settlement recorded as an offset to revenue distorts reported operating income.",
+   "summary": "Settlement of a class action lawsuit related to prior sales of Extended Download Service and Norton Download Insurance.",
+   "proposedAdjustment": "remove from operating income",
+   "effectOnNopat": "decrease",
+   "effectOnInvestedCapital": "none",
+   "status": "ai",
+   "flags": [],
+   "alsoFound": [
+    {
+     "page": "33",
+     "sectionId": "item-7"
+    }
+   ],
+   "provider": "scaleway",
+   "model": "qwen3.6-35b-a3b",
+   "promptVersion": "extract.v5",
+   "chunkTokens": 60000
+  }
+ ],
+ "secondClassifications": {
+  "0000849399-15-000007:769:restructuring:252": {
+   "itemId": "0000849399-15-000007:769:restructuring:252",
+   "operating": "operating",
+   "recurring": "non-recurring",
+   "treatment": "add back to operating income",
+   "ai": {
+    "operating": "operating",
+    "recurring": "non-recurring",
+    "treatment": "add back to operating income"
+   },
+   "rule": null,
+   "recurrence": null,
+   "effectOnNopat": "increase",
+   "effectOnInvestedCapital": "none",
+   "confidence": 0.9,
+   "rationale": "The costs are explicitly tied to Symantec's announced separation of its business into two independent companies, making them non-recurring charges that should be added back to operating income.",
+   "supportingQuote": "Separation and other related costs include advisory, consulting and other costs incurred in connection with the separation of our information management business.",
+   "quoteVerified": true,
+   "blockIndex": 762,
+   "page": "62",
+   "sectionId": "note-6",
+   "flags": [],
+   "amountM": 252,
+   "provider": "scaleway",
+   "model": "qwen3.6-35b-a3b",
+   "promptVersion": "classify.v2",
+   "usage": {
+    "inputTokens": 2983,
+    "outputTokens": 2833,
+    "totalTokens": 5816
+   },
+   "contextTokens": 1501,
+   "computedAt": "2026-11-22T17:16:37.088Z"
+  },
+  "0000849399-15-000007:775:operating_leases:442": {
+   "itemId": "0000849399-15-000007:775:operating_leases:442",
+   "operating": "operating",
+   "recurring": "recurring",
+   "treatment": "capitalise as asset and debt (pre-ASC 842)",
+   "ai": {
+    "operating": "operating",
+    "recurring": "recurring",
+    "treatment": "capitalise as asset and debt (pre-ASC 842)"
+   },
+   "rule": {
+    "id": "lease-asc840",
+    "reason": "Lease rule: Pre-ASC 842 (year from 2014-04-04); no lease assets on the balance sheet. Operating leases are off the balance sheet, so the commitments are capitalised.",
+    "overrode": false
+   },
+   "recurrence": null,
+   "effectOnNopat": "increase",
+   "effectOnInvestedCapital": "increase",
+   "confidence": 0.95,
+   "rationale": "Symantec identifies the $442 million as minimum future rentals on noncancelable operating leases for facilities and equipment, with rent expense reported consistently over three years, requiring capitalization under pre-ASC 842 rules.",
+   "supportingQuote": "Total minimum future lease payments | $442",
+   "quoteVerified": true,
+   "blockIndex": 775,
+   "page": "63",
+   "sectionId": "note-7",
+   "flags": [],
+   "amountM": 442,
+   "provider": "scaleway",
+   "model": "qwen3.6-35b-a3b",
+   "promptVersion": "classify.v2",
+   "usage": {
+    "inputTokens": 3218,
+    "outputTokens": 1874,
+    "totalTokens": 5092
+   },
+   "contextTokens": 2436,
+   "computedAt": "2026-11-22T17:16:45.176Z"
+  },
+  "0000849399-15-000007:863:tax_item:59": {
+   "itemId": "0000849399-15-000007:863:tax_item:59",
+   "operating": "non-operating",
+   "recurring": "non-recurring",
+   "treatment": "reclassify (e.g. tax, not operating)",
+   "ai": {
+    "operating": "non-operating",
+    "recurring": "non-recurring",
+    "treatment": "reclassify (e.g. tax, not operating)"
+   },
+   "rule": {
+    "id": "tax-item",
+    "reason": "Tax rule: an income tax item is not part of operating income (nor operating litigation); it is kept out of NOPAT's operating items.",
+    "overrode": false
+   },
+   "recurrence": null,
+   "effectOnNopat": "decrease",
+   "effectOnInvestedCapital": "none",
+   "confidence": 1,
+   "rationale": "The $59 million benefit results from a specific IRS audit settlement, classifying it as a non-operating tax item that must be reclassified out of operating income.",
+   "supportingQuote": "On March 18, 2015, we settled and effectively settled matters with the IRS for the Symantec 2009 through 2013 fiscal years. The settlement and effective settlement resulted in a benefit to tax expense in fiscal year 2015 of $59 million.",
+   "quoteVerified": true,
+   "blockIndex": 863,
+   "page": "71",
+   "sectionId": "note-11",
+   "flags": [
+    "block_id_corrected"
+   ],
+   "amountM": 59,
+   "provider": "scaleway",
+   "model": "qwen3.6-35b-a3b",
+   "promptVersion": "classify.v2",
+   "usage": {
+    "inputTokens": 4532,
+    "outputTokens": 1819,
+    "totalTokens": 6351
+   },
+   "contextTokens": 2972,
+   "computedAt": "2026-11-22T17:16:53.467Z"
+  },
+  "0000849399-15-000007:872:litigation:30": {
+   "itemId": "0000849399-15-000007:872:litigation:30",
+   "operating": "non-operating",
+   "recurring": "non-recurring",
+   "treatment": "remove from operating income",
+   "ai": {
+    "operating": "non-operating",
+    "recurring": "non-recurring",
+    "treatment": "remove from operating income"
+   },
+   "rule": null,
+   "recurrence": null,
+   "effectOnNopat": "decrease",
+   "effectOnInvestedCapital": "none",
+   "confidence": 0.9,
+   "rationale": "The $30 million class action lawsuit settlement is a one-off resolution recorded as an offset to revenue, constituting a non-recurring gain that should be removed from operating income.",
+   "supportingQuote": "In April 2015, we reached agreement in principle with the plaintiffs under which the Company will pay the plaintiffs $30 million. As we consider this settlement amount now estimable and probable, we have recorded it as an offset to revenue during the year ended April 3, 2015.",
+   "quoteVerified": true,
+   "blockIndex": 872,
+   "page": "72",
+   "sectionId": "note-13",
+   "flags": [
+    "block_id_corrected"
+   ],
+   "amountM": 30,
+   "provider": "scaleway",
+   "model": "qwen3.6-35b-a3b",
+   "promptVersion": "classify.v2",
+   "usage": {
+    "inputTokens": 1149,
+    "outputTokens": 1921,
+    "totalTokens": 3070
+   },
+   "contextTokens": 220,
+   "computedAt": "2026-11-22T17:17:01.870Z"
+  }
+ }
+}

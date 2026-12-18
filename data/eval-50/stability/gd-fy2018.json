@@ -1,0 +1,254 @@
+{
+ "name": "gd-fy2018",
+ "set": "test",
+ "seconds": 65,
+ "meter": {
+  "models": {
+   "scaleway/qwen3.6-35b-a3b": {
+    "calls": 4,
+    "rateLimited": 0,
+    "failed": 0,
+    "inputTokens": 40665,
+    "outputTokens": 14379
+   }
+  },
+  "sec": 0,
+  "fred": 0
+ },
+ "strict": {
+  "first": 3,
+  "second": 3,
+  "both": 3,
+  "union": 3,
+  "share": 1
+ },
+ "loose": {
+  "first": 3,
+  "second": 3,
+  "both": 3,
+  "union": 3,
+  "share": 1
+ },
+ "classification": {
+  "compared": 3,
+  "same": 3,
+  "sameAi": 3,
+  "sameTreatment": 3,
+  "changes": []
+ },
+ "classifyErrors": [],
+ "chunks": [
+  {
+   "id": "k60-260c1c5b",
+   "status": "done",
+   "producedBy": "scaleway/qwen3.6-35b-a3b"
+  }
+ ],
+ "chunkRetries": [],
+ "second": [
+  {
+   "id": "0000040533-19-000010:401:acquisition_costs:45",
+   "label": "one-time transaction-related charges",
+   "category": "acquisition_costs",
+   "amountAsPrinted": "45",
+   "unit": "millions",
+   "amountM": 45,
+   "negative": false,
+   "conversion": "45 M$",
+   "sourceType": "sentence",
+   "quote": "Corporate operating results in 2018 included one-time transaction-related charges of approximately $45 associated with the costs to complete the CSRA acquisition.",
+   "blockIndex": 401,
+   "sectionId": "item-7",
+   "sectionTitle": "MANAGEMENT’S DISCUSSION AND ANALYSIS OF FINANCIAL CONDITION AND RESULTS OF OPERATIONS",
+   "page": "38",
+   "confidence": 0.9,
+   "rationale": "One-time transaction costs for the CSRA acquisition are non-recurring and distort reported operating earnings.",
+   "summary": "General Dynamics recorded $45 million in one-time transaction charges related to completing the CSRA acquisition within its Corporate operating results.",
+   "proposedAdjustment": "add back to operating income",
+   "effectOnNopat": "increase",
+   "effectOnInvestedCapital": "none",
+   "status": "ai",
+   "flags": [],
+   "alsoFound": [],
+   "provider": "scaleway",
+   "model": "qwen3.6-35b-a3b",
+   "promptVersion": "extract.v5",
+   "chunkTokens": 60000
+  },
+  {
+   "id": "0000040533-19-000010:435:tax_item:13",
+   "label": "tax expense",
+   "category": "tax_item",
+   "amountAsPrinted": "13",
+   "unit": "millions",
+   "amountM": 13,
+   "negative": false,
+   "conversion": "13 M$",
+   "sourceType": "sentence",
+   "quote": "However, the sale generated a taxable gain, resulting in tax expense of $13.",
+   "blockIndex": 435,
+   "sectionId": "item-7",
+   "sectionTitle": "MANAGEMENT’S DISCUSSION AND ANALYSIS OF FINANCIAL CONDITION AND RESULTS OF OPERATIONS",
+   "page": "41",
+   "confidence": 1,
+   "rationale": "A one-time tax expense from a divestiture distorts the effective tax rate and net operating profit after taxes.",
+   "summary": "The disposal of certain CSRA operations to resolve a conflict of interest generated a taxable gain, resulting in a $13 million one-time tax expense.",
+   "proposedAdjustment": "reclassify out of income tax",
+   "effectOnNopat": "unclear",
+   "effectOnInvestedCapital": "none",
+   "status": "ai",
+   "flags": [],
+   "alsoFound": [],
+   "provider": "scaleway",
+   "model": "qwen3.6-35b-a3b",
+   "promptVersion": "extract.v5",
+   "chunkTokens": 60000
+  },
+  {
+   "id": "0000040533-19-000010:532:operating_leases:1689",
+   "label": "Operating leases",
+   "modelLabel": "Operating leases",
+   "category": "operating_leases",
+   "amountAsPrinted": "1,689",
+   "unit": "millions",
+   "amountM": 1689,
+   "negative": false,
+   "conversion": "1,689 M$",
+   "sourceType": "table-row",
+   "quote": "Operating leases | 1,689 | 297 | 430 | 264 | 698",
+   "blockIndex": 532,
+   "sectionId": "item-7",
+   "sectionTitle": "MANAGEMENT’S DISCUSSION AND ANALYSIS OF FINANCIAL CONDITION AND RESULTS OF OPERATIONS",
+   "page": "51",
+   "confidence": 1,
+   "rationale": "Operating lease commitments are off-balance sheet obligations that should be capitalized to accurately reflect invested capital and debt.",
+   "summary": "The total future minimum payments under non-cancelable operating leases as of December 31, 2018, were $1,689 million.",
+   "proposedAdjustment": "capitalise as asset and debt",
+   "effectOnNopat": "increase",
+   "effectOnInvestedCapital": "increase",
+   "status": "ai",
+   "flags": [
+    "label_missing"
+   ],
+   "alsoFound": [],
+   "provider": "scaleway",
+   "model": "qwen3.6-35b-a3b",
+   "promptVersion": "extract.v5",
+   "chunkTokens": 60000
+  }
+ ],
+ "secondClassifications": {
+  "0000040533-19-000010:401:acquisition_costs:45": {
+   "itemId": "0000040533-19-000010:401:acquisition_costs:45",
+   "operating": "non-operating",
+   "recurring": "non-recurring",
+   "treatment": "add back to operating income",
+   "ai": {
+    "operating": "non-operating",
+    "recurring": "non-recurring",
+    "treatment": "add back to operating income"
+   },
+   "rule": null,
+   "recurrence": null,
+   "effectOnNopat": "increase",
+   "effectOnInvestedCapital": "none",
+   "confidence": 0.95,
+   "rationale": "The text explicitly identifies the $45 million charge as one-time and directly tied to the CSRA acquisition, making it a non-recurring item outside the core business that should be added back to operating income.",
+   "supportingQuote": "Corporate operating results in 2018 included one-time transaction-related charges of approximately $45 associated with the costs to complete the CSRA acquisition.",
+   "quoteVerified": true,
+   "blockIndex": 401,
+   "page": "38",
+   "sectionId": "item-7",
+   "flags": [],
+   "amountM": 45,
+   "provider": "scaleway",
+   "model": "qwen3.6-35b-a3b",
+   "promptVersion": "classify.v2",
+   "usage": {
+    "inputTokens": 2909,
+    "outputTokens": 2567,
+    "totalTokens": 5476
+   },
+   "contextTokens": 1596,
+   "computedAt": "2026-11-22T17:24:57.011Z"
+  },
+  "0000040533-19-000010:435:tax_item:13": {
+   "itemId": "0000040533-19-000010:435:tax_item:13",
+   "operating": "non-operating",
+   "recurring": "non-recurring",
+   "treatment": "reclassify (e.g. tax, not operating)",
+   "ai": {
+    "operating": "non-operating",
+    "recurring": "non-recurring",
+    "treatment": "reclassify (e.g. tax, not operating)"
+   },
+   "rule": {
+    "id": "tax-item",
+    "reason": "Tax rule: an income tax item is not part of operating income (nor operating litigation); it is kept out of NOPAT's operating items.",
+    "overrode": false
+   },
+   "recurrence": null,
+   "effectOnNopat": "decrease",
+   "effectOnInvestedCapital": "none",
+   "confidence": 0.95,
+   "rationale": "The $13 million tax expense arises from a one-time taxable gain on the required sale of CSRA operations, so it should be reclassified as a non-operating tax item.",
+   "supportingQuote": "However, the sale generated a taxable gain, resulting in tax expense of $13.",
+   "quoteVerified": true,
+   "blockIndex": 435,
+   "page": "41",
+   "sectionId": "item-7",
+   "flags": [
+    "block_id_corrected"
+   ],
+   "amountM": 13,
+   "provider": "scaleway",
+   "model": "qwen3.6-35b-a3b",
+   "promptVersion": "classify.v2",
+   "usage": {
+    "inputTokens": 3215,
+    "outputTokens": 1975,
+    "totalTokens": 5190
+   },
+   "contextTokens": 2347,
+   "computedAt": "2026-11-22T17:25:06.460Z"
+  },
+  "0000040533-19-000010:532:operating_leases:1689": {
+   "itemId": "0000040533-19-000010:532:operating_leases:1689",
+   "operating": "operating",
+   "recurring": "recurring",
+   "treatment": "capitalise as asset and debt (pre-ASC 842)",
+   "ai": {
+    "operating": "operating",
+    "recurring": "recurring",
+    "treatment": "capitalise as asset and debt (pre-ASC 842)"
+   },
+   "rule": {
+    "id": "lease-asc840",
+    "reason": "Lease rule: Pre-ASC 842 (year from 2018-01-01); no lease assets on the balance sheet. Operating leases are off the balance sheet, so the commitments are capitalised.",
+    "overrode": false
+   },
+   "recurrence": null,
+   "effectOnNopat": "increase",
+   "effectOnInvestedCapital": "increase",
+   "confidence": 0.95,
+   "rationale": "The table discloses future contractual payments for operating leases, which are off-balance-sheet commitments that must be capitalized as an asset and corresponding debt under the pre-ASC 842 accounting framework.",
+   "supportingQuote": "Operating leases | 1,689 | 297 | 430 | 264 | 698",
+   "quoteVerified": true,
+   "blockIndex": 532,
+   "page": "51",
+   "sectionId": "item-7",
+   "flags": [],
+   "amountM": 1689,
+   "provider": "scaleway",
+   "model": "qwen3.6-35b-a3b",
+   "promptVersion": "classify.v2",
+   "usage": {
+    "inputTokens": 5287,
+    "outputTokens": 1861,
+    "totalTokens": 7148
+   },
+   "contextTokens": 5204,
+   "computedAt": "2026-11-22T17:25:15.479Z"
+  }
+ }
+}

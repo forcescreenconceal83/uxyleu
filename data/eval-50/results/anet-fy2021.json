@@ -1,0 +1,402 @@
+{
+ "name": "anet-fy2021",
+ "set": "test",
+ "attempts": 1,
+ "completed": true,
+ "failedStage": null,
+ "error": null,
+ "startedAt": "2026-11-22T15:17:54.457Z",
+ "seconds": 98,
+ "stepSeconds": {
+  "1": 0,
+  "2": 42.9,
+  "3": 29.9,
+  "6": 22.3,
+  "4-5-7": 2.4
+ },
+ "meter": {
+  "models": {
+   "scaleway/qwen3.6-35b-a3b": {
+    "calls": 4,
+    "rateLimited": 0,
+    "failed": 0,
+    "inputTokens": 62436,
+    "outputTokens": 13824
+   }
+  },
+  "sec": 122,
+  "fred": 5
+ },
+ "promptVersions": {
+  "extract": "extract.v5",
+  "classify": "classify.v2",
+  "mapline": "mapline.v2"
+ },
+ "chunks": [
+  {
+   "id": "k60-f7e724a2",
+   "status": "done",
+   "producedBy": "scaleway/qwen3.6-35b-a3b"
+  }
+ ],
+ "chunkRetries": [],
+ "classifyErrors": [],
+ "maplineErrors": [],
+ "lineProposalsAi": 0,
+ "items": [
+  {
+   "id": "0001596532-22-000026:844:inventory_writedown:61.8",
+   "label": "inventory write-downs",
+   "category": "inventory_writedown",
+   "amountM": 61.8,
+   "located": true,
+   "verbatim": true,
+   "amountMatch": true,
+   "flags": [],
+   "model": "scaleway/qwen3.6-35b-a3b",
+   "status": "to_decide",
+   "reasons": [
+    "disagreement",
+    "ambiguous_category"
+   ],
+   "disagreement": true,
+   "ruleId": null,
+   "ruleOverrode": false,
+   "recurrence": false,
+   "aiTreatment": "no adjustment",
+   "treatment": "no adjustment",
+   "confidence": 0.95,
+   "classifyModel": "scaleway/qwen3.6-35b-a3b"
+  },
+  {
+   "id": "0001596532-22-000026:1008:operating_leases:87.003",
+   "label": "Total undiscounted operating lease payments (excluding non-lease components)",
+   "category": "operating_leases",
+   "amountM": 87.003,
+   "located": true,
+   "verbatim": true,
+   "amountMatch": true,
+   "flags": [],
+   "model": "scaleway/qwen3.6-35b-a3b",
+   "status": "ai",
+   "reasons": [],
+   "disagreement": false,
+   "ruleId": "lease-asc842",
+   "ruleOverrode": false,
+   "recurrence": false,
+   "aiTreatment": "already on balance sheet – no adjustment",
+   "treatment": "already on balance sheet – no adjustment",
+   "confidence": 1,
+   "classifyModel": "scaleway/qwen3.6-35b-a3b"
+  },
+  {
+   "id": "0001596532-22-000026:1076:tax_item:27.4",
+   "label": "increase of our valuation allowance on our deferred tax assets",
+   "category": "tax_item",
+   "amountM": 27.4,
+   "located": true,
+   "verbatim": true,
+   "amountMatch": true,
+   "flags": [],
+   "model": "scaleway/qwen3.6-35b-a3b",
+   "status": "ai",
+   "reasons": [],
+   "disagreement": false,
+   "ruleId": "tax-item",
+   "ruleOverrode": false,
+   "recurrence": false,
+   "aiTreatment": "reclassify (e.g. tax, not operating)",
+   "treatment": "reclassify (e.g. tax, not operating)",
+   "confidence": 0.95,
+   "classifyModel": "scaleway/qwen3.6-35b-a3b"
+  }
+ ],
+ "leaseRegime": "asc842",
+ "scenarios": [
+  {
+   "scenario": "reported",
+   "itemsApplied": 0,
+   "itemsNotApplied": [],
+   "nopatM": 838.2191924336032,
+   "noaM": 685.82374,
+   "netDebtM": -3313.07426,
+   "equityM": 3978.6,
+   "roic": 1.2222078991223069,
+   "roicNm": null,
+   "reportedRoic": 1.3413680501162135,
+   "wacc": 0.07767850558408165,
+   "economicEarningsM": 784.9454292163175,
+   "tieOutDifferenceM": 20.298000000000002,
+   "tieOutOk": false,
+   "nopatCheckM": 1.1368683772161603e-13,
+   "blocking": [
+    "Operating lease liabilities (current, ASC 842) (20.3 M$) is not a line of its own: which line holds it?",
+    "NOA and net debt + equity differ by 20.3 M$"
+   ],
+   "checks": {
+    "pass": 15,
+    "warn": 3,
+    "fail": 2,
+    "total": 20,
+    "failed": [
+     {
+      "id": "bs.tieout",
+      "title": "NOA = net debt + equity",
+      "status": "fail",
+      "explanation": "Net operating assets (685.8 M$) and total capital (665.5 M$) differ by 20.3 M$, more than 0.5 M$. Lines not yet classified: Operating lease liabilities (current, ASC 842) (20.3 M$)."
+     },
+     {
+      "id": "src.proposals",
+      "title": "Every AI line proposal confirmed",
+      "status": "fail",
+      "explanation": "1 line proposal (0 by the AI) is still to confirm: cl → operating."
+     },
+     {
+      "id": "yoy.jumps",
+      "title": "Large moves (over 50%)",
+      "status": "warn",
+      "explanation": "4 lines moved more than 50% from 2020 to 2021: Prepaid expenses and other current assets 94.9 → 237.7 M$ (+150.5%); Accounts payable 134.2 → 202.6 M$ (+51.0%); Accrued liabilities 143.4 → 226.6 M$ (+58.1%); Property, plant and equipment 32.2 → 78.6 M$ (+144.0%). Not an error by itself: check it is a real change, not a different tag or scale."
+     },
+     {
+      "id": "return.identity",
+      "title": "ROE = ROIC + spread × leverage − one-off / equity",
+      "status": "warn",
+      "explanation": "The DuPont ROE (20.5%) differs from net income / equity (21.1%) by −0.6%: NOA and net debt + equity differ by 20.3 M$."
+     },
+     {
+      "id": "return.roic",
+      "title": "ROIC is plausible (−50% to 100%)",
+      "status": "warn",
+      "explanation": "ROIC is 122.2%: NOPAT 838.2 M$ on NOA 685.8 M$. Check that no operating asset is classified as financing in step 4."
+     }
+    ]
+   },
+   "roicOpen": [],
+   "pendingLineProposals": 1,
+   "assumptions": {
+    "taxRate": 0.09670966903324707,
+    "leaseRate": 0.05,
+    "operatingCashShare": 0.02
+   }
+  },
+  {
+   "scenario": "aiOnly",
+   "itemsApplied": 2,
+   "itemsNotApplied": [
+    {
+     "label": "increase of our valuation allowance on our deferred tax assets",
+     "reason": "direction unclear"
+    }
+   ],
+   "nopatM": 838.2191924336032,
+   "noaM": 685.82374,
+   "netDebtM": -3313.07426,
+   "equityM": 3978.6,
+   "roic": 1.2222078991223069,
+   "roicNm": null,
+   "reportedRoic": 1.3413680501162135,
+   "wacc": 0.07767850558408165,
+   "economicEarningsM": 784.9454292163175,
+   "tieOutDifferenceM": 20.298000000000002,
+   "tieOutOk": false,
+   "nopatCheckM": 1.1368683772161603e-13,
+   "blocking": [
+    "Operating lease liabilities (current, ASC 842) (20.3 M$) is not a line of its own: which line holds it?",
+    "NOA and net debt + equity differ by 20.3 M$"
+   ],
+   "checks": {
+    "pass": 15,
+    "warn": 3,
+    "fail": 2,
+    "total": 20,
+    "failed": [
+     {
+      "id": "bs.tieout",
+      "title": "NOA = net debt + equity",
+      "status": "fail",
+      "explanation": "Net operating assets (685.8 M$) and total capital (665.5 M$) differ by 20.3 M$, more than 0.5 M$. Lines not yet classified: Operating lease liabilities (current, ASC 842) (20.3 M$)."
+     },
+     {
+      "id": "src.proposals",
+      "title": "Every AI line proposal confirmed",
+      "status": "fail",
+      "explanation": "1 line proposal (0 by the AI) is still to confirm: cl → operating."
+     },
+     {
+      "id": "yoy.jumps",
+      "title": "Large moves (over 50%)",
+      "status": "warn",
+      "explanation": "4 lines moved more than 50% from 2020 to 2021: Prepaid expenses and other current assets 94.9 → 237.7 M$ (+150.5%); Accounts payable 134.2 → 202.6 M$ (+51.0%); Accrued liabilities 143.4 → 226.6 M$ (+58.1%); Property, plant and equipment 32.2 → 78.6 M$ (+144.0%). Not an error by itself: check it is a real change, not a different tag or scale."
+     },
+     {
+      "id": "return.identity",
+      "title": "ROE = ROIC + spread × leverage − one-off / equity",
+      "status": "warn",
+      "explanation": "The DuPont ROE (20.5%) differs from net income / equity (21.1%) by −0.6%: NOA and net debt + equity differ by 20.3 M$."
+     },
+     {
+      "id": "return.roic",
+      "title": "ROIC is plausible (−50% to 100%)",
+      "status": "warn",
+      "explanation": "ROIC is 122.2%: NOPAT 838.2 M$ on NOA 685.8 M$. Check that no operating asset is classified as financing in step 4."
+     }
+    ]
+   },
+   "roicOpen": [],
+   "pendingLineProposals": 1,
+   "assumptions": {
+    "taxRate": 0.09670966903324707,
+    "leaseRate": 0.05,
+    "operatingCashShare": 0.02
+   }
+  },
+  {
+   "scenario": "rulesAll",
+   "itemsApplied": 2,
+   "itemsNotApplied": [
+    {
+     "label": "increase of our valuation allowance on our deferred tax assets",
+     "reason": "direction unclear"
+    }
+   ],
+   "nopatM": 838.2191924336032,
+   "noaM": 685.82374,
+   "netDebtM": -3313.07426,
+   "equityM": 3978.6,
+   "roic": 1.2222078991223069,
+   "roicNm": null,
+   "reportedRoic": 1.3413680501162135,
+   "wacc": 0.07767850558408165,
+   "economicEarningsM": 784.9454292163175,
+   "tieOutDifferenceM": 20.298000000000002,
+   "tieOutOk": false,
+   "nopatCheckM": 1.1368683772161603e-13,
+   "blocking": [
+    "Operating lease liabilities (current, ASC 842) (20.3 M$) is not a line of its own: which line holds it?",
+    "NOA and net debt + equity differ by 20.3 M$"
+   ],
+   "checks": {
+    "pass": 15,
+    "warn": 3,
+    "fail": 2,
+    "total": 20,
+    "failed": [
+     {
+      "id": "bs.tieout",
+      "title": "NOA = net debt + equity",
+      "status": "fail",
+      "explanation": "Net operating assets (685.8 M$) and total capital (665.5 M$) differ by 20.3 M$, more than 0.5 M$. Lines not yet classified: Operating lease liabilities (current, ASC 842) (20.3 M$)."
+     },
+     {
+      "id": "src.proposals",
+      "title": "Every AI line proposal confirmed",
+      "status": "fail",
+      "explanation": "1 line proposal (0 by the AI) is still to confirm: cl → operating."
+     },
+     {
+      "id": "yoy.jumps",
+      "title": "Large moves (over 50%)",
+      "status": "warn",
+      "explanation": "4 lines moved more than 50% from 2020 to 2021: Prepaid expenses and other current assets 94.9 → 237.7 M$ (+150.5%); Accounts payable 134.2 → 202.6 M$ (+51.0%); Accrued liabilities 143.4 → 226.6 M$ (+58.1%); Property, plant and equipment 32.2 → 78.6 M$ (+144.0%). Not an error by itself: check it is a real change, not a different tag or scale."
+     },
+     {
+      "id": "return.identity",
+      "title": "ROE = ROIC + spread × leverage − one-off / equity",
+      "status": "warn",
+      "explanation": "The DuPont ROE (20.5%) differs from net income / equity (21.1%) by −0.6%: NOA and net debt + equity differ by 20.3 M$."
+     },
+     {
+      "id": "return.roic",
+      "title": "ROIC is plausible (−50% to 100%)",
+      "status": "warn",
+      "explanation": "ROIC is 122.2%: NOPAT 838.2 M$ on NOA 685.8 M$. Check that no operating asset is classified as financing in step 4."
+     }
+    ]
+   },
+   "roicOpen": [],
+   "pendingLineProposals": 1,
+   "assumptions": {
+    "taxRate": 0.09670966903324707,
+    "leaseRate": 0.05,
+    "operatingCashShare": 0.02
+   }
+  },
+  {
+   "scenario": "rulesQueueOut",
+   "itemsApplied": 1,
+   "itemsNotApplied": [
+    {
+     "label": "increase of our valuation allowance on our deferred tax assets",
+     "reason": "direction unclear"
+    }
+   ],
+   "nopatM": 838.2191924336032,
+   "noaM": 685.82374,
+   "netDebtM": -3313.07426,
+   "equityM": 3978.6,
+   "roic": 1.2222078991223069,
+   "roicNm": null,
+   "reportedRoic": 1.3413680501162135,
+   "wacc": 0.07767850558408165,
+   "economicEarningsM": 784.9454292163175,
+   "tieOutDifferenceM": 20.298000000000002,
+   "tieOutOk": false,
+   "nopatCheckM": 1.1368683772161603e-13,
+   "blocking": [
+    "Operating lease liabilities (current, ASC 842) (20.3 M$) is not a line of its own: which line holds it?",
+    "NOA and net debt + equity differ by 20.3 M$"
+   ],
+   "checks": {
+    "pass": 15,
+    "warn": 3,
+    "fail": 2,
+    "total": 20,
+    "failed": [
+     {
+      "id": "bs.tieout",
+      "title": "NOA = net debt + equity",
+      "status": "fail",
+      "explanation": "Net operating assets (685.8 M$) and total capital (665.5 M$) differ by 20.3 M$, more than 0.5 M$. Lines not yet classified: Operating lease liabilities (current, ASC 842) (20.3 M$)."
+     },
+     {
+      "id": "src.proposals",
+      "title": "Every AI line proposal confirmed",
+      "status": "fail",
+      "explanation": "1 line proposal (0 by the AI) is still to confirm: cl → operating."
+     },
+     {
+      "id": "yoy.jumps",
+      "title": "Large moves (over 50%)",
+      "status": "warn",
+      "explanation": "4 lines moved more than 50% from 2020 to 2021: Prepaid expenses and other current assets 94.9 → 237.7 M$ (+150.5%); Accounts payable 134.2 → 202.6 M$ (+51.0%); Accrued liabilities 143.4 → 226.6 M$ (+58.1%); Property, plant and equipment 32.2 → 78.6 M$ (+144.0%). Not an error by itself: check it is a real change, not a different tag or scale."
+     },
+     {
+      "id": "return.identity",
+      "title": "ROE = ROIC + spread × leverage − one-off / equity",
+      "status": "warn",
+      "explanation": "The DuPont ROE (20.5%) differs from net income / equity (21.1%) by −0.6%: NOA and net debt + equity differ by 20.3 M$."
+     },
+     {
+      "id": "return.roic",
+      "title": "ROIC is plausible (−50% to 100%)",
+      "status": "warn",
+      "explanation": "ROIC is 122.2%: NOPAT 838.2 M$ on NOA 685.8 M$. Check that no operating asset is classified as financing in step 4."
+     }
+    ]
+   },
+   "roicOpen": [],
+   "pendingLineProposals": 1,
+   "assumptions": {
+    "taxRate": 0.09670966903324707,
+    "leaseRate": 0.05,
+    "operatingCashShare": 0.02
+   }
+  }
+ ],
+ "peers": {
+  "status": "ok",
+  "proposed": 8,
+  "figures": 8,
+  "medianRoic": 0.147814253497416
+ }
+}

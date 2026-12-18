@@ -1,0 +1,60 @@
+/*
+ * The printed report (A4, browser "Save as PDF"): only the document prints, sections start on
+ * their own page where marked, rows never split, table headers repeat. The footer sentence and
+ * the disclaimer repeat on every page in the page margin (set by ReportPage, from the model).
+ */
+@media print {
+  html,
+  body {
+    background: #ffffff !important;
+    overflow: visible !important;
+  }
+  .report-chrome {
+    display: none !important;
+  }
+  .report-sheet {
+    padding: 0 !important;
+    box-shadow: none !important;
+    border: 0 !important;
+    max-width: none !important;
+  }
+  .report-doc {
+    max-width: none !important;
+    font-size: 10.5pt;
+  }
+  .report-cover {
+    break-after: page;
+  }
+  .report-break {
+    break-before: page;
+  }
+  .report-section {
+    margin-top: 0;
+  }
+  .report-section + .report-section:not(.report-break) {
+    margin-top: 8mm;
+  }
+  .report-row {
+    break-inside: avoid;
+  }
+  thead {
+    display: table-header-group;
+  }
+  h2,
+  h3 {
+    break-after: avoid;
+  }
+  a {
+    text-decoration: none;
+  }
+  /* The in-flow footer is replaced by the page-margin footer on every page. */
+  .report-footer {
+    display: none;
+  }
+}
+
+@media screen {
+  .report-section + .report-section {
+    margin-top: 2.25rem;
+  }
+}

@@ -1,0 +1,72 @@
+[
+ {
+  "id": "2026-10-25T16:00:08.000Z:0000849399-15-000007:787:litigation:25:3:modify",
+  "at": "2026-10-25T16:00:08.000Z",
+  "tool": "3-classify",
+  "itemId": "0000849399-15-000007:787:litigation:25",
+  "itemLabel": "Litigation accrual",
+  "aiProposal": {
+   "amountAsPrinted": "25",
+   "unit": "millions",
+   "amountM": 25,
+   "quote": "Our current estimate of the low end of the range of the probable estimated loss from this matter is $25 million, which we have accrued.",
+   "page": "64",
+   "sectionId": "note-7",
+   "status": "validated",
+   "confidence": 0.9,
+   "flags": []
+  },
+  "decision": "modify",
+  "reason": "Validation decision — to be redone by the group",
+  "newAmountM": null,
+  "provider": "scaleway",
+  "model": "qwen3.6-35b-a3b",
+  "promptVersion": "classify.v1",
+  "chunkTokens": 0,
+  "classification": {
+   "proposed": {
+    "operating": "non-operating",
+    "recurring": "non-recurring",
+    "treatment": "add back to operating income",
+    "confidence": 0.9,
+    "rule": null,
+    "ai": {
+     "operating": "non-operating",
+     "recurring": "non-recurring",
+     "treatment": "add back to operating income"
+    }
+   },
+   "decided": {
+    "operating": "operating",
+    "recurring": "non-recurring",
+    "treatment": "no adjustment"
+   }
+  }
+ },
+ {
+  "id": "2026-10-25T16:00:13.000Z:0000849399-15-000007:787:litigation:25:accept",
+  "at": "2026-10-25T16:00:13.000Z",
+  "tool": "2-extract",
+  "itemId": "0000849399-15-000007:787:litigation:25",
+  "itemLabel": "Litigation accrual",
+  "aiProposal": {
+   "amountAsPrinted": "25",
+   "unit": "millions",
+   "amountM": 25,
+   "quote": "Our current estimate of the low end of the range of the probable estimated loss from this matter is $25 million, which we have accrued.",
+   "page": "64",
+   "sectionId": "note-7",
+   "status": "ai",
+   "confidence": 0.9,
+   "flags": []
+  },
+  "decision": "accept",
+  "provider": "scaleway",
+  "model": "qwen3.6-35b-a3b",
+  "promptVersion": "extract.v4",
+  "chunkTokens": 60000,
+  "reason": "Validation decision — to be redone by the group",
+  "newAmountM": null,
+  "previousStatus": "ai"
+ }
+]

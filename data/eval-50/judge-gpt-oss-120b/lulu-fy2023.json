@@ -1,0 +1,117 @@
+{
+ "name": "lulu-fy2023",
+ "judge": "scaleway/gpt-oss-120b",
+ "promptVersion": "judge.v1",
+ "records": {
+  "0001397187-23-000012:385:impairment:407.913": {
+   "itemId": "0001397187-23-000012:385:impairment:407.913",
+   "label": "Impairment of goodwill and other assets",
+   "at": "2026-11-22T18:15:41.023Z",
+   "model": "scaleway/gpt-oss-120b",
+   "verdict": {
+    "genuineUnusual": "yes",
+    "classificationCorrect": "yes",
+    "expectedTreatment": "add back to operating income",
+    "rationale": "Impairments of goodwill and other assets are non‑recurring, non‑cash charges that are recorded in operating expenses. Analysts typically add them back when converting reported earnings to economic earnings.",
+    "supportingQuote": "[b749 · p.61 · table] Impairment of goodwill and other assets | $407,913",
+    "blockId": "b749 · p.61 · table"
+   },
+   "quoteVerified": false,
+   "usage": {
+    "inputTokens": 2834,
+    "outputTokens": 648,
+    "totalTokens": 3482
+   },
+   "seconds": 6,
+   "error": null
+  },
+  "0001397187-23-000012:430:inventory_writedown:62.928": {
+   "itemId": "0001397187-23-000012:430:inventory_writedown:62.928",
+   "label": "lululemon Studio obsolescence provision",
+   "at": "2026-11-22T18:15:46.920Z",
+   "model": "scaleway/gpt-oss-120b",
+   "verdict": {
+    "genuineUnusual": "yes",
+    "classificationCorrect": "yes",
+    "expectedTreatment": "add back to operating income",
+    "rationale": "The obsolescence provision is an inventory write‑down recorded in cost of goods sold, a non‑recurring charge that should be added back when converting reported operating income to economic earnings.",
+    "supportingQuote": "[b749 · p.61 · table] Obsolescence provision | $62,928",
+    "blockId": "b749 · p.61 · table"
+   },
+   "quoteVerified": false,
+   "usage": {
+    "inputTokens": 1603,
+    "outputTokens": 678,
+    "totalTokens": 2281
+   },
+   "seconds": 5,
+   "error": null
+  },
+  "0001397187-23-000012:499:operating_leases:1174.024": {
+   "itemId": "0001397187-23-000012:499:operating_leases:1174.024",
+   "label": "Operating leases (minimum rent)",
+   "at": "2026-11-22T18:15:51.634Z",
+   "model": "scaleway/gpt-oss-120b",
+   "verdict": {
+    "genuineUnusual": "no",
+    "classificationCorrect": "yes",
+    "expectedTreatment": "already on balance sheet – no adjustment",
+    "rationale": "Future minimum lease payments are a recurring operating‑lease commitment that is already reflected on the balance sheet as lease liabilities. They are not a one‑off gain or loss, nor a non‑operating tax or restructuring item, so they are not an unusual item requiring separate adjustment when moving from reported to economic earnings.",
+    "supportingQuote": "[b837 · p.68 · table] Future minimum lease payments | $1,174,024",
+    "blockId": "b837·p.68·table"
+   },
+   "quoteVerified": false,
+   "usage": {
+    "inputTokens": 1509,
+    "outputTokens": 665,
+    "totalTokens": 2174
+   },
+   "seconds": 4,
+   "error": null
+  },
+  "0001397187-23-000012:845:tax_item:28.171": {
+   "itemId": "0001397187-23-000012:845:tax_item:28.171",
+   "label": "Impairment of goodwill and other assets (tax effect)",
+   "at": "2026-11-22T18:15:56.039Z",
+   "model": "scaleway/gpt-oss-120b",
+   "verdict": {
+    "genuineUnusual": "yes",
+    "classificationCorrect": "yes",
+    "expectedTreatment": "reclassify (e.g. tax, not operating)",
+    "rationale": "The line is a discrete tax adjustment reflecting the tax effect of a goodwill impairment, which is a non‑recurring, non‑operating event that analysts typically adjust for when converting reported earnings to economic earnings.",
+    "supportingQuote": "[b845 · p.69 · table] Impairment of goodwill and other assets | $(28,171) | $— | $—",
+    "blockId": "b845 · p.69 · table"
+   },
+   "quoteVerified": false,
+   "usage": {
+    "inputTokens": 3120,
+    "outputTokens": 1094,
+    "totalTokens": 4214
+   },
+   "seconds": 10,
+   "error": null
+  },
+  "0001397187-23-000012:426:gain_loss_sale:10.18": {
+   "itemId": "0001397187-23-000012:426:gain_loss_sale:10.18",
+   "label": "Gain on disposal of assets",
+   "at": "2026-11-22T18:16:05.564Z",
+   "model": "scaleway/gpt-oss-120b",
+   "verdict": {
+    "genuineUnusual": "yes",
+    "classificationCorrect": "yes",
+    "expectedTreatment": "remove from operating income",
+    "rationale": "The line is a gain on disposal of assets, a non‑recurring, non‑operating item that is included in Income from operations. Analysts normally subtract such gains when converting reported operating income to economic operating profit (NOPAT).",
+    "supportingQuote": "Gain on disposal of assets | (10,180) | — | —",
+    "blockId": "b880 · p.74 · table"
+   },
+   "quoteVerified": true,
+   "usage": {
+    "inputTokens": 3124,
+    "outputTokens": 657,
+    "totalTokens": 3781
+   },
+   "seconds": 5,
+   "error": null
+  }
+ }
+}

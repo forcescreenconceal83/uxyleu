@@ -1,0 +1,73 @@
+{
+ "name": "hd-fy2016",
+ "judge": "scaleway/gpt-oss-120b",
+ "promptVersion": "judge.v1",
+ "records": {
+  "0000354950-16-000060:472:gain_loss_sale:144": {
+   "itemId": "0000354950-16-000060:472:gain_loss_sale:144",
+   "label": "Gain on sale of HD Supply investment",
+   "at": "2026-11-22T18:12:09.494Z",
+   "model": "scaleway/gpt-oss-120b",
+   "verdict": {
+    "genuineUnusual": "yes",
+    "classificationCorrect": "yes",
+    "expectedTreatment": "no adjustment",
+    "rationale": "The $144 million gain on the sale of the HD Supply investment is a non‑operating, non‑recurring gain on the sale of an investment, which is a classic example of an item analysts adjust when converting reported earnings to economic earnings. Because the gain is already reported outside operating income (included in Interest and Investment Income), the appropriate treatment is to make no adjustment to operating income.",
+    "supportingQuote": "During the second quarter of fiscal 2015, the remaining Principal Shareholder elected to sell shares of HD Supply common stock in a secondary public offering, and the Company again exercised its rights under the Registration Rights Agreement to include its shares in this offering. As a result, the Company sold its remaining 4.1 million shares of HD Supply common stock, for which it received $144 million of proceeds and recognized a corresponding gain in fiscal 2015. The total pretax gain of $144 million is included in Interest and Investment Income in the accompanying Consolidated Statements of Earnings for fiscal 2015.",
+    "blockId": "b472 · p.44"
+   },
+   "quoteVerified": true,
+   "usage": {
+    "inputTokens": 16622,
+    "outputTokens": 732,
+    "totalTokens": 17354
+   },
+   "seconds": 15,
+   "error": null
+  },
+  "0000354950-16-000060:206:litigation:128": {
+   "itemId": "0000354950-16-000060:206:litigation:128",
+   "label": "Data Breach expenses",
+   "at": "2026-11-22T18:12:24.672Z",
+   "model": "scaleway/gpt-oss-120b",
+   "verdict": {
+    "genuineUnusual": "yes",
+    "classificationCorrect": "yes",
+    "expectedTreatment": "add back to operating income",
+    "rationale": "Data breach expenses are a litigation‑related, non‑recurring charge that is included in SG&A (an operating expense). Such items are typically added back when converting reported earnings to economic earnings.",
+    "supportingQuote": "In fiscal 2015, the Company recorded $198 million of pretax gross expenses related to the Data Breach, partially offset by $70 million of expected insurance proceeds, for pretax net expenses of $128 million.",
+    "blockId": "b571 · p.56"
+   },
+   "quoteVerified": true,
+   "usage": {
+    "inputTokens": 15502,
+    "outputTokens": 593,
+    "totalTokens": 16095
+   },
+   "seconds": 9,
+   "error": null
+  },
+  "0000354950-16-000060:x:operating_leases:7423": {
+   "itemId": "0000354950-16-000060:x:operating_leases:7423",
+   "label": "Future minimum payments under operating leases",
+   "at": "2026-11-22T18:12:33.698Z",
+   "model": "scaleway/gpt-oss-120b",
+   "verdict": {
+    "genuineUnusual": "yes",
+    "classificationCorrect": "no",
+    "expectedTreatment": "capitalise as asset and debt (pre-ASC 842)",
+    "rationale": "Future minimum payments under operating leases represent off‑balance‑sheet lease commitments that analysts adjust for when converting reported earnings to economic earnings and when computing invested capital. The proposed classification of “none” fails to capture the required treatment. Under pre‑ASC 842 accounting (FY‑2016), these commitments should be capitalised as a lease asset and corresponding liability.",
+    "supportingQuote": "Operating Leases | 1,489 | $7,423",
+    "blockId": "N/A"
+   },
+   "quoteVerified": false,
+   "usage": {
+    "inputTokens": 733,
+    "outputTokens": 864,
+    "totalTokens": 1597
+   },
+   "seconds": 4,
+   "error": null
+  }
+ }
+}

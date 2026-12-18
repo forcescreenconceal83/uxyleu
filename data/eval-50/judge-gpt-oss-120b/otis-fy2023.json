@@ -1,0 +1,73 @@
+{
+ "name": "otis-fy2023",
+ "judge": "scaleway/gpt-oss-120b",
+ "promptVersion": "judge.v1",
+ "records": {
+  "0001781335-24-000013:349:restructuring:67": {
+   "itemId": "0001781335-24-000013:349:restructuring:67",
+   "label": "Total restructuring costs",
+   "at": "2026-11-22T18:22:55.992Z",
+   "model": "scaleway/gpt-oss-120b",
+   "verdict": {
+    "genuineUnusual": "no",
+    "classificationCorrect": "yes",
+    "expectedTreatment": "no adjustment",
+    "rationale": "The quoted line shows amortization of intangible assets, a routine, recurring operating expense, not a one‑off or unusual item such as restructuring or impairment. Therefore it is not a genuine unusual item and the appropriate classification is to leave it as is (no adjustment).",
+    "supportingQuote": "[b695 · p.67] Amortization of intangible assets was $67 million, $73 million and $87 million in 2023, 2022 and 2021, respectively.",
+    "blockId": "b695"
+   },
+   "quoteVerified": false,
+   "usage": {
+    "inputTokens": 1793,
+    "outputTokens": 657,
+    "totalTokens": 2450
+   },
+   "seconds": 5,
+   "error": null
+  },
+  "0001781335-24-000013:841:other:16": {
+   "itemId": "0001781335-24-000013:841:other:16",
+   "label": "UpLift transformation costs",
+   "at": "2026-11-22T18:23:01.007Z",
+   "model": "scaleway/gpt-oss-120b",
+   "verdict": {
+    "genuineUnusual": "yes",
+    "classificationCorrect": "yes",
+    "expectedTreatment": "no adjustment",
+    "rationale": "The $16 million UpLift transformation cost is described as an incremental, non‑restructuring expense recorded in Other income (expense), i.e., outside operating income. Such one‑off transformation expenses are the type of unusual items analysts review when converting reported earnings to economic earnings. Because the company already places the amount below operating income, no further adjustment to operating income is required under the information provided.",
+    "supportingQuote": "In 2023, we incurred $16 million of incremental, non-restructuring costs associated with transforming our operating model as a part of UpLift (\"UpLift transformation costs\"), including consulting and personnel costs, which are recorded in Other income (expense), net in the Consolidated Statements of Operations.",
+    "blockId": "b841 · p.82"
+   },
+   "quoteVerified": true,
+   "usage": {
+    "inputTokens": 3166,
+    "outputTokens": 1102,
+    "totalTokens": 4268
+   },
+   "seconds": 8,
+   "error": null
+  },
+  "0001781335-24-000013:893:operating_leases:448": {
+   "itemId": "0001781335-24-000013:893:operating_leases:448",
+   "label": "Future minimum operating lease payments",
+   "at": "2026-11-22T18:23:09.333Z",
+   "model": "scaleway/gpt-oss-120b",
+   "verdict": {
+    "genuineUnusual": "no",
+    "classificationCorrect": "no",
+    "expectedTreatment": "no adjustment",
+    "rationale": "The disclosed figure is the total undiscounted future operating‑lease payments, a routine disclosure of lease commitments. It is not a one‑off gain, loss, or expense that needs to be added back or removed from operating income, nor is it a balance‑sheet item that is missing (the discounted lease liability is already reported). Therefore it is not a genuine unusual item, and the proposed classification of “already on balance sheet – no adjustment” is inaccurate because the undiscounted amount itself is not on the balance sheet.",
+    "supportingQuote": "[b893 · p.88 · table] Total undiscounted lease payments | 448",
+    "blockId": "b893 · p.88 · table"
+   },
+   "quoteVerified": false,
+   "usage": {
+    "inputTokens": 1931,
+    "outputTokens": 883,
+    "totalTokens": 2814
+   },
+   "seconds": 6,
+   "error": null
+  }
+ }
+}

@@ -1,0 +1,311 @@
+{
+ "name": "nke-fy2017",
+ "set": "test",
+ "attempts": 1,
+ "completed": true,
+ "failedStage": null,
+ "error": null,
+ "startedAt": "2026-11-22T15:23:26.883Z",
+ "seconds": 68,
+ "stepSeconds": {
+  "1": 0,
+  "2": 43.6,
+  "3": 18.8,
+  "6": 4.3,
+  "4-5-7": 1.7
+ },
+ "meter": {
+  "models": {
+   "scaleway/qwen3.6-35b-a3b": {
+    "calls": 3,
+    "rateLimited": 0,
+    "failed": 0,
+    "inputTokens": 70270,
+    "outputTokens": 9519
+   }
+  },
+  "sec": 34,
+  "fred": 1
+ },
+ "promptVersions": {
+  "extract": "extract.v5",
+  "classify": "classify.v2",
+  "mapline": "mapline.v2"
+ },
+ "chunks": [
+  {
+   "id": "k60-4ebeee7f",
+   "status": "done",
+   "producedBy": "scaleway/qwen3.6-35b-a3b"
+  }
+ ],
+ "chunkRetries": [],
+ "classifyErrors": [],
+ "maplineErrors": [],
+ "lineProposalsAi": 0,
+ "items": [
+  {
+   "id": "0000320187-17-000090:735:tax_item:3.2",
+   "label": "Resolution of a U.S. tax matter",
+   "category": "tax_item",
+   "amountM": 3.2,
+   "located": true,
+   "verbatim": true,
+   "amountMatch": true,
+   "flags": [
+    "unit_conflict"
+   ],
+   "model": "scaleway/qwen3.6-35b-a3b",
+   "status": "to_decide",
+   "reasons": [
+    "extraction_check"
+   ],
+   "disagreement": false,
+   "ruleId": "tax-item",
+   "ruleOverrode": false,
+   "recurrence": false,
+   "aiTreatment": "reclassify (e.g. tax, not operating)",
+   "treatment": "reclassify (e.g. tax, not operating)",
+   "confidence": 0.95,
+   "classifyModel": "scaleway/qwen3.6-35b-a3b"
+  },
+  {
+   "id": "0000320187-17-000090:509:operating_leases:3905",
+   "label": "Operating Leases",
+   "category": "operating_leases",
+   "amountM": 3905,
+   "located": true,
+   "verbatim": true,
+   "amountMatch": true,
+   "flags": [
+    "label_missing"
+   ],
+   "model": "scaleway/qwen3.6-35b-a3b",
+   "status": "ai",
+   "reasons": [],
+   "disagreement": false,
+   "ruleId": "lease-asc840",
+   "ruleOverrode": false,
+   "recurrence": false,
+   "aiTreatment": "capitalise as asset and debt (pre-ASC 842)",
+   "treatment": "capitalise as asset and debt (pre-ASC 842)",
+   "confidence": 0.95,
+   "classifyModel": "scaleway/qwen3.6-35b-a3b"
+  }
+ ],
+ "leaseRegime": "asc840",
+ "scenarios": [
+  {
+   "scenario": "reported",
+   "itemsApplied": 0,
+   "itemsNotApplied": [],
+   "nopatM": 4069.9140401146133,
+   "noaM": 10717,
+   "netDebtM": -1690,
+   "equityM": 12407,
+   "roic": 0.3797624372599247,
+   "roicNm": null,
+   "reportedRoic": 0.42273180458624127,
+   "wacc": null,
+   "economicEarningsM": null,
+   "tieOutDifferenceM": 0,
+   "tieOutOk": true,
+   "nopatCheckM": 0,
+   "blocking": [
+    "Operating income: no tag found (OperatingIncomeLoss)"
+   ],
+   "checks": {
+    "pass": 18,
+    "warn": 1,
+    "fail": 1,
+    "total": 20,
+    "failed": [
+     {
+      "id": "yoy.jumps",
+      "title": "Large moves (over 50%)",
+      "status": "warn",
+      "explanation": "2 lines moved more than 50% from 2016 to 2017: Short-term borrowings 1.0 → 325.0 M$ (+32400.0%); Long-term debt 1,993.0 → 3,471.0 M$ (+74.2%). Not an error by itself: check it is a real change, not a different tag or scale."
+     },
+     {
+      "id": "return.wacc",
+      "title": "Every cost-of-capital input is set",
+      "status": "fail",
+      "explanation": "Open in step 5: Needs choice: industry. WACC and economic earnings are not computed."
+     }
+    ]
+   },
+   "roicOpen": [
+    "Needs choice: industry"
+   ],
+   "pendingLineProposals": 0,
+   "assumptions": {
+    "taxRate": 0.1322144903806795,
+    "leaseRate": 0.0507,
+    "operatingCashShare": 0.02
+   }
+  },
+  {
+   "scenario": "aiOnly",
+   "itemsApplied": 1,
+   "itemsNotApplied": [
+    {
+     "label": "Resolution of a U.S. tax matter",
+     "reason": "direction unclear"
+    }
+   ],
+   "nopatM": 4137.163624833924,
+   "noaM": 14223.589589970015,
+   "netDebtM": 1816.5895899700154,
+   "equityM": 12407,
+   "roic": 0.29086635259437665,
+   "roicNm": null,
+   "reportedRoic": 0.42273180458624127,
+   "wacc": null,
+   "economicEarningsM": null,
+   "tieOutDifferenceM": 0,
+   "tieOutOk": true,
+   "nopatCheckM": 0,
+   "blocking": [
+    "Operating income: no tag found (OperatingIncomeLoss)"
+   ],
+   "checks": {
+    "pass": 18,
+    "warn": 1,
+    "fail": 1,
+    "total": 20,
+    "failed": [
+     {
+      "id": "yoy.jumps",
+      "title": "Large moves (over 50%)",
+      "status": "warn",
+      "explanation": "2 lines moved more than 50% from 2016 to 2017: Short-term borrowings 1.0 → 325.0 M$ (+32400.0%); Long-term debt 1,993.0 → 3,471.0 M$ (+74.2%). Not an error by itself: check it is a real change, not a different tag or scale."
+     },
+     {
+      "id": "return.wacc",
+      "title": "Every cost-of-capital input is set",
+      "status": "fail",
+      "explanation": "Open in step 5: Needs choice: industry. WACC and economic earnings are not computed."
+     }
+    ]
+   },
+   "roicOpen": [
+    "Needs choice: industry"
+   ],
+   "pendingLineProposals": 0,
+   "assumptions": {
+    "taxRate": 0.1322144903806795,
+    "leaseRate": 0.022099999999999998,
+    "operatingCashShare": 0.02
+   }
+  },
+  {
+   "scenario": "rulesAll",
+   "itemsApplied": 1,
+   "itemsNotApplied": [
+    {
+     "label": "Resolution of a U.S. tax matter",
+     "reason": "direction unclear"
+    }
+   ],
+   "nopatM": 4137.163624833924,
+   "noaM": 14223.589589970015,
+   "netDebtM": 1816.5895899700154,
+   "equityM": 12407,
+   "roic": 0.29086635259437665,
+   "roicNm": null,
+   "reportedRoic": 0.42273180458624127,
+   "wacc": null,
+   "economicEarningsM": null,
+   "tieOutDifferenceM": 0,
+   "tieOutOk": true,
+   "nopatCheckM": 0,
+   "blocking": [
+    "Operating income: no tag found (OperatingIncomeLoss)"
+   ],
+   "checks": {
+    "pass": 18,
+    "warn": 1,
+    "fail": 1,
+    "total": 20,
+    "failed": [
+     {
+      "id": "yoy.jumps",
+      "title": "Large moves (over 50%)",
+      "status": "warn",
+      "explanation": "2 lines moved more than 50% from 2016 to 2017: Short-term borrowings 1.0 → 325.0 M$ (+32400.0%); Long-term debt 1,993.0 → 3,471.0 M$ (+74.2%). Not an error by itself: check it is a real change, not a different tag or scale."
+     },
+     {
+      "id": "return.wacc",
+      "title": "Every cost-of-capital input is set",
+      "status": "fail",
+      "explanation": "Open in step 5: Needs choice: industry. WACC and economic earnings are not computed."
+     }
+    ]
+   },
+   "roicOpen": [
+    "Needs choice: industry"
+   ],
+   "pendingLineProposals": 0,
+   "assumptions": {
+    "taxRate": 0.1322144903806795,
+    "leaseRate": 0.022099999999999998,
+    "operatingCashShare": 0.02
+   }
+  },
+  {
+   "scenario": "rulesQueueOut",
+   "itemsApplied": 1,
+   "itemsNotApplied": [],
+   "nopatM": 4137.163624833924,
+   "noaM": 14223.589589970015,
+   "netDebtM": 1816.5895899700154,
+   "equityM": 12407,
+   "roic": 0.29086635259437665,
+   "roicNm": null,
+   "reportedRoic": 0.42273180458624127,
+   "wacc": null,
+   "economicEarningsM": null,
+   "tieOutDifferenceM": 0,
+   "tieOutOk": true,
+   "nopatCheckM": 0,
+   "blocking": [
+    "Operating income: no tag found (OperatingIncomeLoss)"
+   ],
+   "checks": {
+    "pass": 18,
+    "warn": 1,
+    "fail": 1,
+    "total": 20,
+    "failed": [
+     {
+      "id": "yoy.jumps",
+      "title": "Large moves (over 50%)",
+      "status": "warn",
+      "explanation": "2 lines moved more than 50% from 2016 to 2017: Short-term borrowings 1.0 → 325.0 M$ (+32400.0%); Long-term debt 1,993.0 → 3,471.0 M$ (+74.2%). Not an error by itself: check it is a real change, not a different tag or scale."
+     },
+     {
+      "id": "return.wacc",
+      "title": "Every cost-of-capital input is set",
+      "status": "fail",
+      "explanation": "Open in step 5: Needs choice: industry. WACC and economic earnings are not computed."
+     }
+    ]
+   },
+   "roicOpen": [
+    "Needs choice: industry"
+   ],
+   "pendingLineProposals": 0,
+   "assumptions": {
+    "taxRate": 0.1322144903806795,
+    "leaseRate": 0.022099999999999998,
+    "operatingCashShare": 0.02
+   }
+  }
+ ],
+ "peers": {
+  "status": "ok",
+  "proposed": 2,
+  "figures": 2,
+  "medianRoic": -0.006292485700478181
+ }
+}

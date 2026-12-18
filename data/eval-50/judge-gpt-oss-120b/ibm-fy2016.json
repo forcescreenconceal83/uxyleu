@@ -1,0 +1,249 @@
+{
+ "name": "ibm-fy2016",
+ "judge": "scaleway/gpt-oss-120b",
+ "promptVersion": "judge.v1",
+ "records": {
+  "0001047469-17-001061:305:acquisition_costs:735": {
+   "itemId": "0001047469-17-001061:305:acquisition_costs:735",
+   "label": "Acquisition-related charges",
+   "at": "2026-11-22T18:06:11.035Z",
+   "model": "scaleway/gpt-oss-120b",
+   "verdict": {
+    "genuineUnusual": "yes",
+    "classificationCorrect": "no",
+    "expectedTreatment": "add back to operating income",
+    "rationale": "Acquisition-related charges are listed under “Non‑operating adjustments (net of tax)” and are presented separately from operating earnings, indicating they are non‑recurring, non‑operating items that should be added back when converting reported earnings to economic earnings.",
+    "supportingQuote": "[b305 · Exhibit 13 p.28 · table] Acquisition-related charges | 735 | 562 | 30.9",
+    "blockId": "b305"
+   },
+   "quoteVerified": false,
+   "usage": {
+    "inputTokens": 3730,
+    "outputTokens": 625,
+    "totalTokens": 4355
+   },
+   "seconds": 4,
+   "error": null
+  },
+  "0001047469-17-001061:545:restructuring:1038": {
+   "itemId": "0001047469-17-001061:545:restructuring:1038",
+   "label": "Workforce rebalancing charges",
+   "at": "2026-11-22T18:06:14.740Z",
+   "model": "scaleway/gpt-oss-120b",
+   "verdict": {
+    "genuineUnusual": "yes",
+    "classificationCorrect": "no",
+    "expectedTreatment": "add back to operating income",
+    "rationale": "Workforce rebalancing charges are a restructuring expense, which is a non‑recurring, non‑core cost that analysts typically add back when converting GAAP earnings to economic earnings.",
+    "supportingQuote": "[b545 · Exhibit 13 p.43 · table] Workforce rebalancing charges | 1,038 | 587 | 76.7",
+    "blockId": "b545"
+   },
+   "quoteVerified": false,
+   "usage": {
+    "inputTokens": 2892,
+    "outputTokens": 578,
+    "totalTokens": 3470
+   },
+   "seconds": 3,
+   "error": null
+  },
+  "0001047469-17-001061:577:restructuring:291": {
+   "itemId": "0001047469-17-001061:577:restructuring:291",
+   "label": "Real estate capacity charges",
+   "at": "2026-11-22T18:06:18.188Z",
+   "model": "scaleway/gpt-oss-120b",
+   "verdict": {
+    "genuineUnusual": "yes",
+    "classificationCorrect": "no",
+    "expectedTreatment": "no adjustment",
+    "rationale": "The charge is a one‑time restructuring expense (real estate capacity charges) that is disclosed under ‘Other (income) and expense’, i.e., outside operating income. It is therefore a genuine unusual item to review, but it is already classified as non‑operating, so no re‑classification or add‑back to operating income is needed.",
+    "supportingQuote": "Real estate capacity charges related to the first-quarter 2016 workforce transformation ($291 million).",
+    "blockId": "b576"
+   },
+   "quoteVerified": true,
+   "usage": {
+    "inputTokens": 2464,
+    "outputTokens": 876,
+    "totalTokens": 3340
+   },
+   "seconds": 7,
+   "error": null
+  },
+  "0001047469-17-001061:1061:other:48": {
+   "itemId": "0001047469-17-001061:1061:other:48",
+   "label": "Foreign currency devaluation loss (Venezuela)",
+   "at": "2026-11-22T18:06:25.259Z",
+   "model": "scaleway/gpt-oss-120b",
+   "verdict": {
+    "genuineUnusual": "yes",
+    "classificationCorrect": "no",
+    "expectedTreatment": "no adjustment",
+    "rationale": "The $48 million loss is described as a pre‑tax loss recorded in “other (income) and expense” due to the devaluation of the Venezuelan currency, a one‑off, non‑recurring event that is already presented outside operating income. Therefore it is a genuine unusual item that analysts should consider, but no adjustment to operating income is required because it is not part of operating results.",
+    "supportingQuote": "[b1061 · Exhibit 13 p.75] The company recorded a pre‑tax loss of $43 million in the first quarter of 2016 in other (income) and expense in the Consolidated Statement of Earnings as a result of the elimination of SICAD and devaluation of the new exchange. ... Total pre‑tax loss for 2016 was $48 million.",
+    "blockId": "b1061"
+   },
+   "quoteVerified": false,
+   "usage": {
+    "inputTokens": 2410,
+    "outputTokens": 1236,
+    "totalTokens": 3646
+   },
+   "seconds": 9,
+   "error": null
+  },
+  "0001047469-17-001061:1438:operating_leases:6900": {
+   "itemId": "0001047469-17-001061:1438:operating_leases:6900",
+   "label": "Operating lease commitments",
+   "at": "2026-11-22T18:06:34.742Z",
+   "model": "scaleway/gpt-oss-120b",
+   "verdict": {
+    "genuineUnusual": "yes",
+    "classificationCorrect": "yes",
+    "expectedTreatment": "capitalise as asset and debt (pre-ASC 842)",
+    "rationale": "Operating lease commitments represent off‑balance‑sheet lease obligations that, under the new lease accounting standard, should be capitalised as a right‑of‑use asset and a lease liability. This is a classic adjustment when converting reported earnings to economic earnings.",
+    "supportingQuote": "The company’s operating lease commitments were $6.9 billion at December 31, 2016.",
+    "blockId": "b1438"
+   },
+   "quoteVerified": true,
+   "usage": {
+    "inputTokens": 3102,
+    "outputTokens": 1273,
+    "totalTokens": 4375
+   },
+   "seconds": 10,
+   "error": null
+  },
+  "0001047469-17-001061:1468:gain_loss_sale:40": {
+   "itemId": "0001047469-17-001061:1468:gain_loss_sale:40",
+   "label": "Bargain purchase gain",
+   "at": "2026-11-22T18:06:44.929Z",
+   "model": "scaleway/gpt-oss-120b",
+   "verdict": {
+    "genuineUnusual": "yes",
+    "classificationCorrect": "yes",
+    "expectedTreatment": "remove from operating income",
+    "rationale": "The bargain purchase gain is a non‑recurring gain recognized in SG&A, thus it inflates operating income and should be removed.",
+    "supportingQuote": "[b1468 · Exhibit 13 p.103 · table] Bargain purchase gain | — | — | (40 | )*",
+    "blockId": "b1468"
+   },
+   "quoteVerified": false,
+   "usage": {
+    "inputTokens": 7566,
+    "outputTokens": 831,
+    "totalTokens": 8397
+   },
+   "seconds": 5,
+   "error": null
+  },
+  "0001047469-17-001061:1722:impairment:215": {
+   "itemId": "0001047469-17-001061:1722:impairment:215",
+   "label": "Impairment of property, plant and equipment",
+   "at": "2026-11-22T18:06:50.096Z",
+   "model": "scaleway/gpt-oss-120b",
+   "verdict": {
+    "genuineUnusual": "yes",
+    "classificationCorrect": "yes",
+    "expectedTreatment": "add back to operating income",
+    "rationale": "The $215 million pre‑tax impairment of property, plant and equipment is a non‑recurring, non‑cash charge that is typically included in operating income. Analysts normally add such items back when converting reported earnings to economic earnings.",
+    "supportingQuote": "[b1722 · Exhibit 13 p.119] In 2016, the company recorded a pre-tax impairment charge related to certain property, plant and equipment of $215 million.",
+    "blockId": "b1722"
+   },
+   "quoteVerified": false,
+   "usage": {
+    "inputTokens": 1220,
+    "outputTokens": 609,
+    "totalTokens": 1829
+   },
+   "seconds": 4,
+   "error": null
+  },
+  "0001047469-17-001061:1874:tax_item:1000": {
+   "itemId": "0001047469-17-001061:1874:tax_item:1000",
+   "label": "Japan tax matter resolution benefit",
+   "at": "2026-11-22T18:06:54.088Z",
+   "model": "scaleway/gpt-oss-120b",
+   "verdict": {
+    "genuineUnusual": "yes",
+    "classificationCorrect": "yes",
+    "expectedTreatment": "reclassify (e.g. tax, not operating)",
+    "rationale": "The Japan tax matter resolution resulted in a one‑time $1.0 billion tax refund that was included in the effective tax rate. Such a non‑recurring tax benefit is a classic example of an item that analysts adjust out of operating earnings when converting reported earnings to economic earnings.",
+    "supportingQuote": "This led to a refund of the taxes previously paid of $1.0 billion, which the company received in the first-quarter 2016 and included in the effective tax rate.",
+    "blockId": "b1874"
+   },
+   "quoteVerified": true,
+   "usage": {
+    "inputTokens": 4821,
+    "outputTokens": 717,
+    "totalTokens": 5538
+   },
+   "seconds": 6,
+   "error": null
+  },
+  "0001047469-17-001061:1227:gain_loss_sale:62": {
+   "itemId": "0001047469-17-001061:1227:gain_loss_sale:62",
+   "label": "Net (gain)/loss on asset sales and other",
+   "at": "2026-11-22T18:06:59.661Z",
+   "model": "scaleway/gpt-oss-120b",
+   "verdict": {
+    "genuineUnusual": "no",
+    "classificationCorrect": "no",
+    "expectedTreatment": "remove from operating income",
+    "rationale": "The quoted line shows a net gain on asset sales of $62 million, which is a non‑operating, non‑recurring gain that should be subtracted from operating income. The assistant’s proposed classification to “add back” is opposite to the appropriate treatment.",
+    "supportingQuote": "[b1227 · Exhibit 13 p.88 · table] Net (gain)/loss on asset sales and other | 62 | 481 | (1,535)",
+    "blockId": "b1227"
+   },
+   "quoteVerified": false,
+   "usage": {
+    "inputTokens": 6204,
+    "outputTokens": 1263,
+    "totalTokens": 7467
+   },
+   "seconds": 11,
+   "error": null
+  },
+  "0001047469-17-001061:1917:operating_leases:6883": {
+   "itemId": "0001047469-17-001061:1917:operating_leases:6883",
+   "label": "Operating lease commitments",
+   "at": "2026-11-22T18:07:10.517Z",
+   "model": "scaleway/gpt-oss-120b",
+   "verdict": {
+    "genuineUnusual": "yes",
+    "classificationCorrect": "yes",
+    "expectedTreatment": "capitalise as asset and debt (pre-ASC 842)",
+    "rationale": "Operating lease commitments are off‑balance‑sheet obligations that affect invested capital and are typically added back to operating income (or treated as a capitalised right‑of‑use asset and lease liability) when converting GAAP earnings to economic earnings.",
+    "supportingQuote": "Gross minimum rental commitments (including vacant space below) | $1,414 | $1,328 | $1,218 | $1,016 | $796 | $1,111",
+    "blockId": "b1917"
+   },
+   "quoteVerified": true,
+   "usage": {
+    "inputTokens": 1212,
+    "outputTokens": 1135,
+    "totalTokens": 2347
+   },
+   "seconds": 11,
+   "error": null
+  },
+  "0001047469-17-001061:2187:acquisition_costs:5": {
+   "itemId": "0001047469-17-001061:2187:acquisition_costs:5",
+   "label": "Acquisition-related charges",
+   "at": "2026-11-22T18:07:21.373Z",
+   "model": "scaleway/gpt-oss-120b",
+   "verdict": {
+    "genuineUnusual": "yes",
+    "classificationCorrect": "no",
+    "expectedTreatment": "add back to operating income",
+    "rationale": "Acquisition-related charges are a non‑recurring expense associated with acquisitions and are shown as a deduction in the reconciliation of segment pre‑tax income to total pre‑tax income. Analysts typically add back such charges when converting reported earnings to economic earnings.",
+    "supportingQuote": "[b2187 · Exhibit 13 p.153 · table] Acquisition-related charges | (5) | (26) | (12)",
+    "blockId": "analysis"
+   },
+   "quoteVerified": false,
+   "usage": {
+    "inputTokens": 6552,
+    "outputTokens": 819,
+    "totalTokens": 7371
+   },
+   "seconds": 7,
+   "error": null
+  }
+ }
+}

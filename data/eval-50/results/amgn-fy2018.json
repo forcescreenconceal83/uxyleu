@@ -1,0 +1,349 @@
+{
+ "name": "amgn-fy2018",
+ "set": "test",
+ "attempts": 1,
+ "completed": true,
+ "failedStage": null,
+ "error": null,
+ "startedAt": "2026-11-22T16:19:13.627Z",
+ "seconds": 151,
+ "stepSeconds": {
+  "1": 0,
+  "2": 57.2,
+  "3": 61.6,
+  "6": 29.9,
+  "4-5-7": 2.8
+ },
+ "meter": {
+  "models": {
+   "scaleway/qwen3.6-35b-a3b": {
+    "calls": 7,
+    "rateLimited": 0,
+    "failed": 0,
+    "inputTokens": 110986,
+    "outputTokens": 23530
+   }
+  },
+  "sec": 118,
+  "fred": 0
+ },
+ "promptVersions": {
+  "extract": "extract.v5",
+  "classify": "classify.v2",
+  "mapline": "mapline.v2"
+ },
+ "chunks": [
+  {
+   "id": "k60-209b865b",
+   "status": "done",
+   "producedBy": "scaleway/qwen3.6-35b-a3b"
+  },
+  {
+   "id": "k60-3f501146",
+   "status": "done",
+   "producedBy": "scaleway/qwen3.6-35b-a3b"
+  }
+ ],
+ "chunkRetries": [],
+ "classifyErrors": [],
+ "maplineErrors": [],
+ "lineProposalsAi": 0,
+ "items": [
+  {
+   "id": "0000318154-19-000008:573:gain_loss_sale:42",
+   "label": "Favorable net change in fair value of contingent consideration",
+   "category": "gain_loss_sale",
+   "amountM": 42,
+   "located": true,
+   "verbatim": true,
+   "amountMatch": true,
+   "flags": [],
+   "model": "scaleway/qwen3.6-35b-a3b",
+   "status": "ai",
+   "reasons": [],
+   "disagreement": false,
+   "ruleId": null,
+   "ruleOverrode": false,
+   "recurrence": false,
+   "aiTreatment": "remove from operating income",
+   "treatment": "remove from operating income",
+   "confidence": 0.9,
+   "classifyModel": "scaleway/qwen3.6-35b-a3b"
+  },
+  {
+   "id": "0000318154-19-000008:902:restructuring:12",
+   "label": "Restructuring costs",
+   "category": "restructuring",
+   "amountM": 12,
+   "located": true,
+   "verbatim": true,
+   "amountMatch": true,
+   "flags": [],
+   "model": "scaleway/qwen3.6-35b-a3b",
+   "status": "to_decide",
+   "reasons": [
+    "several_years"
+   ],
+   "disagreement": false,
+   "ruleId": null,
+   "ruleOverrode": false,
+   "recurrence": true,
+   "aiTreatment": "add back to operating income",
+   "treatment": "add back to operating income",
+   "confidence": 0.9,
+   "classifyModel": "scaleway/qwen3.6-35b-a3b"
+  },
+  {
+   "id": "0000318154-19-000008:907:gain_loss_sale:80",
+   "label": "Net gain on acquisition of Kirin-Amgen, Inc. (K-A)",
+   "category": "gain_loss_sale",
+   "amountM": 80,
+   "located": true,
+   "verbatim": true,
+   "amountMatch": true,
+   "flags": [],
+   "model": "scaleway/qwen3.6-35b-a3b",
+   "status": "to_decide",
+   "reasons": [
+    "disagreement",
+    "rule_override"
+   ],
+   "disagreement": true,
+   "ruleId": "below-operating-income",
+   "ruleOverrode": true,
+   "recurrence": false,
+   "aiTreatment": "remove from operating income",
+   "treatment": "no adjustment",
+   "confidence": 0.95,
+   "classifyModel": "scaleway/qwen3.6-35b-a3b"
+  },
+  {
+   "id": "0000318154-19-000008:1046:impairment:330",
+   "label": "Impairment charge on intangible asset",
+   "category": "impairment",
+   "amountM": 330,
+   "located": true,
+   "verbatim": true,
+   "amountMatch": true,
+   "flags": [],
+   "model": "scaleway/qwen3.6-35b-a3b",
+   "status": "ai",
+   "reasons": [],
+   "disagreement": false,
+   "ruleId": null,
+   "ruleOverrode": false,
+   "recurrence": false,
+   "aiTreatment": "add back to operating income",
+   "treatment": "add back to operating income",
+   "confidence": 0.95,
+   "classifyModel": "scaleway/qwen3.6-35b-a3b"
+  },
+  {
+   "id": "0000318154-19-000008:629:operating_leases:569",
+   "label": "Operating lease obligations",
+   "category": "operating_leases",
+   "amountM": 569,
+   "located": true,
+   "verbatim": true,
+   "amountMatch": true,
+   "flags": [],
+   "model": "scaleway/qwen3.6-35b-a3b",
+   "status": "ai",
+   "reasons": [],
+   "disagreement": false,
+   "ruleId": "lease-asc840",
+   "ruleOverrode": false,
+   "recurrence": false,
+   "aiTreatment": "capitalise as asset and debt (pre-ASC 842)",
+   "treatment": "capitalise as asset and debt (pre-ASC 842)",
+   "confidence": 1,
+   "classifyModel": "scaleway/qwen3.6-35b-a3b"
+  }
+ ],
+ "leaseRegime": "asc840",
+ "scenarios": [
+  {
+   "scenario": "reported",
+   "itemsApplied": 0,
+   "itemsNotApplied": [],
+   "nopatM": 9025.418753273965,
+   "noaM": 17599.940000000002,
+   "netDebtM": 5099.939999999999,
+   "equityM": 12500,
+   "roic": 0.5128096319234022,
+   "roicNm": null,
+   "reportedRoic": 0.5616434056122936,
+   "wacc": 0.08026349469195196,
+   "economicEarningsM": 7612.786062505293,
+   "tieOutDifferenceM": 3.637978807091713e-12,
+   "tieOutOk": true,
+   "nopatCheckM": 0,
+   "blocking": [],
+   "checks": {
+    "pass": 19,
+    "warn": 1,
+    "fail": 0,
+    "total": 20,
+    "failed": [
+     {
+      "id": "yoy.jumps",
+      "title": "Large moves (over 50%)",
+      "status": "warn",
+      "explanation": "3 lines moved more than 50% from 2017 to 2018: Net income 1,979.0 → 8,394.0 M$ (+324.2%); Cash and cash equivalents 3,800.0 → 6,945.0 M$ (+82.8%); Current portion of long-term debt 1,152.0 → 4,419.0 M$ (+283.6%). Not an error by itself: check it is a real change, not a different tag or scale."
+     }
+    ]
+   },
+   "roicOpen": [],
+   "pendingLineProposals": 0,
+   "assumptions": {
+    "taxRate": 0.12058669460450498,
+    "leaseRate": 0.0507,
+    "operatingCashShare": 0.02
+   }
+  },
+  {
+   "scenario": "aiOnly",
+   "itemsApplied": 4,
+   "itemsNotApplied": [
+    {
+     "label": "Favorable net change in fair value of contingent consideration",
+     "reason": "location unclear"
+    }
+   ],
+   "nopatM": 9344.255813873282,
+   "noaM": 18111.42465971521,
+   "netDebtM": 5611.424659715205,
+   "equityM": 12500,
+   "roic": 0.5159315729953303,
+   "roicNm": null,
+   "reportedRoic": 0.5616434056122936,
+   "wacc": 0.0802462556106067,
+   "economicEarningsM": 7890.88180115753,
+   "tieOutDifferenceM": 3.637978807091713e-12,
+   "tieOutOk": true,
+   "nopatCheckM": 0,
+   "blocking": [
+    "To decide: is “Favorable net change in fair value of contingent consideration” reported inside or below operating income?"
+   ],
+   "checks": {
+    "pass": 19,
+    "warn": 1,
+    "fail": 0,
+    "total": 20,
+    "failed": [
+     {
+      "id": "yoy.jumps",
+      "title": "Large moves (over 50%)",
+      "status": "warn",
+      "explanation": "3 lines moved more than 50% from 2017 to 2018: Net income 1,979.0 → 8,394.0 M$ (+324.2%); Cash and cash equivalents 3,800.0 → 6,945.0 M$ (+82.8%); Current portion of long-term debt 1,152.0 → 4,419.0 M$ (+283.6%). Not an error by itself: check it is a real change, not a different tag or scale."
+     }
+    ]
+   },
+   "roicOpen": [],
+   "pendingLineProposals": 0,
+   "assumptions": {
+    "taxRate": 0.12058669460450498,
+    "leaseRate": 0.04018997849027732,
+    "operatingCashShare": 0.02
+   }
+  },
+  {
+   "scenario": "rulesAll",
+   "itemsApplied": 4,
+   "itemsNotApplied": [
+    {
+     "label": "Favorable net change in fair value of contingent consideration",
+     "reason": "location unclear"
+    }
+   ],
+   "nopatM": 9344.255813873282,
+   "noaM": 18111.42465971521,
+   "netDebtM": 5611.424659715205,
+   "equityM": 12500,
+   "roic": 0.5159315729953303,
+   "roicNm": null,
+   "reportedRoic": 0.5616434056122936,
+   "wacc": 0.0802462556106067,
+   "economicEarningsM": 7890.88180115753,
+   "tieOutDifferenceM": 3.637978807091713e-12,
+   "tieOutOk": true,
+   "nopatCheckM": 0,
+   "blocking": [
+    "To decide: is “Favorable net change in fair value of contingent consideration” reported inside or below operating income?"
+   ],
+   "checks": {
+    "pass": 19,
+    "warn": 1,
+    "fail": 0,
+    "total": 20,
+    "failed": [
+     {
+      "id": "yoy.jumps",
+      "title": "Large moves (over 50%)",
+      "status": "warn",
+      "explanation": "3 lines moved more than 50% from 2017 to 2018: Net income 1,979.0 → 8,394.0 M$ (+324.2%); Cash and cash equivalents 3,800.0 → 6,945.0 M$ (+82.8%); Current portion of long-term debt 1,152.0 → 4,419.0 M$ (+283.6%). Not an error by itself: check it is a real change, not a different tag or scale."
+     }
+    ]
+   },
+   "roicOpen": [],
+   "pendingLineProposals": 0,
+   "assumptions": {
+    "taxRate": 0.12058669460450498,
+    "leaseRate": 0.04018997849027732,
+    "operatingCashShare": 0.02
+   }
+  },
+  {
+   "scenario": "rulesQueueOut",
+   "itemsApplied": 2,
+   "itemsNotApplied": [
+    {
+     "label": "Favorable net change in fair value of contingent consideration",
+     "reason": "location unclear"
+    }
+   ],
+   "nopatM": 9333.702854208535,
+   "noaM": 18111.42465971521,
+   "netDebtM": 5611.424659715205,
+   "equityM": 12500,
+   "roic": 0.5153489043282862,
+   "roicNm": null,
+   "reportedRoic": 0.5616434056122936,
+   "wacc": 0.0802462556106067,
+   "economicEarningsM": 7880.328841492784,
+   "tieOutDifferenceM": 3.637978807091713e-12,
+   "tieOutOk": true,
+   "nopatCheckM": 0,
+   "blocking": [
+    "To decide: is “Favorable net change in fair value of contingent consideration” reported inside or below operating income?"
+   ],
+   "checks": {
+    "pass": 19,
+    "warn": 1,
+    "fail": 0,
+    "total": 20,
+    "failed": [
+     {
+      "id": "yoy.jumps",
+      "title": "Large moves (over 50%)",
+      "status": "warn",
+      "explanation": "3 lines moved more than 50% from 2017 to 2018: Net income 1,979.0 → 8,394.0 M$ (+324.2%); Cash and cash equivalents 3,800.0 → 6,945.0 M$ (+82.8%); Current portion of long-term debt 1,152.0 → 4,419.0 M$ (+283.6%). Not an error by itself: check it is a real change, not a different tag or scale."
+     }
+    ]
+   },
+   "roicOpen": [],
+   "pendingLineProposals": 0,
+   "assumptions": {
+    "taxRate": 0.12058669460450498,
+    "leaseRate": 0.04018997849027732,
+    "operatingCashShare": 0.02
+   }
+  }
+ ],
+ "peers": {
+  "status": "ok",
+  "proposed": 8,
+  "figures": 8,
+  "medianRoic": 0.32275732052404904
+ }
+}

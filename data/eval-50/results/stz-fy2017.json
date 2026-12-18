@@ -1,0 +1,478 @@
+{
+ "name": "stz-fy2017",
+ "set": "test",
+ "attempts": 1,
+ "completed": true,
+ "failedStage": null,
+ "error": null,
+ "startedAt": "2026-11-22T15:27:11.276Z",
+ "seconds": 158,
+ "stepSeconds": {
+  "1": 0,
+  "2": 45.3,
+  "3": 76.2,
+  "6": 27.7,
+  "4-5-7": 8.8
+ },
+ "meter": {
+  "models": {
+   "scaleway/qwen3.6-35b-a3b": {
+    "calls": 9,
+    "rateLimited": 0,
+    "failed": 0,
+    "inputTokens": 49394,
+    "outputTokens": 25844
+   }
+  },
+  "sec": 120,
+  "fred": 2
+ },
+ "promptVersions": {
+  "extract": "extract.v5",
+  "classify": "classify.v2",
+  "mapline": "mapline.v2"
+ },
+ "chunks": [
+  {
+   "id": "k60-3c0879e9",
+   "status": "done",
+   "producedBy": "scaleway/qwen3.6-35b-a3b"
+  }
+ ],
+ "chunkRetries": [],
+ "classifyErrors": [],
+ "maplineErrors": [],
+ "lineProposalsAi": 1,
+ "items": [
+  {
+   "id": "0000016918-17-000029:383:gain_loss_sale:262.4",
+   "label": "Gain on sale of business",
+   "category": "gain_loss_sale",
+   "amountM": 262.4,
+   "located": true,
+   "verbatim": true,
+   "amountMatch": true,
+   "flags": [],
+   "model": "scaleway/qwen3.6-35b-a3b",
+   "status": "ai",
+   "reasons": [],
+   "disagreement": false,
+   "ruleId": null,
+   "ruleOverrode": false,
+   "recurrence": false,
+   "aiTreatment": "remove from operating income",
+   "treatment": "remove from operating income",
+   "confidence": 0.95,
+   "classifyModel": "scaleway/qwen3.6-35b-a3b"
+  },
+  {
+   "id": "0000016918-17-000029:383:impairment:37.6",
+   "label": "Impairment of intangible assets",
+   "category": "impairment",
+   "amountM": 37.6,
+   "located": true,
+   "verbatim": true,
+   "amountMatch": true,
+   "flags": [
+    "effect_conflict"
+   ],
+   "model": "scaleway/qwen3.6-35b-a3b",
+   "status": "to_decide",
+   "reasons": [
+    "extraction_check"
+   ],
+   "disagreement": false,
+   "ruleId": null,
+   "ruleOverrode": false,
+   "recurrence": false,
+   "aiTreatment": "add back to operating income",
+   "treatment": "add back to operating income",
+   "confidence": 0.95,
+   "classifyModel": "scaleway/qwen3.6-35b-a3b"
+  },
+  {
+   "id": "0000016918-17-000029:383:other:20.4",
+   "label": "Costs associated with the Canadian Divestiture and related activities",
+   "category": "other",
+   "amountM": 20.4,
+   "located": true,
+   "verbatim": true,
+   "amountMatch": true,
+   "flags": [],
+   "model": "scaleway/qwen3.6-35b-a3b",
+   "status": "to_decide",
+   "reasons": [
+    "ambiguous_category"
+   ],
+   "disagreement": false,
+   "ruleId": null,
+   "ruleOverrode": false,
+   "recurrence": false,
+   "aiTreatment": "add back to operating income",
+   "treatment": "add back to operating income",
+   "confidence": 0.95,
+   "classifyModel": "scaleway/qwen3.6-35b-a3b"
+  },
+  {
+   "id": "0000016918-17-000029:383:acquisition_costs:14.2",
+   "label": "Transaction, integration and other acquisition-related costs",
+   "category": "acquisition_costs",
+   "amountM": 14.2,
+   "located": true,
+   "verbatim": true,
+   "amountMatch": true,
+   "flags": [],
+   "model": "scaleway/qwen3.6-35b-a3b",
+   "status": "to_decide",
+   "reasons": [
+    "ambiguous_category"
+   ],
+   "disagreement": false,
+   "ruleId": null,
+   "ruleOverrode": false,
+   "recurrence": false,
+   "aiTreatment": "add back to operating income",
+   "treatment": "add back to operating income",
+   "confidence": 0.9,
+   "classifyModel": "scaleway/qwen3.6-35b-a3b"
+  },
+  {
+   "id": "0000016918-17-000029:383:restructuring:0.9",
+   "label": "Restructuring and related charges",
+   "category": "restructuring",
+   "amountM": 0.9,
+   "located": true,
+   "verbatim": true,
+   "amountMatch": true,
+   "flags": [],
+   "model": "scaleway/qwen3.6-35b-a3b",
+   "status": "ai",
+   "reasons": [],
+   "disagreement": false,
+   "ruleId": null,
+   "ruleOverrode": false,
+   "recurrence": false,
+   "aiTreatment": "add back to operating income",
+   "treatment": "add back to operating income",
+   "confidence": 0.9,
+   "classifyModel": "scaleway/qwen3.6-35b-a3b"
+  },
+  {
+   "id": "0000016918-17-000029:383:gain_loss_sale:1.7",
+   "label": "Earnings (losses) from unconsolidated investments",
+   "category": "gain_loss_sale",
+   "amountM": 1.7,
+   "located": true,
+   "verbatim": true,
+   "amountMatch": true,
+   "flags": [],
+   "model": "scaleway/qwen3.6-35b-a3b",
+   "status": "to_decide",
+   "reasons": [
+    "disagreement"
+   ],
+   "disagreement": true,
+   "ruleId": null,
+   "ruleOverrode": false,
+   "recurrence": false,
+   "aiTreatment": "reclassify (e.g. tax, not operating)",
+   "treatment": "reclassify (e.g. tax, not operating)",
+   "confidence": 0.9,
+   "classifyModel": "scaleway/qwen3.6-35b-a3b"
+  },
+  {
+   "id": "0000016918-17-000029:550:operating_leases:497.7",
+   "label": "Operating leases",
+   "category": "operating_leases",
+   "amountM": 497.7,
+   "located": true,
+   "verbatim": true,
+   "amountMatch": true,
+   "flags": [
+    "label_missing"
+   ],
+   "model": "scaleway/qwen3.6-35b-a3b",
+   "status": "ai",
+   "reasons": [],
+   "disagreement": false,
+   "ruleId": "lease-asc840",
+   "ruleOverrode": false,
+   "recurrence": false,
+   "aiTreatment": "capitalise as asset and debt (pre-ASC 842)",
+   "treatment": "capitalise as asset and debt (pre-ASC 842)",
+   "confidence": 1,
+   "classifyModel": "scaleway/qwen3.6-35b-a3b"
+  }
+ ],
+ "leaseRegime": "asc840",
+ "scenarios": [
+  {
+   "scenario": "reported",
+   "itemsApplied": 0,
+   "itemsNotApplied": [],
+   "nopatM": 1764.1905417024936,
+   "noaM": 16106.732,
+   "netDebtM": 9221.932,
+   "equityM": 6884.8,
+   "roic": 0.10953125324879645,
+   "roicNm": null,
+   "reportedRoic": 0.11063877217412396,
+   "wacc": null,
+   "economicEarningsM": null,
+   "tieOutDifferenceM": 0,
+   "tieOutOk": true,
+   "nopatCheckM": 0,
+   "blocking": [],
+   "checks": {
+    "pass": 16,
+    "warn": 1,
+    "fail": 3,
+    "total": 20,
+    "failed": [
+     {
+      "id": "bs.tieout",
+      "title": "NOA = net debt + equity",
+      "status": "warn",
+      "explanation": "2017 ties out (difference 0.0 M$); the prior year, shown for comparison, differs by 408.3 M$ because Notes payable to banks (408.3 M$) is not classified."
+     },
+     {
+      "id": "is.chain",
+      "title": "Operating income → pre-tax → net income",
+      "status": "fail",
+      "explanation": "pre-tax 2,093.4 − tax 554.2 does not give net income 1,535.1 (−4.1 M$)."
+     },
+     {
+      "id": "src.proposals",
+      "title": "Every AI line proposal confirmed",
+      "status": "fail",
+      "explanation": "1 line proposal (1 by the AI) is still to confirm: face_NotesPayableToBankCurrent → financial."
+     },
+     {
+      "id": "return.wacc",
+      "title": "Every cost-of-capital input is set",
+      "status": "fail",
+      "explanation": "Open in step 5: Needs choice: industry. WACC and economic earnings are not computed."
+     }
+    ]
+   },
+   "roicOpen": [
+    "Needs choice: industry"
+   ],
+   "pendingLineProposals": 1,
+   "assumptions": {
+    "taxRate": 0.2647367918219165,
+    "leaseRate": 0.0507,
+    "operatingCashShare": 0.02
+   }
+  },
+  {
+   "scenario": "aiOnly",
+   "itemsApplied": 6,
+   "itemsNotApplied": [
+    {
+     "label": "Costs associated with the Canadian Divestiture and related activities",
+     "reason": "location unclear"
+    }
+   ],
+   "nopatM": 1618.627347546282,
+   "noaM": 16531.551225742038,
+   "netDebtM": 9646.751225742037,
+   "equityM": 6884.8,
+   "roic": 0.09791140138294119,
+   "roicNm": null,
+   "reportedRoic": 0.11063877217412396,
+   "wacc": null,
+   "economicEarningsM": null,
+   "tieOutDifferenceM": 0,
+   "tieOutOk": true,
+   "nopatCheckM": 0,
+   "blocking": [
+    "To decide: is “Costs associated with the Canadian Divestiture and related activities” reported inside or below operating income?"
+   ],
+   "checks": {
+    "pass": 15,
+    "warn": 2,
+    "fail": 3,
+    "total": 20,
+    "failed": [
+     {
+      "id": "bs.tieout",
+      "title": "NOA = net debt + equity",
+      "status": "warn",
+      "explanation": "2017 ties out (difference 0.0 M$); the prior year, shown for comparison, differs by 408.3 M$ because Notes payable to banks (408.3 M$) is not classified."
+     },
+     {
+      "id": "is.chain",
+      "title": "Operating income → pre-tax → net income",
+      "status": "fail",
+      "explanation": "pre-tax 2,093.4 − tax 554.2 does not give net income 1,535.1 (−4.1 M$)."
+     },
+     {
+      "id": "signs.items",
+      "title": "Adjustments go the right way",
+      "status": "warn",
+      "explanation": "Impairment of intangible assets: the AI's direction on NOPAT differed from its adjustment (code's direction used)."
+     },
+     {
+      "id": "src.proposals",
+      "title": "Every AI line proposal confirmed",
+      "status": "fail",
+      "explanation": "1 line proposal (1 by the AI) is still to confirm: face_NotesPayableToBankCurrent → financial."
+     },
+     {
+      "id": "return.wacc",
+      "title": "Every cost-of-capital input is set",
+      "status": "fail",
+      "explanation": "Open in step 5: Needs choice: industry. WACC and economic earnings are not computed."
+     }
+    ]
+   },
+   "roicOpen": [
+    "Needs choice: industry"
+   ],
+   "pendingLineProposals": 1,
+   "assumptions": {
+    "taxRate": 0.2647367918219165,
+    "leaseRate": 0.0236,
+    "operatingCashShare": 0.02
+   }
+  },
+  {
+   "scenario": "rulesAll",
+   "itemsApplied": 6,
+   "itemsNotApplied": [
+    {
+     "label": "Costs associated with the Canadian Divestiture and related activities",
+     "reason": "location unclear"
+    }
+   ],
+   "nopatM": 1618.627347546282,
+   "noaM": 16531.551225742038,
+   "netDebtM": 9646.751225742037,
+   "equityM": 6884.8,
+   "roic": 0.09791140138294119,
+   "roicNm": null,
+   "reportedRoic": 0.11063877217412396,
+   "wacc": null,
+   "economicEarningsM": null,
+   "tieOutDifferenceM": 0,
+   "tieOutOk": true,
+   "nopatCheckM": 0,
+   "blocking": [
+    "To decide: is “Costs associated with the Canadian Divestiture and related activities” reported inside or below operating income?"
+   ],
+   "checks": {
+    "pass": 15,
+    "warn": 2,
+    "fail": 3,
+    "total": 20,
+    "failed": [
+     {
+      "id": "bs.tieout",
+      "title": "NOA = net debt + equity",
+      "status": "warn",
+      "explanation": "2017 ties out (difference 0.0 M$); the prior year, shown for comparison, differs by 408.3 M$ because Notes payable to banks (408.3 M$) is not classified."
+     },
+     {
+      "id": "is.chain",
+      "title": "Operating income → pre-tax → net income",
+      "status": "fail",
+      "explanation": "pre-tax 2,093.4 − tax 554.2 does not give net income 1,535.1 (−4.1 M$)."
+     },
+     {
+      "id": "signs.items",
+      "title": "Adjustments go the right way",
+      "status": "warn",
+      "explanation": "Impairment of intangible assets: the AI's direction on NOPAT differed from its adjustment (code's direction used)."
+     },
+     {
+      "id": "src.proposals",
+      "title": "Every AI line proposal confirmed",
+      "status": "fail",
+      "explanation": "1 line proposal (1 by the AI) is still to confirm: face_NotesPayableToBankCurrent → financial."
+     },
+     {
+      "id": "return.wacc",
+      "title": "Every cost-of-capital input is set",
+      "status": "fail",
+      "explanation": "Open in step 5: Needs choice: industry. WACC and economic earnings are not computed."
+     }
+    ]
+   },
+   "roicOpen": [
+    "Needs choice: industry"
+   ],
+   "pendingLineProposals": 1,
+   "assumptions": {
+    "taxRate": 0.2647367918219165,
+    "leaseRate": 0.0236,
+    "operatingCashShare": 0.02
+   }
+  },
+  {
+   "scenario": "rulesQueueOut",
+   "itemsApplied": 3,
+   "itemsNotApplied": [],
+   "nopatM": 1579.2907659087546,
+   "noaM": 16531.551225742038,
+   "netDebtM": 9646.751225742037,
+   "equityM": 6884.8,
+   "roic": 0.09553191617309138,
+   "roicNm": null,
+   "reportedRoic": 0.11063877217412396,
+   "wacc": null,
+   "economicEarningsM": null,
+   "tieOutDifferenceM": 0,
+   "tieOutOk": true,
+   "nopatCheckM": 0,
+   "blocking": [],
+   "checks": {
+    "pass": 16,
+    "warn": 1,
+    "fail": 3,
+    "total": 20,
+    "failed": [
+     {
+      "id": "bs.tieout",
+      "title": "NOA = net debt + equity",
+      "status": "warn",
+      "explanation": "2017 ties out (difference 0.0 M$); the prior year, shown for comparison, differs by 408.3 M$ because Notes payable to banks (408.3 M$) is not classified."
+     },
+     {
+      "id": "is.chain",
+      "title": "Operating income → pre-tax → net income",
+      "status": "fail",
+      "explanation": "pre-tax 2,093.4 − tax 554.2 does not give net income 1,535.1 (−4.1 M$)."
+     },
+     {
+      "id": "src.proposals",
+      "title": "Every AI line proposal confirmed",
+      "status": "fail",
+      "explanation": "1 line proposal (1 by the AI) is still to confirm: face_NotesPayableToBankCurrent → financial."
+     },
+     {
+      "id": "return.wacc",
+      "title": "Every cost-of-capital input is set",
+      "status": "fail",
+      "explanation": "Open in step 5: Needs choice: industry. WACC and economic earnings are not computed."
+     }
+    ]
+   },
+   "roicOpen": [
+    "Needs choice: industry"
+   ],
+   "pendingLineProposals": 1,
+   "assumptions": {
+    "taxRate": 0.2647367918219165,
+    "leaseRate": 0.0236,
+    "operatingCashShare": 0.02
+   }
+  }
+ ],
+ "peers": {
+  "status": "ok",
+  "proposed": 6,
+  "figures": 6,
+  "medianRoic": 0.1998176330328299
+ }
+}

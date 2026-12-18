@@ -1,0 +1,136 @@
+[
+ {
+  "id": "2026-10-25T14:01:00.000Z:0000320193-24-000123:483:litigation:10200:accept",
+  "at": "2026-10-25T14:01:00.000Z",
+  "tool": "2-extract",
+  "itemId": "0000320193-24-000123:483:litigation:10200",
+  "itemLabel": "One-time income tax charge related to the State Aid Decision",
+  "aiProposal": {
+   "amountAsPrinted": "10.2",
+   "unit": "billions",
+   "amountM": 10200,
+   "quote": "As a result, during the fourth quarter of 2024 the Company recorded a one-time income tax charge of $10.2 billion, net, which represents $15.8 billion payable to Ireland via release of the escrow, partially offset by a U.S. foreign tax credit of $4.8 billion and a decrease in unrecognized tax benefits of $823 million.",
+   "page": "40",
+   "sectionId": "note-7",
+   "status": "ai",
+   "confidence": 0.95,
+   "flags": [
+    "effect_conflict"
+   ]
+  },
+  "decision": "accept",
+  "provider": "scaleway",
+  "model": "qwen3.6-35b-a3b",
+  "promptVersion": "extract.v4",
+  "chunkTokens": 60000,
+  "reason": "Validation decision — to be redone by the group",
+  "newAmountM": null,
+  "previousStatus": "ai"
+ },
+ {
+  "id": "2026-10-25T14:02:00.000Z:0000320193-24-000123:506:operating_leases:13518:accept",
+  "at": "2026-10-25T14:02:00.000Z",
+  "tool": "2-extract",
+  "itemId": "0000320193-24-000123:506:operating_leases:13518",
+  "itemLabel": "Total undiscounted liabilities",
+  "aiProposal": {
+   "amountAsPrinted": "13,518",
+   "unit": "millions",
+   "amountM": 13518,
+   "quote": "Total undiscounted liabilities | 13,518 | 1,272 | 14,790",
+   "page": "42",
+   "sectionId": "note-8",
+   "status": "ai",
+   "confidence": 1,
+   "flags": []
+  },
+  "decision": "accept",
+  "provider": "scaleway",
+  "model": "qwen3.6-35b-a3b",
+  "promptVersion": "extract.v4",
+  "chunkTokens": 60000,
+  "reason": "Validation decision — to be redone by the group",
+  "newAmountM": null,
+  "previousStatus": "ai"
+ },
+ {
+  "id": "2026-10-25T16:00:10.000Z:0000320193-24-000123:483:litigation:10200:3:accept",
+  "at": "2026-10-25T16:00:10.000Z",
+  "tool": "3-classify",
+  "itemId": "0000320193-24-000123:483:litigation:10200",
+  "itemLabel": "One-time income tax charge related to the State Aid Decision",
+  "aiProposal": {
+   "amountAsPrinted": "10.2",
+   "unit": "billions",
+   "amountM": 10200,
+   "quote": "As a result, during the fourth quarter of 2024 the Company recorded a one-time income tax charge of $10.2 billion, net, which represents $15.8 billion payable to Ireland via release of the escrow, partially offset by a U.S. foreign tax credit of $4.8 billion and a decrease in unrecognized tax benefits of $823 million.",
+   "page": "40",
+   "sectionId": "note-7",
+   "status": "validated",
+   "confidence": 0.95,
+   "flags": [
+    "effect_conflict"
+   ]
+  },
+  "decision": "accept",
+  "reason": "Validation decision — to be redone by the group",
+  "newAmountM": null,
+  "provider": "scaleway",
+  "model": "qwen3.6-35b-a3b",
+  "promptVersion": "classify.v1",
+  "chunkTokens": 0,
+  "classification": {
+   "proposed": {
+    "operating": "non-operating",
+    "recurring": "non-recurring",
+    "treatment": "reclassify (e.g. tax, not operating)",
+    "confidence": 0.95,
+    "rule": null,
+    "ai": {
+     "operating": "non-operating",
+     "recurring": "non-recurring",
+     "treatment": "reclassify (e.g. tax, not operating)"
+    }
+   }
+  }
+ },
+ {
+  "id": "2026-10-25T16:00:11.000Z:0000320193-24-000123:506:operating_leases:13518:3:accept",
+  "at": "2026-10-25T16:00:11.000Z",
+  "tool": "3-classify",
+  "itemId": "0000320193-24-000123:506:operating_leases:13518",
+  "itemLabel": "Total undiscounted liabilities",
+  "aiProposal": {
+   "amountAsPrinted": "13,518",
+   "unit": "millions",
+   "amountM": 13518,
+   "quote": "Total undiscounted liabilities | 13,518 | 1,272 | 14,790",
+   "page": "42",
+   "sectionId": "note-8",
+   "status": "validated",
+   "confidence": 1,
+   "flags": []
+  },
+  "decision": "accept",
+  "reason": "Validation decision — to be redone by the group",
+  "newAmountM": null,
+  "provider": "scaleway",
+  "model": "qwen3.6-35b-a3b",
+  "promptVersion": "classify.v1",
+  "chunkTokens": 0,
+  "classification": {
+   "proposed": {
+    "operating": "operating",
+    "recurring": "recurring",
+    "treatment": "already on balance sheet – no adjustment",
+    "confidence": 1,
+    "rule": null,
+    "ai": {
+     "operating": "operating",
+     "recurring": "recurring",
+     "treatment": "already on balance sheet – no adjustment"
+    }
+   }
+  }
+ }
+]

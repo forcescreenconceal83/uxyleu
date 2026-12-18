@@ -1,0 +1,357 @@
+{
+ "name": "eog-fy2023",
+ "set": "test",
+ "attempts": 1,
+ "completed": true,
+ "failedStage": null,
+ "error": null,
+ "startedAt": "2026-11-22T16:46:20.758Z",
+ "seconds": 149,
+ "stepSeconds": {
+  "1": 0,
+  "2": 57.7,
+  "3": 56,
+  "6": 24,
+  "4-5-7": 10.8
+ },
+ "meter": {
+  "models": {
+   "scaleway/qwen3.6-35b-a3b": {
+    "calls": 7,
+    "rateLimited": 0,
+    "failed": 0,
+    "inputTokens": 152381,
+    "outputTokens": 23809
+   }
+  },
+  "sec": 116,
+  "fred": 0
+ },
+ "promptVersions": {
+  "extract": "extract.v5",
+  "classify": "classify.v2",
+  "mapline": "mapline.v2"
+ },
+ "chunks": [
+  {
+   "id": "k60-055d0bbf",
+   "status": "done",
+   "producedBy": "scaleway/qwen3.6-35b-a3b"
+  },
+  {
+   "id": "k60-2377316d",
+   "status": "done",
+   "producedBy": "scaleway/qwen3.6-35b-a3b"
+  }
+ ],
+ "chunkRetries": [],
+ "classifyErrors": [],
+ "maplineErrors": [],
+ "lineProposalsAi": 1,
+ "items": [
+  {
+   "id": "0000821189-24-000011:659:gain_loss_sale:95",
+   "label": "Gains on asset dispositions",
+   "category": "gain_loss_sale",
+   "amountM": 95,
+   "located": true,
+   "verbatim": true,
+   "amountMatch": true,
+   "flags": [],
+   "model": "scaleway/qwen3.6-35b-a3b",
+   "status": "ai",
+   "reasons": [],
+   "disagreement": false,
+   "ruleId": null,
+   "ruleOverrode": false,
+   "recurrence": false,
+   "aiTreatment": "remove from operating income",
+   "treatment": "remove from operating income",
+   "confidence": 0.9,
+   "classifyModel": "scaleway/qwen3.6-35b-a3b"
+  },
+  {
+   "id": "0000821189-24-000011:659:other:818",
+   "label": "Net gains on mark-to-market financial commodity derivative contracts",
+   "category": "other",
+   "amountM": 818,
+   "located": true,
+   "verbatim": true,
+   "amountMatch": true,
+   "flags": [],
+   "model": "scaleway/qwen3.6-35b-a3b",
+   "status": "to_decide",
+   "reasons": [
+    "disagreement",
+    "ambiguous_category"
+   ],
+   "disagreement": true,
+   "ruleId": null,
+   "ruleOverrode": false,
+   "recurrence": false,
+   "aiTreatment": "no adjustment",
+   "treatment": "no adjustment",
+   "confidence": 0.95,
+   "classifyModel": "scaleway/qwen3.6-35b-a3b"
+  },
+  {
+   "id": "0000821189-24-000011:886:operating_leases:1126",
+   "label": "Future minimum lease payments under non-cancellable operating leases",
+   "category": "operating_leases",
+   "amountM": 1126,
+   "located": true,
+   "verbatim": true,
+   "amountMatch": true,
+   "flags": [],
+   "model": "scaleway/qwen3.6-35b-a3b",
+   "status": "to_decide",
+   "reasons": [
+    "disagreement"
+   ],
+   "disagreement": true,
+   "ruleId": "lease-asc842",
+   "ruleOverrode": false,
+   "recurrence": false,
+   "aiTreatment": "already on balance sheet – no adjustment",
+   "treatment": "already on balance sheet – no adjustment",
+   "confidence": 1,
+   "classifyModel": "scaleway/qwen3.6-35b-a3b"
+  },
+  {
+   "id": "0000821189-24-000011:991:impairment:202",
+   "label": "Impairments",
+   "category": "impairment",
+   "amountM": 202,
+   "located": true,
+   "verbatim": true,
+   "amountMatch": true,
+   "flags": [],
+   "model": "scaleway/qwen3.6-35b-a3b",
+   "status": "to_decide",
+   "reasons": [
+    "disagreement"
+   ],
+   "disagreement": true,
+   "ruleId": null,
+   "ruleOverrode": false,
+   "recurrence": false,
+   "aiTreatment": "no adjustment",
+   "treatment": "no adjustment",
+   "confidence": 0.95,
+   "classifyModel": "scaleway/qwen3.6-35b-a3b"
+  }
+ ],
+ "leaseRegime": "asc842",
+ "scenarios": [
+  {
+   "scenario": "reported",
+   "itemsApplied": 0,
+   "itemsNotApplied": [],
+   "nopatM": 7558.292367736609,
+   "noaM": 28278.72,
+   "netDebtM": 188.72000000000025,
+   "equityM": 28090,
+   "roic": 0.26727844710568965,
+   "roicNm": null,
+   "reportedRoic": 0.2773879748689366,
+   "wacc": 0.07171569583318443,
+   "economicEarningsM": 5530.264285664819,
+   "tieOutDifferenceM": 0,
+   "tieOutOk": true,
+   "nopatCheckM": 0,
+   "blocking": [],
+   "checks": {
+    "pass": 17,
+    "warn": 2,
+    "fail": 1,
+    "total": 20,
+    "failed": [
+     {
+      "id": "bs.tieout",
+      "title": "NOA = net debt + equity",
+      "status": "warn",
+      "explanation": "2023 ties out (difference 0.0 M$); the prior year, shown for comparison, differs by 169.0 M$ because Liabilities from Price Risk Management Activities (169.0 M$) is not classified."
+     },
+     {
+      "id": "src.proposals",
+      "title": "Every AI line proposal confirmed",
+      "status": "fail",
+      "explanation": "1 line proposal (1 by the AI) is still to confirm: face_DerivativeAssetsCurrent → operating."
+     },
+     {
+      "id": "yoy.jumps",
+      "title": "Large moves (over 50%)",
+      "status": "warn",
+      "explanation": "1 line moved more than 50% from 2022 to 2023: Current portion of long-term debt 1,283.0 → 34.0 M$ (−97.3%). Not an error by itself: check it is a real change, not a different tag or scale."
+     }
+    ]
+   },
+   "roicOpen": [],
+   "pendingLineProposals": 1,
+   "assumptions": {
+    "taxRate": 0.21622458458045207,
+    "leaseRate": 0.043,
+    "operatingCashShare": 0.02
+   }
+  },
+  {
+   "scenario": "aiOnly",
+   "itemsApplied": 4,
+   "itemsNotApplied": [],
+   "nopatM": 7483.833703271752,
+   "noaM": 28278.72,
+   "netDebtM": 188.72000000000025,
+   "equityM": 28090,
+   "roic": 0.2646454190031144,
+   "roicNm": null,
+   "reportedRoic": 0.2773879748689366,
+   "wacc": 0.07171569583318443,
+   "economicEarningsM": 5455.805621199962,
+   "tieOutDifferenceM": 0,
+   "tieOutOk": true,
+   "nopatCheckM": 0,
+   "blocking": [],
+   "checks": {
+    "pass": 17,
+    "warn": 2,
+    "fail": 1,
+    "total": 20,
+    "failed": [
+     {
+      "id": "bs.tieout",
+      "title": "NOA = net debt + equity",
+      "status": "warn",
+      "explanation": "2023 ties out (difference 0.0 M$); the prior year, shown for comparison, differs by 169.0 M$ because Liabilities from Price Risk Management Activities (169.0 M$) is not classified."
+     },
+     {
+      "id": "src.proposals",
+      "title": "Every AI line proposal confirmed",
+      "status": "fail",
+      "explanation": "1 line proposal (1 by the AI) is still to confirm: face_DerivativeAssetsCurrent → operating."
+     },
+     {
+      "id": "yoy.jumps",
+      "title": "Large moves (over 50%)",
+      "status": "warn",
+      "explanation": "1 line moved more than 50% from 2022 to 2023: Current portion of long-term debt 1,283.0 → 34.0 M$ (−97.3%). Not an error by itself: check it is a real change, not a different tag or scale."
+     }
+    ]
+   },
+   "roicOpen": [],
+   "pendingLineProposals": 1,
+   "assumptions": {
+    "taxRate": 0.21622458458045207,
+    "leaseRate": 0.043,
+    "operatingCashShare": 0.02
+   }
+  },
+  {
+   "scenario": "rulesAll",
+   "itemsApplied": 4,
+   "itemsNotApplied": [],
+   "nopatM": 7483.833703271752,
+   "noaM": 28278.72,
+   "netDebtM": 188.72000000000025,
+   "equityM": 28090,
+   "roic": 0.2646454190031144,
+   "roicNm": null,
+   "reportedRoic": 0.2773879748689366,
+   "wacc": 0.07171569583318443,
+   "economicEarningsM": 5455.805621199962,
+   "tieOutDifferenceM": 0,
+   "tieOutOk": true,
+   "nopatCheckM": 0,
+   "blocking": [],
+   "checks": {
+    "pass": 17,
+    "warn": 2,
+    "fail": 1,
+    "total": 20,
+    "failed": [
+     {
+      "id": "bs.tieout",
+      "title": "NOA = net debt + equity",
+      "status": "warn",
+      "explanation": "2023 ties out (difference 0.0 M$); the prior year, shown for comparison, differs by 169.0 M$ because Liabilities from Price Risk Management Activities (169.0 M$) is not classified."
+     },
+     {
+      "id": "src.proposals",
+      "title": "Every AI line proposal confirmed",
+      "status": "fail",
+      "explanation": "1 line proposal (1 by the AI) is still to confirm: face_DerivativeAssetsCurrent → operating."
+     },
+     {
+      "id": "yoy.jumps",
+      "title": "Large moves (over 50%)",
+      "status": "warn",
+      "explanation": "1 line moved more than 50% from 2022 to 2023: Current portion of long-term debt 1,283.0 → 34.0 M$ (−97.3%). Not an error by itself: check it is a real change, not a different tag or scale."
+     }
+    ]
+   },
+   "roicOpen": [],
+   "pendingLineProposals": 1,
+   "assumptions": {
+    "taxRate": 0.21622458458045207,
+    "leaseRate": 0.043,
+    "operatingCashShare": 0.02
+   }
+  },
+  {
+   "scenario": "rulesQueueOut",
+   "itemsApplied": 1,
+   "itemsNotApplied": [],
+   "nopatM": 7483.833703271752,
+   "noaM": 28278.72,
+   "netDebtM": 188.72000000000025,
+   "equityM": 28090,
+   "roic": 0.2646454190031144,
+   "roicNm": null,
+   "reportedRoic": 0.2773879748689366,
+   "wacc": 0.07171569583318443,
+   "economicEarningsM": 5455.805621199962,
+   "tieOutDifferenceM": 0,
+   "tieOutOk": true,
+   "nopatCheckM": 0,
+   "blocking": [],
+   "checks": {
+    "pass": 17,
+    "warn": 2,
+    "fail": 1,
+    "total": 20,
+    "failed": [
+     {
+      "id": "bs.tieout",
+      "title": "NOA = net debt + equity",
+      "status": "warn",
+      "explanation": "2023 ties out (difference 0.0 M$); the prior year, shown for comparison, differs by 169.0 M$ because Liabilities from Price Risk Management Activities (169.0 M$) is not classified."
+     },
+     {
+      "id": "src.proposals",
+      "title": "Every AI line proposal confirmed",
+      "status": "fail",
+      "explanation": "1 line proposal (1 by the AI) is still to confirm: face_DerivativeAssetsCurrent → operating."
+     },
+     {
+      "id": "yoy.jumps",
+      "title": "Large moves (over 50%)",
+      "status": "warn",
+      "explanation": "1 line moved more than 50% from 2022 to 2023: Current portion of long-term debt 1,283.0 → 34.0 M$ (−97.3%). Not an error by itself: check it is a real change, not a different tag or scale."
+     }
+    ]
+   },
+   "roicOpen": [],
+   "pendingLineProposals": 1,
+   "assumptions": {
+    "taxRate": 0.21622458458045207,
+    "leaseRate": 0.043,
+    "operatingCashShare": 0.02
+   }
+  }
+ ],
+ "peers": {
+  "status": "ok",
+  "proposed": 8,
+  "figures": 8,
+  "medianRoic": 0.23389127320069575
+ }
+}

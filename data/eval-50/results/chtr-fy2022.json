@@ -1,0 +1,420 @@
+{
+ "name": "chtr-fy2022",
+ "set": "test",
+ "attempts": 1,
+ "completed": true,
+ "failedStage": null,
+ "error": null,
+ "startedAt": "2026-11-22T17:11:01.077Z",
+ "seconds": 165,
+ "stepSeconds": {
+  "1": 0,
+  "2": 50.6,
+  "3": 92.6,
+  "6": 19.3,
+  "4-5-7": 2.3
+ },
+ "meter": {
+  "models": {
+   "scaleway/qwen3.6-35b-a3b": {
+    "calls": 8,
+    "rateLimited": 0,
+    "failed": 0,
+    "inputTokens": 74554,
+    "outputTokens": 28612
+   }
+  },
+  "sec": 62,
+  "fred": 0
+ },
+ "promptVersions": {
+  "extract": "extract.v5",
+  "classify": "classify.v2",
+  "mapline": "mapline.v2"
+ },
+ "chunks": [
+  {
+   "id": "k60-301b6a3e",
+   "status": "done",
+   "producedBy": "scaleway/qwen3.6-35b-a3b"
+  }
+ ],
+ "chunkRetries": [],
+ "classifyErrors": [],
+ "maplineErrors": [],
+ "lineProposalsAi": 0,
+ "items": [
+  {
+   "id": "0001091667-23-000024:715:operating_leases:1585",
+   "label": "Undiscounted lease cash flow commitments",
+   "category": "operating_leases",
+   "amountM": 1585,
+   "located": true,
+   "verbatim": true,
+   "amountMatch": true,
+   "flags": [],
+   "model": "scaleway/qwen3.6-35b-a3b",
+   "status": "to_decide",
+   "reasons": [
+    "disagreement"
+   ],
+   "disagreement": true,
+   "ruleId": "lease-asc842",
+   "ruleOverrode": false,
+   "recurrence": false,
+   "aiTreatment": "already on balance sheet – no adjustment",
+   "treatment": "already on balance sheet – no adjustment",
+   "confidence": 0.95,
+   "classifyModel": "scaleway/qwen3.6-35b-a3b"
+  },
+  {
+   "id": "0001091667-23-000024:858:other:273",
+   "label": "Special charges, net",
+   "category": "other",
+   "amountM": 273,
+   "located": true,
+   "verbatim": true,
+   "amountMatch": true,
+   "flags": [],
+   "model": "scaleway/qwen3.6-35b-a3b",
+   "status": "to_decide",
+   "reasons": [
+    "ambiguous_category"
+   ],
+   "disagreement": false,
+   "ruleId": null,
+   "ruleOverrode": false,
+   "recurrence": false,
+   "aiTreatment": "add back to operating income",
+   "treatment": "add back to operating income",
+   "confidence": 0.9,
+   "classifyModel": "scaleway/qwen3.6-35b-a3b"
+  },
+  {
+   "id": "0001091667-23-000024:858:gain_loss_sale:8",
+   "label": "(Gain) loss on sale of assets, net",
+   "category": "gain_loss_sale",
+   "amountM": 8,
+   "located": true,
+   "verbatim": true,
+   "amountMatch": true,
+   "flags": [],
+   "model": "scaleway/qwen3.6-35b-a3b",
+   "status": "to_decide",
+   "reasons": [
+    "disagreement"
+   ],
+   "disagreement": true,
+   "ruleId": null,
+   "ruleOverrode": false,
+   "recurrence": false,
+   "aiTreatment": "remove from operating income",
+   "treatment": "remove from operating income",
+   "confidence": 0.9,
+   "classifyModel": "scaleway/qwen3.6-35b-a3b"
+  },
+  {
+   "id": "0001091667-23-000024:869:other:3",
+   "label": "Loss on extinguishment of debt",
+   "category": "other",
+   "amountM": 3,
+   "located": true,
+   "verbatim": true,
+   "amountMatch": true,
+   "flags": [],
+   "model": "scaleway/qwen3.6-35b-a3b",
+   "status": "to_decide",
+   "reasons": [
+    "disagreement",
+    "ambiguous_category"
+   ],
+   "disagreement": true,
+   "ruleId": null,
+   "ruleOverrode": false,
+   "recurrence": false,
+   "aiTreatment": "reclassify (e.g. tax, not operating)",
+   "treatment": "reclassify (e.g. tax, not operating)",
+   "confidence": 0.95,
+   "classifyModel": "scaleway/qwen3.6-35b-a3b"
+  },
+  {
+   "id": "0001091667-23-000024:869:gain_loss_sale:100",
+   "label": "Loss on equity investments, net",
+   "category": "gain_loss_sale",
+   "amountM": 100,
+   "located": true,
+   "verbatim": true,
+   "amountMatch": true,
+   "flags": [],
+   "model": "scaleway/qwen3.6-35b-a3b",
+   "status": "to_decide",
+   "reasons": [
+    "disagreement"
+   ],
+   "disagreement": true,
+   "ruleId": null,
+   "ruleOverrode": false,
+   "recurrence": false,
+   "aiTreatment": "reclassify (e.g. tax, not operating)",
+   "treatment": "reclassify (e.g. tax, not operating)",
+   "confidence": 0.9,
+   "classifyModel": "scaleway/qwen3.6-35b-a3b"
+  },
+  {
+   "id": "0001091667-23-000024:901:tax_item:163",
+   "label": "Change in uncertain tax positions",
+   "category": "tax_item",
+   "amountM": 163,
+   "located": true,
+   "verbatim": true,
+   "amountMatch": true,
+   "flags": [],
+   "model": "scaleway/qwen3.6-35b-a3b",
+   "status": "ai",
+   "reasons": [],
+   "disagreement": false,
+   "ruleId": "tax-item",
+   "ruleOverrode": false,
+   "recurrence": false,
+   "aiTreatment": "reclassify (e.g. tax, not operating)",
+   "treatment": "reclassify (e.g. tax, not operating)",
+   "confidence": 1,
+   "classifyModel": "scaleway/qwen3.6-35b-a3b"
+  },
+  {
+   "id": "0001091667-23-000024:901:tax_item:47",
+   "label": "Tax rate changes",
+   "category": "tax_item",
+   "amountM": 47,
+   "located": true,
+   "verbatim": true,
+   "amountMatch": true,
+   "flags": [],
+   "model": "scaleway/qwen3.6-35b-a3b",
+   "status": "ai",
+   "reasons": [],
+   "disagreement": false,
+   "ruleId": "tax-item",
+   "ruleOverrode": false,
+   "recurrence": false,
+   "aiTreatment": "reclassify (e.g. tax, not operating)",
+   "treatment": "reclassify (e.g. tax, not operating)",
+   "confidence": 0.95,
+   "classifyModel": "scaleway/qwen3.6-35b-a3b"
+  }
+ ],
+ "leaseRegime": "asc842",
+ "scenarios": [
+  {
+   "scenario": "reported",
+   "itemsApplied": 0,
+   "itemsNotApplied": [],
+   "nopatM": 9417.29485238542,
+   "noaM": -24207,
+   "netDebtM": -36756,
+   "equityM": 12549,
+   "roic": null,
+   "roicNm": "Net operating assets are zero or negative (suppliers and customers fund the business): a return on them is not meaningful.",
+   "reportedRoic": null,
+   "wacc": 0.04666626649106935,
+   "economicEarningsM": null,
+   "tieOutDifferenceM": 0,
+   "tieOutOk": true,
+   "nopatCheckM": 0,
+   "blocking": [],
+   "checks": {
+    "pass": 19,
+    "warn": 1,
+    "fail": 0,
+    "total": 20,
+    "failed": [
+     {
+      "id": "return.roic",
+      "title": "ROIC is plausible (−50% to 100%)",
+      "status": "warn",
+      "explanation": "ROIC is not meaningful: Net operating assets are zero or negative (suppliers and customers fund the business): a return on them is not meaningful."
+     }
+    ]
+   },
+   "roicOpen": [],
+   "pendingLineProposals": 0,
+   "assumptions": {
+    "taxRate": 0.21616188689359422,
+    "leaseRate": 0.037,
+    "operatingCashShare": 0.02
+   }
+  },
+  {
+   "scenario": "aiOnly",
+   "itemsApplied": 3,
+   "itemsNotApplied": [
+    {
+     "label": "Special charges, net",
+     "reason": "location unclear"
+    },
+    {
+     "label": "(Gain) loss on sale of assets, net",
+     "reason": "location unclear"
+    },
+    {
+     "label": "Change in uncertain tax positions",
+     "reason": "direction unclear"
+    },
+    {
+     "label": "Tax rate changes",
+     "reason": "direction unclear"
+    }
+   ],
+   "nopatM": 9498.030178035378,
+   "noaM": -24207,
+   "netDebtM": -36756,
+   "equityM": 12549,
+   "roic": null,
+   "roicNm": "Net operating assets are zero or negative (suppliers and customers fund the business): a return on them is not meaningful.",
+   "reportedRoic": null,
+   "wacc": 0.04666626649106935,
+   "economicEarningsM": null,
+   "tieOutDifferenceM": 0,
+   "tieOutOk": true,
+   "nopatCheckM": -1.8189894035458565e-12,
+   "blocking": [
+    "To decide: is “Special charges, net” reported inside or below operating income?",
+    "To decide: is “(Gain) loss on sale of assets, net” reported inside or below operating income?"
+   ],
+   "checks": {
+    "pass": 19,
+    "warn": 1,
+    "fail": 0,
+    "total": 20,
+    "failed": [
+     {
+      "id": "return.roic",
+      "title": "ROIC is plausible (−50% to 100%)",
+      "status": "warn",
+      "explanation": "ROIC is not meaningful: Net operating assets are zero or negative (suppliers and customers fund the business): a return on them is not meaningful."
+     }
+    ]
+   },
+   "roicOpen": [],
+   "pendingLineProposals": 0,
+   "assumptions": {
+    "taxRate": 0.21616188689359422,
+    "leaseRate": 0.037,
+    "operatingCashShare": 0.02
+   }
+  },
+  {
+   "scenario": "rulesAll",
+   "itemsApplied": 3,
+   "itemsNotApplied": [
+    {
+     "label": "Special charges, net",
+     "reason": "location unclear"
+    },
+    {
+     "label": "(Gain) loss on sale of assets, net",
+     "reason": "location unclear"
+    },
+    {
+     "label": "Change in uncertain tax positions",
+     "reason": "direction unclear"
+    },
+    {
+     "label": "Tax rate changes",
+     "reason": "direction unclear"
+    }
+   ],
+   "nopatM": 9498.030178035378,
+   "noaM": -24207,
+   "netDebtM": -36756,
+   "equityM": 12549,
+   "roic": null,
+   "roicNm": "Net operating assets are zero or negative (suppliers and customers fund the business): a return on them is not meaningful.",
+   "reportedRoic": null,
+   "wacc": 0.04666626649106935,
+   "economicEarningsM": null,
+   "tieOutDifferenceM": 0,
+   "tieOutOk": true,
+   "nopatCheckM": -1.8189894035458565e-12,
+   "blocking": [
+    "To decide: is “Special charges, net” reported inside or below operating income?",
+    "To decide: is “(Gain) loss on sale of assets, net” reported inside or below operating income?"
+   ],
+   "checks": {
+    "pass": 19,
+    "warn": 1,
+    "fail": 0,
+    "total": 20,
+    "failed": [
+     {
+      "id": "return.roic",
+      "title": "ROIC is plausible (−50% to 100%)",
+      "status": "warn",
+      "explanation": "ROIC is not meaningful: Net operating assets are zero or negative (suppliers and customers fund the business): a return on them is not meaningful."
+     }
+    ]
+   },
+   "roicOpen": [],
+   "pendingLineProposals": 0,
+   "assumptions": {
+    "taxRate": 0.21616188689359422,
+    "leaseRate": 0.037,
+    "operatingCashShare": 0.02
+   }
+  },
+  {
+   "scenario": "rulesQueueOut",
+   "itemsApplied": 0,
+   "itemsNotApplied": [
+    {
+     "label": "Change in uncertain tax positions",
+     "reason": "direction unclear"
+    },
+    {
+     "label": "Tax rate changes",
+     "reason": "direction unclear"
+    }
+   ],
+   "nopatM": 9417.29485238542,
+   "noaM": -24207,
+   "netDebtM": -36756,
+   "equityM": 12549,
+   "roic": null,
+   "roicNm": "Net operating assets are zero or negative (suppliers and customers fund the business): a return on them is not meaningful.",
+   "reportedRoic": null,
+   "wacc": 0.04666626649106935,
+   "economicEarningsM": null,
+   "tieOutDifferenceM": 0,
+   "tieOutOk": true,
+   "nopatCheckM": 0,
+   "blocking": [],
+   "checks": {
+    "pass": 19,
+    "warn": 1,
+    "fail": 0,
+    "total": 20,
+    "failed": [
+     {
+      "id": "return.roic",
+      "title": "ROIC is plausible (−50% to 100%)",
+      "status": "warn",
+      "explanation": "ROIC is not meaningful: Net operating assets are zero or negative (suppliers and customers fund the business): a return on them is not meaningful."
+     }
+    ]
+   },
+   "roicOpen": [],
+   "pendingLineProposals": 0,
+   "assumptions": {
+    "taxRate": 0.21616188689359422,
+    "leaseRate": 0.037,
+    "operatingCashShare": 0.02
+   }
+  }
+ ],
+ "peers": {
+  "status": "ok",
+  "proposed": 5,
+  "figures": 5,
+  "medianRoic": null
+ }
+}

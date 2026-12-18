@@ -1,0 +1,494 @@
+{
+ "name": "jnj-fy2017",
+ "set": "test",
+ "attempts": 1,
+ "completed": true,
+ "failedStage": null,
+ "error": null,
+ "startedAt": "2026-11-22T16:08:03.633Z",
+ "seconds": 313,
+ "stepSeconds": {
+  "1": 0,
+  "2": 108.5,
+  "3": 175.5,
+  "6": 25.9,
+  "4-5-7": 2.7
+ },
+ "meter": {
+  "models": {
+   "scaleway/qwen3.6-35b-a3b": {
+    "calls": 11,
+    "rateLimited": 0,
+    "failed": 0,
+    "inputTokens": 128468,
+    "outputTokens": 43308
+   }
+  },
+  "sec": 123,
+  "fred": 0
+ },
+ "promptVersions": {
+  "extract": "extract.v5",
+  "classify": "classify.v2",
+  "mapline": "mapline.v2"
+ },
+ "chunks": [
+  {
+   "id": "k60-9fea434d",
+   "status": "done",
+   "producedBy": "scaleway/qwen3.6-35b-a3b"
+  },
+  {
+   "id": "k60-a3ce4c9f",
+   "status": "done",
+   "producedBy": "scaleway/qwen3.6-35b-a3b"
+  }
+ ],
+ "chunkRetries": [],
+ "classifyErrors": [],
+ "maplineErrors": [],
+ "lineProposalsAi": 0,
+ "items": [
+  {
+   "id": "0000200406-18-000005:276:impairment:400",
+   "label": "In-process research and development (IPR&D) charge",
+   "category": "impairment",
+   "amountM": 400,
+   "located": true,
+   "verbatim": true,
+   "amountMatch": true,
+   "flags": [],
+   "model": "scaleway/qwen3.6-35b-a3b",
+   "status": "ai",
+   "reasons": [],
+   "disagreement": false,
+   "ruleId": null,
+   "ruleOverrode": false,
+   "recurrence": false,
+   "aiTreatment": "add back to operating income",
+   "treatment": "add back to operating income",
+   "confidence": 0.9,
+   "classifyModel": "scaleway/qwen3.6-35b-a3b"
+  },
+  {
+   "id": "0000200406-18-000005:277:acquisition_costs:300",
+   "label": "This",
+   "category": "acquisition_costs",
+   "amountM": 300,
+   "located": true,
+   "verbatim": true,
+   "amountMatch": true,
+   "flags": [
+    "label_missing"
+   ],
+   "model": "scaleway/qwen3.6-35b-a3b",
+   "status": "to_decide",
+   "reasons": [
+    "disagreement",
+    "ambiguous_category"
+   ],
+   "disagreement": true,
+   "ruleId": null,
+   "ruleOverrode": false,
+   "recurrence": false,
+   "aiTreatment": "no adjustment",
+   "treatment": "no adjustment",
+   "confidence": 0.9,
+   "classifyModel": "scaleway/qwen3.6-35b-a3b"
+  },
+  {
+   "id": "0000200406-18-000005:277:impairment:200",
+   "label": "Asset impairment charge",
+   "category": "impairment",
+   "amountM": 200,
+   "located": true,
+   "verbatim": true,
+   "amountMatch": true,
+   "flags": [],
+   "model": "scaleway/qwen3.6-35b-a3b",
+   "status": "to_decide",
+   "reasons": [
+    "disagreement"
+   ],
+   "disagreement": true,
+   "ruleId": null,
+   "ruleOverrode": false,
+   "recurrence": false,
+   "aiTreatment": "reclassify (e.g. tax, not operating)",
+   "treatment": "reclassify (e.g. tax, not operating)",
+   "confidence": 0.9,
+   "classifyModel": "scaleway/qwen3.6-35b-a3b"
+  },
+  {
+   "id": "0000200406-18-000005:277:litigation:400",
+   "label": "Litigation expense",
+   "category": "litigation",
+   "amountM": 400,
+   "located": true,
+   "verbatim": true,
+   "amountMatch": true,
+   "flags": [],
+   "model": "scaleway/qwen3.6-35b-a3b",
+   "status": "to_decide",
+   "reasons": [
+    "disagreement",
+    "ambiguous_category"
+   ],
+   "disagreement": true,
+   "ruleId": null,
+   "ruleOverrode": false,
+   "recurrence": false,
+   "aiTreatment": "reclassify (e.g. tax, not operating)",
+   "treatment": "reclassify (e.g. tax, not operating)",
+   "confidence": 0.9,
+   "classifyModel": "scaleway/qwen3.6-35b-a3b"
+  },
+  {
+   "id": "0000200406-18-000005:574:tax_item:13000",
+   "label": "Provisional tax cost (TCJA)",
+   "category": "tax_item",
+   "amountM": 13000,
+   "located": true,
+   "verbatim": true,
+   "amountMatch": true,
+   "flags": [],
+   "model": "scaleway/qwen3.6-35b-a3b",
+   "status": "ai",
+   "reasons": [],
+   "disagreement": false,
+   "ruleId": "tax-item",
+   "ruleOverrode": false,
+   "recurrence": false,
+   "aiTreatment": "reclassify (e.g. tax, not operating)",
+   "treatment": "reclassify (e.g. tax, not operating)",
+   "confidence": 0.95,
+   "classifyModel": "scaleway/qwen3.6-35b-a3b"
+  },
+  {
+   "id": "0000200406-18-000005:295:restructuring:760",
+   "label": "Restructuring charge",
+   "category": "restructuring",
+   "amountM": 760,
+   "located": true,
+   "verbatim": true,
+   "amountMatch": true,
+   "flags": [],
+   "model": "scaleway/qwen3.6-35b-a3b",
+   "status": "ai",
+   "reasons": [],
+   "disagreement": false,
+   "ruleId": null,
+   "ruleOverrode": false,
+   "recurrence": false,
+   "aiTreatment": "add back to operating income",
+   "treatment": "add back to operating income",
+   "confidence": 0.9,
+   "classifyModel": "scaleway/qwen3.6-35b-a3b"
+  },
+  {
+   "id": "0000200406-18-000005:319:operating_leases:839",
+   "label": "Future minimum operating lease payments",
+   "category": "operating_leases",
+   "amountM": 839,
+   "located": true,
+   "verbatim": true,
+   "amountMatch": true,
+   "flags": [],
+   "model": "scaleway/qwen3.6-35b-a3b",
+   "status": "to_decide",
+   "reasons": [
+    "rule_override"
+   ],
+   "disagreement": false,
+   "ruleId": "lease-asc840",
+   "ruleOverrode": true,
+   "recurrence": false,
+   "aiTreatment": "no adjustment",
+   "treatment": "capitalise as asset and debt (pre-ASC 842)",
+   "confidence": 0.95,
+   "classifyModel": "scaleway/qwen3.6-35b-a3b"
+  },
+  {
+   "id": "0000200406-18-000005:776:gain_loss_sale:1300",
+   "label": "Gains on divestitures",
+   "category": "gain_loss_sale",
+   "amountM": 1300,
+   "located": true,
+   "verbatim": true,
+   "amountMatch": true,
+   "flags": [],
+   "model": "scaleway/qwen3.6-35b-a3b",
+   "status": "ai",
+   "reasons": [],
+   "disagreement": false,
+   "ruleId": null,
+   "ruleOverrode": false,
+   "recurrence": false,
+   "aiTreatment": "remove from operating income",
+   "treatment": "remove from operating income",
+   "confidence": 0.9,
+   "classifyModel": "scaleway/qwen3.6-35b-a3b"
+  },
+  {
+   "id": "0000200406-18-000005:900:restructuring:850",
+   "label": "Restructuring charges",
+   "category": "restructuring",
+   "amountM": 850,
+   "located": true,
+   "verbatim": true,
+   "amountMatch": true,
+   "flags": [],
+   "model": "scaleway/qwen3.6-35b-a3b",
+   "status": "ai",
+   "reasons": [],
+   "disagreement": false,
+   "ruleId": null,
+   "ruleOverrode": false,
+   "recurrence": false,
+   "aiTreatment": "add back to operating income",
+   "treatment": "add back to operating income",
+   "confidence": 0.9,
+   "classifyModel": "scaleway/qwen3.6-35b-a3b"
+  }
+ ],
+ "leaseRegime": "asc840",
+ "scenarios": [
+  {
+   "scenario": "reported",
+   "itemsApplied": 0,
+   "itemsNotApplied": [],
+   "nopatM": 11963.25,
+   "noaM": 88048,
+   "netDebtM": 27888,
+   "equityM": 60160,
+   "roic": 0.1358719107759404,
+   "roicNm": null,
+   "reportedRoic": 0.01915012887342663,
+   "wacc": 0.07283371969693131,
+   "economicEarningsM": 5550.386648124593,
+   "tieOutDifferenceM": 0,
+   "tieOutOk": true,
+   "nopatCheckM": 0,
+   "blocking": [
+    "Operating income: no tag found (OperatingIncomeLoss)",
+    "Needs review: unusual tax rate"
+   ],
+   "checks": {
+    "pass": 17,
+    "warn": 2,
+    "fail": 1,
+    "total": 20,
+    "failed": [
+     {
+      "id": "yoy.jumps",
+      "title": "Large moves (over 50%)",
+      "status": "warn",
+      "explanation": "5 lines moved more than 50% from 2017 to 2017: Net income 16,540.0 → 1,300.0 M$ (−92.1%); Short-term investments 22,935.0 → 472.0 M$ (−97.9%); Income taxes payable 971.0 → 1,854.0 M$ (+90.9%); Intangible assets 26,876.0 → 53,228.0 M$ (+98.1%) and 1 more. Not an error by itself: check it is a real change, not a different tag or scale."
+     },
+     {
+      "id": "tax.sanity",
+      "title": "Effective tax rate is plausible (0–50%)",
+      "status": "warn",
+      "explanation": "The effective rate is 92.6% because of a one-off tax item in the 10-K. Operating income is taxed at the statutory rate (35.0%) until the one-off item is taken out of tax."
+     },
+     {
+      "id": "tax.provisional",
+      "title": "Provisional tax line",
+      "status": "fail",
+      "explanation": "A provisional line of 10,187.5 M$ (16,373.0 − 35% × 17,673.0 = 10,187.5) is in use but not accepted: identify the one-off tax item or accept the line."
+     }
+    ]
+   },
+   "roicOpen": [],
+   "pendingLineProposals": 0,
+   "assumptions": {
+    "taxRate": 0.35,
+    "leaseRate": 0.0507,
+    "operatingCashShare": 0.02
+   }
+  },
+  {
+   "scenario": "aiOnly",
+   "itemsApplied": 8,
+   "itemsNotApplied": [
+    {
+     "label": "Provisional tax cost (TCJA)",
+     "reason": "direction unclear"
+    }
+   ],
+   "nopatM": 12814.75,
+   "noaM": 88048,
+   "netDebtM": 27888,
+   "equityM": 60160,
+   "roic": 0.14554277212429584,
+   "roicNm": null,
+   "reportedRoic": 0.01915012887342663,
+   "wacc": 0.07283371969693131,
+   "economicEarningsM": 6401.886648124592,
+   "tieOutDifferenceM": 0,
+   "tieOutOk": true,
+   "nopatCheckM": 0,
+   "blocking": [
+    "Operating income: no tag found (OperatingIncomeLoss)",
+    "Needs review: unusual tax rate"
+   ],
+   "checks": {
+    "pass": 17,
+    "warn": 2,
+    "fail": 1,
+    "total": 20,
+    "failed": [
+     {
+      "id": "yoy.jumps",
+      "title": "Large moves (over 50%)",
+      "status": "warn",
+      "explanation": "5 lines moved more than 50% from 2017 to 2017: Net income 16,540.0 → 1,300.0 M$ (−92.1%); Short-term investments 22,935.0 → 472.0 M$ (−97.9%); Income taxes payable 971.0 → 1,854.0 M$ (+90.9%); Intangible assets 26,876.0 → 53,228.0 M$ (+98.1%) and 1 more. Not an error by itself: check it is a real change, not a different tag or scale."
+     },
+     {
+      "id": "tax.sanity",
+      "title": "Effective tax rate is plausible (0–50%)",
+      "status": "warn",
+      "explanation": "The effective rate is 92.6% because of a one-off tax item in the 10-K. Operating income is taxed at the statutory rate (35.0%) until the one-off item is taken out of tax."
+     },
+     {
+      "id": "tax.provisional",
+      "title": "Provisional tax line",
+      "status": "fail",
+      "explanation": "A provisional line of 10,187.5 M$ (16,373.0 − 35% × 17,673.0 = 10,187.5) is in use but not accepted: identify the one-off tax item or accept the line."
+     }
+    ]
+   },
+   "roicOpen": [],
+   "pendingLineProposals": 0,
+   "assumptions": {
+    "taxRate": 0.35,
+    "leaseRate": 0.0507,
+    "operatingCashShare": 0.02
+   }
+  },
+  {
+   "scenario": "rulesAll",
+   "itemsApplied": 8,
+   "itemsNotApplied": [
+    {
+     "label": "Provisional tax cost (TCJA)",
+     "reason": "direction unclear"
+    }
+   ],
+   "nopatM": 12829.878528625457,
+   "noaM": 88816.84872005525,
+   "netDebtM": 28656.848720055255,
+   "equityM": 60160,
+   "roic": 0.1444532058220662,
+   "roicNm": null,
+   "reportedRoic": 0.01915012887342663,
+   "wacc": 0.07278468633962523,
+   "economicEarningsM": 6365.372052862291,
+   "tieOutDifferenceM": 0,
+   "tieOutOk": true,
+   "nopatCheckM": -1.8189894035458565e-12,
+   "blocking": [
+    "Operating income: no tag found (OperatingIncomeLoss)",
+    "Needs review: unusual tax rate"
+   ],
+   "checks": {
+    "pass": 17,
+    "warn": 2,
+    "fail": 1,
+    "total": 20,
+    "failed": [
+     {
+      "id": "yoy.jumps",
+      "title": "Large moves (over 50%)",
+      "status": "warn",
+      "explanation": "5 lines moved more than 50% from 2017 to 2017: Net income 16,540.0 → 1,300.0 M$ (−92.1%); Short-term investments 22,935.0 → 472.0 M$ (−97.9%); Income taxes payable 971.0 → 1,854.0 M$ (+90.9%); Intangible assets 26,876.0 → 53,228.0 M$ (+98.1%) and 1 more. Not an error by itself: check it is a real change, not a different tag or scale."
+     },
+     {
+      "id": "tax.sanity",
+      "title": "Effective tax rate is plausible (0–50%)",
+      "status": "warn",
+      "explanation": "The effective rate is 92.6% because of a one-off tax item in the 10-K. Operating income is taxed at the statutory rate (35.0%) until the one-off item is taken out of tax."
+     },
+     {
+      "id": "tax.provisional",
+      "title": "Provisional tax line",
+      "status": "fail",
+      "explanation": "A provisional line of 10,187.5 M$ (16,373.0 − 35% × 17,673.0 = 10,187.5) is in use but not accepted: identify the one-off tax item or accept the line."
+     }
+    ]
+   },
+   "roicOpen": [],
+   "pendingLineProposals": 0,
+   "assumptions": {
+    "taxRate": 0.35,
+    "leaseRate": 0.030272092307193674,
+    "operatingCashShare": 0.02
+   }
+  },
+  {
+   "scenario": "rulesQueueOut",
+   "itemsApplied": 4,
+   "itemsNotApplied": [
+    {
+     "label": "Provisional tax cost (TCJA)",
+     "reason": "direction unclear"
+    }
+   ],
+   "nopatM": 12424.75,
+   "noaM": 88048,
+   "netDebtM": 27888,
+   "equityM": 60160,
+   "roic": 0.1411133699800109,
+   "roicNm": null,
+   "reportedRoic": 0.01915012887342663,
+   "wacc": 0.07283371969693131,
+   "economicEarningsM": 6011.886648124591,
+   "tieOutDifferenceM": 0,
+   "tieOutOk": true,
+   "nopatCheckM": 0,
+   "blocking": [
+    "Operating income: no tag found (OperatingIncomeLoss)",
+    "Needs review: unusual tax rate"
+   ],
+   "checks": {
+    "pass": 17,
+    "warn": 2,
+    "fail": 1,
+    "total": 20,
+    "failed": [
+     {
+      "id": "yoy.jumps",
+      "title": "Large moves (over 50%)",
+      "status": "warn",
+      "explanation": "5 lines moved more than 50% from 2017 to 2017: Net income 16,540.0 → 1,300.0 M$ (−92.1%); Short-term investments 22,935.0 → 472.0 M$ (−97.9%); Income taxes payable 971.0 → 1,854.0 M$ (+90.9%); Intangible assets 26,876.0 → 53,228.0 M$ (+98.1%) and 1 more. Not an error by itself: check it is a real change, not a different tag or scale."
+     },
+     {
+      "id": "tax.sanity",
+      "title": "Effective tax rate is plausible (0–50%)",
+      "status": "warn",
+      "explanation": "The effective rate is 92.6% because of a one-off tax item in the 10-K. Operating income is taxed at the statutory rate (35.0%) until the one-off item is taken out of tax."
+     },
+     {
+      "id": "tax.provisional",
+      "title": "Provisional tax line",
+      "status": "fail",
+      "explanation": "A provisional line of 10,187.5 M$ (16,373.0 − 35% × 17,673.0 = 10,187.5) is in use but not accepted: identify the one-off tax item or accept the line."
+     }
+    ]
+   },
+   "roicOpen": [],
+   "pendingLineProposals": 0,
+   "assumptions": {
+    "taxRate": 0.35,
+    "leaseRate": 0.0507,
+    "operatingCashShare": 0.02
+   }
+  }
+ ],
+ "peers": {
+  "status": "ok",
+  "proposed": 8,
+  "figures": 8,
+  "medianRoic": 0.14095482589284725
+ }
+}

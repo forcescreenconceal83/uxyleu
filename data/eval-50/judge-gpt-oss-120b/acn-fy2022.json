@@ -1,0 +1,51 @@
+{
+ "name": "acn-fy2022",
+ "judge": "scaleway/gpt-oss-120b",
+ "promptVersion": "judge.v1",
+ "records": {
+  "0001467373-22-000295:674:gain_loss_sale:96.294": {
+   "itemId": "0001467373-22-000295:674:gain_loss_sale:96.294",
+   "label": "Loss on disposal of Russia business",
+   "at": "2026-11-22T18:10:30.722Z",
+   "model": "scaleway/gpt-oss-120b",
+   "verdict": {
+    "genuineUnusual": "yes",
+    "classificationCorrect": "yes",
+    "expectedTreatment": "reclassify (e.g. tax, not operating)",
+    "rationale": "The loss on disposal of the Russia business is a one‑time, non‑operating loss that is disclosed separately and is not part of recurring operating results. It therefore qualifies as an unusual item that analysts should review when converting reported earnings to economic earnings. Because the loss is shown after operating income on the income statement, it should be excluded from operating income (i.e., re‑classified out of the operating profit line).",
+    "supportingQuote": "During fiscal 2022, we disposed of our business in Russia, which was part of our Europe segment. The transaction resulted in a non-operating loss of $96,294, which was not deductible for tax purposes and did not have a material effect on our operations or financial results.",
+    "blockId": "b674 · p.—"
+   },
+   "quoteVerified": true,
+   "usage": {
+    "inputTokens": 1854,
+    "outputTokens": 1194,
+    "totalTokens": 3048
+   },
+   "seconds": 11,
+   "error": null
+  },
+  "0001467373-22-000295:696:operating_leases:3717.817": {
+   "itemId": "0001467373-22-000295:696:operating_leases:3717.817",
+   "label": "Total lease payments (receipts)",
+   "at": "2026-11-22T18:10:41.432Z",
+   "model": "scaleway/gpt-oss-120b",
+   "verdict": {
+    "genuineUnusual": "no",
+    "classificationCorrect": "no",
+    "expectedTreatment": "no adjustment",
+    "rationale": "The total lease payments (receipts) line is a routine cash‑flow disclosure for operating leases, not a one‑off gain, loss, or other unusual item that requires special review when converting reported earnings to economic earnings. It is a recurring operating‑lease cash flow and does not appear in the income statement, so it does not need to be added back to or removed from operating income. The lease liabilities and right‑of‑use assets are already reflected on the balance sheet, so no further adjustment is required for invested capital.",
+    "supportingQuote": "[b696 · p.— · table] Total lease payments (receipts) | $3,717,817 | $(53,815)",
+    "blockId": "1"
+   },
+   "quoteVerified": false,
+   "usage": {
+    "inputTokens": 1790,
+    "outputTokens": 878,
+    "totalTokens": 2668
+   },
+   "seconds": 8,
+   "error": null
+  }
+ }
+}

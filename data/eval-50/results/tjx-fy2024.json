@@ -1,0 +1,237 @@
+{
+ "name": "tjx-fy2024",
+ "set": "test",
+ "attempts": 1,
+ "completed": true,
+ "failedStage": null,
+ "error": null,
+ "startedAt": "2026-11-22T15:42:14.131Z",
+ "seconds": 69,
+ "stepSeconds": {
+  "1": 0,
+  "2": 32.6,
+  "3": 17.6,
+  "6": 16.1,
+  "4-5-7": 2.4
+ },
+ "meter": {
+  "models": {
+   "scaleway/qwen3.6-35b-a3b": {
+    "calls": 3,
+    "rateLimited": 0,
+    "failed": 0,
+    "inputTokens": 51301,
+    "outputTokens": 10809
+   }
+  },
+  "sec": 78,
+  "fred": 2
+ },
+ "promptVersions": {
+  "extract": "extract.v5",
+  "classify": "classify.v2",
+  "mapline": "mapline.v2"
+ },
+ "chunks": [
+  {
+   "id": "k60-f74a6ad5",
+   "status": "done",
+   "producedBy": "scaleway/qwen3.6-35b-a3b"
+  }
+ ],
+ "chunkRetries": [],
+ "classifyErrors": [],
+ "maplineErrors": [],
+ "lineProposalsAi": 0,
+ "items": [
+  {
+   "id": "0000109198-24-000014:511:gain_loss_sale:61",
+   "label": "Loss on property disposals and impairment charges",
+   "category": "gain_loss_sale",
+   "amountM": 61,
+   "located": true,
+   "verbatim": true,
+   "amountMatch": true,
+   "flags": [],
+   "model": "scaleway/qwen3.6-35b-a3b",
+   "status": "to_decide",
+   "reasons": [
+    "disagreement"
+   ],
+   "disagreement": true,
+   "ruleId": null,
+   "ruleOverrode": false,
+   "recurrence": false,
+   "aiTreatment": "no adjustment",
+   "treatment": "no adjustment",
+   "confidence": 0.9,
+   "classifyModel": "scaleway/qwen3.6-35b-a3b"
+  },
+  {
+   "id": "0000109198-24-000014:749:operating_leases:10832",
+   "label": "Total lease payments",
+   "category": "operating_leases",
+   "amountM": 10832,
+   "located": true,
+   "verbatim": true,
+   "amountMatch": true,
+   "flags": [],
+   "model": "scaleway/qwen3.6-35b-a3b",
+   "status": "ai",
+   "reasons": [],
+   "disagreement": false,
+   "ruleId": "lease-asc842",
+   "ruleOverrode": false,
+   "recurrence": false,
+   "aiTreatment": "already on balance sheet – no adjustment",
+   "treatment": "already on balance sheet – no adjustment",
+   "confidence": 0.95,
+   "classifyModel": "scaleway/qwen3.6-35b-a3b"
+  }
+ ],
+ "leaseRegime": "asc842",
+ "scenarios": [
+  {
+   "scenario": "reported",
+   "itemsApplied": 0,
+   "itemsNotApplied": [],
+   "nopatM": 4584.6484607005195,
+   "noaM": 15328.34,
+   "netDebtM": 8026.34,
+   "equityM": 7302,
+   "roic": 0.29909621398667563,
+   "roicNm": null,
+   "reportedRoic": 0.3053064437011445,
+   "wacc": 0.08181457847331472,
+   "economicEarningsM": 3330.5667849048705,
+   "tieOutDifferenceM": 0,
+   "tieOutOk": true,
+   "nopatCheckM": 0,
+   "blocking": [
+    "Operating income: no tag found (OperatingIncomeLoss)"
+   ],
+   "checks": {
+    "pass": 20,
+    "warn": 0,
+    "fail": 0,
+    "total": 20,
+    "failed": []
+   },
+   "roicOpen": [],
+   "pendingLineProposals": 0,
+   "assumptions": {
+    "taxRate": 0.25020948550360317,
+    "leaseRate": 0.033,
+    "operatingCashShare": 0.02
+   }
+  },
+  {
+   "scenario": "aiOnly",
+   "itemsApplied": 2,
+   "itemsNotApplied": [],
+   "nopatM": 4584.6484607005195,
+   "noaM": 15328.34,
+   "netDebtM": 8026.34,
+   "equityM": 7302,
+   "roic": 0.29909621398667563,
+   "roicNm": null,
+   "reportedRoic": 0.3053064437011445,
+   "wacc": 0.08181457847331472,
+   "economicEarningsM": 3330.5667849048705,
+   "tieOutDifferenceM": 0,
+   "tieOutOk": true,
+   "nopatCheckM": 0,
+   "blocking": [
+    "Operating income: no tag found (OperatingIncomeLoss)"
+   ],
+   "checks": {
+    "pass": 20,
+    "warn": 0,
+    "fail": 0,
+    "total": 20,
+    "failed": []
+   },
+   "roicOpen": [],
+   "pendingLineProposals": 0,
+   "assumptions": {
+    "taxRate": 0.25020948550360317,
+    "leaseRate": 0.033,
+    "operatingCashShare": 0.02
+   }
+  },
+  {
+   "scenario": "rulesAll",
+   "itemsApplied": 2,
+   "itemsNotApplied": [],
+   "nopatM": 4584.6484607005195,
+   "noaM": 15328.34,
+   "netDebtM": 8026.34,
+   "equityM": 7302,
+   "roic": 0.29909621398667563,
+   "roicNm": null,
+   "reportedRoic": 0.3053064437011445,
+   "wacc": 0.08181457847331472,
+   "economicEarningsM": 3330.5667849048705,
+   "tieOutDifferenceM": 0,
+   "tieOutOk": true,
+   "nopatCheckM": 0,
+   "blocking": [
+    "Operating income: no tag found (OperatingIncomeLoss)"
+   ],
+   "checks": {
+    "pass": 20,
+    "warn": 0,
+    "fail": 0,
+    "total": 20,
+    "failed": []
+   },
+   "roicOpen": [],
+   "pendingLineProposals": 0,
+   "assumptions": {
+    "taxRate": 0.25020948550360317,
+    "leaseRate": 0.033,
+    "operatingCashShare": 0.02
+   }
+  },
+  {
+   "scenario": "rulesQueueOut",
+   "itemsApplied": 1,
+   "itemsNotApplied": [],
+   "nopatM": 4584.6484607005195,
+   "noaM": 15328.34,
+   "netDebtM": 8026.34,
+   "equityM": 7302,
+   "roic": 0.29909621398667563,
+   "roicNm": null,
+   "reportedRoic": 0.3053064437011445,
+   "wacc": 0.08181457847331472,
+   "economicEarningsM": 3330.5667849048705,
+   "tieOutDifferenceM": 0,
+   "tieOutOk": true,
+   "nopatCheckM": 0,
+   "blocking": [
+    "Operating income: no tag found (OperatingIncomeLoss)"
+   ],
+   "checks": {
+    "pass": 20,
+    "warn": 0,
+    "fail": 0,
+    "total": 20,
+    "failed": []
+   },
+   "roicOpen": [],
+   "pendingLineProposals": 0,
+   "assumptions": {
+    "taxRate": 0.25020948550360317,
+    "leaseRate": 0.033,
+    "operatingCashShare": 0.02
+   }
+  }
+ ],
+ "peers": {
+  "status": "ok",
+  "proposed": 5,
+  "figures": 5,
+  "medianRoic": 0.12262051160384639
+ }
+}

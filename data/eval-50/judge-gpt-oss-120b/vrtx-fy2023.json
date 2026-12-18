@@ -1,0 +1,95 @@
+{
+ "name": "vrtx-fy2023",
+ "judge": "scaleway/gpt-oss-120b",
+ "promptVersion": "judge.v1",
+ "records": {
+  "0000875320-24-000062:851:other:527.1": {
+   "itemId": "0000875320-24-000062:851:other:527.1",
+   "label": "Acquired in-process research and development expenses",
+   "at": "2026-11-22T18:29:48.553Z",
+   "model": "scaleway/gpt-oss-120b",
+   "verdict": {
+    "genuineUnusual": "yes",
+    "classificationCorrect": "no",
+    "expectedTreatment": "add back to operating income",
+    "rationale": "Acquired in‑process research and development (AIPR&D) expenses are costs incurred to acquire R&D assets that have no alternative future use. They are treated as acquisition‑related, non‑recurring charges and should be added back to operating income when converting GAAP earnings to economic earnings.",
+    "supportingQuote": "[b851 · p.74 · table] Acquired in-process research and development expenses | 527.1 | 356% | 115.5 | (90)% | 1,113.3",
+    "blockId": "b851 · p.74 · table"
+   },
+   "quoteVerified": false,
+   "usage": {
+    "inputTokens": 2821,
+    "outputTokens": 720,
+    "totalTokens": 3541
+   },
+   "seconds": 4,
+   "error": null
+  },
+  "0000875320-24-000062:851:other:51.6": {
+   "itemId": "0000875320-24-000062:851:other:51.6",
+   "label": "Change in fair value of contingent consideration",
+   "at": "2026-11-22T18:29:52.953Z",
+   "model": "scaleway/gpt-oss-120b",
+   "verdict": {
+    "genuineUnusual": "yes",
+    "classificationCorrect": "yes",
+    "expectedTreatment": "remove from operating income",
+    "rationale": "The change in fair value of contingent consideration is a non‑cash adjustment related to acquisition accounting. It is presented as a separate line item in the MD&A cost table and as a non‑cash adjustment in the cash‑flow statement, indicating it is not part of core operating performance. Analysts typically remove such non‑operating, non‑recurring items from operating income when calculating NOPAT.",
+    "supportingQuote": "[b851 · p.74 · table] Change in fair value of contingent consideration | (51.6) | ** | (57.5) | ** | (3.1)",
+    "blockId": "b851 · p.74 · table"
+   },
+   "quoteVerified": false,
+   "usage": {
+    "inputTokens": 4218,
+    "outputTokens": 780,
+    "totalTokens": 4998
+   },
+   "seconds": 6,
+   "error": null
+  },
+  "0000875320-24-000062:927:operating_leases:436.1": {
+   "itemId": "0000875320-24-000062:927:operating_leases:436.1",
+   "label": "Future minimum operating lease payments",
+   "at": "2026-11-22T18:29:58.888Z",
+   "model": "scaleway/gpt-oss-120b",
+   "verdict": {
+    "genuineUnusual": "yes",
+    "classificationCorrect": "yes",
+    "expectedTreatment": "already on balance sheet – no adjustment",
+    "rationale": "The disclosed $436.1 million of future minimum operating‑lease payments is an operating‑lease commitment, which is an item analysts typically review when converting GAAP earnings to economic earnings. Under ASC 842, operating leases are recorded on the balance sheet as right‑of‑use assets and lease liabilities, so the expense is already reflected in operating income and the liability is already included in invested capital. No additional adjustment to operating income or invested capital is required.",
+    "supportingQuote": "Our total future minimum lease payments for our finance and operating leases for each of the next five years and in total are included in Note L, “Leases.” The total future undiscounted minimum lease payments were $583.0 million and $436.1 million related to our finance and operating leases, respectively, as of December 31, 2023.",
+    "blockId": "b927 · p.79"
+   },
+   "quoteVerified": true,
+   "usage": {
+    "inputTokens": 2449,
+    "outputTokens": 1163,
+    "totalTokens": 3612
+   },
+   "seconds": 5,
+   "error": null
+  },
+  "0000875320-24-000062:1088:gain_loss_sale:0.6": {
+   "itemId": "0000875320-24-000062:1088:gain_loss_sale:0.6",
+   "label": "Losses (gains) on equity securities",
+   "at": "2026-11-22T18:30:04.319Z",
+   "model": "scaleway/gpt-oss-120b",
+   "verdict": {
+    "genuineUnusual": "yes",
+    "classificationCorrect": "no",
+    "expectedTreatment": "add back to operating income",
+    "rationale": "The line reports a loss on equity securities, a non‑operating, non‑recurring item that is included in net income and therefore should be added back when deriving operating income (NOPAT).",
+    "supportingQuote": "Losses (gains) on equity securities | 0.6 | 149.1 | (17.1)",
+    "blockId": "b1088 · p.F-7 · table"
+   },
+   "quoteVerified": true,
+   "usage": {
+    "inputTokens": 2215,
+    "outputTokens": 777,
+    "totalTokens": 2992
+   },
+   "seconds": 5,
+   "error": null
+  }
+ }
+}

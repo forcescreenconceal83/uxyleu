@@ -1,0 +1,384 @@
+{
+ "name": "csx-fy2016",
+ "set": "test",
+ "seconds": 98,
+ "meter": {
+  "models": {
+   "scaleway/qwen3.6-35b-a3b": {
+    "calls": 7,
+    "rateLimited": 0,
+    "failed": 0,
+    "inputTokens": 93512,
+    "outputTokens": 20856
+   }
+  },
+  "sec": 0,
+  "fred": 0
+ },
+ "strict": {
+  "first": 5,
+  "second": 4,
+  "both": 4,
+  "union": 5,
+  "share": 0.8
+ },
+ "loose": {
+  "first": 5,
+  "second": 4,
+  "both": 4,
+  "union": 5,
+  "share": 0.8
+ },
+ "classification": {
+  "compared": 5,
+  "same": 5,
+  "sameAi": 5,
+  "sameTreatment": 5,
+  "changes": []
+ },
+ "classifyErrors": [],
+ "chunks": [
+  {
+   "id": "k60-d8e5c848",
+   "status": "done",
+   "producedBy": "scaleway/qwen3.6-35b-a3b"
+  },
+  {
+   "id": "k60-d45d01b8",
+   "status": "done",
+   "producedBy": "scaleway/qwen3.6-35b-a3b"
+  }
+ ],
+ "chunkRetries": [],
+ "second": [
+  {
+   "id": "0000277948-17-000009:553:operating_leases:217",
+   "label": "Operating leases - Net",
+   "category": "operating_leases",
+   "amountAsPrinted": "217",
+   "unit": "millions",
+   "amountM": 217,
+   "negative": false,
+   "conversion": "217 M$",
+   "sourceType": "table-row",
+   "quote": "Operating Leases - Net (See Note 7) (b) | 48 | 36 | 32 | 19 | 10 | 72 | 217",
+   "blockIndex": 553,
+   "sectionId": "item-7",
+   "sectionTitle": "Management's Discussion and Analysis of Financial Condition and Results of Operations",
+   "page": null,
+   "confidence": 1,
+   "rationale": "Off-balance sheet operating lease commitments represent future obligations that should be capitalized for accurate balance sheet analysis.",
+   "summary": "Future minimum payments under non-cancelable operating leases total $217 million.",
+   "proposedAdjustment": "capitalise as asset and debt",
+   "effectOnNopat": "increase",
+   "effectOnInvestedCapital": "increase",
+   "status": "ai",
+   "flags": [],
+   "alsoFound": [],
+   "provider": "scaleway",
+   "model": "qwen3.6-35b-a3b",
+   "promptVersion": "extract.v5",
+   "chunkTokens": 60000
+  },
+  {
+   "id": "0000277948-17-000009:1024:gain_loss_sale:115",
+   "label": "Gain on sale of operating property",
+   "category": "gain_loss_sale",
+   "amountAsPrinted": "$115 million",
+   "unit": "millions",
+   "amountM": 115,
+   "negative": false,
+   "conversion": "115 M$",
+   "sourceType": "table-row",
+   "quote": "During 2016, the Company recognized $115 million of earnings related to a $110 million gain on the sale of an operating property and a $5 million reimbursement of environmental costs related to the sale, which is recognized in materials, supplies and other on the consolidated statements of income.",
+   "blockIndex": 1024,
+   "sectionId": "note-6",
+   "sectionTitle": "Properties",
+   "page": null,
+   "confidence": 1,
+   "rationale": "Non-recurring gain on asset sale distorts operating earnings and should be excluded to reflect core railroad operations.",
+   "summary": "CSX recognized a non-recurring gain from the sale of an operating property and a related environmental cost reimbursement.",
+   "proposedAdjustment": "remove from operating income",
+   "effectOnNopat": "decrease",
+   "effectOnInvestedCapital": "none",
+   "status": "ai",
+   "flags": [],
+   "alsoFound": [
+    {
+     "page": null,
+     "sectionId": "item-7"
+    },
+    {
+     "page": null,
+     "sectionId": "note-9"
+    }
+   ],
+   "provider": "scaleway",
+   "model": "qwen3.6-35b-a3b",
+   "promptVersion": "extract.v5",
+   "chunkTokens": 60000
+  },
+  {
+   "id": "0000277948-17-000009:1185:other:115",
+   "label": "Debt repurchase expense",
+   "category": "other",
+   "amountAsPrinted": "$115 million",
+   "unit": "millions",
+   "amountM": 115,
+   "negative": false,
+   "conversion": "115 M$",
+   "sourceType": "sentence",
+   "quote": "The transactions noted above were determined to be an extinguishment of the existing debt, resulting in recognition of $115 million of debt repurchase expense in 2016 related to $1.4 billion of note repayments.",
+   "blockIndex": 1185,
+   "sectionId": "note-9",
+   "sectionTitle": "Debt and Credit Agreements",
+   "page": null,
+   "confidence": 1,
+   "rationale": "Non-recurring debt extinguishment cost distorts operating earnings and should be added back.",
+   "summary": "CSX incurred a one-time expense related to the early redemption of long-term debt notes.",
+   "proposedAdjustment": "add back to operating income",
+   "effectOnNopat": "increase",
+   "effectOnInvestedCapital": "none",
+   "status": "ai",
+   "flags": [],
+   "alsoFound": [
+    {
+     "page": null,
+     "sectionId": "item-7"
+    },
+    {
+     "page": null,
+     "sectionId": "note-6"
+    }
+   ],
+   "provider": "scaleway",
+   "model": "qwen3.6-35b-a3b",
+   "promptVersion": "extract.v5",
+   "chunkTokens": 60000
+  },
+  {
+   "id": "0000277948-17-000009:1215:tax_item:10",
+   "label": "Income tax expense adjustment for state tax apportionment",
+   "category": "tax_item",
+   "amountAsPrinted": "$10 million",
+   "unit": "millions",
+   "amountM": 10,
+   "negative": false,
+   "conversion": "10 M$",
+   "sourceType": "sentence",
+   "quote": "In 2016, the Company recorded an income tax expense adjustment of $10 million as a result of a change in the apportionment of state income taxes and the related impact on the valuation of deferred taxes.",
+   "blockIndex": 1215,
+   "sectionId": "note-11",
+   "sectionTitle": "Income Taxes",
+   "page": null,
+   "confidence": 1,
+   "rationale": "One-off tax item distorts the effective tax rate and should be reclassified from income tax to isolate recurring tax expense.",
+   "summary": "CSX recorded a one-time tax expense adjustment due to a change in state tax apportionment and deferred tax valuation.",
+   "proposedAdjustment": "reclassify out of income tax",
+   "effectOnNopat": "unclear",
+   "effectOnInvestedCapital": "none",
+   "status": "ai",
+   "flags": [],
+   "alsoFound": [
+    {
+     "page": null,
+     "sectionId": "item-7"
+    }
+   ],
+   "provider": "scaleway",
+   "model": "qwen3.6-35b-a3b",
+   "promptVersion": "extract.v5",
+   "chunkTokens": 60000
+  }
+ ],
+ "secondClassifications": {
+  "0000277948-17-000009:553:operating_leases:217": {
+   "itemId": "0000277948-17-000009:553:operating_leases:217",
+   "operating": "operating",
+   "recurring": "recurring",
+   "treatment": "capitalise as asset and debt (pre-ASC 842)",
+   "ai": {
+    "operating": "operating",
+    "recurring": "recurring",
+    "treatment": "capitalise as asset and debt (pre-ASC 842)"
+   },
+   "rule": {
+    "id": "lease-asc840",
+    "reason": "Lease rule: Pre-ASC 842 (year from 2015-12-31); no lease assets on the balance sheet. Operating leases are off the balance sheet, so the commitments are capitalised.",
+    "overrode": false
+   },
+   "recurrence": null,
+   "effectOnNopat": "increase",
+   "effectOnInvestedCapital": "increase",
+   "confidence": 0.9,
+   "rationale": "The schedule discloses minimum future payments for off-balance sheet operating leases as of FY2016, which must be capitalized to accurately measure invested capital and operating income.",
+   "supportingQuote": "Operating Leases - Net (See Note 7) (b) | 48 | 36 | 32 | 19 | 10 | 72 | 217",
+   "quoteVerified": true,
+   "blockIndex": 553,
+   "page": null,
+   "sectionId": "item-7",
+   "flags": [
+    "block_id_corrected"
+   ],
+   "amountM": 217,
+   "provider": "scaleway",
+   "model": "qwen3.6-35b-a3b",
+   "promptVersion": "classify.v2",
+   "usage": {
+    "inputTokens": 2768,
+    "outputTokens": 3005,
+    "totalTokens": 5773
+   },
+   "contextTokens": 1744,
+   "computedAt": "2026-11-22T17:26:13.665Z"
+  },
+  "0000277948-17-000009:574:other:28": {
+   "itemId": "0000277948-17-000009:574:other:28",
+   "operating": "operating",
+   "recurring": "recurring",
+   "treatment": "no adjustment",
+   "ai": {
+    "operating": "operating",
+    "recurring": "recurring",
+    "treatment": "no adjustment"
+   },
+   "rule": null,
+   "recurrence": null,
+   "effectOnNopat": "none",
+   "effectOnInvestedCapital": "none",
+   "confidence": 0.9,
+   "rationale": "The $28 million reduction reverses an annual casualty reserve for employee and third-party injuries that is charged to operating expenses as part of CSX's core railroad business, reflecting a continuing trend of safety improvements rather than a one-off event.",
+   "supportingQuote": "The personal injury reserve reductions were included in materials, supplies and other on the consolidated income statements.",
+   "quoteVerified": true,
+   "blockIndex": 945,
+   "page": null,
+   "sectionId": "note-5",
+   "flags": [
+    "block_id_corrected"
+   ],
+   "amountM": 28,
+   "provider": "scaleway",
+   "model": "qwen3.6-35b-a3b",
+   "promptVersion": "classify.v2",
+   "usage": {
+    "inputTokens": 4023,
+    "outputTokens": 3062,
+    "totalTokens": 7085
+   },
+   "contextTokens": 3135,
+   "computedAt": "2026-11-22T17:26:26.467Z"
+  },
+  "0000277948-17-000009:1024:gain_loss_sale:115": {
+   "itemId": "0000277948-17-000009:1024:gain_loss_sale:115",
+   "operating": "non-operating",
+   "recurring": "non-recurring",
+   "treatment": "remove from operating income",
+   "ai": {
+    "operating": "non-operating",
+    "recurring": "non-recurring",
+    "treatment": "remove from operating income"
+   },
+   "rule": null,
+   "recurrence": null,
+   "effectOnNopat": "decrease",
+   "effectOnInvestedCapital": "none",
+   "confidence": 0.95,
+   "rationale": "The $115 million gain stems from the specific sale of an operating property and a related environmental reimbursement, representing a discrete, non-recurring event outside CSX's ordinary railroad operations.",
+   "supportingQuote": "During 2016, the Company recognized $115 million of earnings related to a $110 million gain on the sale of an operating property and a $5 million reimbursement of environmental costs related to the sale, which is recognized in materials, supplies and other on the consolidated statements of income.",
+   "quoteVerified": true,
+   "blockIndex": 1024,
+   "page": null,
+   "sectionId": "note-6",
+   "flags": [
+    "block_id_corrected"
+   ],
+   "amountM": 115,
+   "provider": "scaleway",
+   "model": "qwen3.6-35b-a3b",
+   "promptVersion": "classify.v2",
+   "usage": {
+    "inputTokens": 6044,
+    "outputTokens": 2410,
+    "totalTokens": 8454
+   },
+   "contextTokens": 4674,
+   "computedAt": "2026-11-22T17:26:36.642Z"
+  },
+  "0000277948-17-000009:1185:other:115": {
+   "itemId": "0000277948-17-000009:1185:other:115",
+   "operating": "non-operating",
+   "recurring": "non-recurring",
+   "treatment": "reclassify (e.g. tax, not operating)",
+   "ai": {
+    "operating": "non-operating",
+    "recurring": "non-recurring",
+    "treatment": "reclassify (e.g. tax, not operating)"
+   },
+   "rule": null,
+   "recurrence": null,
+   "effectOnNopat": "increase",
+   "effectOnInvestedCapital": "none",
+   "confidence": 0.95,
+   "rationale": "The $115 million expense arises from a specific debt extinguishment transaction and appears below operating income on the income statement, so it is a financing item that must be reclassified out of operating income.",
+   "supportingQuote": "The transactions noted above were determined to be an extinguishment of the existing debt, resulting in recognition of $115 million of debt repurchase expense in 2016 related to $1.4 billion of note repayments.",
+   "quoteVerified": true,
+   "blockIndex": 1185,
+   "page": null,
+   "sectionId": "note-9",
+   "flags": [
+    "block_id_corrected"
+   ],
+   "amountM": 115,
+   "provider": "scaleway",
+   "model": "qwen3.6-35b-a3b",
+   "promptVersion": "classify.v2",
+   "usage": {
+    "inputTokens": 3591,
+    "outputTokens": 2314,
+    "totalTokens": 5905
+   },
+   "contextTokens": 1920,
+   "computedAt": "2026-11-22T17:26:46.372Z"
+  },
+  "0000277948-17-000009:1215:tax_item:10": {
+   "itemId": "0000277948-17-000009:1215:tax_item:10",
+   "operating": "non-operating",
+   "recurring": "non-recurring",
+   "treatment": "reclassify (e.g. tax, not operating)",
+   "ai": {
+    "operating": "non-operating",
+    "recurring": "non-recurring",
+    "treatment": "reclassify (e.g. tax, not operating)"
+   },
+   "rule": {
+    "id": "tax-item",
+    "reason": "Tax rule: an income tax item is not part of operating income (nor operating litigation); it is kept out of NOPAT's operating items.",
+    "overrode": false
+   },
+   "recurrence": null,
+   "effectOnNopat": "increase",
+   "effectOnInvestedCapital": "none",
+   "confidence": 0.95,
+   "rationale": "The item is explicitly identified as an income tax expense adjustment, which is a non-operating item that must be reclassified out of operating income for NOPAT calculation.",
+   "supportingQuote": "In 2016, the Company recorded an income tax expense adjustment of $10 million as a result of a change in the apportionment of state income taxes and the related impact on the valuation of deferred taxes.",
+   "quoteVerified": true,
+   "blockIndex": 1215,
+   "page": null,
+   "sectionId": "note-11",
+   "flags": [
+    "block_id_corrected"
+   ],
+   "amountM": 10,
+   "provider": "scaleway",
+   "model": "qwen3.6-35b-a3b",
+   "promptVersion": "classify.v2",
+   "usage": {
+    "inputTokens": 3031,
+    "outputTokens": 1711,
+    "totalTokens": 4742
+   },
+   "contextTokens": 1546,
+   "computedAt": "2026-11-22T17:26:53.706Z"
+  }
+ }
+}

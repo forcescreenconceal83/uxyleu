@@ -1,0 +1,139 @@
+{
+ "name": "adp-fy2018",
+ "judge": "scaleway/gpt-oss-120b",
+ "promptVersion": "judge.v1",
+ "records": {
+  "0000008670-18-000011:236:restructuring:404.8": {
+   "itemId": "0000008670-18-000011:236:restructuring:404.8",
+   "label": "Transformation initiatives",
+   "at": "2026-11-22T18:07:28.657Z",
+   "model": "scaleway/gpt-oss-120b",
+   "verdict": {
+    "genuineUnusual": "yes",
+    "classificationCorrect": "no",
+    "expectedTreatment": "add back to operating income",
+    "rationale": "Transformation initiatives are described as special termination benefit charges, VERP charges, and severance costs – all non‑recurring restructuring expenses that management excludes from adjusted operating measures. They should therefore be added back to operating income when calculating economic earnings.",
+    "supportingQuote": "(b) The charges within transformation initiatives for fiscal 2018 includes $319.6 million related to the special termination benefit charges and $17.5 million of other charges related to our Voluntary Early Retirement Program (\"VERP\"), severance charges related to our Service Alignment Initiative of $20.5 million, and other transformation initiatives of $47.2 million which primarily consist of severance charges totaling $41.9 million for fiscal 2018.",
+    "blockId": "b239 · p.27"
+   },
+   "quoteVerified": true,
+   "usage": {
+    "inputTokens": 17606,
+    "outputTokens": 878,
+    "totalTokens": 18484
+   },
+   "seconds": 6,
+   "error": null
+  },
+  "0000008670-18-000011:236:other:33.3": {
+   "itemId": "0000008670-18-000011:236:other:33.3",
+   "label": "Proxy contest matters",
+   "at": "2026-11-22T18:07:34.916Z",
+   "model": "scaleway/gpt-oss-120b",
+   "verdict": {
+    "genuineUnusual": "yes",
+    "classificationCorrect": "yes",
+    "expectedTreatment": "add back to operating income",
+    "rationale": "The 10‑K notes that proxy contest matters represent non‑operational costs (footnote (c)) and they appear as a separate adjustment in the Adjusted EBIT table, indicating they are excluded from GAAP operating income. Therefore they are a non‑recurring, non‑operating expense that should be added back when normalizing earnings.",
+    "supportingQuote": "[b236 · p.26 · table] Proxy contest matters (c) | 33.3 | — | —",
+    "blockId": "ADP-2018-ProxyContest"
+   },
+   "quoteVerified": false,
+   "usage": {
+    "inputTokens": 17609,
+    "outputTokens": 1160,
+    "totalTokens": 18769
+   },
+   "seconds": 8,
+   "error": null
+  },
+  "0000008670-18-000011:236:tax_item:1.7": {
+   "itemId": "0000008670-18-000011:236:tax_item:1.7",
+   "label": "Tax Cuts and Jobs Act",
+   "at": "2026-11-22T18:07:43.084Z",
+   "model": "scaleway/gpt-oss-120b",
+   "verdict": {
+    "genuineUnusual": "yes",
+    "classificationCorrect": "yes",
+    "expectedTreatment": "reclassify (e.g. tax, not operating)",
+    "rationale": "The Tax Cuts and Jobs Act item is a one‑time tax provision related to the 2017 tax reform, described as a non‑recurring tax impact. Such items are typically removed from operating income when normalizing earnings.",
+    "supportingQuote": "[b236 · p.26 · table] Tax Cuts and Jobs Act (f) | (1.7) | — | —",
+    "blockId": "b236 · p.26 · table"
+   },
+   "quoteVerified": false,
+   "usage": {
+    "inputTokens": 17622,
+    "outputTokens": 645,
+    "totalTokens": 18267
+   },
+   "seconds": 6,
+   "error": null
+  },
+  "0000008670-18-000011:256:gain_loss_sale:2": {
+   "itemId": "0000008670-18-000011:256:gain_loss_sale:2",
+   "label": "Realized gains on available-for-sale securities",
+   "at": "2026-11-22T18:07:48.995Z",
+   "model": "scaleway/gpt-oss-120b",
+   "verdict": {
+    "genuineUnusual": "yes",
+    "classificationCorrect": "no",
+    "expectedTreatment": "remove from operating income",
+    "rationale": "Realized gains on available‑for‑sale securities are non‑operating gains that should be excluded from operating earnings when calculating economic earnings.",
+    "supportingQuote": "[b256 · p.28 · table] Realized gains on available-for-sale securities | (2.0) | (5.3) | (3.3)",
+    "blockId": "b256 · p.28 · table"
+   },
+   "quoteVerified": false,
+   "usage": {
+    "inputTokens": 17631,
+    "outputTokens": 676,
+    "totalTokens": 18307
+   },
+   "seconds": 6,
+   "error": null
+  },
+  "0000008670-18-000011:362:operating_leases:539.5": {
+   "itemId": "0000008670-18-000011:362:operating_leases:539.5",
+   "label": "Operating Lease Obligations",
+   "at": "2026-11-22T18:07:54.564Z",
+   "model": "scaleway/gpt-oss-120b",
+   "verdict": {
+    "genuineUnusual": "yes",
+    "classificationCorrect": "yes",
+    "expectedTreatment": "capitalise as asset and debt (pre-ASC 842)",
+    "rationale": "Operating lease obligations are off‑balance‑sheet commitments that, under ASC 842 (effective after FY2018), should be capitalised as a right‑of‑use asset and a corresponding lease liability. They are not part of operating income, so they are a genuine item to adjust when converting GAAP earnings to economic earnings and to include in invested capital.",
+    "supportingQuote": "[b362 · p.37 · table] Operating Lease Obligations (2) | $107.1 | $179.2 | $106.5 | $146.7 | $— | $539.5",
+    "blockId": "ADP-2018-OperatingLeases"
+   },
+   "quoteVerified": false,
+   "usage": {
+    "inputTokens": 17635,
+    "outputTokens": 656,
+    "totalTokens": 18291
+   },
+   "seconds": 5,
+   "error": null
+  },
+  "0000008670-18-000011:380:gain_loss_sale:4.5": {
+   "itemId": "0000008670-18-000011:380:gain_loss_sale:4.5",
+   "label": "Realized losses on available-for-sale securities",
+   "at": "2026-11-22T18:07:59.900Z",
+   "model": "scaleway/gpt-oss-120b",
+   "verdict": {
+    "genuineUnusual": "yes",
+    "classificationCorrect": "no",
+    "expectedTreatment": "no adjustment",
+    "rationale": "Realized losses on available‑for‑sale securities are a non‑operating gain/loss on investment securities, a classic example of an item analysts adjust when moving from GAAP earnings to economic earnings. The 10‑K places the loss in the \"Other expense/(income), net\" table, i.e., below operating income, so it is already excluded from operating profit. The proposed classification to \"reclassify (e.g., tax, not operating)\" implies an adjustment, which is unnecessary because the loss is already outside operating income.",
+    "supportingQuote": "[b256 · p.28 · table] Realized losses on available-for-sale securities | 4.5 | 3.1 | (1.4)",
+    "blockId": "ADP-2018-RealizedLossesAFS"
+   },
+   "quoteVerified": false,
+   "usage": {
+    "inputTokens": 17628,
+    "outputTokens": 693,
+    "totalTokens": 18321
+   },
+   "seconds": 5,
+   "error": null
+  }
+ }
+}

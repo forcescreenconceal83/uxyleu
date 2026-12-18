@@ -1,0 +1,93 @@
+[
+ {
+  "id": "2026-10-25T16:00:03.000Z:0001045810-15-000036:729:litigation:5.6:3:modify",
+  "at": "2026-10-25T16:00:03.000Z",
+  "tool": "3-classify",
+  "itemId": "0001045810-15-000036:729:litigation:5.6",
+  "itemLabel": "Legal expenses for 3dfx litigation",
+  "aiProposal": {
+   "amountAsPrinted": "$5.6 million",
+   "unit": "millions",
+   "amountM": 5.6,
+   "quote": "As a result, we paid $5.6 million in related legal expenses. The case concluded on February 5, 2015 and we reversed the $25.0 million liability for additional contingent consideration and reduced the goodwill related to our 3dfx acquisition by the same amount as of January 25, 2015.",
+   "page": "65",
+   "sectionId": "note-4",
+   "status": "validated",
+   "confidence": 0.9,
+   "flags": []
+  },
+  "decision": "modify",
+  "reason": "Validation decision — to be redone by the group",
+  "newAmountM": null,
+  "provider": "scaleway",
+  "model": "qwen3.6-35b-a3b",
+  "promptVersion": "classify.v1",
+  "chunkTokens": 0,
+  "classification": {
+   "proposed": {
+    "operating": "operating",
+    "recurring": "non-recurring",
+    "treatment": "add back to operating income",
+    "confidence": 0.9,
+    "rule": null,
+    "ai": {
+     "operating": "operating",
+     "recurring": "non-recurring",
+     "treatment": "add back to operating income"
+    }
+   },
+   "decided": {
+    "operating": "operating",
+    "recurring": "recurring",
+    "treatment": "no adjustment"
+   }
+  }
+ },
+ {
+  "id": "2026-10-25T16:00:09.000Z:0001045810-15-000036:729:litigation:5.6:accept",
+  "at": "2026-10-25T16:00:09.000Z",
+  "tool": "2-extract",
+  "itemId": "0001045810-15-000036:729:litigation:5.6",
+  "itemLabel": "Legal expenses for 3dfx litigation",
+  "aiProposal": {
+   "amountAsPrinted": "$5.6 million",
+   "unit": "millions",
+   "amountM": 5.6,
+   "quote": "As a result, we paid $5.6 million in related legal expenses. The case concluded on February 5, 2015 and we reversed the $25.0 million liability for additional contingent consideration and reduced the goodwill related to our 3dfx acquisition by the same amount as of January 25, 2015.",
+   "page": "65",
+   "sectionId": "note-4",
+   "status": "ai",
+   "confidence": 0.9,
+   "flags": []
+  },
+  "decision": "accept",
+  "provider": "scaleway",
+  "model": "qwen3.6-35b-a3b",
+  "promptVersion": "extract.v4",
+  "chunkTokens": 60000,
+  "reason": "Validation decision — to be redone by the group",
+  "newAmountM": null,
+  "previousStatus": "ai"
+ },
+ {
+  "id": "2026-10-25T16:00:10.000Z:mapping:location:current:0001045810-15-000036:556:gain_loss_sale:16.549:4:map_line",
+  "at": "2026-10-25T16:00:10.000Z",
+  "tool": "4-reformulate",
+  "itemId": "mapping:location:current:0001045810-15-000036:556:gain_loss_sale:16.549",
+  "itemLabel": "Net gain on sale and disposal of long-lived assets and investments",
+  "aiProposal": null,
+  "decision": "map_line",
+  "reason": "Test decision (fixture): inside operating income, as the group's reference calculation treats it",
+  "newAmountM": null,
+  "provider": "",
+  "model": "",
+  "promptVersion": "reformulate.v1",
+  "chunkTokens": 0,
+  "mapping": {
+   "kind": "location",
+   "period": "current",
+   "itemId": "0001045810-15-000036:556:gain_loss_sale:16.549",
+   "where": "inside"
+  }
+ }
+]

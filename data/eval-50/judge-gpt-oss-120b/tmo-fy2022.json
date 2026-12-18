@@ -1,0 +1,205 @@
+{
+ "name": "tmo-fy2022",
+ "judge": "scaleway/gpt-oss-120b",
+ "promptVersion": "judge.v1",
+ "records": {
+  "0000097745-23-000008:332:inventory_writedown:27": {
+   "itemId": "0000097745-23-000008:332:inventory_writedown:27",
+   "label": "Inventory write-downs",
+   "at": "2026-11-22T18:28:14.866Z",
+   "model": "scaleway/gpt-oss-120b",
+   "verdict": {
+    "genuineUnusual": "yes",
+    "classificationCorrect": "yes",
+    "expectedTreatment": "add back to operating income",
+    "rationale": "The $27 million inventory write‑down is described as a charge linked to the large‑scale abandonment of product lines, which is a non‑recurring, non‑operating event that should be added back when normalising operating earnings.",
+    "supportingQuote": "[b332 · p.25] (a) Adjusted results exclude charges for the sale of inventories revalued at the date of acquisition. Adjusted results in 2022 also exclude $27 million of inventory write-downs associated with large-scale abandonment of product lines.",
+    "blockId": "b332 · p.25"
+   },
+   "quoteVerified": false,
+   "usage": {
+    "inputTokens": 3057,
+    "outputTokens": 931,
+    "totalTokens": 3988
+   },
+   "seconds": 5,
+   "error": null
+  },
+  "0000097745-23-000008:334:gain_loss_sale:14": {
+   "itemId": "0000097745-23-000008:334:gain_loss_sale:14",
+   "label": "Gain on sale of intellectual property",
+   "at": "2026-11-22T18:28:20.062Z",
+   "model": "scaleway/gpt-oss-120b",
+   "verdict": {
+    "genuineUnusual": "yes",
+    "classificationCorrect": "yes",
+    "expectedTreatment": "remove from operating income",
+    "rationale": "The item is a non‑recurring gain on the sale of intellectual property, which is explicitly excluded from adjusted results, indicating it should be removed from operating income when computing economic earnings.",
+    "supportingQuote": "Adjusted results in 2022 also exclude $14 million of gain on the sale of intellectual property.",
+    "blockId": "b334 · p.25"
+   },
+   "quoteVerified": true,
+   "usage": {
+    "inputTokens": 3053,
+    "outputTokens": 564,
+    "totalTokens": 3617
+   },
+   "seconds": 3,
+   "error": null
+  },
+  "0000097745-23-000008:660:gain_loss_sale:161": {
+   "itemId": "0000097745-23-000008:660:gain_loss_sale:161",
+   "label": "Net losses on investments",
+   "at": "2026-11-22T18:28:23.321Z",
+   "model": "scaleway/gpt-oss-120b",
+   "verdict": {
+    "genuineUnusual": "yes",
+    "classificationCorrect": "yes",
+    "expectedTreatment": "no adjustment",
+    "rationale": "Net losses on investments are a non‑operating item (losses on investments) that are disclosed in Other Income/(Expense) and therefore already excluded from operating income (EBIT). No add‑back or removal is required for NOPAT, and there is no impact on invested capital.",
+    "supportingQuote": "In 2022, other income/(expense) includes $161 million of net losses on investments, $67 million of net gains on derivative instruments to address certain foreign currency risks, $26 million of losses on the early extinguishment of debt (Note 10), and $2 million of net settlement gains on pension plans.",
+    "blockId": "b660 · p.F-22"
+   },
+   "quoteVerified": true,
+   "usage": {
+    "inputTokens": 1197,
+    "outputTokens": 974,
+    "totalTokens": 2171
+   },
+   "seconds": 6,
+   "error": null
+  },
+  "0000097745-23-000008:660:gain_loss_sale:67": {
+   "itemId": "0000097745-23-000008:660:gain_loss_sale:67",
+   "label": "Net gains on derivative instruments",
+   "at": "2026-11-22T18:28:29.300Z",
+   "model": "scaleway/gpt-oss-120b",
+   "verdict": {
+    "genuineUnusual": "yes",
+    "classificationCorrect": "yes",
+    "expectedTreatment": "reclassify (e.g. tax, not operating)",
+    "rationale": "The $67 million net gains on derivative instruments are reported in Other Income/(Expense), indicating they are non‑operating items that are not part of core operating performance. Analysts typically adjust such gains when converting reported earnings to economic earnings. The proposed classification of reclassifying the amount out of operating income matches this treatment.",
+    "supportingQuote": "In 2022, other income/(expense) includes $161 million of net losses on investments, $67 million of net gains on derivative instruments to address certain foreign currency risks, $26 million of losses on the early extinguishment of debt (Note 10), and $2 million of net settlement gains on pension plans.",
+    "blockId": "b660 · p.F-22"
+   },
+   "quoteVerified": true,
+   "usage": {
+    "inputTokens": 1207,
+    "outputTokens": 997,
+    "totalTokens": 2204
+   },
+   "seconds": 6,
+   "error": null
+  },
+  "0000097745-23-000008:660:gain_loss_sale:26": {
+   "itemId": "0000097745-23-000008:660:gain_loss_sale:26",
+   "label": "Losses on early extinguishment of debt",
+   "at": "2026-11-22T18:28:35.028Z",
+   "model": "scaleway/gpt-oss-120b",
+   "verdict": {
+    "genuineUnusual": "yes",
+    "classificationCorrect": "yes",
+    "expectedTreatment": "add back to operating income",
+    "rationale": "The loss on early extinguishment of debt is a non‑operating, non‑recurring financing charge that appears in other income/(expense) and is shown as an adjustment to reconcile net income to cash flow from operating activities. For NOPAT it should be excluded from operating earnings, i.e., added back.",
+    "supportingQuote": "[b660 · p.F-22] In 2022, other income/(expense) includes $161 million of net losses on investments, $67 million of net gains on derivative instruments to address certain foreign currency risks, $26 million of losses on the early extinguishment of debt (Note 10), and $2 million of net settlement gains on pension plans.",
+    "blockId": "b660 · p.F-22"
+   },
+   "quoteVerified": false,
+   "usage": {
+    "inputTokens": 2268,
+    "outputTokens": 998,
+    "totalTokens": 3266
+   },
+   "seconds": 5,
+   "error": null
+  },
+  "0000097745-23-000008:660:gain_loss_sale:2": {
+   "itemId": "0000097745-23-000008:660:gain_loss_sale:2",
+   "label": "Net settlement gains on pension plans",
+   "at": "2026-11-22T18:28:40.162Z",
+   "model": "scaleway/gpt-oss-120b",
+   "verdict": {
+    "genuineUnusual": "yes",
+    "classificationCorrect": "yes",
+    "expectedTreatment": "remove from operating income",
+    "rationale": "Net settlement gains on pension plans are a non‑operating, non‑recurring gain reported in Other Income/(Expense). Analysts should exclude such gains from operating profit when calculating NOPAT.",
+    "supportingQuote": "In 2022, other income/(expense) includes $161 million of net losses on investments, $67 million of net gains on derivative instruments to address certain foreign currency risks, $26 million of losses on the early extinguishment of debt (Note 10), and $2 million of net settlement gains on pension plans.",
+    "blockId": "b660 · p.F-22"
+   },
+   "quoteVerified": true,
+   "usage": {
+    "inputTokens": 1210,
+    "outputTokens": 669,
+    "totalTokens": 1879
+   },
+   "seconds": 3,
+   "error": null
+  },
+  "0000097745-23-000008:745:tax_item:208": {
+   "itemId": "0000097745-23-000008:745:tax_item:208",
+   "label": "Tax audit settlement benefit",
+   "at": "2026-11-22T18:28:43.229Z",
+   "model": "scaleway/gpt-oss-120b",
+   "verdict": {
+    "genuineUnusual": "yes",
+    "classificationCorrect": "yes",
+    "expectedTreatment": "reclassify (e.g. tax, not operating)",
+    "rationale": "The $208 million net tax benefit from the IRS audit settlement is a one‑time, non‑recurring tax item that does not arise from core operating activities. Analysts typically adjust such items out of operating income when calculating economic earnings.",
+    "supportingQuote": "During 2022, the company settled an IRS audit relating to the 2017 and 2018 tax years. The company recorded a $208 million net tax benefit primarily from this settlement and related impacts, which resulted in a decrease in the company’s unrecognized tax benefits of $658 million.",
+    "blockId": "b745 · p.F-30"
+   },
+   "quoteVerified": true,
+   "usage": {
+    "inputTokens": 4491,
+    "outputTokens": 604,
+    "totalTokens": 5095
+   },
+   "seconds": 3,
+   "error": null
+  },
+  "0000097745-23-000008:x:restructuring:114": {
+   "itemId": "0000097745-23-000008:x:restructuring:114",
+   "label": "Restructuring and other costs",
+   "at": "2026-11-22T18:28:46.708Z",
+   "model": "scaleway/gpt-oss-120b",
+   "verdict": {
+    "genuineUnusual": "yes",
+    "classificationCorrect": "no",
+    "expectedTreatment": "add back to operating income",
+    "rationale": "Restructuring costs are a classic non‑recurring, unusual expense that analysts typically add back when converting GAAP earnings to economic earnings. The assistant did not classify the item at all, which is incorrect because an adjustment is required.",
+    "supportingQuote": "Restructuring and other costs (c) | 114 | 0.3% | 8 | 0.0%",
+    "blockId": "none"
+   },
+   "quoteVerified": false,
+   "usage": {
+    "inputTokens": 749,
+    "outputTokens": 767,
+    "totalTokens": 1516
+   },
+   "seconds": 6,
+   "error": null
+  },
+  "0000097745-23-000008:x:tax_item:395": {
+   "itemId": "0000097745-23-000008:x:tax_item:395",
+   "label": "Charge for valuation allowance on foreign tax credits",
+   "at": "2026-11-22T18:28:52.244Z",
+   "model": "scaleway/gpt-oss-120b",
+   "verdict": {
+    "genuineUnusual": "yes",
+    "classificationCorrect": "no",
+    "expectedTreatment": "reclassify (e.g. tax, not operating)",
+    "rationale": "A valuation allowance against foreign tax credits is a tax‑related, non‑operating charge that is not part of core operating performance and therefore should be removed from operating income (reclassified). The assistant did not classify the item, so the proposed classification is incomplete.",
+    "supportingQuote": "The company recorded a charge of $395 million to establish a valuation allowance against certain U.S. foreign tax credits which the company believes will more likely than not expire unutilized.",
+    "blockId": "none"
+   },
+   "quoteVerified": false,
+   "usage": {
+    "inputTokens": 760,
+    "outputTokens": 742,
+    "totalTokens": 1502
+   },
+   "seconds": 4,
+   "error": null
+  }
+ }
+}

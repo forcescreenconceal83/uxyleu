@@ -1,0 +1,460 @@
+{
+ "name": "lmt-fy2022",
+ "set": "test",
+ "attempts": 1,
+ "completed": true,
+ "failedStage": null,
+ "error": null,
+ "startedAt": "2026-11-22T15:53:31.456Z",
+ "seconds": 179,
+ "stepSeconds": {
+  "1": 0,
+  "2": 80.7,
+  "3": 72.7,
+  "6": 23.7,
+  "4-5-7": 1.8
+ },
+ "meter": {
+  "models": {
+   "scaleway/qwen3.6-35b-a3b": {
+    "calls": 8,
+    "rateLimited": 0,
+    "failed": 0,
+    "inputTokens": 119243,
+    "outputTokens": 28595
+   }
+  },
+  "sec": 70,
+  "fred": 1
+ },
+ "promptVersions": {
+  "extract": "extract.v5",
+  "classify": "classify.v2",
+  "mapline": "mapline.v2"
+ },
+ "chunks": [
+  {
+   "id": "k60-72a9a378",
+   "status": "done",
+   "producedBy": "scaleway/qwen3.6-35b-a3b"
+  },
+  {
+   "id": "k60-9da21ffc",
+   "status": "done",
+   "producedBy": "scaleway/qwen3.6-35b-a3b"
+  }
+ ],
+ "chunkRetries": [],
+ "classifyErrors": [],
+ "maplineErrors": [],
+ "lineProposalsAi": 0,
+ "items": [
+  {
+   "id": "0000936468-23-000009:385:other:1500",
+   "label": "Pension settlement charge",
+   "category": "other",
+   "amountM": 1500,
+   "located": true,
+   "verbatim": true,
+   "amountMatch": true,
+   "flags": [],
+   "model": "scaleway/qwen3.6-35b-a3b",
+   "status": "to_decide",
+   "reasons": [
+    "disagreement",
+    "ambiguous_category"
+   ],
+   "disagreement": true,
+   "ruleId": null,
+   "ruleOverrode": false,
+   "recurrence": false,
+   "aiTreatment": "reclassify (e.g. tax, not operating)",
+   "treatment": "reclassify (e.g. tax, not operating)",
+   "confidence": 0.95,
+   "classifyModel": "scaleway/qwen3.6-35b-a3b"
+  },
+  {
+   "id": "0000936468-23-000009:392:tax_item:660",
+   "label": "Cash tax liability from TCJA R&D amortization provision",
+   "category": "tax_item",
+   "amountM": 660,
+   "located": true,
+   "verbatim": true,
+   "amountMatch": true,
+   "flags": [],
+   "model": "scaleway/qwen3.6-35b-a3b",
+   "status": "ai",
+   "reasons": [],
+   "disagreement": false,
+   "ruleId": "tax-item",
+   "ruleOverrode": false,
+   "recurrence": false,
+   "aiTreatment": "reclassify (e.g. tax, not operating)",
+   "treatment": "reclassify (e.g. tax, not operating)",
+   "confidence": 0.9,
+   "classifyModel": "scaleway/qwen3.6-35b-a3b"
+  },
+  {
+   "id": "0000936468-23-000009:377:restructuring:100",
+   "label": "Severance and other charges",
+   "category": "restructuring",
+   "amountM": 100,
+   "located": true,
+   "verbatim": true,
+   "amountMatch": true,
+   "flags": [],
+   "model": "scaleway/qwen3.6-35b-a3b",
+   "status": "to_decide",
+   "reasons": [
+    "disagreement"
+   ],
+   "disagreement": true,
+   "ruleId": null,
+   "ruleOverrode": false,
+   "recurrence": false,
+   "aiTreatment": "no adjustment",
+   "treatment": "no adjustment",
+   "confidence": 0.9,
+   "classifyModel": "scaleway/qwen3.6-35b-a3b"
+  },
+  {
+   "id": "0000936468-23-000009:496:operating_leases:1342",
+   "label": "Operating lease obligations",
+   "category": "operating_leases",
+   "amountM": 1342,
+   "located": true,
+   "verbatim": true,
+   "amountMatch": true,
+   "flags": [],
+   "model": "scaleway/qwen3.6-35b-a3b",
+   "status": "ai",
+   "reasons": [],
+   "disagreement": false,
+   "ruleId": "lease-asc842",
+   "ruleOverrode": false,
+   "recurrence": false,
+   "aiTreatment": "already on balance sheet – no adjustment",
+   "treatment": "already on balance sheet – no adjustment",
+   "confidence": 1,
+   "classifyModel": "scaleway/qwen3.6-35b-a3b"
+  },
+  {
+   "id": "0000936468-23-000009:493:gain_loss_sale:34",
+   "label": "Loss on early extinguishment of debt",
+   "category": "gain_loss_sale",
+   "amountM": 34,
+   "located": true,
+   "verbatim": true,
+   "amountMatch": true,
+   "flags": [],
+   "model": "scaleway/qwen3.6-35b-a3b",
+   "status": "to_decide",
+   "reasons": [
+    "disagreement"
+   ],
+   "disagreement": true,
+   "ruleId": "tax-item",
+   "ruleOverrode": false,
+   "recurrence": false,
+   "aiTreatment": "reclassify (e.g. tax, not operating)",
+   "treatment": "reclassify (e.g. tax, not operating)",
+   "confidence": 0.95,
+   "classifyModel": "scaleway/qwen3.6-35b-a3b"
+  },
+  {
+   "id": "0000936468-23-000009:802:gain_loss_sale:1470",
+   "label": "Settlement charge",
+   "category": "gain_loss_sale",
+   "amountM": 1470,
+   "located": true,
+   "verbatim": true,
+   "amountMatch": true,
+   "flags": [],
+   "model": "scaleway/qwen3.6-35b-a3b",
+   "status": "to_decide",
+   "reasons": [
+    "disagreement"
+   ],
+   "disagreement": true,
+   "ruleId": null,
+   "ruleOverrode": false,
+   "recurrence": false,
+   "aiTreatment": "reclassify (e.g. tax, not operating)",
+   "treatment": "reclassify (e.g. tax, not operating)",
+   "confidence": 0.9,
+   "classifyModel": "scaleway/qwen3.6-35b-a3b"
+  }
+ ],
+ "leaseRegime": "asc842",
+ "scenarios": [
+  {
+   "scenario": "reported",
+   "itemsApplied": 0,
+   "itemsNotApplied": [],
+   "nopatM": 7163.28383233533,
+   "noaM": 24383.68,
+   "netDebtM": 14201.68,
+   "equityM": 9266,
+   "roic": 0.2937736975032206,
+   "roicNm": null,
+   "reportedRoic": 0.2717042242258459,
+   "wacc": 0.07441176988356546,
+   "economicEarningsM": 5348.851047260832,
+   "tieOutDifferenceM": 916,
+   "tieOutOk": false,
+   "nopatCheckM": 0,
+   "blocking": [
+    "Operating lease liabilities (ASC 842) (916.0 M$) is not a line of its own: which line holds it?",
+    "NOA and net debt + equity differ by 916.0 M$"
+   ],
+   "checks": {
+    "pass": 16,
+    "warn": 2,
+    "fail": 2,
+    "total": 20,
+    "failed": [
+     {
+      "id": "bs.tieout",
+      "title": "NOA = net debt + equity",
+      "status": "fail",
+      "explanation": "Net operating assets (24,383.7 M$) and total capital (23,467.7 M$) differ by 916.0 M$, more than 0.5 M$. Lines not yet classified: Operating lease liabilities (ASC 842) (916.0 M$)."
+     },
+     {
+      "id": "src.proposals",
+      "title": "Every AI line proposal confirmed",
+      "status": "fail",
+      "explanation": "1 line proposal (0 by the AI) is still to confirm: ncl → operating."
+     },
+     {
+      "id": "yoy.jumps",
+      "title": "Large moves (over 50%)",
+      "status": "warn",
+      "explanation": "2 lines moved more than 50% from 2021 to 2022: Accounts payable 780.0 → 2,117.0 M$ (+171.4%); Deferred income taxes 2,290.0 → 3,744.0 M$ (+63.5%). Not an error by itself: check it is a real change, not a different tag or scale."
+     },
+     {
+      "id": "return.identity",
+      "title": "ROE = ROIC + spread × leverage − one-off / equity",
+      "status": "warn",
+      "explanation": "The DuPont ROE (59.0%) differs from net income / equity (61.9%) by −2.9%: NOA and net debt + equity differ by 916.0 M$."
+     }
+    ]
+   },
+   "roicOpen": [],
+   "pendingLineProposals": 1,
+   "assumptions": {
+    "taxRate": 0.14191616766467066,
+    "leaseRate": 0.0507,
+    "operatingCashShare": 0.02
+   }
+  },
+  {
+   "scenario": "aiOnly",
+   "itemsApplied": 4,
+   "itemsNotApplied": [
+    {
+     "label": "Pension settlement charge",
+     "reason": "direction unclear"
+    },
+    {
+     "label": "Cash tax liability from TCJA R&D amortization provision",
+     "reason": "direction unclear"
+    }
+   ],
+   "nopatM": 8474.63892215569,
+   "noaM": 24383.68,
+   "netDebtM": 14201.68,
+   "equityM": 9266,
+   "roic": 0.3475537294680577,
+   "roicNm": null,
+   "reportedRoic": 0.2717042242258459,
+   "wacc": 0.07441176988356546,
+   "economicEarningsM": 6660.206137081192,
+   "tieOutDifferenceM": 916,
+   "tieOutOk": false,
+   "nopatCheckM": 0,
+   "blocking": [
+    "Operating lease liabilities (ASC 842) (916.0 M$) is not a line of its own: which line holds it?",
+    "NOA and net debt + equity differ by 916.0 M$"
+   ],
+   "checks": {
+    "pass": 16,
+    "warn": 2,
+    "fail": 2,
+    "total": 20,
+    "failed": [
+     {
+      "id": "bs.tieout",
+      "title": "NOA = net debt + equity",
+      "status": "fail",
+      "explanation": "Net operating assets (24,383.7 M$) and total capital (23,467.7 M$) differ by 916.0 M$, more than 0.5 M$. Lines not yet classified: Operating lease liabilities (ASC 842) (916.0 M$)."
+     },
+     {
+      "id": "src.proposals",
+      "title": "Every AI line proposal confirmed",
+      "status": "fail",
+      "explanation": "1 line proposal (0 by the AI) is still to confirm: ncl → operating."
+     },
+     {
+      "id": "yoy.jumps",
+      "title": "Large moves (over 50%)",
+      "status": "warn",
+      "explanation": "2 lines moved more than 50% from 2021 to 2022: Accounts payable 780.0 → 2,117.0 M$ (+171.4%); Deferred income taxes 2,290.0 → 3,744.0 M$ (+63.5%). Not an error by itself: check it is a real change, not a different tag or scale."
+     },
+     {
+      "id": "return.identity",
+      "title": "ROE = ROIC + spread × leverage − one-off / equity",
+      "status": "warn",
+      "explanation": "The DuPont ROE (58.4%) differs from net income / equity (61.9%) by −3.4%: NOA and net debt + equity differ by 916.0 M$."
+     }
+    ]
+   },
+   "roicOpen": [],
+   "pendingLineProposals": 1,
+   "assumptions": {
+    "taxRate": 0.13682634730538923,
+    "leaseRate": 0.0507,
+    "operatingCashShare": 0.02
+   }
+  },
+  {
+   "scenario": "rulesAll",
+   "itemsApplied": 4,
+   "itemsNotApplied": [
+    {
+     "label": "Pension settlement charge",
+     "reason": "direction unclear"
+    },
+    {
+     "label": "Cash tax liability from TCJA R&D amortization provision",
+     "reason": "direction unclear"
+    }
+   ],
+   "nopatM": 8474.63892215569,
+   "noaM": 24383.68,
+   "netDebtM": 14201.68,
+   "equityM": 9266,
+   "roic": 0.3475537294680577,
+   "roicNm": null,
+   "reportedRoic": 0.2717042242258459,
+   "wacc": 0.07441176988356546,
+   "economicEarningsM": 6660.206137081192,
+   "tieOutDifferenceM": 916,
+   "tieOutOk": false,
+   "nopatCheckM": 0,
+   "blocking": [
+    "Operating lease liabilities (ASC 842) (916.0 M$) is not a line of its own: which line holds it?",
+    "NOA and net debt + equity differ by 916.0 M$"
+   ],
+   "checks": {
+    "pass": 16,
+    "warn": 2,
+    "fail": 2,
+    "total": 20,
+    "failed": [
+     {
+      "id": "bs.tieout",
+      "title": "NOA = net debt + equity",
+      "status": "fail",
+      "explanation": "Net operating assets (24,383.7 M$) and total capital (23,467.7 M$) differ by 916.0 M$, more than 0.5 M$. Lines not yet classified: Operating lease liabilities (ASC 842) (916.0 M$)."
+     },
+     {
+      "id": "src.proposals",
+      "title": "Every AI line proposal confirmed",
+      "status": "fail",
+      "explanation": "1 line proposal (0 by the AI) is still to confirm: ncl → operating."
+     },
+     {
+      "id": "yoy.jumps",
+      "title": "Large moves (over 50%)",
+      "status": "warn",
+      "explanation": "2 lines moved more than 50% from 2021 to 2022: Accounts payable 780.0 → 2,117.0 M$ (+171.4%); Deferred income taxes 2,290.0 → 3,744.0 M$ (+63.5%). Not an error by itself: check it is a real change, not a different tag or scale."
+     },
+     {
+      "id": "return.identity",
+      "title": "ROE = ROIC + spread × leverage − one-off / equity",
+      "status": "warn",
+      "explanation": "The DuPont ROE (58.4%) differs from net income / equity (61.9%) by −3.4%: NOA and net debt + equity differ by 916.0 M$."
+     }
+    ]
+   },
+   "roicOpen": [],
+   "pendingLineProposals": 1,
+   "assumptions": {
+    "taxRate": 0.13682634730538923,
+    "leaseRate": 0.0507,
+    "operatingCashShare": 0.02
+   }
+  },
+  {
+   "scenario": "rulesQueueOut",
+   "itemsApplied": 1,
+   "itemsNotApplied": [
+    {
+     "label": "Cash tax liability from TCJA R&D amortization provision",
+     "reason": "direction unclear"
+    }
+   ],
+   "nopatM": 7163.28383233533,
+   "noaM": 24383.68,
+   "netDebtM": 14201.68,
+   "equityM": 9266,
+   "roic": 0.2937736975032206,
+   "roicNm": null,
+   "reportedRoic": 0.2717042242258459,
+   "wacc": 0.07441176988356546,
+   "economicEarningsM": 5348.851047260832,
+   "tieOutDifferenceM": 916,
+   "tieOutOk": false,
+   "nopatCheckM": 0,
+   "blocking": [
+    "Operating lease liabilities (ASC 842) (916.0 M$) is not a line of its own: which line holds it?",
+    "NOA and net debt + equity differ by 916.0 M$"
+   ],
+   "checks": {
+    "pass": 16,
+    "warn": 2,
+    "fail": 2,
+    "total": 20,
+    "failed": [
+     {
+      "id": "bs.tieout",
+      "title": "NOA = net debt + equity",
+      "status": "fail",
+      "explanation": "Net operating assets (24,383.7 M$) and total capital (23,467.7 M$) differ by 916.0 M$, more than 0.5 M$. Lines not yet classified: Operating lease liabilities (ASC 842) (916.0 M$)."
+     },
+     {
+      "id": "src.proposals",
+      "title": "Every AI line proposal confirmed",
+      "status": "fail",
+      "explanation": "1 line proposal (0 by the AI) is still to confirm: ncl → operating."
+     },
+     {
+      "id": "yoy.jumps",
+      "title": "Large moves (over 50%)",
+      "status": "warn",
+      "explanation": "2 lines moved more than 50% from 2021 to 2022: Accounts payable 780.0 → 2,117.0 M$ (+171.4%); Deferred income taxes 2,290.0 → 3,744.0 M$ (+63.5%). Not an error by itself: check it is a real change, not a different tag or scale."
+     },
+     {
+      "id": "return.identity",
+      "title": "ROE = ROIC + spread × leverage − one-off / equity",
+      "status": "warn",
+      "explanation": "The DuPont ROE (59.0%) differs from net income / equity (61.9%) by −2.9%: NOA and net debt + equity differ by 916.0 M$."
+     }
+    ]
+   },
+   "roicOpen": [],
+   "pendingLineProposals": 1,
+   "assumptions": {
+    "taxRate": 0.14191616766467066,
+    "leaseRate": 0.0507,
+    "operatingCashShare": 0.02
+   }
+  }
+ ],
+ "peers": {
+  "status": "ok",
+  "proposed": 5,
+  "figures": 5,
+  "medianRoic": -0.30136047700851615
+ }
+}

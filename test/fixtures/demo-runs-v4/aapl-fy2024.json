@@ -1,0 +1,272 @@
+{
+ "schema": "footnote.run.v1",
+ "exportedAt": "2026-10-25T13:08:23.013Z",
+ "filing": {
+  "ticker": "AAPL",
+  "cik": "320193",
+  "accession": "0000320193-24-000123",
+  "doc": "aapl-20240928.htm",
+  "company": "Apple Inc.",
+  "fiscalYear": "FY2024"
+ },
+ "run": {
+  "chunkTokens": 60000,
+  "promptVersion": "extract.v4",
+  "chunks": [
+   {
+    "id": "k60-45524e49",
+    "ranges": [
+     {
+      "start": 258,
+      "end": 361
+     },
+     {
+      "start": 394,
+      "end": 399
+     },
+     {
+      "start": 400,
+      "end": 422
+     },
+     {
+      "start": 422,
+      "end": 435
+     },
+     {
+      "start": 435,
+      "end": 439
+     },
+     {
+      "start": 439,
+      "end": 467
+     },
+     {
+      "start": 467,
+      "end": 471
+     },
+     {
+      "start": 471,
+      "end": 479
+     },
+     {
+      "start": 479,
+      "end": 499
+     },
+     {
+      "start": 499,
+      "end": 509
+     },
+     {
+      "start": 509,
+      "end": 521
+     },
+     {
+      "start": 521,
+      "end": 527
+     },
+     {
+      "start": 527,
+      "end": 540
+     },
+     {
+      "start": 540,
+      "end": 550
+     },
+     {
+      "start": 550,
+      "end": 593
+     }
+    ],
+    "sectionIds": [
+     "item-7",
+     "stmt-cash-flows",
+     "note-1",
+     "note-2",
+     "note-3",
+     "note-4",
+     "note-5",
+     "note-6",
+     "note-7",
+     "note-8",
+     "note-9",
+     "note-10",
+     "note-11",
+     "note-12",
+     "note-13"
+    ],
+    "estTokens": 20308,
+    "label": "MD&A, Cash flows, Notes",
+    "status": "done",
+    "items": 2,
+    "usage": {
+     "inputTokens": 27147,
+     "outputTokens": 6620,
+     "totalTokens": 33767
+    },
+    "producedBy": "scaleway/qwen3.6-35b-a3b"
+   }
+  ],
+  "items": [
+   {
+    "id": "0000320193-24-000123:483:litigation:10200",
+    "label": "One-time income tax charge related to the State Aid Decision",
+    "category": "litigation",
+    "amountAsPrinted": "10.2",
+    "unit": "billions",
+    "amountM": 10200,
+    "negative": false,
+    "conversion": "10.2 billion $ → 10,200.0 M$",
+    "sourceType": "table-row",
+    "quote": "As a result, during the fourth quarter of 2024 the Company recorded a one-time income tax charge of $10.2 billion, net, which represents $15.8 billion payable to Ireland via release of the escrow, partially offset by a U.S. foreign tax credit of $4.8 billion and a decrease in unrecognized tax benefits of $823 million.",
+    "blockIndex": 483,
+    "sectionId": "note-7",
+    "sectionTitle": "Income Taxes",
+    "page": "40",
+    "confidence": 0.95,
+    "rationale": "Non-recurring litigation-related tax charge distorts reported earnings and should be added back to normalize operating income.",
+    "summary": "A one-time net income tax charge of $10.2 billion recorded in Q4 2024 due to the European Commission's State Aid Decision requiring payment to Ireland, partially offset by tax credits.",
+    "proposedAdjustment": "add back to operating income",
+    "effectOnNopat": "increase",
+    "effectOnInvestedCapital": "none",
+    "modelEffects": {
+     "nopat": "none",
+     "investedCapital": "none"
+    },
+    "status": "ai",
+    "flags": [
+     "effect_conflict"
+    ],
+    "alsoFound": [],
+    "provider": "scaleway",
+    "model": "qwen3.6-35b-a3b",
+    "promptVersion": "extract.v4",
+    "chunkTokens": 60000
+   },
+   {
+    "id": "0000320193-24-000123:506:operating_leases:13518",
+    "label": "Total undiscounted liabilities",
+    "category": "operating_leases",
+    "amountAsPrinted": "13,518",
+    "unit": "millions",
+    "amountM": 13518,
+    "negative": false,
+    "conversion": "13,518 M$",
+    "sourceType": "table-row",
+    "quote": "Total undiscounted liabilities | 13,518 | 1,272 | 14,790",
+    "blockIndex": 506,
+    "sectionId": "note-8",
+    "sectionTitle": "Leases",
+    "page": "42",
+    "confidence": 1,
+    "rationale": "ASC 842 requires operating leases to be capitalized, so the liability and corresponding asset are already recognized on the balance sheet.",
+    "summary": "Future minimum lease payments for non-cancelable operating leases total $13.5 billion.",
+    "proposedAdjustment": "already on balance sheet – no adjustment",
+    "effectOnNopat": "none",
+    "effectOnInvestedCapital": "none",
+    "status": "ai",
+    "flags": [],
+    "alsoFound": [],
+    "provider": "scaleway",
+    "model": "qwen3.6-35b-a3b",
+    "promptVersion": "extract.v4",
+    "chunkTokens": 60000
+   }
+  ],
+  "journal": [],
+  "usage": {
+   "inputTokens": 0,
+   "outputTokens": 0,
+   "totalTokens": 0
+  },
+  "newSinceLastRun": [],
+  "dropped": [],
+  "filing": {
+   "ticker": "AAPL",
+   "cik": "320193",
+   "accession": "0000320193-24-000123",
+   "doc": "aapl-20240928.htm",
+   "company": "Apple Inc.",
+   "fiscalYear": "FY2024"
+  },
+  "classifications": {
+   "0000320193-24-000123:483:litigation:10200": {
+    "itemId": "0000320193-24-000123:483:litigation:10200",
+    "operating": "non-operating",
+    "recurring": "non-recurring",
+    "treatment": "reclassify (e.g. tax, not operating)",
+    "ai": {
+     "operating": "non-operating",
+     "recurring": "non-recurring",
+     "treatment": "reclassify (e.g. tax, not operating)"
+    },
+    "rule": {
+     "id": "tax-item",
+     "reason": "Tax rule: an income tax item is not part of operating income (nor operating litigation); it is kept out of NOPAT's operating items.",
+     "overrode": false
+    },
+    "effectOnNopat": "increase",
+    "effectOnInvestedCapital": "none",
+    "confidence": 0.95,
+    "rationale": "The text explicitly identifies the $10.2 billion item as a one-time income tax charge stemming from a European Commission decision, classifying it as a non-operating, non-recurring tax item that must be reclassified out of operating income for NOPAT calculation.",
+    "supportingQuote": "As a result, during the fourth quarter of 2024 the Company recorded a one-time income tax charge of $10.2 billion, net, which represents $15.8 billion payable to Ireland via release of the escrow, partially offset by a U.S. foreign tax credit of $4.8 billion and a decrease in unrecognized tax benefits of $823 million.",
+    "quoteVerified": true,
+    "blockIndex": 483,
+    "page": "40",
+    "sectionId": "note-7",
+    "flags": [
+     "block_id_corrected"
+    ],
+    "amountM": 10200,
+    "provider": "scaleway",
+    "model": "qwen3.6-35b-a3b",
+    "promptVersion": "classify.v1",
+    "usage": {
+     "inputTokens": 3783,
+     "outputTokens": 3428,
+     "totalTokens": 7211
+    },
+    "contextTokens": 2030,
+    "computedAt": "2026-10-25T12:55:15.386Z"
+   },
+   "0000320193-24-000123:506:operating_leases:13518": {
+    "itemId": "0000320193-24-000123:506:operating_leases:13518",
+    "operating": "operating",
+    "recurring": "recurring",
+    "treatment": "already on balance sheet – no adjustment",
+    "ai": {
+     "operating": "operating",
+     "recurring": "recurring",
+     "treatment": "already on balance sheet – no adjustment"
+    },
+    "rule": {
+     "id": "lease-asc842",
+     "reason": "Lease rule: ASC 842 (year from 2023-09-29); confirmed by Note table row \"Note 8: Total right-of-use assets | $11,303 | $11,676\". Right-of-use assets and lease liabilities are already on the balance sheet; capitalising again would double count.",
+     "overrode": false
+    },
+    "effectOnNopat": "none",
+    "effectOnInvestedCapital": "none",
+    "confidence": 1,
+    "rationale": "The undiscounted lease payments represent a maturity schedule for operating lease obligations that are already recognized as right-of-use assets and lease liabilities on the balance sheet.",
+    "supportingQuote": "Total undiscounted liabilities | 13,518 | 1,272 | 14,790",
+    "quoteVerified": true,
+    "blockIndex": 506,
+    "page": "42",
+    "sectionId": "note-8",
+    "flags": [
+     "block_id_corrected"
+    ],
+    "amountM": 13518,
+    "provider": "scaleway",
+    "model": "qwen3.6-35b-a3b",
+    "promptVersion": "classify.v1",
+    "usage": {
+     "inputTokens": 2085,
+     "outputTokens": 1831,
+     "totalTokens": 3916
+    },
+    "contextTokens": 942,
+    "computedAt": "2026-10-25T12:55:23.271Z"
+   }
+  }
+ }
+}

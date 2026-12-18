@@ -1,0 +1,436 @@
+{
+ "name": "cmcsa-fy2018",
+ "set": "test",
+ "attempts": 1,
+ "completed": true,
+ "failedStage": null,
+ "error": null,
+ "startedAt": "2026-11-22T17:06:05.958Z",
+ "seconds": 193,
+ "stepSeconds": {
+  "1": 0,
+  "2": 78.7,
+  "3": 62.4,
+  "6": 28.2,
+  "4-5-7": 24
+ },
+ "meter": {
+  "models": {
+   "scaleway/qwen3.6-35b-a3b": {
+    "calls": 11,
+    "rateLimited": 0,
+    "failed": 0,
+    "inputTokens": 122733,
+    "outputTokens": 34016
+   }
+  },
+  "sec": 86,
+  "fred": 0
+ },
+ "promptVersions": {
+  "extract": "extract.v5",
+  "classify": "classify.v2",
+  "mapline": "mapline.v2"
+ },
+ "chunks": [
+  {
+   "id": "k60-e2882590",
+   "status": "done",
+   "producedBy": "scaleway/qwen3.6-35b-a3b"
+  },
+  {
+   "id": "k60-0d0dc668",
+   "status": "done",
+   "producedBy": "scaleway/qwen3.6-35b-a3b"
+  }
+ ],
+ "chunkRetries": [],
+ "classifyErrors": [],
+ "maplineErrors": [],
+ "lineProposalsAi": 3,
+ "items": [
+  {
+   "id": "0001166691-19-000005:831:acquisition_costs:355",
+   "label": "Sky transaction-related costs",
+   "category": "acquisition_costs",
+   "amountM": 355,
+   "located": true,
+   "verbatim": true,
+   "amountMatch": true,
+   "flags": [],
+   "model": "scaleway/qwen3.6-35b-a3b",
+   "status": "to_decide",
+   "reasons": [
+    "ambiguous_category"
+   ],
+   "disagreement": false,
+   "ruleId": null,
+   "ruleOverrode": false,
+   "recurrence": false,
+   "aiTreatment": "add back to operating income",
+   "treatment": "add back to operating income",
+   "confidence": 0.9,
+   "classifyModel": "scaleway/qwen3.6-35b-a3b"
+  },
+  {
+   "id": "0001166691-19-000005:831:litigation:125",
+   "label": "Legal settlement",
+   "category": "litigation",
+   "amountM": 125,
+   "located": true,
+   "verbatim": true,
+   "amountMatch": true,
+   "flags": [],
+   "model": "scaleway/qwen3.6-35b-a3b",
+   "status": "to_decide",
+   "reasons": [
+    "ambiguous_category"
+   ],
+   "disagreement": false,
+   "ruleId": null,
+   "ruleOverrode": false,
+   "recurrence": false,
+   "aiTreatment": "add back to operating income",
+   "treatment": "add back to operating income",
+   "confidence": 0.9,
+   "classifyModel": "scaleway/qwen3.6-35b-a3b"
+  },
+  {
+   "id": "0001166691-19-000005:497:gain_loss_sale:341",
+   "label": "Other operating gains",
+   "category": "gain_loss_sale",
+   "amountM": 341,
+   "located": true,
+   "verbatim": true,
+   "amountMatch": true,
+   "flags": [],
+   "model": "scaleway/qwen3.6-35b-a3b",
+   "status": "to_decide",
+   "reasons": [
+    "supporting_quote_not_found"
+   ],
+   "disagreement": false,
+   "ruleId": null,
+   "ruleOverrode": false,
+   "recurrence": false,
+   "aiTreatment": "remove from operating income",
+   "treatment": "remove from operating income",
+   "confidence": 0.9,
+   "classifyModel": "scaleway/qwen3.6-35b-a3b"
+  },
+  {
+   "id": "0001166691-19-000005:546:tax_item:244",
+   "label": "Income tax benefit related to Sky acquisition deferred tax liability reduction",
+   "category": "tax_item",
+   "amountM": 244,
+   "located": true,
+   "verbatim": true,
+   "amountMatch": true,
+   "flags": [],
+   "model": "scaleway/qwen3.6-35b-a3b",
+   "status": "ai",
+   "reasons": [],
+   "disagreement": false,
+   "ruleId": "tax-item",
+   "ruleOverrode": false,
+   "recurrence": false,
+   "aiTreatment": "reclassify (e.g. tax, not operating)",
+   "treatment": "reclassify (e.g. tax, not operating)",
+   "confidence": 1,
+   "classifyModel": "scaleway/qwen3.6-35b-a3b"
+  },
+  {
+   "id": "0001166691-19-000005:1359:restructuring:243",
+   "label": "Severance costs",
+   "category": "restructuring",
+   "amountM": 243,
+   "located": true,
+   "verbatim": true,
+   "amountMatch": true,
+   "flags": [],
+   "model": "scaleway/qwen3.6-35b-a3b",
+   "status": "to_decide",
+   "reasons": [
+    "disagreement"
+   ],
+   "disagreement": true,
+   "ruleId": null,
+   "ruleOverrode": false,
+   "recurrence": false,
+   "aiTreatment": "no adjustment",
+   "treatment": "no adjustment",
+   "confidence": 0.9,
+   "classifyModel": "scaleway/qwen3.6-35b-a3b"
+  },
+  {
+   "id": "0001166691-19-000005:1405:operating_leases:5263",
+   "label": "Minimum annual rental commitments under operating leases",
+   "category": "operating_leases",
+   "amountM": 5263,
+   "located": true,
+   "verbatim": true,
+   "amountMatch": false,
+   "flags": [
+    "amount_not_in_quote"
+   ],
+   "model": "scaleway/qwen3.6-35b-a3b",
+   "status": "to_decide",
+   "reasons": [
+    "extraction_check"
+   ],
+   "disagreement": false,
+   "ruleId": "lease-asc840",
+   "ruleOverrode": false,
+   "recurrence": false,
+   "aiTreatment": "capitalise as asset and debt (pre-ASC 842)",
+   "treatment": "capitalise as asset and debt (pre-ASC 842)",
+   "confidence": 0.95,
+   "classifyModel": "scaleway/qwen3.6-35b-a3b"
+  }
+ ],
+ "leaseRegime": "asc840",
+ "scenarios": [
+  {
+   "scenario": "reported",
+   "itemsApplied": 0,
+   "itemsNotApplied": [],
+   "nopatM": 14793.64637186721,
+   "noaM": 175754.14,
+   "netDebtM": 103252.14,
+   "equityM": 72502,
+   "roic": 0.08417239202369406,
+   "roicNm": null,
+   "reportedRoic": 0.08408032369418952,
+   "wacc": 0.04554907121444651,
+   "economicEarningsM": 6788.208532773408,
+   "tieOutDifferenceM": 0,
+   "tieOutOk": true,
+   "nopatCheckM": 0,
+   "blocking": [
+    "Net income: 2 tags with different values"
+   ],
+   "checks": {
+    "pass": 16,
+    "warn": 2,
+    "fail": 2,
+    "total": 20,
+    "failed": [
+     {
+      "id": "bs.tieout",
+      "title": "NOA = net debt + equity",
+      "status": "warn",
+      "explanation": "2018 ties out (difference 0.0 M$); the prior year, shown for comparison, differs by −68,064.0 M$ because Programming rights (1,613.0 M$); Film and television costs (7,087.0 M$); Franchise rights (59,364.0 M$) is not classified."
+     },
+     {
+      "id": "is.chain",
+      "title": "Operating income → pre-tax → net income",
+      "status": "fail",
+      "explanation": "pre-tax 15,242.0 − tax 3,380.0 does not give net income 11,731.0 (−131.0 M$)."
+     },
+     {
+      "id": "src.proposals",
+      "title": "Every AI line proposal confirmed",
+      "status": "fail",
+      "explanation": "3 line proposals (3 by the AI) are still to confirm: face_ProgrammingRightsCurrent → operating; face_FilmAndTelevisionCosts → operating; face_IndefiniteLivedFranchiseRights → operating."
+     },
+     {
+      "id": "yoy.jumps",
+      "title": "Large moves (over 50%)",
+      "status": "warn",
+      "explanation": "5 lines moved more than 50% from 2017 to 2018: Programming rights 1,613.0 → 3,746.0 M$ (+132.2%); Accrued liabilities 6,620.0 → 10,721.0 M$ (+61.9%); Goodwill 36,780.0 → 66,154.0 M$ (+79.9%); Other intangible assets, net 18,133.0 → 38,358.0 M$ (+111.5%) and 1 more. Not an error by itself: check it is a real change, not a different tag or scale."
+     }
+    ]
+   },
+   "roicOpen": [],
+   "pendingLineProposals": 3,
+   "assumptions": {
+    "taxRate": 0.2217556751082535,
+    "leaseRate": 0.0507,
+    "operatingCashShare": 0.02
+   }
+  },
+  {
+   "scenario": "aiOnly",
+   "itemsApplied": 6,
+   "itemsNotApplied": [],
+   "nopatM": 15101.40649133815,
+   "noaM": 176647.57615855464,
+   "netDebtM": 104145.57615855466,
+   "equityM": 72502,
+   "roic": 0.08548889727070746,
+   "roicNm": null,
+   "reportedRoic": 0.08408032369418952,
+   "wacc": 0.04555003379895515,
+   "economicEarningsM": 7055.103426812483,
+   "tieOutDifferenceM": 0,
+   "tieOutOk": true,
+   "nopatCheckM": 0,
+   "blocking": [
+    "Net income: 2 tags with different values"
+   ],
+   "checks": {
+    "pass": 16,
+    "warn": 2,
+    "fail": 2,
+    "total": 20,
+    "failed": [
+     {
+      "id": "bs.tieout",
+      "title": "NOA = net debt + equity",
+      "status": "warn",
+      "explanation": "2018 ties out (difference 0.0 M$); the prior year, shown for comparison, differs by −68,064.0 M$ because Programming rights (1,613.0 M$); Film and television costs (7,087.0 M$); Franchise rights (59,364.0 M$) is not classified."
+     },
+     {
+      "id": "is.chain",
+      "title": "Operating income → pre-tax → net income",
+      "status": "fail",
+      "explanation": "pre-tax 15,242.0 − tax 3,380.0 does not give net income 11,731.0 (−131.0 M$)."
+     },
+     {
+      "id": "src.proposals",
+      "title": "Every AI line proposal confirmed",
+      "status": "fail",
+      "explanation": "3 line proposals (3 by the AI) are still to confirm: face_ProgrammingRightsCurrent → operating; face_FilmAndTelevisionCosts → operating; face_IndefiniteLivedFranchiseRights → operating."
+     },
+     {
+      "id": "yoy.jumps",
+      "title": "Large moves (over 50%)",
+      "status": "warn",
+      "explanation": "5 lines moved more than 50% from 2017 to 2018: Programming rights 1,613.0 → 3,746.0 M$ (+132.2%); Accrued liabilities 6,620.0 → 10,721.0 M$ (+61.9%); Goodwill 36,780.0 → 66,154.0 M$ (+79.9%); Other intangible assets, net 18,133.0 → 38,358.0 M$ (+111.5%) and 1 more. Not an error by itself: check it is a real change, not a different tag or scale."
+     }
+    ]
+   },
+   "roicOpen": [],
+   "pendingLineProposals": 3,
+   "assumptions": {
+    "taxRate": 0.23776407295630494,
+    "leaseRate": 0.7431808644565674,
+    "operatingCashShare": 0.02
+   }
+  },
+  {
+   "scenario": "rulesAll",
+   "itemsApplied": 6,
+   "itemsNotApplied": [],
+   "nopatM": 15101.40649133815,
+   "noaM": 176647.57615855464,
+   "netDebtM": 104145.57615855466,
+   "equityM": 72502,
+   "roic": 0.08548889727070746,
+   "roicNm": null,
+   "reportedRoic": 0.08408032369418952,
+   "wacc": 0.04555003379895515,
+   "economicEarningsM": 7055.103426812483,
+   "tieOutDifferenceM": 0,
+   "tieOutOk": true,
+   "nopatCheckM": 0,
+   "blocking": [
+    "Net income: 2 tags with different values"
+   ],
+   "checks": {
+    "pass": 16,
+    "warn": 2,
+    "fail": 2,
+    "total": 20,
+    "failed": [
+     {
+      "id": "bs.tieout",
+      "title": "NOA = net debt + equity",
+      "status": "warn",
+      "explanation": "2018 ties out (difference 0.0 M$); the prior year, shown for comparison, differs by −68,064.0 M$ because Programming rights (1,613.0 M$); Film and television costs (7,087.0 M$); Franchise rights (59,364.0 M$) is not classified."
+     },
+     {
+      "id": "is.chain",
+      "title": "Operating income → pre-tax → net income",
+      "status": "fail",
+      "explanation": "pre-tax 15,242.0 − tax 3,380.0 does not give net income 11,731.0 (−131.0 M$)."
+     },
+     {
+      "id": "src.proposals",
+      "title": "Every AI line proposal confirmed",
+      "status": "fail",
+      "explanation": "3 line proposals (3 by the AI) are still to confirm: face_ProgrammingRightsCurrent → operating; face_FilmAndTelevisionCosts → operating; face_IndefiniteLivedFranchiseRights → operating."
+     },
+     {
+      "id": "yoy.jumps",
+      "title": "Large moves (over 50%)",
+      "status": "warn",
+      "explanation": "5 lines moved more than 50% from 2017 to 2018: Programming rights 1,613.0 → 3,746.0 M$ (+132.2%); Accrued liabilities 6,620.0 → 10,721.0 M$ (+61.9%); Goodwill 36,780.0 → 66,154.0 M$ (+79.9%); Other intangible assets, net 18,133.0 → 38,358.0 M$ (+111.5%) and 1 more. Not an error by itself: check it is a real change, not a different tag or scale."
+     }
+    ]
+   },
+   "roicOpen": [],
+   "pendingLineProposals": 3,
+   "assumptions": {
+    "taxRate": 0.23776407295630494,
+    "leaseRate": 0.7431808644565674,
+    "operatingCashShare": 0.02
+   }
+  },
+  {
+   "scenario": "rulesQueueOut",
+   "itemsApplied": 1,
+   "itemsNotApplied": [],
+   "nopatM": 14489.3427371736,
+   "noaM": 175754.14,
+   "netDebtM": 103252.14,
+   "equityM": 72502,
+   "roic": 0.08244097542836601,
+   "roicNm": null,
+   "reportedRoic": 0.08408032369418952,
+   "wacc": 0.04554907121444651,
+   "economicEarningsM": 6483.904898079798,
+   "tieOutDifferenceM": 0,
+   "tieOutOk": true,
+   "nopatCheckM": 0,
+   "blocking": [
+    "Net income: 2 tags with different values"
+   ],
+   "checks": {
+    "pass": 16,
+    "warn": 2,
+    "fail": 2,
+    "total": 20,
+    "failed": [
+     {
+      "id": "bs.tieout",
+      "title": "NOA = net debt + equity",
+      "status": "warn",
+      "explanation": "2018 ties out (difference 0.0 M$); the prior year, shown for comparison, differs by −68,064.0 M$ because Programming rights (1,613.0 M$); Film and television costs (7,087.0 M$); Franchise rights (59,364.0 M$) is not classified."
+     },
+     {
+      "id": "is.chain",
+      "title": "Operating income → pre-tax → net income",
+      "status": "fail",
+      "explanation": "pre-tax 15,242.0 − tax 3,380.0 does not give net income 11,731.0 (−131.0 M$)."
+     },
+     {
+      "id": "src.proposals",
+      "title": "Every AI line proposal confirmed",
+      "status": "fail",
+      "explanation": "3 line proposals (3 by the AI) are still to confirm: face_ProgrammingRightsCurrent → operating; face_FilmAndTelevisionCosts → operating; face_IndefiniteLivedFranchiseRights → operating."
+     },
+     {
+      "id": "yoy.jumps",
+      "title": "Large moves (over 50%)",
+      "status": "warn",
+      "explanation": "5 lines moved more than 50% from 2017 to 2018: Programming rights 1,613.0 → 3,746.0 M$ (+132.2%); Accrued liabilities 6,620.0 → 10,721.0 M$ (+61.9%); Goodwill 36,780.0 → 66,154.0 M$ (+79.9%); Other intangible assets, net 18,133.0 → 38,358.0 M$ (+111.5%) and 1 more. Not an error by itself: check it is a real change, not a different tag or scale."
+     }
+    ]
+   },
+   "roicOpen": [],
+   "pendingLineProposals": 3,
+   "assumptions": {
+    "taxRate": 0.23776407295630494,
+    "leaseRate": 0.0507,
+    "operatingCashShare": 0.02
+   }
+  }
+ ],
+ "peers": {
+  "status": "ok",
+  "proposed": 5,
+  "figures": 5,
+  "medianRoic": 0.14825862011415603
+ }
+}

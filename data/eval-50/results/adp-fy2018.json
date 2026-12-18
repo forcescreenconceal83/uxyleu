@@ -1,0 +1,473 @@
+{
+ "name": "adp-fy2018",
+ "set": "test",
+ "attempts": 1,
+ "completed": true,
+ "failedStage": null,
+ "error": null,
+ "startedAt": "2026-11-22T15:07:01.529Z",
+ "seconds": 185,
+ "stepSeconds": {
+  "1": 0,
+  "2": 62.5,
+  "3": 70.2,
+  "6": 32.9,
+  "4-5-7": 19.7
+ },
+ "meter": {
+  "models": {
+   "scaleway/qwen3.6-35b-a3b": {
+    "calls": 10,
+    "rateLimited": 0,
+    "failed": 0,
+    "inputTokens": 211760,
+    "outputTokens": 28446
+   }
+  },
+  "sec": 132,
+  "fred": 8
+ },
+ "promptVersions": {
+  "extract": "extract.v5",
+  "classify": "classify.v2",
+  "mapline": "mapline.v2"
+ },
+ "chunks": [
+  {
+   "id": "k60-7b0997a3",
+   "status": "done",
+   "producedBy": "scaleway/qwen3.6-35b-a3b"
+  },
+  {
+   "id": "k60-0aa097de",
+   "status": "done",
+   "producedBy": "scaleway/qwen3.6-35b-a3b"
+  }
+ ],
+ "chunkRetries": [],
+ "classifyErrors": [],
+ "maplineErrors": [],
+ "lineProposalsAi": 2,
+ "items": [
+  {
+   "id": "0000008670-18-000011:236:restructuring:404.8",
+   "label": "Transformation initiatives",
+   "category": "restructuring",
+   "amountM": 404.8,
+   "located": true,
+   "verbatim": true,
+   "amountMatch": true,
+   "flags": [],
+   "model": "scaleway/qwen3.6-35b-a3b",
+   "status": "to_decide",
+   "reasons": [
+    "disagreement"
+   ],
+   "disagreement": true,
+   "ruleId": null,
+   "ruleOverrode": false,
+   "recurrence": false,
+   "aiTreatment": "no adjustment",
+   "treatment": "no adjustment",
+   "confidence": 0.9,
+   "classifyModel": "scaleway/qwen3.6-35b-a3b"
+  },
+  {
+   "id": "0000008670-18-000011:236:other:33.3",
+   "label": "Proxy contest matters",
+   "category": "other",
+   "amountM": 33.3,
+   "located": true,
+   "verbatim": true,
+   "amountMatch": true,
+   "flags": [],
+   "model": "scaleway/qwen3.6-35b-a3b",
+   "status": "to_decide",
+   "reasons": [
+    "ambiguous_category"
+   ],
+   "disagreement": false,
+   "ruleId": null,
+   "ruleOverrode": false,
+   "recurrence": false,
+   "aiTreatment": "add back to operating income",
+   "treatment": "add back to operating income",
+   "confidence": 0.95,
+   "classifyModel": "scaleway/qwen3.6-35b-a3b"
+  },
+  {
+   "id": "0000008670-18-000011:236:tax_item:1.7",
+   "label": "Tax Cuts and Jobs Act",
+   "category": "tax_item",
+   "amountM": 1.7,
+   "located": true,
+   "verbatim": true,
+   "amountMatch": true,
+   "flags": [],
+   "model": "scaleway/qwen3.6-35b-a3b",
+   "status": "ai",
+   "reasons": [],
+   "disagreement": false,
+   "ruleId": "tax-item",
+   "ruleOverrode": false,
+   "recurrence": false,
+   "aiTreatment": "reclassify (e.g. tax, not operating)",
+   "treatment": "reclassify (e.g. tax, not operating)",
+   "confidence": 1,
+   "classifyModel": "scaleway/qwen3.6-35b-a3b"
+  },
+  {
+   "id": "0000008670-18-000011:256:gain_loss_sale:2",
+   "label": "Realized gains on available-for-sale securities",
+   "category": "gain_loss_sale",
+   "amountM": 2,
+   "located": true,
+   "verbatim": true,
+   "amountMatch": true,
+   "flags": [],
+   "model": "scaleway/qwen3.6-35b-a3b",
+   "status": "to_decide",
+   "reasons": [
+    "disagreement"
+   ],
+   "disagreement": true,
+   "ruleId": null,
+   "ruleOverrode": false,
+   "recurrence": false,
+   "aiTreatment": "reclassify (e.g. tax, not operating)",
+   "treatment": "reclassify (e.g. tax, not operating)",
+   "confidence": 0.9,
+   "classifyModel": "scaleway/qwen3.6-35b-a3b"
+  },
+  {
+   "id": "0000008670-18-000011:362:operating_leases:539.5",
+   "label": "Operating Lease Obligations",
+   "category": "operating_leases",
+   "amountM": 539.5,
+   "located": true,
+   "verbatim": true,
+   "amountMatch": true,
+   "flags": [],
+   "model": "scaleway/qwen3.6-35b-a3b",
+   "status": "ai",
+   "reasons": [],
+   "disagreement": false,
+   "ruleId": "lease-asc840",
+   "ruleOverrode": false,
+   "recurrence": false,
+   "aiTreatment": "capitalise as asset and debt (pre-ASC 842)",
+   "treatment": "capitalise as asset and debt (pre-ASC 842)",
+   "confidence": 0.95,
+   "classifyModel": "scaleway/qwen3.6-35b-a3b"
+  },
+  {
+   "id": "0000008670-18-000011:380:gain_loss_sale:4.5",
+   "label": "Realized losses on available-for-sale securities",
+   "category": "gain_loss_sale",
+   "amountM": 4.5,
+   "located": true,
+   "verbatim": true,
+   "amountMatch": true,
+   "flags": [
+    "block_id_corrected"
+   ],
+   "model": "scaleway/qwen3.6-35b-a3b",
+   "status": "to_decide",
+   "reasons": [
+    "disagreement"
+   ],
+   "disagreement": true,
+   "ruleId": null,
+   "ruleOverrode": false,
+   "recurrence": false,
+   "aiTreatment": "reclassify (e.g. tax, not operating)",
+   "treatment": "reclassify (e.g. tax, not operating)",
+   "confidence": 0.9,
+   "classifyModel": "scaleway/qwen3.6-35b-a3b"
+  }
+ ],
+ "leaseRegime": "asc840",
+ "scenarios": [
+  {
+   "scenario": "reported",
+   "itemsApplied": 0,
+   "itemsNotApplied": [],
+   "nopatM": 1812.7338952604669,
+   "noaM": 3469.899999999999,
+   "netDebtM": 2002.4,
+   "equityM": 3459.6,
+   "roic": 0.522416754160197,
+   "roicNm": null,
+   "reportedRoic": 0.47123359551811184,
+   "wacc": null,
+   "economicEarningsM": null,
+   "tieOutDifferenceM": -1992.1000000000008,
+   "tieOutOk": false,
+   "nopatCheckM": -2.2737367544323206e-13,
+   "blocking": [
+    "Revenue: 2 tags with different values",
+    "Operating income: no tag found (OperatingIncomeLoss)",
+    "Total current assets before funds held for clients (4,912.2 M$, the company's own element adp:TotalAssetsBeforeFundsHeldClients): operating or financing?",
+    "Total current liabilities before client funds obligations (2,920.1 M$, the company's own element adp:TotalCurrentLiabilitiesBeforeClientFundsObligations): operating or financing?",
+    "NOA and net debt + equity differ by −1,992.1 M$"
+   ],
+   "checks": {
+    "pass": 16,
+    "warn": 1,
+    "fail": 3,
+    "total": 20,
+    "failed": [
+     {
+      "id": "bs.tieout",
+      "title": "NOA = net debt + equity",
+      "status": "fail",
+      "explanation": "Net operating assets (3,469.9 M$) and total capital (5,462.0 M$) differ by −1,992.1 M$, more than 0.5 M$. Lines not yet classified: Total current assets before funds held for clients (4,912.2 M$); Total current liabilities before client funds obligations (2,920.1 M$)."
+     },
+     {
+      "id": "src.proposals",
+      "title": "Every AI line proposal confirmed",
+      "status": "fail",
+      "explanation": "2 line proposals (2 by the AI) are still to confirm: face_FundsHeldClients → operating; face_ClientFundsObligations → operating."
+     },
+     {
+      "id": "return.identity",
+      "title": "ROE = ROIC + spread × leverage − one-off / equity",
+      "status": "warn",
+      "explanation": "The DuPont ROE (76.9%) differs from net income / equity (46.8%) by 30.1%: NOA and net debt + equity differ by −1,992.1 M$."
+     },
+     {
+      "id": "return.wacc",
+      "title": "Every cost-of-capital input is set",
+      "status": "fail",
+      "explanation": "Open in step 5: Needs choice: industry. WACC and economic earnings are not computed."
+     }
+    ]
+   },
+   "roicOpen": [
+    "Needs choice: industry"
+   ],
+   "pendingLineProposals": 2,
+   "assumptions": {
+    "taxRate": 0.25346598498457,
+    "leaseRate": 0.0507,
+    "operatingCashShare": 0.02
+   }
+  },
+  {
+   "scenario": "aiOnly",
+   "itemsApplied": 5,
+   "itemsNotApplied": [
+    {
+     "label": "Tax Cuts and Jobs Act",
+     "reason": "direction unclear"
+    }
+   ],
+   "nopatM": 1856.569583897971,
+   "noaM": 3916.7636069606033,
+   "netDebtM": 2449.2636069606037,
+   "equityM": 3459.6,
+   "roic": 0.47400603411413517,
+   "roicNm": null,
+   "reportedRoic": 0.47123359551811184,
+   "wacc": null,
+   "economicEarningsM": null,
+   "tieOutDifferenceM": -1992.1000000000004,
+   "tieOutOk": false,
+   "nopatCheckM": 0,
+   "blocking": [
+    "Revenue: 2 tags with different values",
+    "Operating income: no tag found (OperatingIncomeLoss)",
+    "Total current assets before funds held for clients (4,912.2 M$, the company's own element adp:TotalAssetsBeforeFundsHeldClients): operating or financing?",
+    "Total current liabilities before client funds obligations (2,920.1 M$, the company's own element adp:TotalCurrentLiabilitiesBeforeClientFundsObligations): operating or financing?",
+    "NOA and net debt + equity differ by −1,992.1 M$"
+   ],
+   "checks": {
+    "pass": 16,
+    "warn": 1,
+    "fail": 3,
+    "total": 20,
+    "failed": [
+     {
+      "id": "bs.tieout",
+      "title": "NOA = net debt + equity",
+      "status": "fail",
+      "explanation": "Net operating assets (3,916.8 M$) and total capital (5,908.9 M$) differ by −1,992.1 M$, more than 0.5 M$. Lines not yet classified: Total current assets before funds held for clients (4,912.2 M$); Total current liabilities before client funds obligations (2,920.1 M$)."
+     },
+     {
+      "id": "src.proposals",
+      "title": "Every AI line proposal confirmed",
+      "status": "fail",
+      "explanation": "2 line proposals (2 by the AI) are still to confirm: face_FundsHeldClients → operating; face_ClientFundsObligations → operating."
+     },
+     {
+      "id": "return.identity",
+      "title": "ROE = ROIC + spread × leverage − one-off / equity",
+      "status": "warn",
+      "explanation": "The DuPont ROE (74.1%) differs from net income / equity (46.8%) by 27.3%: NOA and net debt + equity differ by −1,992.1 M$."
+     },
+     {
+      "id": "return.wacc",
+      "title": "Every cost-of-capital input is set",
+      "status": "fail",
+      "explanation": "Open in step 5: Needs choice: industry. WACC and economic earnings are not computed."
+     }
+    ]
+   },
+   "roicOpen": [
+    "Needs choice: industry"
+   ],
+   "pendingLineProposals": 2,
+   "assumptions": {
+    "taxRate": 0.25346598498457,
+    "leaseRate": 0.05128845385537355,
+    "operatingCashShare": 0.02
+   }
+  },
+  {
+   "scenario": "rulesAll",
+   "itemsApplied": 5,
+   "itemsNotApplied": [
+    {
+     "label": "Tax Cuts and Jobs Act",
+     "reason": "direction unclear"
+    }
+   ],
+   "nopatM": 1856.569583897971,
+   "noaM": 3916.7636069606033,
+   "netDebtM": 2449.2636069606037,
+   "equityM": 3459.6,
+   "roic": 0.47400603411413517,
+   "roicNm": null,
+   "reportedRoic": 0.47123359551811184,
+   "wacc": null,
+   "economicEarningsM": null,
+   "tieOutDifferenceM": -1992.1000000000004,
+   "tieOutOk": false,
+   "nopatCheckM": 0,
+   "blocking": [
+    "Revenue: 2 tags with different values",
+    "Operating income: no tag found (OperatingIncomeLoss)",
+    "Total current assets before funds held for clients (4,912.2 M$, the company's own element adp:TotalAssetsBeforeFundsHeldClients): operating or financing?",
+    "Total current liabilities before client funds obligations (2,920.1 M$, the company's own element adp:TotalCurrentLiabilitiesBeforeClientFundsObligations): operating or financing?",
+    "NOA and net debt + equity differ by −1,992.1 M$"
+   ],
+   "checks": {
+    "pass": 16,
+    "warn": 1,
+    "fail": 3,
+    "total": 20,
+    "failed": [
+     {
+      "id": "bs.tieout",
+      "title": "NOA = net debt + equity",
+      "status": "fail",
+      "explanation": "Net operating assets (3,916.8 M$) and total capital (5,908.9 M$) differ by −1,992.1 M$, more than 0.5 M$. Lines not yet classified: Total current assets before funds held for clients (4,912.2 M$); Total current liabilities before client funds obligations (2,920.1 M$)."
+     },
+     {
+      "id": "src.proposals",
+      "title": "Every AI line proposal confirmed",
+      "status": "fail",
+      "explanation": "2 line proposals (2 by the AI) are still to confirm: face_FundsHeldClients → operating; face_ClientFundsObligations → operating."
+     },
+     {
+      "id": "return.identity",
+      "title": "ROE = ROIC + spread × leverage − one-off / equity",
+      "status": "warn",
+      "explanation": "The DuPont ROE (74.1%) differs from net income / equity (46.8%) by 27.3%: NOA and net debt + equity differ by −1,992.1 M$."
+     },
+     {
+      "id": "return.wacc",
+      "title": "Every cost-of-capital input is set",
+      "status": "fail",
+      "explanation": "Open in step 5: Needs choice: industry. WACC and economic earnings are not computed."
+     }
+    ]
+   },
+   "roicOpen": [
+    "Needs choice: industry"
+   ],
+   "pendingLineProposals": 2,
+   "assumptions": {
+    "taxRate": 0.25346598498457,
+    "leaseRate": 0.05128845385537355,
+    "operatingCashShare": 0.02
+   }
+  },
+  {
+   "scenario": "rulesQueueOut",
+   "itemsApplied": 1,
+   "itemsNotApplied": [
+    {
+     "label": "Tax Cuts and Jobs Act",
+     "reason": "direction unclear"
+    }
+   ],
+   "nopatM": 1829.8436661604183,
+   "noaM": 3916.7636069606033,
+   "netDebtM": 2449.2636069606037,
+   "equityM": 3459.6,
+   "roic": 0.46718256442858735,
+   "roicNm": null,
+   "reportedRoic": 0.47123359551811184,
+   "wacc": null,
+   "economicEarningsM": null,
+   "tieOutDifferenceM": -1992.1000000000004,
+   "tieOutOk": false,
+   "nopatCheckM": -2.2737367544323206e-13,
+   "blocking": [
+    "Revenue: 2 tags with different values",
+    "Operating income: no tag found (OperatingIncomeLoss)",
+    "Total current assets before funds held for clients (4,912.2 M$, the company's own element adp:TotalAssetsBeforeFundsHeldClients): operating or financing?",
+    "Total current liabilities before client funds obligations (2,920.1 M$, the company's own element adp:TotalCurrentLiabilitiesBeforeClientFundsObligations): operating or financing?",
+    "NOA and net debt + equity differ by −1,992.1 M$"
+   ],
+   "checks": {
+    "pass": 16,
+    "warn": 1,
+    "fail": 3,
+    "total": 20,
+    "failed": [
+     {
+      "id": "bs.tieout",
+      "title": "NOA = net debt + equity",
+      "status": "fail",
+      "explanation": "Net operating assets (3,916.8 M$) and total capital (5,908.9 M$) differ by −1,992.1 M$, more than 0.5 M$. Lines not yet classified: Total current assets before funds held for clients (4,912.2 M$); Total current liabilities before client funds obligations (2,920.1 M$)."
+     },
+     {
+      "id": "src.proposals",
+      "title": "Every AI line proposal confirmed",
+      "status": "fail",
+      "explanation": "2 line proposals (2 by the AI) are still to confirm: face_FundsHeldClients → operating; face_ClientFundsObligations → operating."
+     },
+     {
+      "id": "return.identity",
+      "title": "ROE = ROIC + spread × leverage − one-off / equity",
+      "status": "warn",
+      "explanation": "The DuPont ROE (73.8%) differs from net income / equity (46.8%) by 26.9%: NOA and net debt + equity differ by −1,992.1 M$."
+     },
+     {
+      "id": "return.wacc",
+      "title": "Every cost-of-capital input is set",
+      "status": "fail",
+      "explanation": "Open in step 5: Needs choice: industry. WACC and economic earnings are not computed."
+     }
+    ]
+   },
+   "roicOpen": [
+    "Needs choice: industry"
+   ],
+   "pendingLineProposals": 2,
+   "assumptions": {
+    "taxRate": 0.25346598498457,
+    "leaseRate": 0.05128845385537355,
+    "operatingCashShare": 0.02
+   }
+  }
+ ],
+ "peers": {
+  "status": "ok",
+  "proposed": 8,
+  "figures": 8,
+  "medianRoic": 0.23334961682914118
+ }
+}

@@ -1,0 +1,401 @@
+{
+ "name": "gww-fy2015",
+ "set": "test",
+ "attempts": 1,
+ "completed": true,
+ "failedStage": null,
+ "error": null,
+ "startedAt": "2026-11-22T15:51:03.378Z",
+ "seconds": 148,
+ "stepSeconds": {
+  "1": 0,
+  "2": 44.8,
+  "3": 64.5,
+  "6": 24.9,
+  "4-5-7": 13.9
+ },
+ "meter": {
+  "models": {
+   "scaleway/qwen3.6-35b-a3b": {
+    "calls": 7,
+    "rateLimited": 0,
+    "failed": 0,
+    "inputTokens": 76016,
+    "outputTokens": 24637
+   }
+  },
+  "sec": 54,
+  "fred": 3
+ },
+ "promptVersions": {
+  "extract": "extract.v5",
+  "classify": "classify.v2",
+  "mapline": "mapline.v2"
+ },
+ "chunks": [
+  {
+   "id": "k60-79edcc62",
+   "status": "done",
+   "producedBy": "scaleway/qwen3.6-35b-a3b"
+  }
+ ],
+ "chunkRetries": [],
+ "classifyErrors": [],
+ "maplineErrors": [],
+ "lineProposalsAi": 1,
+ "items": [
+  {
+   "id": "0000277135-16-000037:150:restructuring:42",
+   "label": "Restructuring charges",
+   "category": "restructuring",
+   "amountM": 42,
+   "located": true,
+   "verbatim": true,
+   "amountMatch": true,
+   "flags": [],
+   "model": "scaleway/qwen3.6-35b-a3b",
+   "status": "ai",
+   "reasons": [],
+   "disagreement": false,
+   "ruleId": null,
+   "ruleOverrode": false,
+   "recurrence": false,
+   "aiTreatment": "add back to operating income",
+   "treatment": "add back to operating income",
+   "confidence": 0.9,
+   "classifyModel": "scaleway/qwen3.6-35b-a3b"
+  },
+  {
+   "id": "0000277135-16-000037:384:gain_loss_sale:2.765",
+   "label": "Loss on sale of assets and other non-cash charges",
+   "category": "gain_loss_sale",
+   "amountM": 2.765,
+   "located": true,
+   "verbatim": true,
+   "amountMatch": true,
+   "flags": [],
+   "model": "scaleway/qwen3.6-35b-a3b",
+   "status": "ai",
+   "reasons": [],
+   "disagreement": false,
+   "ruleId": null,
+   "ruleOverrode": false,
+   "recurrence": false,
+   "aiTreatment": "add back to operating income",
+   "treatment": "add back to operating income",
+   "confidence": 0.9,
+   "classifyModel": "scaleway/qwen3.6-35b-a3b"
+  },
+  {
+   "id": "0000277135-16-000037:441:impairment:5",
+   "label": "Impairment of long-lived assets",
+   "category": "impairment",
+   "amountM": 5,
+   "located": true,
+   "verbatim": true,
+   "amountMatch": true,
+   "flags": [],
+   "model": "scaleway/qwen3.6-35b-a3b",
+   "status": "to_decide",
+   "reasons": [
+    "several_years"
+   ],
+   "disagreement": false,
+   "ruleId": null,
+   "ruleOverrode": false,
+   "recurrence": true,
+   "aiTreatment": "add back to operating income",
+   "treatment": "add back to operating income",
+   "confidence": 0.9,
+   "classifyModel": "scaleway/qwen3.6-35b-a3b"
+  },
+  {
+   "id": "0000277135-16-000037:243:operating_leases:174.718",
+   "label": "Operating lease obligations",
+   "category": "operating_leases",
+   "amountM": 174.718,
+   "located": true,
+   "verbatim": true,
+   "amountMatch": true,
+   "flags": [],
+   "model": "scaleway/qwen3.6-35b-a3b",
+   "status": "ai",
+   "reasons": [],
+   "disagreement": false,
+   "ruleId": "lease-asc840",
+   "ruleOverrode": false,
+   "recurrence": false,
+   "aiTreatment": "capitalise as asset and debt (pre-ASC 842)",
+   "treatment": "capitalise as asset and debt (pre-ASC 842)",
+   "confidence": 1,
+   "classifyModel": "scaleway/qwen3.6-35b-a3b"
+  },
+  {
+   "id": "0000277135-16-000037:615:tax_item:13.358",
+   "label": "Clean energy tax credit",
+   "category": "tax_item",
+   "amountM": 13.358,
+   "located": true,
+   "verbatim": true,
+   "amountMatch": true,
+   "flags": [],
+   "model": "scaleway/qwen3.6-35b-a3b",
+   "status": "ai",
+   "reasons": [],
+   "disagreement": false,
+   "ruleId": "tax-item",
+   "ruleOverrode": false,
+   "recurrence": false,
+   "aiTreatment": "reclassify (e.g. tax, not operating)",
+   "treatment": "reclassify (e.g. tax, not operating)",
+   "confidence": 0.9,
+   "classifyModel": "scaleway/qwen3.6-35b-a3b"
+  }
+ ],
+ "leaseRegime": "asc840",
+ "scenarios": [
+  {
+   "scenario": "reported",
+   "itemsApplied": 0,
+   "itemsNotApplied": [],
+   "nopatM": 816.3215591846198,
+   "noaM": 4250.877680000001,
+   "netDebtM": 1898.1636799999999,
+   "equityM": 2352.714,
+   "roic": 0.19203600306481167,
+   "roicNm": null,
+   "reportedRoic": 0.1938026514225911,
+   "wacc": 0.06674057688324322,
+   "economicEarningsM": 532.6155305613171,
+   "tieOutDifferenceM": 1.8189894035458565e-12,
+   "tieOutOk": true,
+   "nopatCheckM": -1.1368683772161603e-13,
+   "blocking": [],
+   "checks": {
+    "pass": 17,
+    "warn": 2,
+    "fail": 1,
+    "total": 20,
+    "failed": [
+     {
+      "id": "bs.tieout",
+      "title": "NOA = net debt + equity",
+      "status": "warn",
+      "explanation": "2015 ties out (difference 0.0 M$); the prior year, shown for comparison, differs by 238.4 M$ because EMPLOYMENT-RELATED AND OTHER NONCURRENT LIABILITIES (238.4 M$) is not classified."
+     },
+     {
+      "id": "src.proposals",
+      "title": "Every AI line proposal confirmed",
+      "status": "fail",
+      "explanation": "2 line proposals (1 by the AI) are still to confirm: nca → operating; face_OtherPostretirementDefinedBenefitP → operating."
+     },
+     {
+      "id": "yoy.jumps",
+      "title": "Large moves (over 50%)",
+      "status": "warn",
+      "explanation": "6 lines moved more than 50% from 2014 to 2015: Short-term borrowings 56.9 → 353.1 M$ (+520.6%); Current portion of long-term debt 23.4 → 247.3 M$ (+956.9%); Deferred income taxes 16.7 → 84.0 M$ (+402.4%); Intangible assets 263.9 → 463.3 M$ (+75.5%) and 2 more. Not an error by itself: check it is a real change, not a different tag or scale."
+     }
+    ]
+   },
+   "roicOpen": [],
+   "pendingLineProposals": 2,
+   "assumptions": {
+    "taxRate": 0.3722148708128616,
+    "leaseRate": 0.0507,
+    "operatingCashShare": 0.02
+   }
+  },
+  {
+   "scenario": "aiOnly",
+   "itemsApplied": 3,
+   "itemsNotApplied": [
+    {
+     "label": "Loss on sale of assets and other non-cash charges",
+     "reason": "location unclear"
+    },
+    {
+     "label": "Clean energy tax credit",
+     "reason": "direction unclear"
+    }
+   ],
+   "nopatM": 848.1846228174488,
+   "noaM": 4416.28421094539,
+   "netDebtM": 2063.570210945389,
+   "equityM": 2352.714,
+   "roic": 0.19205843245217197,
+   "roicNm": null,
+   "reportedRoic": 0.1938026514225911,
+   "wacc": 0.06653248735709666,
+   "economicEarningsM": 554.358249387379,
+   "tieOutDifferenceM": 1.8189894035458565e-12,
+   "tieOutOk": true,
+   "nopatCheckM": 1.1368683772161603e-13,
+   "blocking": [
+    "To decide: is “Loss on sale of assets and other non-cash charges” reported inside or below operating income?"
+   ],
+   "checks": {
+    "pass": 17,
+    "warn": 2,
+    "fail": 1,
+    "total": 20,
+    "failed": [
+     {
+      "id": "bs.tieout",
+      "title": "NOA = net debt + equity",
+      "status": "warn",
+      "explanation": "2015 ties out (difference 0.0 M$); the prior year, shown for comparison, differs by 238.4 M$ because EMPLOYMENT-RELATED AND OTHER NONCURRENT LIABILITIES (238.4 M$) is not classified."
+     },
+     {
+      "id": "src.proposals",
+      "title": "Every AI line proposal confirmed",
+      "status": "fail",
+      "explanation": "2 line proposals (1 by the AI) are still to confirm: nca → operating; face_OtherPostretirementDefinedBenefitP → operating."
+     },
+     {
+      "id": "yoy.jumps",
+      "title": "Large moves (over 50%)",
+      "status": "warn",
+      "explanation": "6 lines moved more than 50% from 2014 to 2015: Short-term borrowings 56.9 → 353.1 M$ (+520.6%); Current portion of long-term debt 23.4 → 247.3 M$ (+956.9%); Deferred income taxes 16.7 → 84.0 M$ (+402.4%); Intangible assets 263.9 → 463.3 M$ (+75.5%) and 2 more. Not an error by itself: check it is a real change, not a different tag or scale."
+     }
+    ]
+   },
+   "roicOpen": [],
+   "pendingLineProposals": 2,
+   "assumptions": {
+    "taxRate": 0.3722148708128616,
+    "leaseRate": 0.0227,
+    "operatingCashShare": 0.02
+   }
+  },
+  {
+   "scenario": "rulesAll",
+   "itemsApplied": 3,
+   "itemsNotApplied": [
+    {
+     "label": "Loss on sale of assets and other non-cash charges",
+     "reason": "location unclear"
+    },
+    {
+     "label": "Clean energy tax credit",
+     "reason": "direction unclear"
+    }
+   ],
+   "nopatM": 848.1846228174488,
+   "noaM": 4416.28421094539,
+   "netDebtM": 2063.570210945389,
+   "equityM": 2352.714,
+   "roic": 0.19205843245217197,
+   "roicNm": null,
+   "reportedRoic": 0.1938026514225911,
+   "wacc": 0.06653248735709666,
+   "economicEarningsM": 554.358249387379,
+   "tieOutDifferenceM": 1.8189894035458565e-12,
+   "tieOutOk": true,
+   "nopatCheckM": 1.1368683772161603e-13,
+   "blocking": [
+    "To decide: is “Loss on sale of assets and other non-cash charges” reported inside or below operating income?"
+   ],
+   "checks": {
+    "pass": 17,
+    "warn": 2,
+    "fail": 1,
+    "total": 20,
+    "failed": [
+     {
+      "id": "bs.tieout",
+      "title": "NOA = net debt + equity",
+      "status": "warn",
+      "explanation": "2015 ties out (difference 0.0 M$); the prior year, shown for comparison, differs by 238.4 M$ because EMPLOYMENT-RELATED AND OTHER NONCURRENT LIABILITIES (238.4 M$) is not classified."
+     },
+     {
+      "id": "src.proposals",
+      "title": "Every AI line proposal confirmed",
+      "status": "fail",
+      "explanation": "2 line proposals (1 by the AI) are still to confirm: nca → operating; face_OtherPostretirementDefinedBenefitP → operating."
+     },
+     {
+      "id": "yoy.jumps",
+      "title": "Large moves (over 50%)",
+      "status": "warn",
+      "explanation": "6 lines moved more than 50% from 2014 to 2015: Short-term borrowings 56.9 → 353.1 M$ (+520.6%); Current portion of long-term debt 23.4 → 247.3 M$ (+956.9%); Deferred income taxes 16.7 → 84.0 M$ (+402.4%); Intangible assets 263.9 → 463.3 M$ (+75.5%) and 2 more. Not an error by itself: check it is a real change, not a different tag or scale."
+     }
+    ]
+   },
+   "roicOpen": [],
+   "pendingLineProposals": 2,
+   "assumptions": {
+    "taxRate": 0.3722148708128616,
+    "leaseRate": 0.0227,
+    "operatingCashShare": 0.02
+   }
+  },
+  {
+   "scenario": "rulesQueueOut",
+   "itemsApplied": 2,
+   "itemsNotApplied": [
+    {
+     "label": "Loss on sale of assets and other non-cash charges",
+     "reason": "location unclear"
+    },
+    {
+     "label": "Clean energy tax credit",
+     "reason": "direction unclear"
+    }
+   ],
+   "nopatM": 845.0456971715131,
+   "noaM": 4416.28421094539,
+   "netDebtM": 2063.570210945389,
+   "equityM": 2352.714,
+   "roic": 0.19134767075840323,
+   "roicNm": null,
+   "reportedRoic": 0.1938026514225911,
+   "wacc": 0.06653248735709666,
+   "economicEarningsM": 551.2193237414434,
+   "tieOutDifferenceM": 1.8189894035458565e-12,
+   "tieOutOk": true,
+   "nopatCheckM": 0,
+   "blocking": [
+    "To decide: is “Loss on sale of assets and other non-cash charges” reported inside or below operating income?"
+   ],
+   "checks": {
+    "pass": 17,
+    "warn": 2,
+    "fail": 1,
+    "total": 20,
+    "failed": [
+     {
+      "id": "bs.tieout",
+      "title": "NOA = net debt + equity",
+      "status": "warn",
+      "explanation": "2015 ties out (difference 0.0 M$); the prior year, shown for comparison, differs by 238.4 M$ because EMPLOYMENT-RELATED AND OTHER NONCURRENT LIABILITIES (238.4 M$) is not classified."
+     },
+     {
+      "id": "src.proposals",
+      "title": "Every AI line proposal confirmed",
+      "status": "fail",
+      "explanation": "2 line proposals (1 by the AI) are still to confirm: nca → operating; face_OtherPostretirementDefinedBenefitP → operating."
+     },
+     {
+      "id": "yoy.jumps",
+      "title": "Large moves (over 50%)",
+      "status": "warn",
+      "explanation": "6 lines moved more than 50% from 2014 to 2015: Short-term borrowings 56.9 → 353.1 M$ (+520.6%); Current portion of long-term debt 23.4 → 247.3 M$ (+956.9%); Deferred income taxes 16.7 → 84.0 M$ (+402.4%); Intangible assets 263.9 → 463.3 M$ (+75.5%) and 2 more. Not an error by itself: check it is a real change, not a different tag or scale."
+     }
+    ]
+   },
+   "roicOpen": [],
+   "pendingLineProposals": 2,
+   "assumptions": {
+    "taxRate": 0.3722148708128616,
+    "leaseRate": 0.0227,
+    "operatingCashShare": 0.02
+   }
+  }
+ ],
+ "peers": {
+  "status": "ok",
+  "proposed": 4,
+  "figures": 4,
+  "medianRoic": -0.6068798558710934
+ }
+}

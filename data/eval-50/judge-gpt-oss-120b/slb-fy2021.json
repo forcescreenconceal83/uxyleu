@@ -1,0 +1,95 @@
+{
+ "name": "slb-fy2021",
+ "judge": "scaleway/gpt-oss-120b",
+ "promptVersion": "judge.v1",
+ "records": {
+  "0001564590-22-002421:442:gain_loss_sale:47": {
+   "itemId": "0001564590-22-002421:442:gain_loss_sale:47",
+   "label": "Unrealized gain on marketable securities",
+   "at": "2026-11-22T18:33:02.922Z",
+   "model": "scaleway/gpt-oss-120b",
+   "verdict": {
+    "genuineUnusual": "yes",
+    "classificationCorrect": "yes",
+    "expectedTreatment": "remove from operating income",
+    "rationale": "The unrealized gain on marketable securities is reported in the Charges and Credits table and described as being reflected in Interest & other income, which is a non‑operating line. Such gains are non‑recurring and should be excluded from operating income when calculating economic earnings.",
+    "supportingQuote": "Unrealized gain on marketable securities | $(47) | $(11) | $(36)",
+    "blockId": "b442 · p.38 · table"
+   },
+   "quoteVerified": true,
+   "usage": {
+    "inputTokens": 6373,
+    "outputTokens": 722,
+    "totalTokens": 7095
+   },
+   "seconds": 5,
+   "error": null
+  },
+  "0001564590-22-002421:442:gain_loss_sale:28": {
+   "itemId": "0001564590-22-002421:442:gain_loss_sale:28",
+   "label": "Gain on sale of Liberty shares",
+   "at": "2026-11-22T18:33:08.031Z",
+   "model": "scaleway/gpt-oss-120b",
+   "verdict": {
+    "genuineUnusual": "yes",
+    "classificationCorrect": "yes",
+    "expectedTreatment": "remove from operating income",
+    "rationale": "The gain on sale of Liberty shares is a one‑off, non‑operating gain recorded in Interest & other income. It should be excluded from operating income when normalising earnings.",
+    "supportingQuote": "[b442 · p.38 · table] Gain on sale of Liberty shares | (28) | (4) | (24)",
+    "blockId": "b442 · p.38 · table"
+   },
+   "quoteVerified": false,
+   "usage": {
+    "inputTokens": 6377,
+    "outputTokens": 711,
+    "totalTokens": 7088
+   },
+   "seconds": 6,
+   "error": null
+  },
+  "0001564590-22-002421:442:gain_loss_sale:10": {
+   "itemId": "0001564590-22-002421:442:gain_loss_sale:10",
+   "label": "Early repayment of bonds",
+   "at": "2026-11-22T18:33:13.975Z",
+   "model": "scaleway/gpt-oss-120b",
+   "verdict": {
+    "genuineUnusual": "yes",
+    "classificationCorrect": "yes",
+    "expectedTreatment": "remove from operating income",
+    "rationale": "The $10 million charge reflects an early repayment of senior notes, a one‑off, non‑operating expense recorded in the Interest line. It is non‑recurring and should be excluded from operating income when converting reported earnings to economic earnings.",
+    "supportingQuote": "[b442 · p.38 · table] Early repayment of bonds | 10 | - | 10",
+    "blockId": "b442 · p.38 · table"
+   },
+   "quoteVerified": false,
+   "usage": {
+    "inputTokens": 6369,
+    "outputTokens": 888,
+    "totalTokens": 7257
+   },
+   "seconds": 5,
+   "error": null
+  },
+  "0001564590-22-002421:615:operating_leases:936": {
+   "itemId": "0001564590-22-002421:615:operating_leases:936",
+   "label": "Future minimum payments under operating leases",
+   "at": "2026-11-22T18:33:19.201Z",
+   "model": "scaleway/gpt-oss-120b",
+   "verdict": {
+    "genuineUnusual": "yes",
+    "classificationCorrect": "yes",
+    "expectedTreatment": "already on balance sheet – no adjustment",
+    "rationale": "Operating lease commitments are a typical item analysts adjust for when moving from GAAP earnings to economic earnings, as they affect invested capital. The 10‑K shows the future minimum lease payments ($936 million) and notes that lease assets and liabilities are already recognized on the balance sheet, matching the proposed treatment of no further adjustment.",
+    "supportingQuote": "[b615 · p.54 · table] Total lease payments | $936",
+    "blockId": "b615"
+   },
+   "quoteVerified": false,
+   "usage": {
+    "inputTokens": 1224,
+    "outputTokens": 979,
+    "totalTokens": 2203
+   },
+   "seconds": 6,
+   "error": null
+  }
+ }
+}

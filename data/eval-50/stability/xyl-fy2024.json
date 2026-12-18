@@ -1,0 +1,645 @@
+{
+ "name": "xyl-fy2024",
+ "set": "test",
+ "seconds": 156,
+ "meter": {
+  "models": {
+   "scaleway/qwen3.6-35b-a3b": {
+    "calls": 9,
+    "rateLimited": 0,
+    "failed": 0,
+    "inputTokens": 122778,
+    "outputTokens": 32852
+   }
+  },
+  "sec": 0,
+  "fred": 0
+ },
+ "strict": {
+  "first": 8,
+  "second": 6,
+  "both": 5,
+  "union": 9,
+  "share": 0.5555555555555556
+ },
+ "loose": {
+  "first": 8,
+  "second": 6,
+  "both": 6,
+  "union": 8,
+  "share": 0.75
+ },
+ "classification": {
+  "compared": 7,
+  "same": 5,
+  "sameAi": 5,
+  "sameTreatment": 6,
+  "changes": [
+   {
+    "label": "Special charges",
+    "first": "operating / non-recurring / add back to operating income",
+    "second": "non-operating / non-recurring / add back to operating income",
+    "firstAi": "operating / non-recurring / add back to operating income",
+    "secondAi": "non-operating / non-recurring / add back to operating income"
+   },
+   {
+    "label": "Restructuring and realignment",
+    "first": "non-operating / non-recurring / remove from operating income",
+    "second": "non-operating / non-recurring / reclassify (e.g. tax, not operating)",
+    "firstAi": "non-operating / non-recurring / remove from operating income",
+    "secondAi": "non-operating / non-recurring / reclassify (e.g. tax, not operating)"
+   }
+  ]
+ },
+ "classifyErrors": [],
+ "chunks": [
+  {
+   "id": "k60-d689f0a9",
+   "status": "done",
+   "producedBy": "scaleway/qwen3.6-35b-a3b"
+  },
+  {
+   "id": "k60-5b9d7816",
+   "status": "done",
+   "producedBy": "scaleway/qwen3.6-35b-a3b"
+  }
+ ],
+ "chunkRetries": [],
+ "second": [
+  {
+   "id": "0001524472-25-000013:338:gain_loss_sale:152",
+   "label": "Gain on remeasurement of previously held equity interest",
+   "category": "gain_loss_sale",
+   "amountAsPrinted": "(152)",
+   "unit": "millions",
+   "amountM": 152,
+   "negative": true,
+   "conversion": "152 M$",
+   "sourceType": "sentence",
+   "quote": "As a result of the remeasurement of its previously held equity interest, the Company recognized a gain of approximately $152 million in the fourth quarter of 2024.",
+   "blockIndex": 749,
+   "sectionId": "note-3",
+   "sectionTitle": "Acquisitions and Divestitures",
+   "page": "84",
+   "confidence": 1,
+   "rationale": "Non-recurring gain from step acquisition remeasurement inflates operating earnings.",
+   "summary": "Gain recognized upon exercising a call right to acquire a majority interest in Idrica, remeasuring the previously held 25.1% equity interest to fair value.",
+   "proposedAdjustment": "remove from operating income",
+   "effectOnNopat": "decrease",
+   "effectOnInvestedCapital": "none",
+   "status": "ai",
+   "flags": [],
+   "alsoFound": [
+    {
+     "page": "40",
+     "sectionId": "item-7"
+    },
+    {
+     "page": "41",
+     "sectionId": "item-7"
+    },
+    {
+     "page": "45",
+     "sectionId": "item-7"
+    },
+    {
+     "page": "47",
+     "sectionId": "item-7"
+    },
+    {
+     "page": "48",
+     "sectionId": "item-7"
+    },
+    {
+     "page": "73",
+     "sectionId": "stmt-cash-flows"
+    },
+    {
+     "page": "126",
+     "sectionId": "note-21"
+    }
+   ],
+   "provider": "scaleway",
+   "model": "qwen3.6-35b-a3b",
+   "promptVersion": "extract.v5",
+   "chunkTokens": 60000,
+   "sourceNote": "Note preferred: the same figure is also disclosed in MD&A p.40",
+   "modelSource": {
+    "quote": "Gain on remeasurement of previously held equity interest | (152) | (0.62) | — | —",
+    "page": "40",
+    "sectionId": "item-7"
+   }
+  },
+  {
+   "id": "0001524472-25-000013:338:acquisition_costs:57",
+   "label": "Special charges",
+   "category": "acquisition_costs",
+   "amountAsPrinted": "57",
+   "unit": "millions",
+   "amountM": 57,
+   "negative": false,
+   "conversion": "57 M$",
+   "sourceType": "sentence",
+   "quote": "Acquisition costs for the year ended December 31, 2023 of $57 million have been recorded within Selling, general and administrative expense in our Consolidated Income Statements.",
+   "blockIndex": 767,
+   "sectionId": "note-3",
+   "sectionTitle": "Acquisitions and Divestitures",
+   "page": "86",
+   "confidence": 1,
+   "rationale": "Non-recurring transaction and integration expenses distort operating earnings.",
+   "summary": "Acquisition and integration related costs primarily associated with the Evoqua acquisition.",
+   "proposedAdjustment": "add back to operating income",
+   "effectOnNopat": "increase",
+   "effectOnInvestedCapital": "none",
+   "status": "ai",
+   "flags": [],
+   "alsoFound": [
+    {
+     "page": "40",
+     "sectionId": "item-7"
+    },
+    {
+     "page": "46",
+     "sectionId": "item-7"
+    },
+    {
+     "page": "47",
+     "sectionId": "item-7"
+    }
+   ],
+   "provider": "scaleway",
+   "model": "qwen3.6-35b-a3b",
+   "promptVersion": "extract.v5",
+   "chunkTokens": 60000,
+   "sourceNote": "Note preferred: the same figure is also disclosed in MD&A p.40",
+   "modelSource": {
+    "quote": "Special charges (a) | 57 | 0.23 | 138 | 0.63",
+    "page": "40",
+    "sectionId": "item-7"
+   }
+  },
+  {
+   "id": "0001524472-25-000013:338:restructuring:91",
+   "label": "Restructuring and realignment costs",
+   "category": "restructuring",
+   "amountAsPrinted": "91",
+   "unit": "millions",
+   "amountM": 91,
+   "negative": false,
+   "conversion": "91 M$",
+   "sourceType": "sentence",
+   "quote": "On June 15, 2023, Xylem sold the former Evoqua carbon reactivation and slurry operations to Desotec US LLC, a subsidiary of Desotec N.V., for approximately $91 million, a price equal to the fair value less costs to sell the business.",
+   "blockIndex": 797,
+   "sectionId": "note-3",
+   "sectionTitle": "Acquisitions and Divestitures",
+   "page": "89",
+   "confidence": 1,
+   "rationale": "Non-recurring restructuring charges distort operating earnings and should be added back to reflect ongoing operations.",
+   "summary": "Costs incurred for restructuring actions to streamline the organization and improve competitive positioning across all segments.",
+   "proposedAdjustment": "add back to operating income",
+   "effectOnNopat": "increase",
+   "effectOnInvestedCapital": "none",
+   "status": "ai",
+   "flags": [],
+   "alsoFound": [
+    {
+     "page": "40",
+     "sectionId": "item-7"
+    },
+    {
+     "page": "46",
+     "sectionId": "item-7"
+    },
+    {
+     "page": "47",
+     "sectionId": "item-7"
+    }
+   ],
+   "provider": "scaleway",
+   "model": "qwen3.6-35b-a3b",
+   "promptVersion": "extract.v5",
+   "chunkTokens": 60000,
+   "sourceNote": "Note preferred: the same figure is also disclosed in MD&A p.40",
+   "modelSource": {
+    "quote": "Restructuring and realignment | 91 | 0.37 | 106 | 0.49",
+    "page": "40",
+    "sectionId": "item-7"
+   }
+  },
+  {
+   "id": "0001524472-25-000013:822:impairment:7",
+   "label": "Asset impairment charges",
+   "category": "impairment",
+   "amountAsPrinted": "7",
+   "unit": "millions",
+   "amountM": 7,
+   "negative": false,
+   "conversion": "7 M$",
+   "sourceType": "table-row",
+   "quote": "Asset impairment charges | 7 | 4 | 14",
+   "blockIndex": 822,
+   "sectionId": "note-5",
+   "sectionTitle": "Restructuring and Asset Impairment Charges",
+   "page": "92",
+   "confidence": 1,
+   "rationale": "Non-recurring impairment charges distort operating earnings and should be added back.",
+   "summary": "Impairment charges recognized for leases, leasehold improvements, and internally developed software.",
+   "proposedAdjustment": "add back to operating income",
+   "effectOnNopat": "increase",
+   "effectOnInvestedCapital": "none",
+   "status": "ai",
+   "flags": [],
+   "alsoFound": [
+    {
+     "page": "51",
+     "sectionId": "item-7"
+    },
+    {
+     "page": "97",
+     "sectionId": "note-7"
+    },
+    {
+     "page": "118",
+     "sectionId": "note-17"
+    }
+   ],
+   "provider": "scaleway",
+   "model": "qwen3.6-35b-a3b",
+   "promptVersion": "extract.v5",
+   "chunkTokens": 60000
+  },
+  {
+   "id": "0001524472-25-000013:338:tax_item:19",
+   "label": "Tax-related special items",
+   "category": "tax_item",
+   "amountAsPrinted": "(19)",
+   "unit": "millions",
+   "amountM": 19,
+   "negative": true,
+   "conversion": "19 M$",
+   "sourceType": "sentence",
+   "quote": "The purchased notional amounts associated with these currency derivatives are $19 million and $10 million, respectively.",
+   "blockIndex": 927,
+   "sectionId": "note-13",
+   "sectionTitle": "Derivative Financial Instruments",
+   "page": "104",
+   "confidence": 1,
+   "rationale": "One-off tax items distort the effective tax rate and should be reclassified from income tax expense.",
+   "summary": "One-time tax items primarily related to audit settlements and tax rate changes.",
+   "proposedAdjustment": "reclassify out of income tax",
+   "effectOnNopat": "unclear",
+   "effectOnInvestedCapital": "none",
+   "status": "ai",
+   "flags": [],
+   "alsoFound": [
+    {
+     "page": "40",
+     "sectionId": "item-7"
+    },
+    {
+     "page": "58",
+     "sectionId": "item-7"
+    },
+    {
+     "page": "118",
+     "sectionId": "note-17"
+    },
+    {
+     "page": "129",
+     "sectionId": "note-23"
+    }
+   ],
+   "provider": "scaleway",
+   "model": "qwen3.6-35b-a3b",
+   "promptVersion": "extract.v5",
+   "chunkTokens": 60000,
+   "sourceNote": "Note preferred: the same figure is also disclosed in MD&A p.40",
+   "modelSource": {
+    "quote": "Tax-related special items | (19) | (0.08) | (115) | (c) | (0.53)",
+    "page": "40",
+    "sectionId": "item-7"
+   }
+  },
+  {
+   "id": "0001524472-25-000013:338:gain_loss_sale:46",
+   "label": "Loss from sale of business",
+   "category": "gain_loss_sale",
+   "amountAsPrinted": "46",
+   "unit": "millions",
+   "amountM": 46,
+   "negative": false,
+   "conversion": "46 M$",
+   "sourceType": "table-row",
+   "quote": "Loss on sale of businesses | (46)",
+   "blockIndex": 1108,
+   "sectionId": "note-21",
+   "sectionTitle": "Segment and Geographic Data",
+   "page": "126",
+   "confidence": 1,
+   "rationale": "Non-recurring loss on asset disposal distorts operating earnings.",
+   "summary": "Loss recorded on the sale and disposal of business assets, primarily the former Evoqua Magneto business.",
+   "proposedAdjustment": "add back to operating income",
+   "effectOnNopat": "increase",
+   "effectOnInvestedCapital": "none",
+   "status": "ai",
+   "flags": [],
+   "alsoFound": [
+    {
+     "page": "40",
+     "sectionId": "item-7"
+    },
+    {
+     "page": "41",
+     "sectionId": "item-7"
+    },
+    {
+     "page": "47",
+     "sectionId": "item-7"
+    },
+    {
+     "page": "73",
+     "sectionId": "stmt-cash-flows"
+    }
+   ],
+   "provider": "scaleway",
+   "model": "qwen3.6-35b-a3b",
+   "promptVersion": "extract.v5",
+   "chunkTokens": 60000,
+   "sourceNote": "Note preferred: the same figure is also disclosed in MD&A p.40",
+   "modelSource": {
+    "quote": "Loss from sale of business | 46 | 0.19 | 1 | —",
+    "page": "40",
+    "sectionId": "item-7"
+   }
+  }
+ ],
+ "secondClassifications": {
+  "0001524472-25-000013:338:gain_loss_sale:152": {
+   "itemId": "0001524472-25-000013:338:gain_loss_sale:152",
+   "operating": "non-operating",
+   "recurring": "non-recurring",
+   "treatment": "no adjustment",
+   "ai": {
+    "operating": "non-operating",
+    "recurring": "non-recurring",
+    "treatment": "remove from operating income"
+   },
+   "rule": {
+    "id": "below-operating-income",
+    "reason": "Below-operating-income rule: recognized below operating income (us-gaap:EquitySecuritiesFvNiUnrealizedGainLoss = 152 M$ this year in the 10-K's XBRL): already outside NOPAT; adjusting it would count it twice.",
+    "overrode": true,
+    "below": {
+     "via": "xbrl",
+     "line": "us-gaap:EquitySecuritiesFvNiUnrealizedGainLoss",
+     "text": "us-gaap:EquitySecuritiesFvNiUnrealizedGainLoss = 152 M$ this year in the 10-K's XBRL",
+     "source": "XBRL"
+    }
+   },
+   "recurrence": null,
+   "effectOnNopat": "none",
+   "effectOnInvestedCapital": "none",
+   "confidence": 0.95,
+   "rationale": "The $152 million gain arises from remeasuring a previously held equity interest during a one-time step acquisition of Idrica, making it a non-recurring, investment-related item outside core operations that should be removed from operating income.",
+   "supportingQuote": "As a result of the remeasurement of its previously held equity interest, the Company recognized a gain of approximately $152 million in the fourth quarter of 2024.",
+   "quoteVerified": true,
+   "blockIndex": 749,
+   "page": "84",
+   "sectionId": "note-3",
+   "flags": [
+    "block_id_corrected",
+    "rule_override"
+   ],
+   "amountM": 152,
+   "provider": "scaleway",
+   "model": "qwen3.6-35b-a3b",
+   "promptVersion": "classify.v2",
+   "usage": {
+    "inputTokens": 7988,
+    "outputTokens": 2343,
+    "totalTokens": 10331
+   },
+   "contextTokens": 6155,
+   "computedAt": "2026-11-22T17:29:06.456Z"
+  },
+  "0001524472-25-000013:338:acquisition_costs:57": {
+   "itemId": "0001524472-25-000013:338:acquisition_costs:57",
+   "operating": "non-operating",
+   "recurring": "non-recurring",
+   "treatment": "add back to operating income",
+   "ai": {
+    "operating": "non-operating",
+    "recurring": "non-recurring",
+    "treatment": "add back to operating income"
+   },
+   "rule": null,
+   "recurrence": null,
+   "effectOnNopat": "increase",
+   "effectOnInvestedCapital": "none",
+   "confidence": 0.9,
+   "rationale": "The $57 million represents transaction costs for the 2023 Evoqua acquisition, a specific one-time investing event that falls outside the company's core operations.",
+   "supportingQuote": "Acquisition costs for the year ended December 31, 2023 of $57 million have been recorded within Selling, general and administrative expense in our Consolidated Income Statements.",
+   "quoteVerified": true,
+   "blockIndex": 767,
+   "page": "86",
+   "sectionId": "note-3",
+   "flags": [
+    "block_id_corrected"
+   ],
+   "amountM": 57,
+   "provider": "scaleway",
+   "model": "qwen3.6-35b-a3b",
+   "promptVersion": "classify.v2",
+   "usage": {
+    "inputTokens": 6323,
+    "outputTokens": 2112,
+    "totalTokens": 8435
+   },
+   "contextTokens": 5206,
+   "computedAt": "2026-11-22T17:29:15.425Z"
+  },
+  "0001524472-25-000013:338:restructuring:91": {
+   "itemId": "0001524472-25-000013:338:restructuring:91",
+   "operating": "non-operating",
+   "recurring": "non-recurring",
+   "treatment": "reclassify (e.g. tax, not operating)",
+   "ai": {
+    "operating": "non-operating",
+    "recurring": "non-recurring",
+    "treatment": "reclassify (e.g. tax, not operating)"
+   },
+   "rule": null,
+   "recurrence": null,
+   "effectOnNopat": "increase",
+   "effectOnInvestedCapital": "none",
+   "confidence": 0.9,
+   "rationale": "The text identifies the $91 million as proceeds from the sale of former Evoqua operations, which is a divestiture and therefore a non-operating, non-recurring event rather than a restructuring charge.",
+   "supportingQuote": "On June 15, 2023, Xylem sold the former Evoqua carbon reactivation and slurry operations to Desotec US LLC, a subsidiary of Desotec N.V., for approximately $91 million, a price equal to the fair value less costs to sell the business.",
+   "quoteVerified": true,
+   "blockIndex": 797,
+   "page": "89",
+   "sectionId": "note-3",
+   "flags": [
+    "line_tag_removed"
+   ],
+   "amountM": 91,
+   "provider": "scaleway",
+   "model": "qwen3.6-35b-a3b",
+   "promptVersion": "classify.v2",
+   "usage": {
+    "inputTokens": 6349,
+    "outputTokens": 2652,
+    "totalTokens": 9001
+   },
+   "contextTokens": 5206,
+   "computedAt": "2026-11-22T17:29:26.365Z"
+  },
+  "0001524472-25-000013:899:operating_leases:355": {
+   "itemId": "0001524472-25-000013:899:operating_leases:355",
+   "operating": "operating",
+   "recurring": "recurring",
+   "treatment": "already on balance sheet – no adjustment",
+   "ai": {
+    "operating": "operating",
+    "recurring": "recurring",
+    "treatment": "already on balance sheet – no adjustment"
+   },
+   "rule": {
+    "id": "lease-asc842",
+    "reason": "Lease rule: ASC 842 (year from 2024-01-01); confirmed by Note table row \"Note 7: Lease right-of-use assets | 70 | 78\". Right-of-use assets and lease liabilities are already on the balance sheet; capitalising again would double count.",
+    "overrode": false
+   },
+   "recurrence": null,
+   "effectOnNopat": "none",
+   "effectOnInvestedCapital": "none",
+   "confidence": 0.95,
+   "rationale": "The 10-K explicitly states that operating lease liabilities and corresponding right-of-use assets are already capitalized on the balance sheet, so the future payment schedule represents disclosed obligations of existing assets rather than off-balance-sheet commitments requiring adjustment.",
+   "supportingQuote": "Our current operating lease liabilities of $82 million and $84 million are included in \"accrued and other current liabilities\" as of December 31, 2024 and 2023, respectively. Our non-current operating lease liabilities of $242 million and $272 million are included in \"Other non-current accrued liabilities\" as of December 31, 2024 and 2023, respectively.",
+   "quoteVerified": true,
+   "blockIndex": 889,
+   "page": "100",
+   "sectionId": "note-11",
+   "flags": [
+    "block_id_corrected"
+   ],
+   "amountM": 355,
+   "provider": "scaleway",
+   "model": "qwen3.6-35b-a3b",
+   "promptVersion": "classify.v2",
+   "usage": {
+    "inputTokens": 2931,
+    "outputTokens": 3046,
+    "totalTokens": 5977
+   },
+   "contextTokens": 1407,
+   "computedAt": "2026-11-22T17:29:39.839Z"
+  },
+  "0001524472-25-000013:338:tax_item:19": {
+   "itemId": "0001524472-25-000013:338:tax_item:19",
+   "operating": "non-operating",
+   "recurring": "recurring",
+   "treatment": "reclassify (e.g. tax, not operating)",
+   "ai": {
+    "operating": "operating",
+    "recurring": "recurring",
+    "treatment": "no adjustment"
+   },
+   "rule": {
+    "id": "tax-item",
+    "reason": "Tax rule: an income tax item is not part of operating income (nor operating litigation); it is kept out of NOPAT's operating items.",
+    "overrode": true
+   },
+   "recurrence": null,
+   "effectOnNopat": "unclear",
+   "effectOnInvestedCapital": "none",
+   "confidence": 0.9,
+   "rationale": "The text identifies the $19 million figure as a notional amount for currency derivatives hedging core business inventory transactions, which is a standard recurring operating practice rather than a tax item.",
+   "supportingQuote": "The purchased notional amounts associated with these currency derivatives are $19 million and $10 million, respectively.",
+   "quoteVerified": true,
+   "blockIndex": 927,
+   "page": "104",
+   "sectionId": "note-13",
+   "flags": [
+    "rule_override"
+   ],
+   "amountM": 19,
+   "provider": "scaleway",
+   "model": "qwen3.6-35b-a3b",
+   "promptVersion": "classify.v2",
+   "usage": {
+    "inputTokens": 3034,
+    "outputTokens": 2536,
+    "totalTokens": 5570
+   },
+   "contextTokens": 1978,
+   "computedAt": "2026-11-22T17:29:52.269Z"
+  },
+  "0001524472-25-000013:338:gain_loss_sale:46": {
+   "itemId": "0001524472-25-000013:338:gain_loss_sale:46",
+   "operating": "non-operating",
+   "recurring": "non-recurring",
+   "treatment": "reclassify (e.g. tax, not operating)",
+   "ai": {
+    "operating": "non-operating",
+    "recurring": "non-recurring",
+    "treatment": "reclassify (e.g. tax, not operating)"
+   },
+   "rule": null,
+   "recurrence": null,
+   "effectOnNopat": "increase",
+   "effectOnInvestedCapital": "none",
+   "confidence": 0.9,
+   "rationale": "The loss appears in the reconciliation below segment operating income alongside interest and other non-operating items, confirming it is excluded from operating income and reflects discrete divestiture activities.",
+   "supportingQuote": "Loss on sale of businesses | (46)",
+   "quoteVerified": true,
+   "blockIndex": 1108,
+   "page": "126",
+   "sectionId": "note-21",
+   "flags": [],
+   "amountM": 46,
+   "provider": "scaleway",
+   "model": "qwen3.6-35b-a3b",
+   "promptVersion": "classify.v2",
+   "usage": {
+    "inputTokens": 5809,
+    "outputTokens": 3432,
+    "totalTokens": 9241
+   },
+   "contextTokens": 3372,
+   "computedAt": "2026-11-22T17:30:13.222Z"
+  },
+  "0001524472-25-000013:1125:restructuring:19": {
+   "itemId": "0001524472-25-000013:1125:restructuring:19",
+   "operating": "operating",
+   "recurring": "non-recurring",
+   "treatment": "add back to operating income",
+   "ai": {
+    "operating": "operating",
+    "recurring": "non-recurring",
+    "treatment": "add back to operating income"
+   },
+   "rule": null,
+   "recurrence": null,
+   "effectOnNopat": "increase",
+   "effectOnInvestedCapital": "none",
+   "confidence": 0.95,
+   "rationale": "Xylem Inc.'s $19 million charge is non-recurring because it stems from a specific workforce reduction plan committed in January 2025, with related pre-tax costs expected to be incurred primarily in 2025 and 2026.",
+   "supportingQuote": "As a result of this restructuring, the Company currently expects to incur pre-tax charges of approximately $95 million to $115 million primarily during 2025, with some charges expected in 2026, and inclusive of approximately $19 million in the fourth quarter of 2024.",
+   "quoteVerified": true,
+   "blockIndex": 1125,
+   "page": "129",
+   "sectionId": "note-23",
+   "flags": [],
+   "amountM": 19,
+   "provider": "scaleway",
+   "model": "qwen3.6-35b-a3b",
+   "promptVersion": "classify.v2",
+   "usage": {
+    "inputTokens": 1210,
+    "outputTokens": 2602,
+    "totalTokens": 3812
+   },
+   "contextTokens": 258,
+   "computedAt": "2026-11-22T17:30:27.934Z"
+  }
+ }
+}

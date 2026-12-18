@@ -1,0 +1,183 @@
+{
+ "name": "psx-fy2019",
+ "judge": "scaleway/gpt-oss-120b",
+ "promptVersion": "judge.v1",
+ "records": {
+  "0001534701-20-000070:828:tax_item:89": {
+   "itemId": "0001534701-20-000070:828:tax_item:89",
+   "label": "Income tax benefit from reclassification of stranded tax effects",
+   "at": "2026-11-22T18:33:52.494Z",
+   "model": "scaleway/gpt-oss-120b",
+   "verdict": {
+    "genuineUnusual": "yes",
+    "classificationCorrect": "yes",
+    "expectedTreatment": "reclassify (e.g. tax, not operating)",
+    "rationale": "The $89 million adjustment is a one‑time reclassification of stranded tax effects from AOCI to retained earnings, a non‑operating, non‑recurring tax item that analysts typically adjust for when converting reported earnings to economic earnings.",
+    "supportingQuote": "As of January 1, 2019, we recorded a cumulative effect adjustment to our opening consolidated balance sheet to reclassify an aggregate income tax benefit of $89 million, primarily related to our pension plans, from accumulated other comprehensive loss to retained earnings.",
+    "blockId": "b828 · p.89"
+   },
+   "quoteVerified": true,
+   "usage": {
+    "inputTokens": 1383,
+    "outputTokens": 930,
+    "totalTokens": 2313
+   },
+   "seconds": 9,
+   "error": null
+  },
+  "0001534701-20-000070:407:impairment:853": {
+   "itemId": "0001534701-20-000070:407:impairment:853",
+   "label": "Accordingly",
+   "at": "2026-11-22T18:34:01.050Z",
+   "model": "scaleway/gpt-oss-120b",
+   "verdict": {
+    "genuineUnusual": "yes",
+    "classificationCorrect": "yes",
+    "expectedTreatment": "add back to operating income",
+    "rationale": "The $853 million impairment of the DCP Midstream investment is a non‑recurring, non‑operating charge that is disclosed as an “Impairments” line item in the consolidated statement of income. Such impairments are typically added back when converting GAAP earnings to economic earnings.",
+    "supportingQuote": "[b871 · p.93] At September 30, 2019, we estimated the fair value of our investment in DCP Midstream was below our book value, and we concluded the decline in fair value was not temporary due to the duration and magnitude of the decline. At that time, the fair value of our investment in DCP Midstream depended on the market value of DCP Midstream’s general partner interest in DCP Partners and the market value of DCP Partners’ common units. Accordingly, we recorded an $853 million impairment in the third quarter of 2019. The impairment is included in the “Impairments” line item on our consolidated statement of income.",
+    "blockId": "b871 · p.93"
+   },
+   "quoteVerified": false,
+   "usage": {
+    "inputTokens": 5087,
+    "outputTokens": 783,
+    "totalTokens": 5870
+   },
+   "seconds": 6,
+   "error": null
+  },
+  "0001534701-20-000070:420:inventory_writedown:65": {
+   "itemId": "0001534701-20-000070:420:inventory_writedown:65",
+   "label": "Inventory write-downs at CPChem",
+   "at": "2026-11-22T18:34:06.795Z",
+   "model": "scaleway/gpt-oss-120b",
+   "verdict": {
+    "genuineUnusual": "no",
+    "classificationCorrect": "yes",
+    "expectedTreatment": "no adjustment",
+    "rationale": "The quoted line describes a non‑recurring equity transaction involving the issuance of 65 million DCP Partners common units. It is not an inventory write‑down, nor is it an item that appears in operating income; therefore it is not a typical unusual operating item that requires adjustment to NOPAT. The proposed classification of “non‑operating / non‑recurring / no adjustment” matches the nature of the item.",
+    "supportingQuote": "On November 6, 2019, DCP Partners completed a transaction to eliminate all general partner economic interests in DCP Partners and incentive distribution rights (IDRs) in exchange for 65 million newly issued DCP Partners common units.",
+    "blockId": "b872 · p.93"
+   },
+   "quoteVerified": true,
+   "usage": {
+    "inputTokens": 5123,
+    "outputTokens": 645,
+    "totalTokens": 5768
+   },
+   "seconds": 6,
+   "error": null
+  },
+  "0001534701-20-000070:534:operating_leases:1409": {
+   "itemId": "0001534701-20-000070:534:operating_leases:1409",
+   "label": "Operating lease obligations",
+   "at": "2026-11-22T18:34:12.443Z",
+   "model": "scaleway/gpt-oss-120b",
+   "verdict": {
+    "genuineUnusual": "yes",
+    "classificationCorrect": "yes",
+    "expectedTreatment": "already on balance sheet – no adjustment",
+    "rationale": "Operating lease obligations are a financing commitment that appears on the balance sheet and must be considered when calculating invested capital. The item is not an ordinary recurring expense in the income statement, so it is a genuine unusual item for economic‑earnings adjustments. The 10‑K already reports the liability (future minimum lease payments) on the balance sheet, so no additional adjustment is required.",
+    "supportingQuote": "Future minimum lease payments | 363 | 1,409",
+    "blockId": "b1064 · p.115 · table"
+   },
+   "quoteVerified": true,
+   "usage": {
+    "inputTokens": 2248,
+    "outputTokens": 971,
+    "totalTokens": 3219
+   },
+   "seconds": 7,
+   "error": null
+  },
+  "0001534701-20-000070:1157:tax_item:42": {
+   "itemId": "0001534701-20-000070:1157:tax_item:42",
+   "label": "Adjustment to the one-time deemed repatriation tax",
+   "at": "2026-11-22T18:34:19.086Z",
+   "model": "scaleway/gpt-oss-120b",
+   "verdict": {
+    "genuineUnusual": "yes",
+    "classificationCorrect": "yes",
+    "expectedTreatment": "reclassify (e.g. tax, not operating)",
+    "rationale": "The $42 million adjustment is a one‑time tax effect (deemed repatriation tax) that reduced income tax expense. Such one‑off tax items are non‑operating and should be reclassified out of operating income when computing economic earnings.",
+    "supportingQuote": "During the year ended December 31, 2019, we recorded adjustments to the one-time deemed repatriation tax, which decreased our income tax expense by $42 million.",
+    "blockId": "b1157 · p.125"
+   },
+   "quoteVerified": true,
+   "usage": {
+    "inputTokens": 3683,
+    "outputTokens": 763,
+    "totalTokens": 4446
+   },
+   "seconds": 6,
+   "error": null
+  },
+  "0001534701-20-000070:1223:other:7": {
+   "itemId": "0001534701-20-000070:1223:other:7",
+   "label": "transaction costs",
+   "at": "2026-11-22T18:34:24.728Z",
+   "model": "scaleway/gpt-oss-120b",
+   "verdict": {
+    "genuineUnusual": "yes",
+    "classificationCorrect": "yes",
+    "expectedTreatment": "add back to operating income",
+    "rationale": "The $7 million transaction cost is a one‑time charge associated with a restructuring transaction, making it a non‑recurring, non‑operating expense that should be removed from operating income when converting reported earnings to economic earnings.",
+    "supportingQuote": "[b1223 · p.136] As a result of the restructuring transaction, the balance of “Noncontrolling interests” in our consolidated balance sheet decreased $373 million, with a $275 million increase to “Capital in excess of par,” a $91 million increase in “Deferred income taxes” and $7 million of transaction costs.",
+    "blockId": "b1223 · p.136"
+   },
+   "quoteVerified": false,
+   "usage": {
+    "inputTokens": 2097,
+    "outputTokens": 854,
+    "totalTokens": 2951
+   },
+   "seconds": 6,
+   "error": null
+  },
+  "0001534701-20-000070:1239:impairment:861": {
+   "itemId": "0001534701-20-000070:1239:impairment:861",
+   "label": "Impairments",
+   "at": "2026-11-22T18:34:31.217Z",
+   "model": "scaleway/gpt-oss-120b",
+   "verdict": {
+    "genuineUnusual": "yes",
+    "classificationCorrect": "no",
+    "expectedTreatment": "add back to operating income",
+    "rationale": "Impairments are non‑recurring, non‑operating charges that should be removed from operating earnings when converting reported earnings to economic earnings.",
+    "supportingQuote": "[b1239 · p.138 · table] Impairments | — | 3 | 858 | — | 861",
+    "blockId": "1"
+   },
+   "quoteVerified": false,
+   "usage": {
+    "inputTokens": 8910,
+    "outputTokens": 331,
+    "totalTokens": 9241
+   },
+   "seconds": 3,
+   "error": null
+  },
+  "0001534701-20-000070:1239:gain_loss_sale:20": {
+   "itemId": "0001534701-20-000070:1239:gain_loss_sale:20",
+   "label": "Net gain on dispositions",
+   "at": "2026-11-22T18:34:34.572Z",
+   "model": "scaleway/gpt-oss-120b",
+   "verdict": {
+    "genuineUnusual": "yes",
+    "classificationCorrect": "yes",
+    "expectedTreatment": "remove from operating income",
+    "rationale": "The line \"Net gain on dispositions\" represents a gain from asset sales, which is a non‑operating, non‑recurring item that should be excluded from operating earnings when computing NOPAT.",
+    "supportingQuote": "Net gain on dispositions | — | — | 20 | — | 20",
+    "blockId": "b1239 · p.138 · table"
+   },
+   "quoteVerified": true,
+   "usage": {
+    "inputTokens": 8919,
+    "outputTokens": 437,
+    "totalTokens": 9356
+   },
+   "seconds": 4,
+   "error": null
+  }
+ }
+}

@@ -1,0 +1,117 @@
+{
+ "name": "amgn-fy2018",
+ "judge": "scaleway/gpt-oss-120b",
+ "promptVersion": "judge.v1",
+ "records": {
+  "0000318154-19-000008:573:gain_loss_sale:42": {
+   "itemId": "0000318154-19-000008:573:gain_loss_sale:42",
+   "label": "Favorable net change in fair value of contingent consideration",
+   "at": "2026-11-22T18:26:52.488Z",
+   "model": "scaleway/gpt-oss-120b",
+   "verdict": {
+    "genuineUnusual": "yes",
+    "classificationCorrect": "yes",
+    "expectedTreatment": "remove from operating income",
+    "rationale": "The $42 million favorable net change in the fair value of contingent consideration is a one‑time accounting adjustment related to an acquisition, reported under Other operating expenses. It is a gain that inflates operating income and should be excluded from core operating performance.",
+    "supportingQuote": "Other operating expenses for 2018 included a $330 million impairment charge associated with an intangible asset acquired in a business combination and a $42 million favorable net change in the fair values of contingent consideration.",
+    "blockId": "b573 · p.51"
+   },
+   "quoteVerified": true,
+   "usage": {
+    "inputTokens": 7536,
+    "outputTokens": 1052,
+    "totalTokens": 8588
+   },
+   "seconds": 10,
+   "error": null
+  },
+  "0000318154-19-000008:902:restructuring:12": {
+   "itemId": "0000318154-19-000008:902:restructuring:12",
+   "label": "Restructuring costs",
+   "at": "2026-11-22T18:27:02.758Z",
+   "model": "scaleway/gpt-oss-120b",
+   "verdict": {
+    "genuineUnusual": "yes",
+    "classificationCorrect": "yes",
+    "expectedTreatment": "add back to operating income",
+    "rationale": "Restructuring costs are a classic non‑recurring, operating‑related charge that analysts typically add back when converting GAAP earnings to economic earnings.",
+    "supportingQuote": "[b902 · p.F-11] Through December 31, 2018, we incurred $548 million of separation costs and other headcount-related costs for staff reductions and $261 million of net asset-related charges, which consist primarily of asset impairments, accelerated depreciation and other related costs resulting from the consolidation of our worldwide facilities. During the years ended December 31, 2018, 2017 and 2016, we incurred restructuring costs of $12 million, $88 million and $37 million, respectively.",
+    "blockId": "b902 · p.F-11"
+   },
+   "quoteVerified": false,
+   "usage": {
+    "inputTokens": 988,
+    "outputTokens": 663,
+    "totalTokens": 1651
+   },
+   "seconds": 4,
+   "error": null
+  },
+  "0000318154-19-000008:907:gain_loss_sale:80": {
+   "itemId": "0000318154-19-000008:907:gain_loss_sale:80",
+   "label": "Net gain on acquisition of Kirin-Amgen, Inc. (K-A)",
+   "at": "2026-11-22T18:27:06.745Z",
+   "model": "scaleway/gpt-oss-120b",
+   "verdict": {
+    "genuineUnusual": "yes",
+    "classificationCorrect": "yes",
+    "expectedTreatment": "no adjustment",
+    "rationale": "The $80 million net gain from the step‑acquisition is a non‑operating, non‑recurring item that is already recorded in Interest and other income, net, i.e., outside operating income. Therefore it should not be adjusted when calculating NOPAT or invested capital.",
+    "supportingQuote": "Together the gain on the remeasurement of our existing ownership interest and the loss from the settlement of the preexisting relationship resulted in a net gain of $80 million, which was recorded in Interest and other income, net, in the Consolidated Statements of Income.",
+    "blockId": "b907 · p.F-11"
+   },
+   "quoteVerified": true,
+   "usage": {
+    "inputTokens": 1591,
+    "outputTokens": 905,
+    "totalTokens": 2496
+   },
+   "seconds": 6,
+   "error": null
+  },
+  "0000318154-19-000008:1046:impairment:330": {
+   "itemId": "0000318154-19-000008:1046:impairment:330",
+   "label": "Impairment charge on intangible asset",
+   "at": "2026-11-22T18:27:12.576Z",
+   "model": "scaleway/gpt-oss-120b",
+   "verdict": {
+    "genuineUnusual": "yes",
+    "classificationCorrect": "yes",
+    "expectedTreatment": "add back to operating income",
+    "rationale": "The $330 million impairment charge on intangible assets is a non‑recurring, one‑time expense recorded in Other operating expenses, which is typical of the unusual items analysts adjust when moving from reported to economic earnings.",
+    "supportingQuote": "During 2018, we discontinued the internal development of a non-key program, resulting in an impairment charge of $330 million, which was recognized in Other operating expenses in the Consolidated Statements of Income and included in Other items, net, in the Consolidated Statements of Cash Flows.",
+    "blockId": "b1046 · p.F-27"
+   },
+   "quoteVerified": true,
+   "usage": {
+    "inputTokens": 2011,
+    "outputTokens": 1146,
+    "totalTokens": 3157
+   },
+   "seconds": 8,
+   "error": null
+  },
+  "0000318154-19-000008:629:operating_leases:569": {
+   "itemId": "0000318154-19-000008:629:operating_leases:569",
+   "label": "Operating lease obligations",
+   "at": "2026-11-22T18:27:20.511Z",
+   "model": "scaleway/gpt-oss-120b",
+   "verdict": {
+    "genuineUnusual": "yes",
+    "classificationCorrect": "yes",
+    "expectedTreatment": "capitalise as asset and debt (pre-ASC 842)",
+    "rationale": "Operating lease commitments are off‑balance‑sheet obligations that affect operating cash‑flows and should be capitalised as a right‑of‑use asset and lease liability when converting GAAP earnings to economic earnings.",
+    "supportingQuote": "[b1264 · p.F-50 · table] Total minimum operating lease commitments | $569",
+    "blockId": "b1264 · p.F-50 · table"
+   },
+   "quoteVerified": false,
+   "usage": {
+    "inputTokens": 13108,
+    "outputTokens": 734,
+    "totalTokens": 13842
+   },
+   "seconds": 6,
+   "error": null
+  }
+ }
+}

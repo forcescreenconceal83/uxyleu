@@ -1,0 +1,237 @@
+{
+ "name": "ibm-fy2016",
+ "promptVersion": "judge.v1",
+ "records": {
+  "0001047469-17-001061:305:acquisition_costs:735": {
+   "itemId": "0001047469-17-001061:305:acquisition_costs:735",
+   "label": "Acquisition-related charges",
+   "at": "2026-11-22T17:45:06.901Z",
+   "model": "gemini/gemini-3.5-flash",
+   "verdict": {
+    "genuineUnusual": "yes",
+    "classificationCorrect": "no",
+    "expectedTreatment": "add back to operating income",
+    "rationale": "Acquisition-related charges of $735 million represent non-recurring transaction and integration costs that should be added back to reported operating income rather than reclassified as non-operating or tax items.",
+    "supportingQuote": "Acquisition-related charges | 735 | 562 | 30.9",
+    "blockId": "b305"
+   },
+   "quoteVerified": true,
+   "usage": {
+    "inputTokens": 4213,
+    "outputTokens": 536,
+    "totalTokens": 4749
+   },
+   "error": null
+  },
+  "0001047469-17-001061:545:restructuring:1038": {
+   "itemId": "0001047469-17-001061:545:restructuring:1038",
+   "label": "Workforce rebalancing charges",
+   "at": "2026-11-22T17:45:13.857Z",
+   "model": "gemini/gemini-3.5-flash",
+   "verdict": {
+    "genuineUnusual": "yes",
+    "classificationCorrect": "no",
+    "expectedTreatment": "add back to operating income",
+    "rationale": "Workforce rebalancing charges are restructuring expenses included in operating expenses that an analyst should add back to operating income to reflect core economic earnings.",
+    "supportingQuote": "Workforce rebalancing charges | 1,038 | 587 | 76.7",
+    "blockId": "b545"
+   },
+   "quoteVerified": true,
+   "usage": {
+    "inputTokens": 3482,
+    "outputTokens": 367,
+    "totalTokens": 3849
+   },
+   "error": null
+  },
+  "0001047469-17-001061:577:restructuring:291": {
+   "itemId": "0001047469-17-001061:577:restructuring:291",
+   "label": "Real estate capacity charges",
+   "at": "2026-11-22T17:45:18.083Z",
+   "model": "gemini/gemini-3.5-flash",
+   "verdict": {
+    "genuineUnusual": "yes",
+    "classificationCorrect": "no",
+    "expectedTreatment": "add back to operating income",
+    "rationale": "The $291 million of real estate capacity charges related to workforce transformation is a non-recurring restructuring charge included in operating expense that should be added back to operating income rather than reclassified.",
+    "supportingQuote": "· Real estate capacity charges related to the first-quarter 2016 workforce transformation ($291 million).",
+    "blockId": "b577"
+   },
+   "quoteVerified": true,
+   "usage": {
+    "inputTokens": 2910,
+    "outputTokens": 385,
+    "totalTokens": 3295
+   },
+   "error": null
+  },
+  "0001047469-17-001061:1061:other:48": {
+   "itemId": "0001047469-17-001061:1061:other:48",
+   "label": "Foreign currency devaluation loss (Venezuela)",
+   "at": "2026-11-22T17:45:20.405Z",
+   "model": "gemini/gemini-3.5-flash",
+   "verdict": {
+    "genuineUnusual": "yes",
+    "classificationCorrect": "yes",
+    "expectedTreatment": "reclassify (e.g. tax, not operating)",
+    "rationale": "The $48 million pre-tax loss related to currency exchange changes and devaluation in Venezuela was recorded in other (income) and expense, which belongs outside operating income.",
+    "supportingQuote": "Total pre-tax loss for 2016 was $48 million.",
+    "blockId": "b1061"
+   },
+   "quoteVerified": true,
+   "usage": {
+    "inputTokens": 2561,
+    "outputTokens": 686,
+    "totalTokens": 3247
+   },
+   "error": null
+  },
+  "0001047469-17-001061:1438:operating_leases:6900": {
+   "itemId": "0001047469-17-001061:1438:operating_leases:6900",
+   "label": "Operating lease commitments",
+   "at": "2026-11-22T17:45:25.113Z",
+   "model": "gemini/gemini-3.5-flash",
+   "verdict": {
+    "genuineUnusual": "yes",
+    "classificationCorrect": "yes",
+    "expectedTreatment": "capitalise as asset and debt (pre-ASC 842)",
+    "rationale": "The company discloses $6.9 billion of off-balance sheet operating lease commitments at December 31, 2016, prior to the adoption of ASC 842, which analysts capitalize as asset and debt.",
+    "supportingQuote": "The company’s operating lease commitments were $6.9 billion at December 31, 2016.",
+    "blockId": "b1438"
+   },
+   "quoteVerified": true,
+   "usage": {
+    "inputTokens": 3312,
+    "outputTokens": 925,
+    "totalTokens": 4237
+   },
+   "error": null
+  },
+  "0001047469-17-001061:1468:gain_loss_sale:40": {
+   "itemId": "0001047469-17-001061:1468:gain_loss_sale:40",
+   "label": "Bargain purchase gain",
+   "at": "2026-11-22T17:45:30.234Z",
+   "model": "gemini/gemini-3.5-flash",
+   "verdict": {
+    "genuineUnusual": "yes",
+    "classificationCorrect": "yes",
+    "expectedTreatment": "remove from operating income",
+    "rationale": "The $40 million bargain purchase gain was recognized in selling, general and administrative expense, making it an unusual acquisition-related gain inside operating income that should be removed.",
+    "supportingQuote": "* Bargain purchase gain relating to AT&T’s application and hosting services business was recognized in selling, general and administrative expense in the Consolidated Statement of Earnings in the three months ended March 31, 2016.",
+    "blockId": "b1470"
+   },
+   "quoteVerified": true,
+   "usage": {
+    "inputTokens": 8753,
+    "outputTokens": 772,
+    "totalTokens": 9525
+   },
+   "error": null
+  },
+  "0001047469-17-001061:1722:impairment:215": {
+   "itemId": "0001047469-17-001061:1722:impairment:215",
+   "label": "Impairment of property, plant and equipment",
+   "at": "2026-11-22T17:45:35.357Z",
+   "model": "gemini/gemini-3.5-flash",
+   "verdict": {
+    "genuineUnusual": "yes",
+    "classificationCorrect": "yes",
+    "expectedTreatment": "add back to operating income",
+    "rationale": "In 2016, the company recorded a pre-tax impairment charge related to property, plant, and equipment of $215 million, which is a non-recurring operating charge that should be added back to operating income.",
+    "supportingQuote": "In 2016, the company recorded a pre-tax impairment charge related to certain property, plant and equipment of $215 million.",
+    "blockId": "b1722"
+   },
+   "quoteVerified": true,
+   "usage": {
+    "inputTokens": 1360,
+    "outputTokens": 141,
+    "totalTokens": 1501
+   },
+   "error": null
+  },
+  "0001047469-17-001061:1874:tax_item:1000": {
+   "itemId": "0001047469-17-001061:1874:tax_item:1000",
+   "label": "Japan tax matter resolution benefit",
+   "at": "2026-11-22T17:45:37.256Z",
+   "model": "gemini/gemini-3.5-flash",
+   "verdict": {
+    "genuineUnusual": "yes",
+    "classificationCorrect": "yes",
+    "expectedTreatment": "reclassify (e.g. tax, not operating)",
+    "rationale": "The $1.0 billion tax refund from the resolution of the Japan tax matter is a non-recurring tax item included in the effective tax rate that should be reclassified outside of operating income.",
+    "supportingQuote": "This led to a refund of the taxes previously paid of $1.0 billion, which the company received in the first-quarter 2016 and included in the effective tax rate.",
+    "blockId": "b1874"
+   },
+   "quoteVerified": true,
+   "usage": {
+    "inputTokens": 5910,
+    "outputTokens": 516,
+    "totalTokens": 6426
+   },
+   "error": null
+  },
+  "0001047469-17-001061:1227:gain_loss_sale:62": {
+   "itemId": "0001047469-17-001061:1227:gain_loss_sale:62",
+   "label": "Net (gain)/loss on asset sales and other",
+   "at": "2026-11-22T17:45:41.392Z",
+   "model": "gemini/gemini-3.5-flash",
+   "verdict": {
+    "genuineUnusual": "no",
+    "classificationCorrect": "no",
+    "expectedTreatment": "no adjustment",
+    "rationale": "The extracted quote describes $62 million of tax-related interest expense and penalties rather than net (gain)/loss on asset sales, so the label does not match the quote.",
+    "supportingQuote": "Interest and penalties related to income tax liabilities are included in income tax expense. During the year ended December 31, 2016, the company recognized $62 million in interest expense and penalties; in 2015, the company recognized $141 million in interest expense and penalties; and, in 2014, the company recognized $216 million in interest expense and penalties.",
+    "blockId": "b1894"
+   },
+   "quoteVerified": true,
+   "usage": {
+    "inputTokens": 7738,
+    "outputTokens": 790,
+    "totalTokens": 8528
+   },
+   "error": null
+  },
+  "0001047469-17-001061:1917:operating_leases:6883": {
+   "itemId": "0001047469-17-001061:1917:operating_leases:6883",
+   "label": "Operating lease commitments",
+   "at": "2026-11-22T17:45:46.361Z",
+   "model": "gemini/gemini-3.5-flash",
+   "verdict": {
+    "genuineUnusual": "yes",
+    "classificationCorrect": "yes",
+    "expectedTreatment": "capitalise as asset and debt (pre-ASC 842)",
+    "rationale": "Gross minimum rental commitments total $6,883 million ($1,414 + $1,328 + $1,218 + $1,016 + $796 + $1,111) across future years under noncancelable operating leases, which analysts capitalise under pre-ASC 842 accounting.",
+    "supportingQuote": "Gross minimum rental commitments (including vacant space below) | $1,414 | $1,328 | $1,218 | $1,016 | $796 | $1,111",
+    "blockId": "b1917"
+   },
+   "quoteVerified": true,
+   "usage": {
+    "inputTokens": 1307,
+    "outputTokens": 182,
+    "totalTokens": 1489
+   },
+   "error": null
+  },
+  "0001047469-17-001061:2187:acquisition_costs:5": {
+   "itemId": "0001047469-17-001061:2187:acquisition_costs:5",
+   "label": "Acquisition-related charges",
+   "at": "2026-11-22T17:47:15.511Z",
+   "model": "gemini/gemini-3.5-flash",
+   "verdict": {
+    "genuineUnusual": "yes",
+    "classificationCorrect": "no",
+    "expectedTreatment": "add back to operating income",
+    "rationale": "Acquisition-related charges of $(5) million in 2016 are non-recurring costs associated with acquisitions that distort operating income and should be added back.",
+    "supportingQuote": "Acquisition-related charges | (5) | (26) | (12)",
+    "blockId": "b2187"
+   },
+   "quoteVerified": true,
+   "usage": {
+    "inputTokens": 8299,
+    "outputTokens": 115,
+    "totalTokens": 8414
+   },
+   "error": null
+  }
+ }
+}
